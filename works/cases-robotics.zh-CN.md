@@ -1,0 +1,184 @@
+# 热门案例：机器人与硬件
+
+[返回清单](../README.zh-CN.md)
+
+机器人、仿真与硬件相关演示。
+
+共 18 条。本页 18 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-voice-guided-pick-and-place-f6efb117"></a>
+<a href="https://x.com/joshgruenstein/status/2132690652102037679"><img src="https://pbs.twimg.com/amplify_video_thumb/2132676558582116352/img/0Tr7mO2FeR2t56J2.jpg" width="240" alt="凭一句语音指令零样本控制机器人"></a><br>
+<b><a href="https://x.com/joshgruenstein/status/2132690652102037679">凭一句语音指令零样本控制机器人</a></b><br>
+Tutor Intelligence 联合创始人 Josh 说，通过临时搭的界面，Skydive 凭一句语音指令零样本控制了他们的机器人完成简单任务。视频未剪辑、原速播放，是第一次尝试。<br>
+<sub>Tutor Intelligence co-founder Josh says Skydive zero-shot controlled their robots on a simple task from a voice instruction, through a quickly built interface. The video is unedit…</sub><br>
+<a href="https://x.com/joshgruenstein">@joshgruenstein</a>
+<br><a href="https://x.com/joshgruenstein/status/2132690652102037679">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-assemble-a-gift-box-131a798e"></a>
+<a href="https://x.com/nikhilabm/status/2132725993974743377"><img src="https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau.jpg" width="240" alt="零样本让机器人组装圣诞礼盒"></a><br>
+<b><a href="https://x.com/nikhilabm/status/2132725993974743377">零样本让机器人组装圣诞礼盒</a></b><br>
+作者提问 Skydive 能否控制机器人：它点击控件，在从未见过的机器人和界面上零样本组装了一个圣诞礼盒，途中还发现并纠正了自己的错误。<br>
+<sub>The author asks whether Skydive can control a robot: it clicked through controls and assembled a Christmas box, zero-shot on a robot and interface it had not seen, and corrected i…</sub><br>
+<a href="https://x.com/nikhilabm">@nikhilabm</a>
+<br><a href="https://x.com/nikhilabm/status/2132725993974743377">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-arxbot-dual-arm-fruit-manipulation-afd8665d"></a>
+<a href="https://x.com/ARXrobotics/status/2132931639974273124"><img src="https://pbs.twimg.com/media/HZmx0YBbAAAufCE.jpg" width="240" alt="可通过 Skydive 操控的 ARXbot 双臂仿真"></a><br>
+<b><a href="https://x.com/ARXrobotics/status/2132931639974273124">可通过 Skydive 操控的 ARXbot 双臂仿真</a></b><br>
+ARX 推出 ARXbot 仿真平台，任何人都可以尝试通过各大 AI 模型的 API 或 Skydive 控制机器人。片段展示双臂设置、四路相机画面和左右臂各自的控制。<br>
+<sub>ARX introduces ARXbot, a simulator where anyone can try controlling a robot through major AI model APIs or through Skydive. The clip shows a dual-arm setup with four camera views…</sub><br>
+<a href="https://x.com/ARXrobotics">@ARXrobotics</a>
+<br><a href="https://x.com/ARXrobotics/status/2132931639974273124">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-switch-from-red-to-yellow-mid-stack-6e98fb28"></a>
+<a href="https://x.com/aravindr93/status/2132662449820336511"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" width="240" alt="仿真中搭积木途中把红块换成黄块"></a><br>
+<b><a href="https://x.com/aravindr93/status/2132662449820336511">仿真中搭积木途中把红块换成黄块</a></b><br>
+作者测试 Skydive 控制仿真机器人，称控制接近实时并且可以互动。约 1 分 17 秒，在搭五层积木塔时操作者要求改用黄色，它随之调整。大部分画面为两倍速。<br>
+<sub>The author tests Skydive controlling a simulated robot, saying control is nearly real time and interactive. Around 1:17, while building a five-block tower, the operator says to us…</sub><br>
+<a href="https://x.com/aravindr93">@aravindr93</a>
+<br><a href="https://x.com/aravindr93/status/2132662449820336511">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-skydive-8752f8dc"></a>
+<a href="https://x.com/chenreason/status/2132812898175226350"><img src="https://pbs.twimg.com/media/HZlDUQDbkAAsgmb.jpg" width="240" alt="评论 Tutor Intelligence 用 Skydive 操作机器人的演示"></a><br>
+<b><a href="https://x.com/chenreason/status/2132812898175226350">评论 Tutor Intelligence 用 Skydive 操作机器人的演示</a></b><br>
+中文作者讨论 Tutor Intelligence 在发布几小时后放出的演示：Skydive 看着四路摄像头画面，点击临时遥控界面上的按钮，把积木放进盒子，据称没有针对任务训练，第一次就成功。<br>
+<sub>The Chinese author discusses Tutor Intelligence's demo, released hours after launch, in which Skydive watched four camera views and clicked buttons on a makeshift remote interface…</sub><br>
+<a href="https://x.com/chenreason">@chenreason</a>
+<br><a href="https://x.com/chenreason/status/2132812898175226350">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-draw-an-elephant-s-trunk-on-paper-7fa016ec"></a>
+<a href="https://x.com/runtimesi/status/2132733325467082883"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731319142735872/img/n33RFLjB46QrVC5b.jpg" width="240" alt="真实机械臂用 106 秒画出象鼻"></a><br>
+<b><a href="https://x.com/runtimesi/status/2132733325467082883">真实机械臂用 106 秒画出象鼻</a></b><br>
+Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 秒，并与人类、GPT-6 Astra 和模仿学习做了对比。<br>
+<sub>Runtime gave Skydive a real robot arm and asked it to draw an elephant's trunk, which took 106 seconds, and compares it with humans, GPT-6 Astra and imitation learning.</sub><br>
+<a href="https://x.com/runtimesi">@runtimesi</a>
+<br><a href="https://x.com/runtimesi/status/2132733325467082883">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-pack-the-brick-first-then-the-ball-33ec7f7c"></a>
+<a href="https://x.com/DJiafei/status/2132760093397492181"><img src="https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5.jpg" width="240" alt="在仿真中按顺序放入积木和球"></a><br>
+<b><a href="https://x.com/DJiafei/status/2132760093397492181">在仿真中按顺序放入积木和球</a></b><br>
+作者说 Skydive 第一次让他感觉模型能足够自然地实时控制机器人。片段中任务按指定顺序放入两件物品，显示 2/2 完成。<br>
+<sub>The author says Skydive gave them, for the first time, the feeling of a model controlling a robot naturally enough to pass a physical Turing test. In the clip the task completes w…</sub><br>
+<a href="https://x.com/DJiafei">@DJiafei</a>
+<br><a href="https://x.com/DJiafei/status/2132760093397492181">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-walk-and-move-a-bottle-with-g1-b4cd8027"></a>
+<a href="https://x.com/Shi_Soul/status/2132712395860762666"><img src="https://pbs.twimg.com/amplify_video_thumb/2132711630672928768/img/Q7b8-oCSX0dNDasL.jpg" width="240" alt="用键盘指挥仿真中的 G1 人形机器人"></a><br>
+<b><a href="https://x.com/Shi_Soul/status/2132712395860762666">用键盘指挥仿真中的 G1 人形机器人</a></b><br>
+作者说在自己以前的仿真环境里，Skydive 通过键盘控制仿真 G1 的行走速度和手臂动作，行走由强化学习策略执行，手部由逆运动学控制。作者承认“彻底解决人形移动操作”的说法有点标题党。<br>
+<sub>The author says Skydive controls a simulated G1's walking velocity and arm movements via keyboard, with an RL policy for locomotion and IK for hand control, in an older sim setup…</sub><br>
+<a href="https://x.com/Shi_Soul">@Shi_Soul</a>
+<br><a href="https://x.com/Shi_Soul/status/2132712395860762666">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-move-a-rubik-s-cube-over-a-red-bowl-in-robolab-e97024fc"></a>
+<a href="https://x.com/quantbagel/status/2132822787139969236"><img src="https://pbs.twimg.com/amplify_video_thumb/2132822703664922624/img/QcYGLrqaIFn_QAay.jpg" width="240" alt="在 Robolab 中把魔方移到碗的上方"></a><br>
+<b><a href="https://x.com/quantbagel/status/2132822787139969236">在 Robolab 中把魔方移到碗的上方</a></b><br>
+作者在 Robolab 中通过自建的接口把 Skydive 接到机械臂上。腕部、俯视和肩部视角显示夹爪夹起魔方，并把它移到红碗上方。<br>
+<sub>The author connects Skydive to a robot arm through their own harness in Robolab. Wrist, overhead and shoulder views show the gripper picking up a Rubik's cube and holding it over…</sub><br>
+<a href="https://x.com/quantbagel">@quantbagel</a>
+<br><a href="https://x.com/quantbagel/status/2132822787139969236">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-steering-voxel-to-sort-trash-through-an-office-camera-f4906e3c"></a>
+<a href="https://x.com/make_robot_go/status/2133093693548539976"><img src="https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR.jpg" width="240" alt="通过办公室监控画面操控 Voxel 机器人分拣垃圾"></a><br>
+<b><a href="https://x.com/make_robot_go/status/2133093693548539976">通过办公室监控画面操控 Voxel 机器人分拣垃圾</a></b><br>
+一个团队测试 Skydive 能否通过办公室监控画面和一个从未用过的控制界面，操控 Voxel 机器人分拣垃圾。作者说这还没有解决，也没有给出成功率。<br>
+<sub>A team tested whether Skydive could drive their Voxel robot in trash sorting using a security camera stream and a controller interface it had never used. They say it is not solved…</sub><br>
+<a href="https://x.com/make_robot_go">@make_robot_go</a>
+<br><a href="https://x.com/make_robot_go/status/2133093693548539976">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
+<a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="通过浏览器控制真实机械臂"></a><br>
+<b><a href="https://x.com/coksi_pella/status/2133070779948700012">通过浏览器控制真实机械臂</a></b><br>
+作者让 Skydive 通过浏览器控制真实机器人，使用的网页界面显示目标点、夹爪高度和腕部相机画面。<br>
+<sub>The author asked Skydive to control a real robot through a browser, using a web interface that shows a target, gripper height and wrist camera views.</sub><br>
+<a href="https://x.com/coksi_pella">@coksi_pella</a>
+<br><a href="https://x.com/coksi_pella/status/2133070779948700012">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-close-a-drawer-from-three-camera-views-8d486e68"></a>
+<a href="https://x.com/Nag1ovo/status/2133007888306049083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133007781686874112/img/578MAHSe1EpIgedj.jpg" width="240" alt="仿真人形机器人只用自身相机视角关上抽屉"></a><br>
+<b><a href="https://x.com/Nag1ovo/status/2133007888306049083">仿真人形机器人只用自身相机视角关上抽屉</a></b><br>
+作者说 Skydive 只用一句话就零样本操控了人形机器人，只通过机器人自身的头部和腕部相机观察，视频未剪辑、原速。0:48 时 BiGym 显示成功，这个仿真可以在线试用。<br>
+<sub>The author says Skydive drove a humanoid robot zero-shot from one sentence, seeing only through the robot's head and wrist cameras, in an unedited real-time clip. BiGym marks succ…</sub><br>
+<a href="https://x.com/Nag1ovo">@Nag1ovo</a>
+<br><a href="https://x.com/Nag1ovo/status/2133007888306049083">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
+<a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="两条仿真机械臂在钢琴上弹《乡村路带我回家》"></a><br>
+<b><a href="https://x.com/huxiao93612565/status/2132895861688488004">两条仿真机械臂在钢琴上弹《乡村路带我回家》</a></b><br>
+作者展示 Skydive 在物理仿真中用两条机械臂、十根手指在钢琴上弹奏《乡村路带我回家》，称只有指尖真正按下琴键才会发声，并附上代码链接。<br>
+<sub>The author shows Skydive playing “Country Roads” on a piano with two robot arms and ten fingers in a physics simulation, saying a note sounds only when a fingertip pushes a key, a…</sub><br>
+<a href="https://x.com/huxiao93612565">@huxiao93612565</a>
+<br><a href="https://x.com/huxiao93612565/status/2132895861688488004">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
+<a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="在户外遥操轮式四足机器人"></a><br>
+<b><a href="https://x.com/taylorhou/status/2132929720824041853">在户外遥操轮式四足机器人</a></b><br>
+Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，机载相机拍到车道和车库门。<br>
+<sub>Taylor Hou reports using Skydive to teleoperate a wheeled quadruped. The onboard camera shows a driveway and garage door as the robot turns.</sub><br>
+<a href="https://x.com/taylorhou">@taylorhou</a>
+<br><a href="https://x.com/taylorhou/status/2132929720824041853">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
+<a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="驾驶仿真遥控车先找红球，再找书架"></a><br>
+<b><a href="https://x.com/hm0429/status/2132888993708818762">驾驶仿真遥控车先找红球，再找书架</a></b><br>
+作者手边没有合适的机器人，就在模拟器里做了一辆遥控车，测试 Skydive 能否驾驶它，先命令“去红球那里”，再命令“找书架”。<br>
+<sub>With no suitable robot at hand, the author built an RC car in a simulator and tested whether Skydive could drive it, first saying “go to the red ball”, then “find the bookshelf”.</sub><br>
+<a href="https://x.com/hm0429">@hm0429</a>
+<br><a href="https://x.com/hm0429/status/2132888993708818762">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
+<a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="在自建模拟器中把黄色积木放进收纳箱"></a><br>
+<b><a href="https://x.com/shw1nm/status/2133056982315946185">在自建模拟器中把黄色积木放进收纳箱</a></b><br>
+作者在买硬件之前，先让 GPT-6.3 Astra 写了一个模拟器，测试 Skydive 的实时机器人操作。Skydive 使用方向键和抓取、释放控制；黄色积木落入收纳箱后，第二轮判定通过。<br>
+<sub>Before buying hardware, the author had GPT-6.3 Astra code a simulator to test Skydive on real-time robotics. Skydive uses directional and grab/release controls; the second trial p…</sub><br>
+<a href="https://x.com/shw1nm">@shw1nm</a>
+<br><a href="https://x.com/shw1nm/status/2133056982315946185">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="tool-skydive-in-robotics"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/619lyz/skydive-in-robotics">skydive-in-robotics：只看两路相机画面完成仿真机械臂任务</a></b><br>
+一个开源浏览器仿真项目，测试 Skydive 能否只看两路相机画面、只用屏幕控件完成仿真机械臂操作任务，附演示 GIF 和给 Skydive 的指令模板。<br>
+<sub>An open-source browser simulator asking whether Skydive can complete simulated robot manipulation tasks using only two camera views and on-screen controls, with demo GIFs and a pr…</sub><br>
+<a href="https://github.com/619lyz">@619lyz</a>
+<br><a href="https://github.com/619lyz/skydive-in-robotics">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="tool-skydive2robot"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/Hooraydaydayup/skydive2robot">skydive2robot：Skydive 通过浏览器操控双臂仿真</a></b><br>
+一个让 Skydive 通过浏览器控制台操控 RoboDojo 中仿真 ARX X5 双臂机器人的项目，提供单击和长按两种控制模式及对应提示词文件。仅用于仿真。<br>
+<sub>A project where Skydive controls a simulated ARX X5 dual-arm robot in RoboDojo through a browser console, with step and hold control modes and prompt files for each. Simulation on…</sub><br>
+<a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
+<br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
+</td>
+</tr>
+</table>

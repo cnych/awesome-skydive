@@ -1,0 +1,13 @@
+# Awesome Skydive
+
+> Curated bilingual list of demos, tutorials, prompts, reviews, and tools for OpenAI Skydive, the real-time computer-control feature in the ChatGPT desktop app for macOS.
+
+Start with the README in English or Simplified Chinese. Every entry links to its original source and credits its author. The catalog lives in data/works.jsonl, and the pages under works/ are generated from it.
+
+- [English](README.md)
+- [简体中文](README.zh-CN.md)
+- [Contributing](CONTRIBUTING.md)
+- [贡献指南](CONTRIBUTING.zh-CN.md)
+- [Catalog](data/works.jsonl)
+- [Official introduction](https://openai.com/index/meet-skydive/)
+- [Official documentation](https://learn.chatgpt.com/docs/features/skydive)

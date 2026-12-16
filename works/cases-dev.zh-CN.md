@@ -1,0 +1,197 @@
+# 热门案例：开发与测试
+
+[返回清单](../README.zh-CN.md)
+
+开发、调试与测试。
+
+共 19 条。本页 19 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-turn-an-app-walkthrough-into-a-build-brief-79bbce29"></a>
+<a href="https://x.com/nicbstme/status/2132679570008760400"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675299741671424/img/YWdHQnUJe4nJeSaB.jpg" width="240" alt="让 Skydive 配合 Claude Code 无人监督复刻 Apple 备忘录"></a><br>
+<b><a href="https://x.com/nicbstme/status/2132679570008760400">让 Skydive 配合 Claude Code 无人监督复刻 Apple 备忘录</a></b><br>
+作者说让 Skydive 借助 Claude Code 复刻 Apple 备忘录后去做饭，50 分钟后得到高度相似的副本。Skydive 先探索备忘录功能，写出详细规格，再让 Claude Code 实现并反复测试修改。<br>
+<sub>The author says they asked Skydive to clone Apple Notes using Claude Code and left; 50 minutes later they had a close replica. Skydive explored Notes, wrote a detailed spec, had C…</sub><br>
+<a href="https://x.com/nicbstme">@nicbstme</a>
+<br><a href="https://x.com/nicbstme/status/2132679570008760400">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-send-a-test-prompt-to-a-fresh-session-8f0919c0"></a>
+<a href="https://x.com/shupeiman/status/2132704174001500580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132703847370121216/img/78W5rj66s7fYaShQ.jpg" width="240" alt="用语音打开 Claude Code，约 6 秒发出测试消息"></a><br>
+<b><a href="https://x.com/shupeiman/status/2132704174001500580">用语音打开 Claude Code，约 6 秒发出测试消息</a></b><br>
+日本作者说对 Skydive 说了一句话，它就打开 Claude Code 并在新会话里发送了“テスト”，从说完到发出约 6 秒。作者称设置约 1 分钟完成，体感比以往的电脑操作快 10 倍左右。<br>
+<sub>The Japanese author says they spoke to Skydive and it opened Claude Code and sent “テスト” in a new session, about 6 seconds from the end of speaking to sending. They set it up in ab…</sub><br>
+<a href="https://x.com/shupeiman">@shupeiman</a>
+<br><a href="https://x.com/shupeiman/status/2132704174001500580">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-draw-a-nand2-layout-64499a03"></a>
+<a href="https://x.com/Dr_happymouse/status/2132723675443171469"><img src="https://pbs.twimg.com/media/HZj04B6aIAASNUS.jpg" width="240" alt="在 KLayout 中绘制 NAND2 版图"></a><br>
+<b><a href="https://x.com/Dr_happymouse/status/2132723675443171469">在 KLayout 中绘制 NAND2 版图</a></b><br>
+日本作者说 Skydive 能用 KLayout 很快做出 NAND2 版图，称与以往的电脑操作完全不在一个层次。没有给出设计规则检查结果。<br>
+<sub>The Japanese author says Skydive can make a NAND2 layout very quickly in KLayout, calling it a different dimension from earlier computer use. No design-rule check results are give…</sub><br>
+<a href="https://x.com/Dr_happymouse">@Dr_happymouse</a>
+<br><a href="https://x.com/Dr_happymouse/status/2132723675443171469">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-ask-for-a-price-range-and-watch-counties-drop-off-a-map-14ea7640"></a>
+<a href="https://x.com/kyle_e_walker/status/2132592022380745062"><img src="https://pbs.twimg.com/amplify_video_thumb/2132591988385939456/img/qq2Hgk4HYcHIg4lL.jpg" width="240" alt="在 Positron 中用 R 分析人口普查数据并探索县级地图"></a><br>
+<b><a href="https://x.com/kyle_e_walker/status/2132592022380745062">在 Positron 中用 R 分析人口普查数据并探索县级地图</a></b><br>
+作者用语音操作 Posit 的 Positron，用 R 拉取并分析人口普查数据，探索各县住房价值中位数的交互地图，并调整了数值区间。<br>
+<sub>The author operates Posit's Positron by voice to pull and analyze Census data with R and explore an interactive county map of median home values, including changing the value rang…</sub><br>
+<a href="https://x.com/kyle_e_walker">@kyle_e_walker</a>
+<br><a href="https://x.com/kyle_e_walker/status/2132592022380745062">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-do-extra-button-labels-help-skydive-use-amp-2a2f4af1"></a>
+<a href="https://x.com/sqs/status/2132768300996165922"><img src="https://pbs.twimg.com/media/HZkbWtnbkAA9R1g.jpg" width="240" alt="测试给按钮加文字标签是否有助于 Skydive 使用 Amp"></a><br>
+<b><a href="https://x.com/sqs/status/2132768300996165922">测试给按钮加文字标签是否有助于 Skydive 使用 Amp</a></b><br>
+开发者让一个代理在 Amp 的 macOS 环境中，针对 Skydive 测试给按钮加文字标签、给命令面板加别名等改动。结果这些都不需要，最大收益是在一个刻意构造的场景里省了几次按键。<br>
+<sub>The developer had an agent test UI changes such as text labels on buttons and command-palette aliases against Skydive in an Amp macOS environment. None were needed; the biggest ga…</sub><br>
+<a href="https://x.com/sqs">@sqs</a>
+<br><a href="https://x.com/sqs/status/2132768300996165922">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-sign-a-mac-app-and-set-up-automatic-releases-bd4dc304"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/matteing/status/2132945678905254033">一小时内为个人 Mac 应用签名并配置自动发版</a></b><br>
+Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个人 Mac 应用：完成 Xcode 签名，通过 GitHub CI 自动发版，并配置了 Sparkle 自动更新。<br>
+<sub>Sergio Mattei says that in an hour, Skydive plus ChatGPT got him a personal Mac app signed with the Xcode setup, released automatically by GitHub CI, and set up with Sparkle auto-…</sub><br>
+<a href="https://x.com/matteing">@matteing</a>
+<br><a href="https://x.com/matteing/status/2132945678905254033">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-change-browsers-when-a-speed-test-hangs-c4e13784"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/adonis_singh/status/2132567796592812177">测速时 Chrome 卡住，改用 Safari 完成</a></b><br>
+作者让 Skydive 测试网速；Chrome 卡住了，它就换到 Safari 拿到了测速结果。<br>
+<sub>The author asked Skydive to test their internet speed; Chrome hung, so it switched to Safari and got a reading.</sub><br>
+<a href="https://x.com/adonis_singh">@adonis_singh</a>
+<br><a href="https://x.com/adonis_singh/status/2132567796592812177">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
+<a href="https://x.com/jkubicki/status/2132604862269378727"><img src="https://pbs.twimg.com/amplify_video_thumb/2132603894505119746/img/ghZMNVUwDs7aJzwo.jpg" width="240" alt="从对话历史取回文档，交给 Gemini 质检"></a><br>
+<b><a href="https://x.com/jkubicki/status/2132604862269378727">从对话历史取回文档，交给 Gemini 质检</a></b><br>
+第一次使用时，Josh Kubicki 让 Skydive 找到他发过的 Big Law 百科资料，从 ChatGPT 历史中调出并展示引用和来源，再下载文件、上传到 Gemini 并让 Gemini 质检。之后他还让它在 iMovie 里剪辑录下的视频。<br>
+<sub>On a first run, Josh Kubicki had Skydive find a Big Law encyclopedia he had posted, pull it from ChatGPT history and show citations, then download it, upload it to Gemini and prom…</sub><br>
+<a href="https://x.com/jkubicki">@jkubicki</a>
+<br><a href="https://x.com/jkubicki/status/2132604862269378727">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-one-verified-file-why-does-export-show-zero-c55f1c56"></a>
+<a href="https://x.com/coopernusbaum/status/2132695508145590569"><img src="https://pbs.twimg.com/amplify_video_thumb/2132693020596162560/img/jfn1vkxY49pqtKL1.jpg" width="240" alt="找出并录下应用中可能存在的 bug"></a><br>
+<b><a href="https://x.com/coopernusbaum/status/2132695508145590569">找出并录下应用中可能存在的 bug</a></b><br>
+作者让 Skydive 在自己的应用里找 bug 并录下来，像真实用户一样使用应用，不看代码。Skydive 标出了已验证文件计数之间可能的不一致；作者说它还上传了视频并协助写了这条帖子。<br>
+<sub>The author asked Skydive to find a bug in their app and record it, using the app like a real user without code review. Skydive marked a possible mismatch between verified-file cou…</sub><br>
+<a href="https://x.com/coopernusbaum">@coopernusbaum</a>
+<br><a href="https://x.com/coopernusbaum/status/2132695508145590569">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-set-up-a-new-linux-desktop-remotely-91e5a49b"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Oceanswave/status/2132628054581432600">远程在新的 Pop!_OS 电脑上安装 Chrome 和 Steam</a></b><br>
+作者让 Skydive 远程连到一台新的 Pop!_OS 电脑，顺利安装了 Chrome 和 Steam，并打算让它玩 Factorio。<br>
+<sub>The author had Skydive remote into a new Pop!_OS box, where it installed Chrome and Steam without issue, and plans to have it play Factorio.</sub><br>
+<a href="https://x.com/Oceanswave">@Oceanswave</a>
+<br><a href="https://x.com/Oceanswave/status/2132628054581432600">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-fit-a-model-to-sample-data-in-a-browser-c527a7c2"></a>
+<a href="https://x.com/jonas_eschmann/status/2132588702560117086"><img src="https://pbs.twimg.com/amplify_video_thumb/2132587807759601666/img/2NqQ9M0lB9UsCkQt.jpg" width="240" alt="在网页应用中做无人机系统辨识"></a><br>
+<b><a href="https://x.com/jonas_eschmann/status/2132588702560117086">在网页应用中做无人机系统辨识</a></b><br>
+一位无人机系统辨识工具的作者说，其他电脑操作代理常在模型参数或拖拽选择时间段上出错，而 Skydive 操作这个网页应用非常出色。<br>
+<sub>The creator of a drone system-identification tool says other computer-use agents tripped up on model parameters or click-and-drag time selection, while Skydive operated the web ap…</sub><br>
+<a href="https://x.com/jonas_eschmann">@jonas_eschmann</a>
+<br><a href="https://x.com/jonas_eschmann/status/2132588702560117086">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-build-and-use-a-remote-control-b556e4a2"></a>
+<a href="https://x.com/dakdevs/status/2132729796702687366"><img src="https://pbs.twimg.com/media/HZj6NerbMAAWwQb.jpg" width="240" alt="让编程工具做一个 Mac 应用来控制 Apple TV"></a><br>
+<b><a href="https://x.com/dakdevs/status/2132729796702687366">让编程工具做一个 Mac 应用来控制 Apple TV</a></b><br>
+因为 Apple 没有能控制 Apple TV 的 Mac 应用，作者让 Skydive 指挥 t3.codes 做一个，现在可以通过 Skydive 用语音控制 Apple TV。<br>
+<sub>Because Apple has no Mac app to control Apple TV, the author told Skydive to have t3.codes make one, and now controls the Apple TV by voice through Skydive.</sub><br>
+<a href="https://x.com/dakdevs">@dakdevs</a>
+<br><a href="https://x.com/dakdevs/status/2132729796702687366">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-recover-from-a-dead-end-while-building-a-shortcut-on-a-mirro-0da2421d"></a>
+<a href="https://x.com/tamenaru_taka/status/2132815888470696324"><img src="https://pbs.twimg.com/media/HZlIvuEagAEd1-n.jpg" width="240" alt="在镜像的 iPhone 上编写快捷指令，卡住后自行解决"></a><br>
+<b><a href="https://x.com/tamenaru_taka/status/2132815888470696324">在镜像的 iPhone 上编写快捷指令，卡住后自行解决</a></b><br>
+作者特意通过 iPhone 镜像让 Skydive 编写快捷指令，选了一个难以用内置动作完成的任务。它中途卡住，自己上网查找，最后做出了能运行的快捷指令。<br>
+<sub>The author had Skydive code a Shortcut through iPhone Mirroring, deliberately picking something hard to do with built-in actions. It got stuck, searched online by itself, and prod…</sub><br>
+<a href="https://x.com/tamenaru_taka">@tamenaru_taka</a>
+<br><a href="https://x.com/tamenaru_taka/status/2132815888470696324">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-carry-suggestions-into-a-github-edit-193b9cc3"></a>
+<a href="https://x.com/mustafaergisi/status/2132631802858856933"><img src="https://pbs.twimg.com/amplify_video_thumb/2132631206894223360/img/Ul8t6PCiRI7u0JZ4.jpg" width="240" alt="先向 ChatGPT 征求意见，再在 GitHub 提交修改"></a><br>
+<b><a href="https://x.com/mustafaergisi/status/2132631802858856933">先向 ChatGPT 征求意见，再在 GitHub 提交修改</a></b><br>
+作者说 Skydive 先向 ChatGPT 征求意见，然后去 GitHub 提交了修改。没有给出测试结果。<br>
+<sub>The author says Skydive asked ChatGPT for advice, then went to GitHub and committed the changes. No test results are given.</sub><br>
+<a href="https://x.com/mustafaergisi">@mustafaergisi</a>
+<br><a href="https://x.com/mustafaergisi/status/2132631802858856933">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-use-wrong-turns-as-usability-feedback-78e26522"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/arhansinghal/status/2132736592934821994">用故意模糊的指令做低成本的可用性测试</a></b><br>
+开发者在自己的应用上给 Skydive 故意模糊的指令，观察它如何操作；走错的路和找不到的按钮能反映界面是否直观。作者认为这是一种成本很低的反馈方式，但不能替代真人可用性测试。<br>
+<sub>The developer gives Skydive intentionally vague instructions on their own app and watches how it navigates; wrong turns and hard-to-find buttons reveal how intuitive the UI is. Th…</sub><br>
+<a href="https://x.com/arhansinghal">@arhansinghal</a>
+<br><a href="https://x.com/arhansinghal/status/2132736592934821994">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-inspect-a-mobile-site-through-iphone-mirroring-ac6708d7"></a>
+<a href="https://x.com/vanveluwen/status/2132731455478563033"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731094541971456/img/VDxd22QeXFHP28jS.jpg" width="240" alt="通过 iPhone 镜像浏览移动网站，用于移动端测试"></a><br>
+<b><a href="https://x.com/vanveluwen/status/2132731455478563033">通过 iPhone 镜像浏览移动网站，用于移动端测试</a></b><br>
+作者说 Skydive 能操作 Mac，也能通过镜像操作 iPhone，适合在 Reddit、X、LinkedIn 等网站做调研，也很适合移动端 QA。片段展示它在镜像的 iPhone 上用 Chrome 浏览一个移动网站。<br>
+<sub>The author says Skydive drives the Mac and an iPhone via Mirroring, is good for research on sites like Reddit, X and LinkedIn, and is great for mobile QA. The clip shows it moving…</sub><br>
+<a href="https://x.com/vanveluwen">@vanveluwen</a>
+<br><a href="https://x.com/vanveluwen/status/2132731455478563033">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-route-progress-reports-through-the-dots-text-field-f4a0c886"></a>
+<a href="https://x.com/soh_______/status/2132655750728327407"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655111310823424/img/iBL1N4gKDh42cX8x.jpg" width="240" alt="Skydive 与 Dots 通过文字进度报告协作"></a><br>
+<b><a href="https://x.com/soh_______/status/2132655750728327407">Skydive 与 Dots 通过文字进度报告协作</a></b><br>
+作者说只要让 Skydive 把报告写进 Dots 的文本框，Skydive 和 Dots 就会来回配合推进任务，并指出 Skydive 是以视频流而不是截图的方式看屏幕。<br>
+<sub>The author says that just asking Skydive to write reports into Dots' text field makes Skydive and Dots go back and forth and move the work along, and notes Skydive watches the scr…</sub><br>
+<a href="https://x.com/soh_______">@soh_______</a>
+<br><a href="https://x.com/soh_______/status/2132655750728327407">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
+<a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="调查测试报错并输出图解"></a><br>
+<b><a href="https://x.com/Atsushi07311/status/2132688399241036231">调查测试报错并输出图解</a></b><br>
+作者让 Skydive 调查一个用于验证的报错，最后它输出了一张图解，整个过程不到 10 分钟。<br>
+<sub>The author asked Skydive to investigate an error set up for testing, and it produced a diagram at the end, finishing in under 10 minutes.</sub><br>
+<a href="https://x.com/Atsushi07311">@Atsushi07311</a>
+<br><a href="https://x.com/Atsushi07311/status/2132688399241036231">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
+<a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code 把应用用户测试交给 Skydive"></a><br>
+<b><a href="https://x.com/EnviousLabs/status/2132688899231437136">Claude Code 把应用用户测试交给 Skydive</a></b><br>
+作者做了一个设置：Claude Code 写出测试任务，Skydive 在真实应用中点击操作，再把报告写回同一个对话。作者表示回复即可获得这个 skill。<br>
+<sub>The author set things up so Claude Code types a testing task, Skydive clicks through the real app, and then types its report back into the same chat. The author offers the skill t…</sub><br>
+<a href="https://x.com/EnviousLabs">@EnviousLabs</a>
+<br><a href="https://x.com/EnviousLabs/status/2132688899231437136">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

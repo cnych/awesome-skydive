@@ -1,0 +1,60 @@
+# 教程与指南
+
+[返回清单](../README.zh-CN.md)
+
+教程与上手指南。
+
+共 5 条。本页 5 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-talk-to-a-mac-from-an-iphone-b0f246dd"></a>
+<a href="https://x.com/rileybrown/status/2132711970751082558"><img src="https://pbs.twimg.com/amplify_video_thumb/2132710519421149184/img/L6EWd0sFsIFd29vI.jpg" width="240" alt="用 iPhone 远程指挥 Mac 上的 Skydive"></a><br>
+<b><a href="https://x.com/rileybrown/status/2132711970751082558">用 iPhone 远程指挥 Mac 上的 Skydive</a></b><br>
+Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再用一个叫 Mac Mic 的 iOS 应用把语音传到电脑，从而在手机上对 Skydive 说话并实时观看它操作。<br>
+<sub>Riley Brown uses Screens 5 to see the Mac, Tailscale to connect the devices, and an iOS app called Mac Mic that streams voice to the computer, so he can talk to Skydive from the p…</sub><br>
+<a href="https://x.com/rileybrown">@rileybrown</a>
+<br><a href="https://x.com/rileybrown/status/2132711970751082558">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-chatgpt-skydive-mac-10-pro-business-pro-100-e2edf11c"></a>
+<a href="https://x.com/dotey/status/2132572492434682273"><img src="https://pbs.twimg.com/amplify_video_thumb/2132571265282052096/img/ZDzOIwcFxbQITg1a.jpg" width="240" alt="解读：Skydive 是什么、谁能用、额度怎么扣"></a><br>
+<b><a href="https://x.com/dotey/status/2132572492434682273">解读：Skydive 是什么、谁能用、额度怎么扣</a></b><br>
+中文解读，介绍 Skydive 的工作方式、可用范围（仅 Mac；欧洲经济区、英国和瑞士以外的 Pro 用户，以及 Business Premium；Plus 不可用），以及它与 Codex 等功能共用每周额度，100 美元 Pro 档大约能用 5 小时。<br>
+<sub>A Chinese-language explainer covering how Skydive works, availability (Mac only; Pro outside the EEA, UK and Switzerland, and Business Premium; not Plus), and that it shares a wee…</sub><br>
+<a href="https://x.com/dotey">@dotey</a>
+<br><a href="https://x.com/dotey/status/2132572492434682273">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-find-a-meal-under-300-and-check-the-total-50bc4ea4"></a>
+<a href="https://x.com/arsh_goyal/status/2132847106742460514"><img src="https://pbs.twimg.com/amplify_video_thumb/2132846297627660288/img/hwUMz_xqpv282ZiD.jpg" width="240" alt="演示讲解：用语音（包括印地语）完成多项任务，并同时跑四个任务"></a><br>
+<b><a href="https://x.com/arsh_goyal/status/2132847106742460514">演示讲解：用语音（包括印地语）完成多项任务，并同时跑四个任务</a></b><br>
+作者让 Skydive 用语音（包括印地语）完成建网站、设计缩略图、配置 VS Code、运营新 X 账号、订火车票和点外卖等任务，并称它同时执行了四个任务。帖子附有章节时间点，包括在 Codex 中启动 Skydive 的位置和目前谁能使用。<br>
+<sub>The author gave Skydive tasks such as building websites, designing thumbnails, setting up VS Code, running a new X account, booking trains and ordering food, by voice and in Hindi…</sub><br>
+<a href="https://x.com/arsh_goyal">@arsh_goyal</a>
+<br><a href="https://x.com/arsh_goyal/status/2132847106742460514">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-ask-codex-to-redraw-a-drag-gesture-a42624c4"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Mileson07/status/2132704898563371235">让 Codex 重画、在屏幕上画天气图，并整理上手案例</a></b><br>
+中文作者说只对 Skydive 说了一句“这张图不好，让 Codex 重做”，它就自己写好提示词发了出去，还能把天气图直接画在屏幕上。作者附上了整理好的 10 多个真实案例和上手方法。<br>
+<sub>The Chinese author says they told Skydive “this image isn't good, have Codex redo it”, and it wrote a prompt and sent it; it can also draw a weather chart directly on screen. They…</sub><br>
+<a href="https://x.com/Mileson07">@Mileson07</a>
+<br><a href="https://x.com/Mileson07/status/2132704898563371235">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
+<a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="免手操作制作一份六页的 Skydive 指南"></a><br>
+<b><a href="https://x.com/ario/status/2132622350202122562">免手操作制作一份六页的 Skydive 指南</a></b><br>
+作者向 Skydive 询问它如何工作、如何使用，然后在多显示器环境下免手操作制作了一份指南和这条帖子，并认为它在无障碍方面潜力很大。<br>
+<sub>The author asked Skydive how it works and how to use it, then made a guide and the post hands-free across a multi-monitor setup, and sees big accessibility benefits.</sub><br>
+<a href="https://x.com/ario">@ario</a>
+<br><a href="https://x.com/ario/status/2132622350202122562">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

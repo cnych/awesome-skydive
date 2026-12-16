@@ -1,0 +1,139 @@
+# Cases: Games
+
+[Back to the list](../README.md)
+
+Games and tabletop play.
+
+13 works. This page shows 13.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-win-as-a-team-while-the-character-is-waiting-to-respawn-33a0c43c"></a>
+<a href="https://x.com/huntertcarver/status/2132628288170565943"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627682416295936/img/Dnu9UXtUwGGm3gKz.jpg" width="240" alt="League of Legends match that Skydive played"></a><br>
+<b><a href="https://x.com/huntertcarver/status/2132628288170565943">League of Legends match that Skydive played</a></b><br>
+The author says they are the first to win a League of Legends game with Skydive and shares a video of it playing. Per the recording, the author says Skydive controlled the whole m…<br>
+<sub>作者称自己是第一个借助 Skydive 赢下英雄联盟对局的人，并附上它打游戏的视频。作者表示整局由 Skydive 操作，但后期团战反应跟不上。</sub><br>
+<a href="https://x.com/huntertcarver">@huntertcarver</a>
+<br><a href="https://x.com/huntertcarver/status/2132628288170565943">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-place-virtual-decorations-on-a-real-tree-04cd9e50"></a>
+<a href="https://x.com/h4nkdog/status/2132846356817485995"><img src="https://pbs.twimg.com/amplify_video_thumb/2132845880151535616/img/j02Occ2MLiBr9pum.jpg" width="240" alt="Playing chess and decorating a Christmas tree in a 3D scene"></a><br>
+<b><a href="https://x.com/h4nkdog/status/2132846356817485995">Playing chess and decorating a Christmas tree in a 3D scene</a></b><br>
+The author gave Skydive an app to interact in 3D around their apartment. They played chess, decorated a Christmas tree in the shared virtual scene, and Skydive came up with a magi…<br>
+<sub>作者给 Skydive 一个可以在公寓里进行 3D 互动的应用。他们一起下棋，在共享的虚拟场景里装饰圣诞树，Skydive 还自己想出了一个魔术。</sub><br>
+<a href="https://x.com/h4nkdog">@h4nkdog</a>
+<br><a href="https://x.com/h4nkdog/status/2132846356817485995">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-play-chess-with-silent-speech-input-66604e04"></a>
+<a href="https://x.com/ashayathalye/status/2132665799538299304"><img src="https://pbs.twimg.com/amplify_video_thumb/2132664968692846592/img/f-nUTTYvztVnH_iz.jpg" width="240" alt="Hands-free chess with silent speech and Skydive"></a><br>
+<b><a href="https://x.com/ashayathalye/status/2132665799538299304">Hands-free chess with silent speech and Skydive</a></b><br>
+The author combines silent speech with Skydive for hands-free chess and asks whether bullet chess could serve as a speed benchmark. The board changes while the player's hands stay…<br>
+<sub>作者把无声语音和 Skydive 结合，实现免手操作下棋，并问超快棋是否能成为速度基准。玩家双手合在一起时，棋盘局面仍在变化。</sub><br>
+<a href="https://x.com/ashayathalye">@ashayathalye</a>
+<br><a href="https://x.com/ashayathalye/status/2132665799538299304">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-survive-a-creeper-blast-and-set-a-respawn-point-76ae5539"></a>
+<a href="https://x.com/MrTacticalX/status/2132605060572230111"><img src="https://pbs.twimg.com/amplify_video_thumb/2132604151351713792/img/-ugns6Zxn_vNxTl9.jpg" width="240" alt="Minecraft episode 1: crafting, a boat and a creeper blast"></a><br>
+<b><a href="https://x.com/MrTacticalX/status/2132605060572230111">Minecraft episode 1: crafting, a boat and a creeper blast</a></b><br>
+The author asks Skydive to beat Minecraft. In episode 1 it crafts quickly, gives up chasing a pig, figures out how to use a boat, gets blown up by a creeper and survives; the epis…<br>
+<sub>作者让 Skydive 挑战通关我的世界。第一集里它快速合成、放弃追猪、摸索出怎么用船、被苦力怕炸到但活了下来；这一集没有展示通关。</sub><br>
+<a href="https://x.com/MrTacticalX">@MrTacticalX</a>
+<br><a href="https://x.com/MrTacticalX/status/2132605060572230111">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3"></a>
+<a href="https://x.com/riku720720/status/2132655185625563298"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655088057688064/img/qwpd3-Rf6wmwHdN4.jpg" width="240" alt="Operating a mirrored Android phone, switching from 2048 to Minesweeper"></a><br>
+<b><a href="https://x.com/riku720720/status/2132655185625563298">Operating a mirrored Android phone, switching from 2048 to Minesweeper</a></b><br>
+The Japanese author says they were able to operate an Android device with Skydive. On the mirrored screen it searches for 2048 and plays, a browser error appears, and later Minesw…<br>
+<sub>日本作者说用 Skydive 操作了安卓设备。在镜像画面上它搜索并玩 2048，中间出现浏览器报错，之后屏幕上出现扫雷。</sub><br>
+<a href="https://x.com/riku720720">@riku720720</a>
+<br><a href="https://x.com/riku720720/status/2132655185625563298">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-play-starcraft-ii-against-the-computer-08b9a1c5"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/petergyang/status/2132709803478905193">StarCraft II: beats Easy, loses to Hard</a></b><br>
+Peter Yang says Skydive can beat the Easy and maybe Medium computer in StarCraft II but dies to Hard. It is good at macro but poor at micro-managing units.<br>
+<sub>Peter Yang 说 Skydive 在星际争霸 II 中能打败简单难度、也许还有中等难度的电脑，但会输给困难难度。它宏观运营不错，但对单个单位的微操较弱。</sub><br>
+<a href="https://x.com/petergyang">@petergyang</a>
+<br><a href="https://x.com/petergyang/status/2132709803478905193">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-watch-which-tools-the-agent-chooses-fab22b90"></a>
+<a href="https://x.com/altryne/status/2132623104543424826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622000107765761/pu/img/hfeTKCp6LvkHigP-.jpg" width="240" alt="Live test: asked to win at GeoGuessr, it opened Google"></a><br>
+<b><a href="https://x.com/altryne/status/2132623104543424826">Live test: asked to win at GeoGuessr, it opened Google</a></b><br>
+altryne shares a thread of five things found while live testing Skydive with petergostev. Asked to win at GeoGuessr, Skydive opened Google to search.<br>
+<sub>altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五件事。让它赢下 GeoGuessr 时，Skydive 打开了 Google 搜索。</sub><br>
+<a href="https://x.com/altryne">@altryne</a>
+<br><a href="https://x.com/altryne/status/2132623104543424826">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-play-the-agent-through-an-endgame-8a2d0ab1"></a>
+<a href="https://x.com/rhonin/status/2132625655229739243"><img src="https://pbs.twimg.com/amplify_video_thumb/2132625613186084864/img/D_CULEpQEV-g1uAy.jpg" width="240" alt="A full chess game against Skydive, won by the human"></a><br>
+<b><a href="https://x.com/rhonin/status/2132625655229739243">A full chess game against Skydive, won by the human</a></b><br>
+The player, rated about 1750 Elo, says they played a full game against Skydive and won in the end.<br>
+<sub>这位等级分约 1750 的棋手说，自己和 Skydive 下完了整盘棋，最后赢了。</sub><br>
+<a href="https://x.com/rhonin">@rhonin</a>
+<br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-guess-as-a-sketch-develops-49c05535"></a>
+<a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="Guessing drawings in a live game of Drawize"></a><br>
+<b><a href="https://x.com/altryne/status/2132623125582164135">Guessing drawings in a live game of Drawize</a></b><br>
+The hosts put Skydive in a live game of Drawize. It typed “wine glass”, then changed its guess to hourglass as more strokes appeared, and the game accepted it.<br>
+<sub>主持人让 Skydive 参加 Drawize 直播对局。它先输入“酒杯”，随着画面多了几笔改猜“沙漏”，游戏判定答对。</sub><br>
+<a href="https://x.com/altryne">@altryne</a>
+<br><a href="https://x.com/altryne/status/2132623125582164135">Post</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
+<a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="Othello against game AI, then cropping and AirDropping the result"></a><br>
+<b><a href="https://x.com/dnk115wtk/status/2132735128762036677">Othello against game AI, then cropping and AirDropping the result</a></b><br>
+The Japanese author had Skydive play Othello against a game AI: it beat the intermediate AI easily but lost badly to the advanced one. It then cropped the result screenshot in Pho…<br>
+<sub>日本作者让 Skydive 和游戏 AI 下黑白棋：它轻松战胜了中级 AI，但惨败给高级 AI。之后它在 Photoshop 中裁剪战绩截图、保存，并隔空投送到 iPhone。</sub><br>
+<a href="https://x.com/dnk115wtk">@dnk115wtk</a>
+<br><a href="https://x.com/dnk115wtk/status/2132735128762036677">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
+<a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="Building a strategy game, then having Skydive playtest it"></a><br>
+<b><a href="https://x.com/turtleand_world/status/2132714985482530882">Building a strategy game, then having Skydive playtest it</a></b><br>
+The creator built a sci-fi strategy game called Marchwire using Skydive, then asked it to play the game: it tested both factions, tried different strategies and helped balance the…<br>
+<sub>作者用 Skydive 做了一款叫 Marchwire 的科幻策略游戏，然后让它试玩：它测试了两个阵营，尝试不同策略，并帮助平衡玩法。</sub><br>
+<a href="https://x.com/turtleand_world">@turtleand_world</a>
+<br><a href="https://x.com/turtleand_world/status/2132714985482530882">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
+<a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="Solving “find Pekora” puzzles and marking ruled-out cells"></a><br>
+<b><a href="https://x.com/watakushi_ame/status/2132628930507280860">Solving “find Pekora” puzzles and marking ruled-out cells</a></b><br>
+The Japanese author had Skydive play a “find Pekora” puzzle. It solved puzzles in under 40 seconds on average, switched to a new puzzle when asked not to look at hints, and marked…<br>
+<sub>日本作者让 Skydive 玩“寻找佩克拉”的找图游戏。它平均不到 40 秒解出一题，被要求别看提示后换了新题，并按要求给排除的格子打了叉。</sub><br>
+<a href="https://x.com/watakushi_ame">@watakushi_ame</a>
+<br><a href="https://x.com/watakushi_ame/status/2132628930507280860">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
+<a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="Playing a picture-based Japanese word chain game"></a><br>
+<b><a href="https://x.com/mihilopps/status/2132843167657664845">Playing a picture-based Japanese word chain game</a></b><br>
+The Japanese author plays a picture shiritori game with Skydive in real time, and when not looking at the screen has the Mac speak replies with the say command.<br>
+<sub>日本作者和 Skydive 实时玩用图画进行的词语接龙，不看屏幕、只用声音交流时，会让 Mac 用 say 命令读出回复。</sub><br>
+<a href="https://x.com/mihilopps">@mihilopps</a>
+<br><a href="https://x.com/mihilopps/status/2132843167657664845">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

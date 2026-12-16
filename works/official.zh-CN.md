@@ -1,0 +1,52 @@
+# 官方资源
+
+[返回清单](../README.zh-CN.md)
+
+OpenAI 自己的页面与官方帖。
+
+共 4 条。本页 4 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-turn-a-paper-brownie-recipe-into-an-ingredient-list-on-scree-d1811ef2"></a>
+<a href="https://x.com/OpenAI/status/2132557293476823050"><img src="https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg" width="240" alt="Skydive 发布视频：你开口，Skydive 去做"></a><br>
+<b><a href="https://x.com/OpenAI/status/2132557293476823050">Skydive 发布视频：你开口，Skydive 去做</a></b><br>
+OpenAI 发布 ChatGPT 中的 Skydive，可以用说话或打字操控电脑；当天起在 macOS 版 ChatGPT 桌面端向符合条件的 Pro 用户和 Business Premium 用户推出。<br>
+<sub>OpenAI introduces Skydive in ChatGPT as a new way to use your computer by speaking or typing, rolling out in the ChatGPT desktop app for macOS to eligible Pro users and Business P…</sub><br>
+<a href="https://x.com/OpenAI">@OpenAI</a>
+<br><a href="https://x.com/OpenAI/status/2132557293476823050">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-skydive-is-the-fastest-way-for-ai-to-operate-your-computer-217e3d2b"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/OpenAI/status/2132557295125139942">OpenAI：Skydive 是 AI 操作电脑最快的方式</a></b><br>
+OpenAI 把这归功于 GPT-6 系列在电脑操作速度、准确性和对齐上的进步，并表示用户始终掌控：可以随时观看、引导或停止 Skydive。<br>
+<sub>OpenAI credits GPT-6 family advances in computer-use speed, accuracy and alignment, and says you stay in control: you can watch, guide or stop Skydive at any time.</sub><br>
+<a href="https://x.com/OpenAI">@OpenAI</a>
+<br><a href="https://x.com/OpenAI/status/2132557295125139942">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-skydive-is-rolling-out-today-in-the-chatgpt-desktop-app-for--e822a527"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/OpenAI/status/2132557299093017008">OpenAI 公布 Skydive 推出范围</a></b><br>
+OpenAI 表示 Skydive 正在 macOS 版 ChatGPT 桌面端向欧洲经济区、英国和瑞士以外的 Pro 用户以及全球 Business Premium 用户推出，并称会尽快覆盖这些地区的 Pro 用户和 Windows。<br>
+<sub>OpenAI says Skydive is rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK and Switzerland and to Business Premium users everywhere, and that it is w…</sub><br>
+<a href="https://x.com/OpenAI">@OpenAI</a>
+<br><a href="https://x.com/OpenAI/status/2132557299093017008">原帖</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="official-meet-skydive"></a>
+<a href="https://openai.com/index/meet-skydive"><img src="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" width="240" alt="认识 Skydive（OpenAI 发布文章）"></a><br>
+<b><a href="https://openai.com/index/meet-skydive">认识 Skydive（OpenAI 发布文章）</a></b><br>
+OpenAI 于 2026 年 12 月 14 日发布的文章：用说话或打字操控 Mac，比 ChatGPT 原有的电脑操作快 10 倍以上，还能在屏幕上叠加图形和标注。在 macOS 版 ChatGPT 桌面端提供。<br>
+<sub>OpenAI's launch post from 14 December 2026: control your Mac by speaking or typing, over 10x faster than ChatGPT's earlier computer use, with on-screen overlays and annotations. A…</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://openai.com/index/meet-skydive">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

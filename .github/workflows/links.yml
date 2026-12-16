@@ -1,0 +1,38 @@
+name: links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generated pages match the catalog
+        run: python3 scripts/build_readme.py --check
+      - name: Link check
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # v2 defaults to an older pin. 0.24 reads lychee.toml from the repo root.
+          args: >-
+            --config lychee.toml
+            --no-progress
+            README.md
+            README.zh-CN.md
+            CONTRIBUTING.md
+            CONTRIBUTING.zh-CN.md
+            llms.txt
+            .github/pull_request_template.md
+            .github/ISSUE_TEMPLATE
+            works
+          fail: true
+          failIfEmpty: true
+          lycheeVersion: v0.24.2

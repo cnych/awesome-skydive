@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Skydive Help Center
+    url: https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
+    about: Official how-to for Skydive on Mac.

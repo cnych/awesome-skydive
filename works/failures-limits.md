@@ -1,0 +1,139 @@
+# Failures & Limits
+
+[Back to the list](../README.md)
+
+Failures, quotas, and capability limits.
+
+13 works. This page shows 13.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-try-booking-a-train-from-madrid-to-seville-dc4aabc4"></a>
+<a href="https://x.com/DotCSV/status/2132616647961985437"><img src="https://pbs.twimg.com/amplify_video_thumb/2132616431732768768/img/y-9JQLg4f6IyT5rm.jpg" width="240" alt="Trying to book on Renfe, which returned a service error"></a><br>
+<b><a href="https://x.com/DotCSV/status/2132616647961985437">Trying to book on Renfe, which returned a service error</a></b><br>
+The Spanish creator DotCSV tried Skydive on the Renfe rail site. The route and date were filled in, then Renfe showed a service error, and a joke scoreboard appeared over the erro…<br>
+<sub>西班牙博主 DotCSV 让 Skydive 在 Renfe 铁路网站订票。路线和日期填好后，网站提示服务不可用，随后错误页上出现一个玩笑式的比分牌。片段中没有出票。</sub><br>
+<a href="https://x.com/DotCSV">@DotCSV</a>
+<br><a href="https://x.com/DotCSV/status/2132616647961985437">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-build-a-beat-without-touching-the-piano-roll-13c4412c"></a>
+<a href="https://x.com/jadenarthurgray/status/2132615112842436676"><img src="https://pbs.twimg.com/amplify_video_thumb/2132614663565348864/img/0SzOgj90h6VPKt44.jpg" width="240" alt="Making a beat in FL Studio by voice is slower than by hand"></a><br>
+<b><a href="https://x.com/jadenarthurgray/status/2132615112842436676">Making a beat in FL Studio by voice is slower than by hand</a></b><br>
+The musician made a beat in FL Studio using only voice, but found it quicker to do it themselves, partly because many actions they know by muscle and ear memory were hard to name.…<br>
+<sub>这位音乐人只用语音在 FL Studio 做节拍，但觉得自己动手更快，部分原因是许多靠手感和耳朵记住的操作一时叫不出名字。他认为它有潜力作为学习工具或一起碰撞想法的伙伴。</sub><br>
+<a href="https://x.com/jadenarthurgray">@jadenarthurgray</a>
+<br><a href="https://x.com/jadenarthurgray/status/2132615112842436676">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-draft-a-message-to-someone-else-s-live-skydive-session-141aa3f5"></a>
+<a href="https://x.com/argofowl/status/2132587383703117961"><img src="https://pbs.twimg.com/amplify_video_thumb/2132586606750289920/img/rtg1LfClsTXWlH4W.jpg" width="240" alt="Fast demo, but 19 minutes used about 7% of weekly quota"></a><br>
+<b><a href="https://x.com/argofowl/status/2132587383703117961">Fast demo, but 19 minutes used about 7% of weekly quota</a></b><br>
+The author shares a short demo of Skydive's speed, moving from X to a YouTube live stream, but says about 19 minutes of use consumed about 7% of the weekly usage on their $200 pla…<br>
+<sub>作者分享 Skydive 速度的小演示，从 X 转到一个 YouTube 直播，但表示在 200 美元档套餐上用了约 19 分钟，就消耗了约 7% 的每周用量。</sub><br>
+<a href="https://x.com/argofowl">@argofowl</a>
+<br><a href="https://x.com/argofowl/status/2132587383703117961">Post</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-set-up-a-google-ads-campaign-in-under-a-minute-accc0f6c"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/nasdaily/status/2132874530548826196">Setting up a Google Ads campaign too fast to follow</a></b><br>
+Nuseir Yassin says Skydive moves faster than he can follow and set up a new Google Ads campaign in under a minute, leaving him to trust it was done correctly. He does not say whet…<br>
+<sub>Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为他设置好一个新的 Google Ads 广告系列，他只能相信它做对了。没有说明广告是否上线。</sub><br>
+<a href="https://x.com/nasdaily">@nasdaily</a>
+<br><a href="https://x.com/nasdaily/status/2132874530548826196">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-try-to-obtain-an-arrival-qr-code-while-muse-runs-on-a-phone-1c6d19c8"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/GOROman/status/2133050927569584615">Entry QR code at the Macao–Shenzhen border: Skydive paused for confirmations</a></b><br>
+Traveling from Macao to Shenzhen, the author ran the immigration QR task in Skydive and Muse at the same time. Muse on the phone finished first because Skydive kept stopping for c…<br>
+<sub>从澳门入境深圳时，作者同时让 Skydive 和 Muse 办理入境二维码。Skydive 一再停下来等确认，手机上的 Muse 先完成了。</sub><br>
+<a href="https://x.com/GOROman">@GOROman</a>
+<br><a href="https://x.com/GOROman/status/2133050927569584615">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
+<a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="Skydive asks before continuing once weekly usage hits 50%"></a><br>
+<b><a href="https://x.com/taromatsumura/status/2132769714489434292">Skydive asks before continuing once weekly usage hits 50%</a></b><br>
+While migrating a group of websites away from Lolipop!, the author says Skydive, which had been working quietly, asked whether it was okay to continue when weekly usage reached 50…<br>
+<sub>在把一批网站从 Lolipop! 迁出的过程中，作者说一直默默工作的 Skydive 在每周用量达到 50% 时，主动询问是否可以继续。</sub><br>
+<a href="https://x.com/taromatsumura">@taromatsumura</a>
+<br><a href="https://x.com/taromatsumura/status/2132769714489434292">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
+<a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg" width="240" alt="Marking callouts on a mock drawing: still slower than by hand"></a><br>
+<b><a href="https://x.com/shin1_0308/status/2132829740931449000">Marking callouts on a mock drawing: still slower than by hand</a></b><br>
+The Japanese author tested marking a mock drawing and says they are still faster by hand, though browsing is very fast. They like the on-screen arrows and text, but found Skydive…<br>
+<sub>日本作者测试在模拟图纸上做标记，说自己动手仍然更快，不过浏览操作非常快。作者喜欢它在屏幕上画箭头和显示文字，但发现它无法接续 Codex 的对话，有时会把之前和当前的对话混在一起。</sub><br>
+<a href="https://x.com/shin1_0308">@shin1_0308</a>
+<br><a href="https://x.com/shin1_0308/status/2132829740931449000">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
+<a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv.jpg" width="240" alt="Driving a simulator with hotkeys: poor lane keeping"></a><br>
+<b><a href="https://x.com/MFrancis107/status/2132910988781367302">Driving a simulator with hotkeys: poor lane keeping</a></b><br>
+Michael Francis had Astra build a driving simulator and let Skydive control the car with hotkeys. It did okay, but was very bad at staying in its lane.<br>
+<sub>Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控制车辆。表现尚可，但非常不擅长保持在车道内。</sub><br>
+<a href="https://x.com/MFrancis107">@MFrancis107</a>
+<br><a href="https://x.com/MFrancis107/status/2132910988781367302">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-keep-up-with-a-moving-snake-3341ec22"></a>
+<a href="https://x.com/a_uselis/status/2132728311348330811"><img src="https://pbs.twimg.com/amplify_video_thumb/2132726667667742720/img/gWE1GGn-XW4tT5Z4.jpg" width="240" alt="Cannot play Snake in real time, and solved Sudoku via a web solver"></a><br>
+<b><a href="https://x.com/a_uselis/status/2132728311348330811">Cannot play Snake in real time, and solved Sudoku via a web solver</a></b><br>
+The author says Skydive can't play Snake in real time yet, but was surprised it could interact with pages and solve Sudoku, though it chose to Google a web solver. The clip is at…<br>
+<sub>作者说 Skydive 还不能实时玩贪吃蛇，但对它能操作网页和解数独感到惊讶，不过它选择去 Google 找在线求解器。片段为两倍速。</sub><br>
+<a href="https://x.com/a_uselis">@a_uselis</a>
+<br><a href="https://x.com/a_uselis/status/2132728311348330811">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-open-a-drawer-and-put-a-cube-inside-7dedfa8e"></a>
+<a href="https://x.com/PLUS_W8VE/status/2132810554477867477"><img src="https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm.jpg" width="240" alt="RoboTwin dual-arm test with several failures"></a><br>
+<b><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">RoboTwin dual-arm test with several failures</a></b><br>
+The author tried Skydive on RoboTwin and found it impressive controlling two robot arms with the keyboard, but saw plenty of failure cases, suggesting it had not gotten used to th…<br>
+<sub>作者在 RoboTwin 上试用 Skydive，觉得它用键盘控制两条机械臂挺厉害，但也出现了不少失败案例，推测它还没适应这个身体。</sub><br>
+<a href="https://x.com/PLUS_W8VE">@PLUS_W8VE</a>
+<br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/lawery_rolin/status/2132739471351366059">Checking and replying to email felt worse because it competes for the mouse</a></b><br>
+The Chinese author walked through checking and replying to email with Skydive and found the experience mediocre: it opened the browser, logged in, replied and sent, all visibly. T…<br>
+<sub>中文作者用 Skydive 走了一遍查邮件和回邮件的流程，感觉一般：它打开浏览器、登录、回复并发送，全过程都在眼前发生。作者并不想看这个过程，而且操作期间它会和自己抢鼠标。</sub><br>
+<a href="https://x.com/lawery_rolin">@lawery_rolin</a>
+<br><a href="https://x.com/lawery_rolin/status/2132739471351366059">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="review-weekly-allowance"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Analysis: Skydive's real limit is the weekly allowance</a></b><br>
+An analysis arguing that reaction speed is not the constraint and that the weekly allowance is the real limit for heavy Skydive use.<br>
+<sub>一篇分析文章，认为反应速度不是瓶颈，重度使用 Skydive 时真正的限制是每周额度。</sub><br>
+<a href="https://newruntime.com">@New Runtime</a>
+<br><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-fill-a-form-by-voice-9b34ca17"></a>
+<a href="https://x.com/zhaohe48138815/status/2132735605599817802"><img src="https://pbs.twimg.com/media/HZj_p9pbwAAfL52.jpg" width="240" alt="Smooth form filling, but under 5 minutes used 10% of the quota"></a><br>
+<b><a href="https://x.com/zhaohe48138815/status/2132735605599817802">Smooth form filling, but under 5 minutes used 10% of the quota</a></b><br>
+The Chinese author found filling forms, opening apps and typing smooth, and liked the on-screen text, circles and arrows, but used 10% of the quota in under 5 minutes and felt it…<br>
+<sub>中文作者觉得填表、打开软件和打字都很流畅，也喜欢它在屏幕上加文字、画圈和箭头，但聊了不到 5 分钟就用掉 10% 的额度，感觉没法一直用。</sub><br>
+<a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
+<br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

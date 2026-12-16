@@ -1,0 +1,226 @@
+# Cases: Office & Productivity
+
+[Back to the list](../README.md)
+
+Office and productivity: mail, docs, sheets, travel.
+
+22 works. This page shows 22.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-which-screen-got-the-file-sorting-explanation-6eda7d70"></a>
+<a href="https://x.com/reach_vb/status/2132561200055787682"><img src="https://pbs.twimg.com/amplify_video_thumb/2132560857104019456/img/tXYMhx3WFSJ1ntRp.jpg" width="240" alt="Sorting loose desktop files into ten folders"></a><br>
+<b><a href="https://x.com/reach_vb/status/2132561200055787682">Sorting loose desktop files into ten folders</a></b><br>
+The author's clip goes from loose files to ten folders, followed by a panel explaining the categories. The author says the explanation first appeared on an extended display, which…<br>
+<sub>作者的片段从散落的文件开始，整理成十个文件夹，随后出现说明分类去向的面板。作者回复说说明先出现在扩展屏上，录屏没有拍到那块屏幕。</sub><br>
+<a href="https://x.com/reach_vb">@reach_vb</a>
+<br><a href="https://x.com/reach_vb/status/2132561200055787682">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-go-from-a-year-end-list-to-a-flight-search-without-speaking--1c8d3a26"></a>
+<a href="https://x.com/TacitAI/status/2132642356461756795"><img src="https://pbs.twimg.com/amplify_video_thumb/2132641123885891584/img/0s2O6O7pNEAwzYAr.jpg" width="240" alt="Silent input: a Notion year-end list and starting a flight booking"></a><br>
+<b><a href="https://x.com/TacitAI/status/2132642356461756795">Silent input: a Notion year-end list and starting a flight booking</a></b><br>
+Tacit says that with its silent input, a demonstrator used Skydive to finish an end-of-year list in Notion and start booking a flight without speaking aloud. No booking confirmati…<br>
+<sub>Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年末清单，并开始订机票，全程没有出声。没有展示订票确认。</sub><br>
+<a href="https://x.com/TacitAI">@TacitAI</a>
+<br><a href="https://x.com/TacitAI/status/2132642356461756795">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-find-a-rakugo-channel-and-inspect-the-age-breakdown-d1b9d8ab"></a>
+<a href="https://x.com/aiclass_g2/status/2132649927335665822"><img src="https://pbs.twimg.com/amplify_video_thumb/2132649875242393600/img/KFmtdBFuExicY6rH.jpg" width="240" alt="Checking a YouTube channel's audience age breakdown"></a><br>
+<b><a href="https://x.com/aiclass_g2/status/2132649927335665822">Checking a YouTube channel's audience age breakdown</a></b><br>
+The Japanese author says the clip is at normal speed. Skydive finds a rakugo storytelling channel in search, switches to YouTube Studio, and opens the audience panel, where ages 6…<br>
+<sub>日本作者说明视频是原速。Skydive 在搜索中找到一个落语频道，切换到 YouTube Studio，打开受众面板，近 28 天 65 岁以上观众占 51.5%。</sub><br>
+<a href="https://x.com/aiclass_g2">@aiclass_g2</a>
+<br><a href="https://x.com/aiclass_g2/status/2132649927335665822">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-turn-an-antigravity-guide-into-a-notebook-source-5f0a756e"></a>
+<a href="https://x.com/omercoskun_tech/status/2132593884941181094"><img src="https://pbs.twimg.com/amplify_video_thumb/2132593792385515520/img/W2NVIpN82zmCgtYf.jpg" width="240" alt="Learning Antigravity, writing it into Word, then adding it to Gemini Notebook"></a><br>
+<b><a href="https://x.com/omercoskun_tech/status/2132593884941181094">Learning Antigravity, writing it into Word, then adding it to Gemini Notebook</a></b><br>
+The Turkish author shares a first-impressions video in which Skydive learns Google's Antigravity app, writes it into a Word document, and finally adds the document to Gemini Noteb…<br>
+<sub>土耳其作者分享初体验视频：Skydive 先学习 Google 的 Antigravity 应用，再写入 Word 文档，最后把文档放进 Gemini Notebook。作者说明录屏经过粗剪。</sub><br>
+<a href="https://x.com/omercoskun_tech">@omercoskun_tech</a>
+<br><a href="https://x.com/omercoskun_tech/status/2132593884941181094">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-reject-the-first-draft-and-ask-for-the-writer-s-own-phrasing-34d0a596"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/binhara/status/2132635979341328570">Rewriting a post after the author rejected the first draft</a></b><br>
+The Portuguese author describes speaking what they want, watching Skydive navigate, and correcting it mid-way. At the end they say they rejected the first draft and asked Skydive…<br>
+<sub>葡萄牙语作者描述说出想做的事，看着 Skydive 操作，并在中途纠正。帖子结尾说自己否定了初稿，让 Skydive 分析自己的写作风格后重写。</sub><br>
+<a href="https://x.com/binhara">@binhara</a>
+<br><a href="https://x.com/binhara/status/2132635979341328570">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-mark-key-price-levels-by-voice-e5a67352"></a>
+<a href="https://x.com/manan_0308/status/2132683311378247786"><img src="https://pbs.twimg.com/media/HZjP8RgbsAAIqdg.jpg" width="240" alt="Opening NVIDIA's chart and marking key levels by voice"></a><br>
+<b><a href="https://x.com/manan_0308/status/2132683311378247786">Opening NVIDIA's chart and marking key levels by voice</a></b><br>
+The author says they are tweeting through Skydive, and asked it by voice to open NVIDIA's chart and mark key levels without touching the keyboard.<br>
+<sub>作者说这条推文是通过 Skydive 发出的，并用语音让它打开英伟达的图表、标出关键价位，全程没碰键盘。</sub><br>
+<a href="https://x.com/manan_0308">@manan_0308</a>
+<br><a href="https://x.com/manan_0308/status/2132683311378247786">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-arrange-chrome-pages-in-four-corners-c7bb26af"></a>
+<a href="https://x.com/arsh_goyal/status/2132713996927271325"><img src="https://pbs.twimg.com/amplify_video_thumb/2132713932850909184/img/7qS7CHgIqrfh3umK.jpg" width="240" alt="Four Chrome tabs in four corners, plus an email, a frame edit and a photo"></a><br>
+<b><a href="https://x.com/arsh_goyal/status/2132713996927271325">Four Chrome tabs in four corners, plus an email, a frame edit and a photo</a></b><br>
+The author controlled their Mac by voice: Skydive opened four Chrome tabs in four corners within seconds, found a YouTube video and turned a frame into a rockstar edit, wrote and…<br>
+<sub>作者用语音控制 Mac：Skydive 几秒内把四个 Chrome 标签页分放到屏幕四角，找到一段 YouTube 视频并把其中一帧做成摇滚明星风格的图，写好并发送了一封邮件，还打开 Photo Booth 拍照。</sub><br>
+<a href="https://x.com/arsh_goyal">@arsh_goyal</a>
+<br><a href="https://x.com/arsh_goyal/status/2132713996927271325">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-revise-slides-while-they-are-being-built-7a286b6c"></a>
+<a href="https://x.com/nicekate8888/status/2132674477700071797"><img src="https://pbs.twimg.com/amplify_video_thumb/2132661351348850689/img/qFhb75facaOd38ry.jpg" width="240" alt="Building a Keynote deck from news and revising its background by voice"></a><br>
+<b><a href="https://x.com/nicekate8888/status/2132674477700071797">Building a Keynote deck from news and revising its background by voice</a></b><br>
+The Chinese author tested Skydive for half an hour, barely touching the mouse. It built a Keynote from searched news in seconds, switched from a dark to a light background on requ…<br>
+<sub>中文作者实测 Skydive 半小时，几乎没动鼠标。它几秒内根据搜到的新闻做好 Keynote，按要求从深色背景换成浅色，又改成更高级的一版；还调用 ChatGPT 生图放进幻灯片、画白板流程图，并玩了小猫捉星星游戏。</sub><br>
+<a href="https://x.com/nicekate8888">@nicekate8888</a>
+<br><a href="https://x.com/nicekate8888/status/2132674477700071797">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-look-through-30-days-of-events-for-a-practice-session-eeb16074"></a>
+<a href="https://x.com/araiyusuke_vb/status/2133012861161234537"><img src="https://pbs.twimg.com/amplify_video_thumb/2133012458122121216/img/G6PgnFQiNb1K9Pyi.jpg" width="240" alt="Finding a practice session in 30 days of schedule, and a login stopped by two-step verification"></a><br>
+<b><a href="https://x.com/araiyusuke_vb/status/2133012861161234537">Finding a practice session in 30 days of schedule, and a login stopped by two-step verification</a></b><br>
+The Japanese author shows Skydive searching 30 days of schedule for an iaido practice session, at normal speed. They also say that when asked to open freee and look at the books,…<br>
+<sub>日本作者展示 Skydive 在 30 天的日程中查找居合练习安排，视频为原速。作者还说，让它打开 freee 看账簿时，它尝试登录，被两步验证拦住了。</sub><br>
+<a href="https://x.com/araiyusuke_vb">@araiyusuke_vb</a>
+<br><a href="https://x.com/araiyusuke_vb/status/2133012861161234537">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-move-a-shenzhen-event-from-luma-to-and-submit-it-for-review-a31aac60"></a>
+<a href="https://x.com/cgnot996/status/2132777887438868788"><img src="https://pbs.twimg.com/amplify_video_thumb/2132777683692232704/img/37yRfxLuWcfr-H1n.jpg" width="240" alt="Copying an event from Luma to another platform and submitting it"></a><br>
+<b><a href="https://x.com/cgnot996/status/2132777887438868788">Copying an event from Luma to another platform and submitting it</a></b><br>
+The author asked Skydive by voice to recreate the same event from Luma on another event platform and says it filled in and submitted the form in about 2 minutes without them touch…<br>
+<sub>作者用语音让 Skydive 把 Luma 上的同一场活动建到另一个活动平台，称它在约 2 分钟内填完并提交了表单，自己没碰鼠标。它用“预览”把 AVIF 海报转成 PNG，并在缺少地点说明处补上“待公布”。</sub><br>
+<a href="https://x.com/cgnot996">@cgnot996</a>
+<br><a href="https://x.com/cgnot996/status/2132777887438868788">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-turn-minutes-into-follow-up-work-20e71e5c"></a>
+<a href="https://x.com/shota7180/status/2132650935478628674"><img src="https://pbs.twimg.com/amplify_video_thumb/2132649401629970432/img/DrAjFb2exlJdYhCf.jpg" width="240" alt="From meeting minutes to an email draft and a calendar entry in 35 seconds"></a><br>
+<b><a href="https://x.com/shota7180/status/2132650935478628674">From meeting minutes to an email draft and a calendar entry in 35 seconds</a></b><br>
+The Japanese author had Skydive read Word minutes, organize decisions, tasks and deadlines, draft an email in Gmail and add the next meeting to Google Calendar, in 35 seconds with…<br>
+<sub>日本作者让 Skydive 阅读 Word 会议纪要，整理决定事项、任务和期限，在 Gmail 起草邮件，并在 Google 日历登记下次会议，全程 35 秒，没有碰键盘和触控板。</sub><br>
+<a href="https://x.com/shota7180">@shota7180</a>
+<br><a href="https://x.com/shota7180/status/2132650935478628674">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-dictate-a-line-reply-in-japanese-and-get-english-text-5186e682"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">Dictating a LINE reply in Japanese and getting English text</a></b><br>
+The Japanese author says that when a LINE message is in English, Skydive types the reply in English even if they speak Japanese, and jokes they may stop studying English. Sending…<br>
+<sub>日本作者说，LINE 上收到英文消息时，即使用日语口述，Skydive 也会用英文输入回复，并开玩笑说自己可能不用再学英语了。没有提到是否发送。</sub><br>
+<a href="https://x.com/MizumotoAtsushi">@MizumotoAtsushi</a>
+<br><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-build-a-gross-profit-dashboard-for-a-fictional-builder-abcdf114"></a>
+<a href="https://x.com/shotaro_hara/status/2132676220924154015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg" width="240" alt="Building an Excel management dashboard in about 4 minutes"></a><br>
+<b><a href="https://x.com/shotaro_hara/status/2132676220924154015">Building an Excel management dashboard in about 4 minutes</a></b><br>
+With one voice instruction, Skydive built an Excel management dashboard in about 4 minutes, creating formulas and charts automatically. The author checked the totals and all match…<br>
+<sub>一句语音指令，Skydive 约 4 分钟就做好了 Excel 经营仪表盘，公式和图表都自动生成。作者核对了汇总数字，全部一致。</sub><br>
+<a href="https://x.com/shotaro_hara">@shotaro_hara</a>
+<br><a href="https://x.com/shotaro_hara/status/2132676220924154015">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-check-a-contributor-s-draft-against-a-series-style-before-pu-8d22c93f"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/mazzo/status/2132640484355096682">Proofreading, editing and publishing a contributor's article</a></b><br>
+An editor says proofreading and editing a contributor's article, checking consistency with the series style, entering it into the CMS and publishing were all done with Skydive.<br>
+<sub>一位编辑说，外部作者稿件的校对、编辑、与连载风格的一致性核对、录入 CMS 直到发布，全部用 Skydive 完成了。</sub><br>
+<a href="https://x.com/mazzo">@mazzo</a>
+<br><a href="https://x.com/mazzo/status/2132640484355096682">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-transfer-an-image-heavy-manuscript-into-note-191d22f6"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/mnishi41/status/2132711533448958138">Moving an image-heavy manuscript into note</a></b><br>
+The author says that simply asking Skydive to put a manuscript containing many images into note got the job done almost entirely automatically.<br>
+<sub>作者说只对 Skydive 说了一句“把这个同步到 note”，它就几乎全自动地把含大量图片的稿件放进了 note。</sub><br>
+<a href="https://x.com/mnishi41">@mnishi41</a>
+<br><a href="https://x.com/mnishi41/status/2132711533448958138">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-enter-expenses-aa04a0e2"></a>
+<a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="Trying expense reimbursement with Skydive"></a><br>
+<b><a href="https://x.com/posi_posi8/status/2132684845482655897">Trying expense reimbursement with Skydive</a></b><br>
+The Japanese author tried expense reimbursement with Skydive (via Codex) and found it faster than Computer Use, and thinks it could suit legacy business apps that HTML parsing can…<br>
+<sub>日本作者（通过 Codex）试用 Skydive 做经费报销，觉得比 Computer Use 快，并认为它适合无法用 HTML 解析的传统业务软件。没有说明是否提交了报销。</sub><br>
+<a href="https://x.com/posi_posi8">@posi_posi8</a>
+<br><a href="https://x.com/posi_posi8/status/2132684845482655897">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-fill-a-spreadsheet-type-in-discord-and-send-email-without-a--877faf59"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Perth_libe/status/2132802823645761912">Filling a spreadsheet, typing in Discord and sending email without a keyboard</a></b><br>
+The Japanese author says they filled in spreadsheet fields, typed in Discord and sent an email with Skydive without touching the keyboard once.<br>
+<sub>日本作者说用 Skydive 填写了电子表格、在 Discord 输入内容并发送了邮件，一次键盘都没碰。</sub><br>
+<a href="https://x.com/Perth_libe">@Perth_libe</a>
+<br><a href="https://x.com/Perth_libe/status/2132802823645761912">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
+<a href="https://x.com/dhruvprad/status/2132737772356243653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737302623580160/img/kL0MA6O0Nc1PP-Nx.jpg" width="240" alt="Researching Skydive's own launch on X to draft a post"></a><br>
+<b><a href="https://x.com/dhruvprad/status/2132737772356243653">Researching Skydive's own launch on X to draft a post</a></b><br>
+The author asked Skydive to research its own launch and help write a post; it searched X, looked at the conversation and started drafting.<br>
+<sub>作者让 Skydive 调研它自己的发布，并帮忙写这条帖子；它搜索了 X，查看了相关讨论，并开始起草。</sub><br>
+<a href="https://x.com/dhruvprad">@dhruvprad</a>
+<br><a href="https://x.com/dhruvprad/status/2132737772356243653">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
+<a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="Scanning news sites and summarizing G20 coverage by topic"></a><br>
+<b><a href="https://x.com/fdaudens/status/2132574771564929112">Scanning news sites and summarizing G20 coverage by topic</a></b><br>
+The author describes early access to Skydive as working with the machine. In the clip it visits The Washington Post, The Guardian, the BBC and The New York Times and produces a G2…<br>
+<sub>作者形容提前体验 Skydive 像是在和机器协作。片段中它访问华盛顿邮报、卫报、BBC 和纽约时报，生成一份按乌克兰、AI 和贸易分组的 G20 摘要，并标注来源。</sub><br>
+<a href="https://x.com/fdaudens">@fdaudens</a>
+<br><a href="https://x.com/fdaudens/status/2132574771564929112">Post</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
+<a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="Turning 358 audit files into six work papers in audit software"></a><br>
+<b><a href="https://x.com/lindenxma/status/2132727866882466001">Turning 358 audit files into six work papers in audit software</a></b><br>
+The maker of Linden, audit software for CPAs, tried Skydive on it: 358 PDFs and Excel files became six audit work papers with zero clicks from them.<br>
+<sub>面向注册会计师的审计软件 Linden 的开发者在自家软件上试用 Skydive：358 份 PDF 和 Excel 文件变成了六份审计底稿，作者一次点击都没有。</sub><br>
+<a href="https://x.com/lindenxma">@lindenxma</a>
+<br><a href="https://x.com/lindenxma/status/2132727866882466001">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
+<a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="Mock acquisition analysis: a DCF model and a slide deck"></a><br>
+<b><a href="https://x.com/murphy_rj/status/2132701306456285299">Mock acquisition analysis: a DCF model and a slide deck</a></b><br>
+The author asked Skydive to act as an investment banker and prepare a mock acquisition analysis for Anthropic as fast as possible. It built a DCF valuation in Google Sheets, found…<br>
+<sub>作者让 Skydive 扮演投资银行家，尽快为 Anthropic 做一份模拟并购分析。它在 Google Sheets 中建立了 DCF 估值，在网上找到投行推介模板，并在 Google Slides 中做出了演示文稿。估值未经独立核对。</sub><br>
+<a href="https://x.com/murphy_rj">@murphy_rj</a>
+<br><a href="https://x.com/murphy_rj/status/2132701306456285299">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
+<a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="Finding an AI post on X and drafting an optimistic reply"></a><br>
+<b><a href="https://x.com/jngo_alt/status/2132719179467825610">Finding an AI post on X and drafting an optimistic reply</a></b><br>
+The author had Skydive open the browser, go to X, scroll until it found a tweet about AI, and draft an optimistic response.<br>
+<sub>作者让 Skydive 打开浏览器进入 X，滚动直到找到一条关于 AI 的推文，并起草一条乐观的回复。</sub><br>
+<a href="https://x.com/jngo_alt">@jngo_alt</a>
+<br><a href="https://x.com/jngo_alt/status/2132719179467825610">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

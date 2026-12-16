@@ -1,0 +1,20 @@
+# Categories
+
+[README](../README.md)
+
+- [Official Resources](official.md) (4)
+- [Getting Started](getting-started.md) (3)
+- [Tutorials & Guides](tutorials.md) (5)
+- [Prompts & Voice Commands](prompts.md) (4)
+- [Cases: Office & Productivity](cases-office.md) (22)
+- [Cases: Design & Photo](cases-design.md) (16)
+- [Cases: Video & Audio](cases-video-audio.md) (16)
+- [Cases: Dev & Testing](cases-dev.md) (19)
+- [Cases: Learning & Accessibility](cases-learning-a11y.md) (7)
+- [Cases: Life & Everyday](cases-life.md) (14)
+- [Cases: Games](cases-games.md) (13)
+- [Cases: Robotics & Hardware](cases-robotics.md) (18)
+- [Failures & Limits](failures-limits.md) (13)
+- [Reviews & Comparisons](reviews-comparisons.md) (8)
+- [Open Alternatives & Tools](tools-alternatives.md) (2)
+- [Community & News](community.md) (1)

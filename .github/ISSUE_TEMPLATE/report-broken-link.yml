@@ -1,0 +1,17 @@
+name: Report a broken link
+description: Tell us an entry URL no longer works
+title: "[broken] "
+labels: ["bug"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry URL or id
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened
+    validations:
+      required: true

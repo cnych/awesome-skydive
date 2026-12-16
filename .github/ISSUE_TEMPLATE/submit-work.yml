@@ -1,0 +1,59 @@
+name: Submit an entry
+description: Propose a Skydive case, tutorial, prompt, or resource
+title: "[submit] "
+labels: ["submission"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Original URL
+      description: Prefer the X post or canonical article. Must be publicly reachable.
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - official
+        - getting-started
+        - tutorials
+        - prompts
+        - cases-office
+        - cases-design
+        - cases-video-audio
+        - cases-dev
+        - cases-learning-a11y
+        - cases-life
+        - cases-games
+        - cases-robotics
+        - failures-limits
+        - reviews-comparisons
+        - tools-alternatives
+        - community
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author handle or name
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: Confirm it actually uses Skydive.
+    validations:
+      required: true
+  - type: input
+    id: preview
+    attributes:
+      label: Still preview image URL (optional)
+      description: Author https image (pbs.twimg.com fine). No video.twimg.com.

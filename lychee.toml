@@ -1,0 +1,20 @@
+verbose = "info"
+no_progress = true
+max_retries = 3
+retry_wait_time = 5
+timeout = 20
+max_concurrency = 8
+accept = ["200..=299", "429"]
+exclude_all_private = true
+include_mail = false
+include_verbatim = false
+accept_timeouts = true
+user_agent = "Mozilla/5.0 (compatible; awesome-skydive-linkcheck/1.0; +https://github.com/cnych/awesome-skydive)"
+
+# X blocks bulk checks. Status posts and their media are not fetched here.
+exclude = [
+  '^https?://(www\.)?(x|twitter)\.com',
+  '^https?://mobile\.twitter\.com',
+  '^https?://([^/]+\.)?twimg\.com',
+  '^https?://t\.co',
+]

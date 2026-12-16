@@ -1,0 +1,56 @@
+# Prompts & Voice Commands
+
+[Back to the list](../README.md)
+
+Public prompts or voice commands.
+
+4 works. This page shows 4.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
+<a href="https://x.com/laska2005/status/2132772063903440946"><img src="https://pbs.twimg.com/media/HZkgqaZWoAA09QE.jpg" width="240" alt="Custom instructions so Skydive talks back to a blind user via Live Speech"></a><br>
+<b><a href="https://x.com/laska2005/status/2132772063903440946">Custom instructions so Skydive talks back to a blind user via Live Speech</a></b><br>
+The author shares a setup for a blind mentor: turn on macOS Live Speech, then paste a custom instruction into Skydive settings so it replies aloud through the Live Speech “Type to…<br>
+<sub>作者分享为一位视障导师做的设置：打开 macOS 实时语音，再把一段自定义指令粘贴到 Skydive 设置中，让它通过实时语音的“键入以讲话”输入框朗读回复。指令原文附在下方。</sub><br>
+<a href="https://x.com/laska2005">@laska2005</a>
+<br><a href="https://x.com/laska2005/status/2132772063903440946">Post</a> · 2026-12-15
+<details><summary>Prompt</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
+<a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
+<b><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Instructions for on-screen progress, click markers and background tasks</a></b><br>
+The Japanese author lists instructions that worked well: show the request as on-screen text and keep updating progress, circle where it clicked, and run several requests in the ba…<br>
+<sub>日本作者列出几条体验不错的指令：把请求内容以文字显示在屏幕上并持续更新各项进度、在点击的位置画圈、在后台执行多个请求并每 30 秒巡查各个会话确认进度。配图还补充了：稍离开一些用语音指示、让 Skydive 用声音告知点击位置、用 ○ 和 × 显示操作成败、通过 VoiceOver 听取触摸到的项目，以及持续在画面上显示进度。</sub><br>
+<a href="https://x.com/kawaseaoi_AI">@kawaseaoi_AI</a>
+<br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
+<details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
+<a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="Hyper key app shortcuts stored in Skydive custom instructions"></a><br>
+<b><a href="https://x.com/nathanclark/status/2132602675497976275">Hyper key app shortcuts stored in Skydive custom instructions</a></b><br>
+The author had Skydive add their Hyper key shortcuts to its custom instructions, so it can open and switch between frequently used apps directly. The screenshot also says never to…<br>
+<sub>作者让 Skydive 把自己的 Hyper 键快捷键写进自定义指令，这样它可以直接打开和切换常用应用。截图中还写明不要打开信息和照片应用，也不要动照片图库。</sub><br>
+<a href="https://x.com/nathanclark">@nathanclark</a>
+<br><a href="https://x.com/nathanclark/status/2132602675497976275">Post</a> · 2026-12-14
+<details><summary>Prompt</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-skydive-robot-use"></a>
+<a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="240" alt="Skydive-Robot-Use: prompts for block sorting and opening a microwave"></a><br>
+<b><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive-Robot-Use: prompts for block sorting and opening a microwave</a></b><br>
+A MuJoCo Panda simulation with control panels for humans and desktop agents such as Skydive, with two tasks and the prompts the author wrote for Skydive. The block-sorting prompt…<br>
+<sub>一个 MuJoCo Panda 仿真项目，为人和 Skydive 这类桌面智能体提供同一套控制面板，包含两个任务和作者为 Skydive 编写的提示词。下方附方块分拣提示词。</sub><br>
+<a href="https://github.com/MuQY1818">@MuQY1818</a>
+<br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
+<details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

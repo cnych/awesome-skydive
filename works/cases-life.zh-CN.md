@@ -4,7 +4,7 @@
 
 生活与日常事务。
 
-共 14 条。本页 14 条。
+共 18 条。本页 18 条。
 
 <table>
 <tr>
@@ -56,6 +56,17 @@ OpenAI 的 Moustafa Elhadary 展示 Skydive 在两分钟内弹钢琴、解说迷
 <br><a href="https://x.com/TheMoustafa_/status/2132682993068016069">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-placing-a-hyperliquid-order-with-skydive-then-editing-and-po-a9819328"></a>
+<a href="https://x.com/xingpt/status/2133088173723173025"><img src="https://pbs.twimg.com/amplify_video_thumb/2133086987095887873/img/_qK3gjO8Losb1G08.jpg" width="240" alt="让 Skydive 在 Hyperliquid 下单，再用语音剪辑和发帖"></a><br>
+<b><a href="https://x.com/xingpt/status/2133088173723173025">让 Skydive 在 Hyperliquid 下单，再用语音剪辑和发帖</a></b><br>
+作者展示 Skydive 在 Hyperliquid 下单的过程，称除了最后手动点 Confirm Order 之外，其余全部由 Skydive 自动完成。他还说这段视频是 Skydive 用剪映剪的，这条 X 帖子也是 Skydive 发的，并提到它比较费嗓子、很耗 token 额度。<br>
+<sub>The author shows Skydive placing an order on Hyperliquid and says everything except the final Confirm Order click was done automatically by Skydive. He adds that Skydive also edit…</sub><br>
+<a href="https://x.com/xingpt">@xingpt</a>
+<br><a href="https://x.com/xingpt/status/2133088173723173025">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-navigate-an-opera-house-seating-plan-fb7bc6a1"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/FlorianGallwitz/status/2132606146938913227">操作纽伦堡歌剧院的选座系统</a></b><br>
@@ -64,8 +75,6 @@ OpenAI 的 Moustafa Elhadary 展示 Skydive 在两分钟内弹钢琴、解说迷
 <a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a>
 <br><a href="https://x.com/FlorianGallwitz/status/2132606146938913227">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-compare-same-day-charger-options-while-cooking-ee7a2ab6"></a>
 <a href="https://x.com/viticci/status/2132796529081811197"><img src="https://pbs.twimg.com/media/HZk26ajXwAA5XfZ.jpg" width="240" alt="做饭时用语音挑选能当天送达的 USB-C 充电器"></a><br>
@@ -84,6 +93,8 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/gabrielchua">@gabrielchua</a>
 <br><a href="https://x.com/gabrielchua/status/2132633890502447170">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-claim-a-gemini-api-credit-offer-spotted-on-x-46fb4447"></a>
 <a href="https://x.com/shupeiman/status/2133039648956154236"><img src="https://pbs.twimg.com/media/HZoTqdtbYAAYfyo.jpg" width="240" alt="约一分钟领到在 X 上看到的 Gemini API 额度"></a><br>
@@ -93,8 +104,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/shupeiman">@shupeiman</a>
 <br><a href="https://x.com/shupeiman/status/2133039648956154236">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-recognize-and-play-a-song-from-a-child-s-singing-96053415"></a>
 <a href="https://x.com/labelmake/status/2132978616900411566"><img src="https://pbs.twimg.com/amplify_video_thumb/2132976622097817601/img/IciBAGyzE7QYtNZd.jpg" width="240" alt="从五岁孩子的歌声中识别歌曲并播放"></a><br>
@@ -103,6 +112,26 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <sub>A parent says their five-year-old used Skydive, which recognized the song the child sang and played it. The parent also mentions writing a custom instruction against purchases, th…</sub><br>
 <a href="https://x.com/labelmake">@labelmake</a>
 <br><a href="https://x.com/labelmake/status/2132978616900411566">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-searching-rakuten-travel-for-a-hokkaido-hotel-with-a-budget-407a254e"></a>
+<a href="https://x.com/shupeiman/status/2133132529020657844"><img src="https://pbs.twimg.com/amplify_video_thumb/2133095101538971649/img/TWA4msdvskYTU0Sp.jpg" width="240" alt="在乐天旅遊搜北海道住宿，搜索途中插话改预算"></a><br>
+<b><a href="https://x.com/shupeiman/status/2133132529020657844">在乐天旅遊搜北海道住宿，搜索途中插话改预算</a></b><br>
+作者让 ChatGPT 找北海道的住宿，称 Skydive 在 Mac 上听他的语音操作乐天旅游，并自行开始筛选高档住宿。他指出搜索途中也可以插话，比如说来一句“等一下，人均一万日元以内”。<br>
+<sub>The author asked ChatGPT to find a place to stay in Hokkaido, and says Skydive started narrowing the results to high-end inns on its own while operating Rakuten Travel by voice on…</sub><br>
+<a href="https://x.com/shupeiman">@shupeiman</a>
+<br><a href="https://x.com/shupeiman/status/2133132529020657844">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-setting-up-a-leveraged-bitcoin-trade-on-okx-by-voice-581c628c"></a>
+<a href="https://x.com/greybtc/status/2133289771095167054"><img src="https://pbs.twimg.com/amplify_video_thumb/2133289314544975872/img/uLt0fZIAu6OSCimX.jpg" width="240" alt="用语音在 OKX 设置比特币杠杆交易"></a><br>
+<b><a href="https://x.com/greybtc/status/2133289771095167054">用语音在 OKX 设置比特币杠杆交易</a></b><br>
+作者让 ChatGPT 访问 OKX 交易终端，只通过语音下达指令。他说它查看了比特币行情、设置了杠杆仓位、配置了止损和止盈，最后留给作者确认交易。<br>
+<sub>The author gave ChatGPT access to an OKX trading terminal and instructed it only by voice. He says it checked Bitcoin's market performance, set up a leveraged position, configured…</sub><br>
+<a href="https://x.com/greybtc">@greybtc</a>
+<br><a href="https://x.com/greybtc/status/2133289771095167054">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
 <a id="x-revise-a-trip-booklet-on-the-fly-cce018e7"></a>
@@ -134,6 +163,15 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <br><a href="https://x.com/altryne/status/2132623111292145728">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-kannada-voice-commands-understood-by-skydive-in-a-live-demo-d9f8e1e8"></a>
+<a href="https://x.com/VinodAchar985/status/2133186609940168776"><img src="https://pbs.twimg.com/amplify_video_thumb/2133186555208679424/img/dZ4kFX2b0zkTARFn.jpg" width="240" alt="现场演示中 Skydive 听懂卡纳达语指令"></a><br>
+<b><a href="https://x.com/VinodAchar985/status/2133186609940168776">现场演示中 Skydive 听懂卡纳达语指令</a></b><br>
+@mvkaran 在 @waiting4_asi 频道做的现场演示片段：ChatGPT Skydive 听懂了用卡纳达语说出的指令，帖子称它完成了任务。原始演示者是 @mvkaran。<br>
+<sub>A clip of a live demo by @mvkaran on the @waiting4_asi channel, in which ChatGPT Skydive understood commands spoken in Kannada and, according to the post, got the work done. The o…</sub><br>
+<a href="https://x.com/VinodAchar985">@VinodAchar985</a>
+<br><a href="https://x.com/VinodAchar985/status/2133186609940168776">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="在客厅带孩子时免手使用 Skydive"></a><br>
 <b><a href="https://x.com/yuzunose/status/2132805228193796438">在客厅带孩子时免手使用 Skydive</a></b><br>
@@ -142,6 +180,5 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/yuzunose">@yuzunose</a>
 <br><a href="https://x.com/yuzunose/status/2132805228193796438">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

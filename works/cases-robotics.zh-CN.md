@@ -4,7 +4,7 @@
 
 机器人、仿真与硬件相关演示。
 
-共 18 条。本页 18 条。
+共 20 条。本页 20 条。
 
 <table>
 <tr>
@@ -76,6 +76,15 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <br><a href="https://x.com/DJiafei/status/2132760093397492181">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-operating-a-robot-by-voice-through-a-simple-control-screen-8eaa2c81"></a>
+<a href="https://x.com/masahirochaen/status/2133210372194914526"><img src="https://pbs.twimg.com/amplify_video_thumb/2133210358777262080/img/ry5IQKWtM_DniYep.jpg" width="240" alt="通过简易操作界面用语音操控机器人"></a><br>
+<b><a href="https://x.com/masahirochaen/status/2133210372194914526">通过简易操作界面用语音操控机器人</a></b><br>
+作者把机器人的操作界面交给 Skydive，称它只凭语音指示就完成了简单作业。帖子指出，Skydive 能一边看屏幕一边每秒操作约 5 次；界面是临时搭的；没有针对机器人做额外训练；视频未剪辑、原速播放，是第一次尝试。<br>
+<sub>The author gave Skydive a robot's control screen, and says it handled simple tasks from voice instructions alone. The post notes that Skydive can operate about five times a second…</sub><br>
+<a href="https://x.com/masahirochaen">@masahirochaen</a>
+<br><a href="https://x.com/masahirochaen/status/2133210372194914526">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-walk-and-move-a-bottle-with-g1-b4cd8027"></a>
 <a href="https://x.com/Shi_Soul/status/2132712395860762666"><img src="https://pbs.twimg.com/amplify_video_thumb/2132711630672928768/img/Q7b8-oCSX0dNDasL.jpg" width="240" alt="用键盘指挥仿真中的 G1 人形机器人"></a><br>
 <b><a href="https://x.com/Shi_Soul/status/2132712395860762666">用键盘指挥仿真中的 G1 人形机器人</a></b><br>
@@ -83,6 +92,17 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <sub>The author says Skydive controls a simulated G1's walking velocity and arm movements via keyboard, with an RL policy for locomotion and IK for hand control, in an older sim setup…</sub><br>
 <a href="https://x.com/Shi_Soul">@Shi_Soul</a>
 <br><a href="https://x.com/Shi_Soul/status/2132712395860762666">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-operating-a-home-3d-printer-by-voice-with-skydive-f7c9d1fb"></a>
+<a href="https://x.com/GOROman/status/2133364935308820762"><img src="https://pbs.twimg.com/amplify_video_thumb/2133364825418076160/img/2u3_Pt2IWCJkXEfd.jpg" width="240" alt="用 Skydive 仅凭语音操作家里的 3D 打印机"></a><br>
+<b><a href="https://x.com/GOROman/status/2133364935308820762">用 Skydive 仅凭语音操作家里的 3D 打印机</a></b><br>
+作者称自己用 ChatGPT Skydive，只靠语音操作家里的 3D 打印机并完成了 3D 打印。<br>
+<sub>The author says they used ChatGPT Skydive to operate a 3D printer at home and make a 3D print using only their voice.</sub><br>
+<a href="https://x.com/GOROman">@GOROman</a>
+<br><a href="https://x.com/GOROman/status/2133364935308820762">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
 <a id="x-move-a-rubik-s-cube-over-a-red-bowl-in-robolab-e97024fc"></a>
@@ -93,8 +113,6 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/quantbagel">@quantbagel</a>
 <br><a href="https://x.com/quantbagel/status/2132822787139969236">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-steering-voxel-to-sort-trash-through-an-office-camera-f4906e3c"></a>
 <a href="https://x.com/make_robot_go/status/2133093693548539976"><img src="https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR.jpg" width="240" alt="通过办公室监控画面操控 Voxel 机器人分拣垃圾"></a><br>
@@ -104,6 +122,8 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/make_robot_go">@make_robot_go</a>
 <br><a href="https://x.com/make_robot_go/status/2133093693548539976">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
 <a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="通过浏览器控制真实机械臂"></a><br>
@@ -122,8 +142,6 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="两条仿真机械臂在钢琴上弹《乡村路带我回家》"></a><br>
@@ -133,6 +151,8 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/huxiao93612565">@huxiao93612565</a>
 <br><a href="https://x.com/huxiao93612565/status/2132895861688488004">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
 <a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="在户外遥操轮式四足机器人"></a><br>
@@ -151,8 +171,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="在自建模拟器中把黄色积木放进收纳箱"></a><br>
@@ -162,6 +180,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>无静帧预览</em></p>
@@ -180,5 +200,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

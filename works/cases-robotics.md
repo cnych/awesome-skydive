@@ -4,7 +4,7 @@
 
 Robotics, simulation, and hardware demos.
 
-18 works. This page shows 18.
+20 works. This page shows 20.
 
 <table>
 <tr>
@@ -76,6 +76,15 @@ The author says Skydive gave them, for the first time, the feeling of a model co
 <br><a href="https://x.com/DJiafei/status/2132760093397492181">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-operating-a-robot-by-voice-through-a-simple-control-screen-8eaa2c81"></a>
+<a href="https://x.com/masahirochaen/status/2133210372194914526"><img src="https://pbs.twimg.com/amplify_video_thumb/2133210358777262080/img/ry5IQKWtM_DniYep.jpg" width="240" alt="Operating a robot by voice through a simple control screen"></a><br>
+<b><a href="https://x.com/masahirochaen/status/2133210372194914526">Operating a robot by voice through a simple control screen</a></b><br>
+The author gave Skydive a robot's control screen, and says it handled simple tasks from voice instructions alone. The post notes that Skydive can operate about five times a second…<br>
+<sub>作者把机器人的操作界面交给 Skydive，称它只凭语音指示就完成了简单作业。帖子指出，Skydive 能一边看屏幕一边每秒操作约 5 次；界面是临时搭的；没有针对机器人做额外训练；视频未剪辑、原速播放，是第一次尝试。</sub><br>
+<a href="https://x.com/masahirochaen">@masahirochaen</a>
+<br><a href="https://x.com/masahirochaen/status/2133210372194914526">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-walk-and-move-a-bottle-with-g1-b4cd8027"></a>
 <a href="https://x.com/Shi_Soul/status/2132712395860762666"><img src="https://pbs.twimg.com/amplify_video_thumb/2132711630672928768/img/Q7b8-oCSX0dNDasL.jpg" width="240" alt="Steering a simulated G1 humanoid by keyboard"></a><br>
 <b><a href="https://x.com/Shi_Soul/status/2132712395860762666">Steering a simulated G1 humanoid by keyboard</a></b><br>
@@ -83,6 +92,17 @@ The author says Skydive controls a simulated G1's walking velocity and arm movem
 <sub>作者说在自己以前的仿真环境里，Skydive 通过键盘控制仿真 G1 的行走速度和手臂动作，行走由强化学习策略执行，手部由逆运动学控制。作者承认“彻底解决人形移动操作”的说法有点标题党。</sub><br>
 <a href="https://x.com/Shi_Soul">@Shi_Soul</a>
 <br><a href="https://x.com/Shi_Soul/status/2132712395860762666">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-operating-a-home-3d-printer-by-voice-with-skydive-f7c9d1fb"></a>
+<a href="https://x.com/GOROman/status/2133364935308820762"><img src="https://pbs.twimg.com/amplify_video_thumb/2133364825418076160/img/2u3_Pt2IWCJkXEfd.jpg" width="240" alt="Operating a home 3D printer by voice with Skydive"></a><br>
+<b><a href="https://x.com/GOROman/status/2133364935308820762">Operating a home 3D printer by voice with Skydive</a></b><br>
+The author says they used ChatGPT Skydive to operate a 3D printer at home and make a 3D print using only their voice.<br>
+<sub>作者称自己用 ChatGPT Skydive，只靠语音操作家里的 3D 打印机并完成了 3D 打印。</sub><br>
+<a href="https://x.com/GOROman">@GOROman</a>
+<br><a href="https://x.com/GOROman/status/2133364935308820762">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
 <a id="x-move-a-rubik-s-cube-over-a-red-bowl-in-robolab-e97024fc"></a>
@@ -93,8 +113,6 @@ The author connects Skydive to a robot arm through their own harness in Robolab.
 <a href="https://x.com/quantbagel">@quantbagel</a>
 <br><a href="https://x.com/quantbagel/status/2132822787139969236">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-steering-voxel-to-sort-trash-through-an-office-camera-f4906e3c"></a>
 <a href="https://x.com/make_robot_go/status/2133093693548539976"><img src="https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR.jpg" width="240" alt="Driving the Voxel robot for trash sorting via an office security camera"></a><br>
@@ -104,6 +122,8 @@ A team tested whether Skydive could drive their Voxel robot in trash sorting usi
 <a href="https://x.com/make_robot_go">@make_robot_go</a>
 <br><a href="https://x.com/make_robot_go/status/2133093693548539976">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
 <a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="Controlling a real robot arm through a browser"></a><br>
@@ -122,8 +142,6 @@ The author says Skydive drove a humanoid robot zero-shot from one sentence, seei
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="Two simulated robot arms play “Country Roads” on a piano"></a><br>
@@ -133,6 +151,8 @@ The author shows Skydive playing “Country Roads” on a piano with two robot a
 <a href="https://x.com/huxiao93612565">@huxiao93612565</a>
 <br><a href="https://x.com/huxiao93612565/status/2132895861688488004">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
 <a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="Teleoperating a wheeled quadruped outdoors"></a><br>
@@ -151,8 +171,6 @@ With no suitable robot at hand, the author built an RC car in a simulator and te
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="Sorting a yellow block into a bin in a custom simulator"></a><br>
@@ -162,6 +180,8 @@ Before buying hardware, the author had GPT-6.3 Astra code a simulator to test Sk
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>No still preview</em></p>
@@ -180,5 +200,6 @@ A project where Skydive controls a simulated ARX X5 dual-arm robot in RoboDojo t
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

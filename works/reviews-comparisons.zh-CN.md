@@ -4,7 +4,7 @@
 
 评测与和其他 computer use 的对比。
 
-共 8 条。本页 8 条。
+共 15 条。本页 15 条。
 
 <table>
 <tr>
@@ -56,6 +56,26 @@ Dan Shipper 分享 Every 提前体验几周后的印象：浏览、表格、邮�
 <br><a href="https://x.com/mocchalera/status/2132645852724469818">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-video-review-four-voice-only-tests-of-skydive-3cf63cdb"></a>
+<a href="https://x.com/masahirochaen/status/2133175081409114300"><img src="https://pbs.twimg.com/amplify_video_thumb/2133174178618789888/img/azx0i1e1x0Slq1oE.jpg" width="240" alt="视频评测：只用语音测试 Skydive 的四项任务"></a><br>
+<b><a href="https://x.com/masahirochaen/status/2133175081409114300">视频评测：只用语音测试 Skydive 的四项任务</a></b><br>
+一段日语视频评测，讨论 Skydive 是否真的那么强。作者不碰鼠标测试了四项任务：在 PowerPoint 做幻灯片、在 Google 日历查看当天日程、在 Gmail 起草回复，以及在打字游戏“寿司打”中拿高分。他说自己话还没说完 Mac 就开始动了，但 Skydive 不会用语音回应，并附时间点介绍可用套餐和使用时长。<br>
+<sub>A Japanese video review asking whether Skydive is really that good. The author tested four tasks without touching the mouse: making slides in PowerPoint, checking the day's schedu…</sub><br>
+<a href="https://x.com/masahirochaen">@masahirochaen</a>
+<br><a href="https://x.com/masahirochaen/status/2133175081409114300">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-demo-of-skydive-drawing-lines-checking-its-low-latency-6418f541"></a>
+<a href="https://x.com/0xTodd/status/2133034676000534949"><img src="https://pbs.twimg.com/amplify_video_thumb/2133033002582372352/img/5D2n_YBvFsab_iFY.jpg" width="240" alt="让 Skydive 画线，实测它的低延迟"></a><br>
+<b><a href="https://x.com/0xTodd/status/2133034676000534949">让 Skydive 画线，实测它的低延迟</a></b><br>
+作者说 Skydive 操作电脑的低延迟让他很震惊，提到官方称延迟降低了 17 倍，并录了一段让它画线的演示来试一试。<br>
+<sub>The author says Skydive's low latency for computer use impressed him, notes OpenAI's claim of a 17x reduction, and recorded a demo asking it to draw lines to try it.</sub><br>
+<a href="https://x.com/0xTodd">@0xTodd</a>
+<br><a href="https://x.com/0xTodd/status/2133034676000534949">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132719019354370048/img/fbCzMZyI7XvYo-SC.jpg" width="240" alt="评测：Skydive 既能代做，也能教你自己做"></a><br>
 <b><a href="https://x.com/CarolMonroe/status/2132719276532412538">评测：Skydive 既能代做，也能教你自己做</a></b><br>
@@ -64,8 +84,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-review-unfinished-tickets-in-place-15eb9508"></a>
 <a href="https://x.com/theaaron/status/2132700600861417835"><img src="https://pbs.twimg.com/amplify_video_thumb/2132698770811023360/img/onjPnPoHUwbdyBh_.jpg" width="240" alt="原速测速，包括复盘 Linear 中未完成的工作"></a><br>
@@ -74,6 +92,17 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <sub>The author recorded Skydive in real time, blurring parts of the screen, and says it feels the most Jarvis-like and exponentially faster than Codex computer use, though it navigate…</sub><br>
 <a href="https://x.com/theaaron">@theaaron</a>
 <br><a href="https://x.com/theaaron/status/2132700600861417835">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04"></a>
+<a href="https://x.com/Vincent_AINotes/status/2133074954057068798"><img src="https://pbs.twimg.com/amplify_video_thumb/2133074820019728384/img/PNglkVLYeXpO5Geb.jpg" width="240" alt="延迟实测：让 Skydive 自己写小程序测点击反应"></a><br>
+<b><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">延迟实测：让 Skydive 自己写小程序测点击反应</a></b><br>
+作者让 Skydive 自己写了一个小程序，测它的反应速度。作者这边网络延迟约 300 毫秒，从屏幕上出现圆点到 Skydive 点中，最快 589 毫秒；连续点了 20 次全部命中，平均 959 毫秒。<br>
+<sub>The author had Skydive write a small program to measure its own reaction speed. With about 300 ms of network latency on the author's side, the fastest time from a dot appearing on…</sub><br>
+<a href="https://x.com/Vincent_AINotes">@Vincent_AINotes</a>
+<br><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
 <a id="compare-skydive-vs-claude"></a>
@@ -84,6 +113,43 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="review-fleagle-7-tasks"></a>
+<a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="用语音让 Skydive 完成七项任务：从 2048 到客户调研"></a><br>
+<b><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">用语音让 Skydive 完成七项任务：从 2048 到客户调研</a></b><br>
+Jason Fleagle 录下屏幕和语音，在自己的 Mac 上让 Skydive 尝试七项任务，包括玩 2048、查看公司的 AI 相关页面并建议缺少哪些页面，以及配合他的 AI 智能体工作。视频中部分等待时间经过了加速。<br>
+<sub>Jason Fleagle recorded his screen and voice while trying Skydive on seven tasks on his Mac, from having it play 2048 to reviewing his company's AI pages and suggesting missing one…</sub><br>
+<a href="https://thejasonfleagle.com/author/jason-fleagle/">@Jason Fleagle</a>
+<br><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="review-techradar-photoshop"></a>
+<a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds"><img src="https://cdn.mos.cms.futurecdn.net/w4ZxPPue3cEMSEY2JQLDkD-2000-80.jpg" width="240" alt="TechRadar 上手体验：不用键盘、用语音操作 Photoshop"></a><br>
+<b><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">TechRadar 上手体验：不用键盘、用语音操作 Photoshop</a></b><br>
+Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一系列任务，其中包括 Photoshop。他指出使用它需要付费 Pro 账号和较深的系统权限，它会记录语音和屏幕，而 OpenAI 表示不会保存这些数据。<br>
+<sub>Lance Ulanoff installed Skydive on a touchscreen MacBook Pro and used his voice for a series of tasks, including Photoshop. He notes it needs a paid Pro account, deep system acces…</sub><br>
+<a href="https://www.techradar.com/author/lance-ulanoff">@Lance Ulanoff</a>
+<br><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="review-verge-hands-on"></a>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg" width="240" alt="The Verge 上手体验：安静干活的 Skydive"></a><br>
+<b><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">The Verge 上手体验：安静干活的 Skydive</a></b><br>
+Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 Skydive 反应快，而且是个安静的助手。她的第一个任务是给一份预算表格添加一个名为“sundries”的开支类别，文章也介绍了需要 Pro 账号以及屏幕和麦克风权限等前提。<br>
+<sub>Allison Johnson's hands-on review. Usually averse to talking to technology, she says Skydive is quick and a silent partner. Her first task was adding a “sundries” expense category…</sub><br>
+<a href="https://www.theverge.com/authors/allison-johnson">@Allison Johnson</a>
+<br><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-claude-haiku-vs-skydive-on-10-miniwob-tasks-4feb56f5"></a>
+<a href="https://x.com/m13v_/status/2133057922750185843"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056620519370752/img/NCoGT_I2SGs3-vQW.jpg" width="240" alt="Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比"></a><br>
+<b><a href="https://x.com/m13v_/status/2133057922750185843">Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比</a></b><br>
+作者在 Mac 上让 Claude Haiku 5.5 和 Skydive（GPT-6.1 Terra）完成同样的 10 个 MiniWoB++ 任务，每个任务只试一次。两者都是 10 个全对；每个任务的中位耗时 Haiku 为 1.82 秒，Skydive 为 3.52 秒，作者概括为 Haiku 快 2 倍。<br>
+<sub>The author ran Claude Haiku 5.5 and Skydive (GPT-6.1 Terra) on the same 10 MiniWoB++ tasks on a Mac, one try per task. Both scored 10 out of 10, and the median time per task was 1…</sub><br>
+<a href="https://x.com/m13v_">@m13v_</a>
+<br><a href="https://x.com/m13v_/status/2133057922750185843">原帖</a> · 2026-12-16
+</td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Tutorials and how-to guides.
 
-5 works. This page shows 5.
+6 works. This page shows 6.
 
 <table>
 <tr>
@@ -55,6 +55,14 @@ The author asked Skydive how it works and how to use it, then made a guide and t
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="guide-flavio-skydive-mac"></a>
+<a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="Guide: how to use ChatGPT Skydive to control your Mac"></a><br>
+<b><a href="https://flaviocopes.com/skydive">Guide: how to use ChatGPT Skydive to control your Mac</a></b><br>
+Flavio Copes walks through enabling Skydive and its macOS permissions, asking it to show where to change an image's width in Preview, having it resize the image, and stopping it o…<br>
+<sub>Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在“预览”中修改图片宽度的位置，再让它调整图片大小，以及如何停止它或关闭麦克风。他说明自己当时还没用过 Skydive，是按 OpenAI 的设置指南来写的，并列出了各套餐的每周使用额度。</sub><br>
+<a href="https://flaviocopes.com">@Flavio Copes</a>
+<br><a href="https://flaviocopes.com/skydive">Post</a> · 2026-12-14
+</td>
 </tr>
 </table>

@@ -4,10 +4,19 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 16 条。本页 16 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-handing-twitch-live-stream-directing-to-skydive-c61fa7cb"></a>
+<a href="https://x.com/RomainLanery/status/2133279088311984231"><img src="https://pbs.twimg.com/amplify_video_thumb/2133279031646633984/img/_hkdQUyyocWduSTm.jpg" width="240" alt="把 Twitch 直播导播交给 Skydive"></a><br>
+<b><a href="https://x.com/RomainLanery/status/2133279088311984231">把 Twitch 直播导播交给 Skydive</a></b><br>
+这条法语帖子称，作者把 Twitch 直播的导播交给了 ChatGPT：他一转头，它就切换机位；他开始读一篇文章，它就把文章显示到画面上。他们还进一步测试 Skydive，让它在直播中于 Streamlabs 里新建一个场景。<br>
+<sub>The French-language post says the author handed the directing of his Twitch live stream to ChatGPT: when he turns his head it switches cameras, and when he starts reading an artic…</sub><br>
+<a href="https://x.com/RomainLanery">@RomainLanery</a>
+<br><a href="https://x.com/RomainLanery/status/2133279088311984231">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="x-cut-b-roll-into-an-existing-project-bb16bd01"></a>
 <a href="https://x.com/Ishansharma7390/status/2132717848091132293"><img src="https://pbs.twimg.com/amplify_video_thumb/2132717380052852736/img/LNZ6xGNAT6DJRvyc.jpg" width="240" alt="在 Final Cut Pro 中导入 B-roll、剪辑并导出"></a><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/greybtc">@greybtc</a>
 <br><a href="https://x.com/greybtc/status/2132756191449338010">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-dj-set-with-skydive-53f6e310"></a>
 <a href="https://x.com/_julianschiavo/status/2132605618137727013"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" width="240" alt="和 Skydive 共用 DJ 台一起打碟"></a><br>
@@ -35,8 +46,6 @@
 <a href="https://x.com/_julianschiavo">@_julianschiavo</a>
 <br><a href="https://x.com/_julianschiavo/status/2132605618137727013">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-change-the-guitar-style-mid-song-1f4dc315"></a>
 <a href="https://x.com/daniel_mac8/status/2132631545164755007"><img src="https://pbs.twimg.com/amplify_video_thumb/2132631508946915328/img/Nk2IKxl8o8u1klLX.jpg" width="240" alt="在虚拟吉他上弹《铃儿响叮当》，再按要求换成 Hendrix 风格"></a><br>
@@ -55,6 +64,17 @@
 <a href="https://x.com/Ishansharma7390">@Ishansharma7390</a>
 <br><a href="https://x.com/Ishansharma7390/status/2132717594612474016">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-a-song-idea-moving-from-suno-through-skydive-to-touchdesigne-72f25329"></a>
+<a href="https://x.com/justinblau/status/2133118662127370280"><img src="https://pbs.twimg.com/amplify_video_thumb/2133118591717564416/img/JZmyu0Je85urUHP9.jpg" width="240" alt="一个歌曲灵感从 Suno 经 Skydive 到 TouchDesigner"></a><br>
+<b><a href="https://x.com/justinblau/status/2133118662127370280">一个歌曲灵感从 Suno 经 Skydive 到 TouchDesigner</a></b><br>
+作者分享了一个新的歌曲灵感，流程从 Suno 到 OpenAI Skydive 再到 TouchDesigner，并说这一切都是在他吃晚饭时完成的。<br>
+<sub>The author shares a new song idea that went from Suno to OpenAI Skydive to TouchDesigner, and says it all happened while he was at dinner.</sub><br>
+<a href="https://x.com/justinblau">@justinblau</a>
+<br><a href="https://x.com/justinblau/status/2133118662127370280">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="x-restore-the-missing-debate-audio-in-a-live-stream-clip-d52745e2"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +84,26 @@
 <a href="https://x.com/AlexFinn">@AlexFinn</a>
 <br><a href="https://x.com/AlexFinn/status/2132625461582901475">原帖</a> · 2026-12-14
 </td>
+<td width="33%" valign="top">
+<a id="x-breaking-down-a-football-game-in-real-time-with-skydive-939abdc0"></a>
+<a href="https://x.com/AlexFinn/status/2133368235294966096"><img src="https://pbs.twimg.com/amplify_video_thumb/2133368195121913856/img/LCDXAfW2A80lQLoU.jpg" width="240" alt="让 Skydive 实时解说一场橄榄球比赛"></a><br>
+<b><a href="https://x.com/AlexFinn/status/2133368235294966096">让 Skydive 实时解说一场橄榄球比赛</a></b><br>
+作者打开一场橄榄球比赛，让 Skydive 实时讲解场上局势、阵型和各个回合的影响，并称它做得完全正确。他设想运动员可以用它回看比赛录像、挥杆或棋局，获得指导。<br>
+<sub>The author pulled up a football game and had Skydive break down in real time what was happening on the field, the formations and the impact of the plays, and says it did it perfec…</sub><br>
+<a href="https://x.com/AlexFinn">@AlexFinn</a>
+<br><a href="https://x.com/AlexFinn/status/2133368235294966096">原帖</a> · 2026-12-17
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="x-removing-a-microphone-from-a-recorded-video-in-under-30-seco-dcdf508e"></a>
+<a href="https://x.com/lenadroid/status/2133307301297819740"><img src="https://pbs.twimg.com/amplify_video_thumb/2133305353970593793/img/fqviJk2rxEvtGizN.jpg" width="240" alt="不到 30 秒从已录好的视频中去掉麦克风"></a><br>
+<b><a href="https://x.com/lenadroid/status/2133307301297819740">不到 30 秒从已录好的视频中去掉麦克风</a></b><br>
+作者让 Skydive 配合 OpenAI 的 GPT-6.3 Astra，从一段已录好的视频中去掉麦克风，称不到 30 秒就完成了。她说全程没碰键盘来指挥，速度很快，而且这段视频也是它剪辑的。<br>
+<sub>The author asked Skydive, together with OpenAI's GPT-6.3 Astra, to remove a mic from an already recorded video, and says it did it in under 30 seconds. She says she directed it wi…</sub><br>
+<a href="https://x.com/lenadroid">@lenadroid</a>
+<br><a href="https://x.com/lenadroid/status/2133307301297819740">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="x-mix-a-live-stream-with-a-microphone-b22b1876"></a>
 <a href="https://x.com/OnlyTerp/status/2132732334587662343"><img src="https://pbs.twimg.com/media/HZj7UYQWcAA-vH-.jpg" width="240" alt="把 Twitch 直播声音和麦克风一起送进 Skydive"></a><br>
@@ -84,6 +122,8 @@
 <a href="https://x.com/KCG3D">@KCG3D</a>
 <br><a href="https://x.com/KCG3D/status/2132619506459787302">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-come-back-to-two-assistants-after-checking-another-app-437be0f7"></a>
 <a href="https://x.com/fumanpnp/status/2132620358641713202"><img src="https://pbs.twimg.com/amplify_video_thumb/2132620067447963648/img/T_RrbW2IcGEuQI0j.jpg" width="240" alt="标注 YouTube 观众留存曲线"></a><br>
@@ -93,8 +133,6 @@
 <a href="https://x.com/fumanpnp">@fumanpnp</a>
 <br><a href="https://x.com/fumanpnp/status/2132620358641713202">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-transcribe-a-song-playing-through-speakers-b16246b4"></a>
 <a href="https://x.com/EnJoyTohsan/status/2132748478942228873"><img src="https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg" width="240" alt="转写扬声器里播放的歌曲歌词"></a><br>
@@ -113,6 +151,8 @@
 <a href="https://x.com/gheeunit">@gheeunit</a>
 <br><a href="https://x.com/gheeunit/status/2132590886454501603">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="打开 Ableton Live 并开始做一首曲子"></a><br>
@@ -122,8 +162,6 @@
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-video-upload-a7ac071b"></a>
 <a href="https://x.com/danielvoTech/status/2132723418479067563"><img src="https://pbs.twimg.com/amplify_video_thumb/2132723147220942848/img/8DegqRsedtrVhwtL.jpg" width="240" alt="准备 YouTube 投稿：标题、简介和缩略图"></a><br>
@@ -142,6 +180,8 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="读到质疑的直播评论，并通过 ElevenLabs 语音回答"></a><br>
@@ -151,8 +191,6 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="在 DaVinci Resolve 中剪辑、调色并导出 iPhone Apple Log 素材"></a><br>
@@ -162,7 +200,14 @@
 <a href="https://x.com/toecheese">@toecheese</a>
 <br><a href="https://x.com/toecheese/status/2132756397737853277">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-installing-apps-recording-joining-and-masking-a-video-by-voi-a3a97cb9"></a>
+<a href="https://x.com/88_habit/status/2133336654140277204"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332868835536896/img/fzlxN_ytSfODEcmu.jpg" width="240" alt="用语音安装应用、录屏、合并视频并打马赛克"></a><br>
+<b><a href="https://x.com/88_habit/status/2133336654140277204">用语音安装应用、录屏、合并视频并打马赛克</a></b><br>
+作者只用语音让 Skydive 完成安装 Aqua Voice、录屏、合并视频、打马赛克和准备 X 帖子，没有给出详细的操作步骤。录屏被分成三段，Skydive 将其合并；合并后开头变黑，于是它改用 QuickTime 重新合并。它还找到可做局部马赛克的 Shotcut，确认免费后安装，只给需要的部分打码。作者提到马赛克需要更细的指示，M1 MacBook…<br>
+<sub>The author asked Skydive by voice only to install Aqua Voice, record the screen, join and mosaic the video, and prepare an X post, without detailed step instructions. The recordin…</sub><br>
+<a href="https://x.com/88_habit">@88_habit</a>
+<br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
+</td>
 </tr>
 </table>

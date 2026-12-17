@@ -31,6 +31,8 @@ FORBIDDEN = (
     "Acknowledgements",
     "## 致谢",
     "## Sources",
+    "video.twimg.com",
+    "\u25b6",
 )
 
 
@@ -73,13 +75,19 @@ def html_url(value: str) -> str:
 
 
 def is_image_preview(url: str) -> bool:
+    """A still image on the original site. Video files never count."""
     if not url or not url.startswith("https://"):
         return False
-    path = urlsplit(url).path.lower()
+    parts = urlsplit(url)
+    if parts.netloc.lower() == "video.twimg.com":
+        return False
+    path = parts.path.lower()
+    if path.endswith((".mp4", ".webm", ".mov", ".m4v", ".m3u8")):
+        return False
     if path.endswith(IMAGE_SUFFIXES):
         return True
-    host = urlsplit(url).netloc.lower()
-    return host == "pbs.twimg.com" and not path.endswith(".mp4")
+    host = parts.netloc.lower()
+    return host == "pbs.twimg.com"
 
 
 def work_url(entry: dict, lang: str) -> str:

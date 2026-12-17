@@ -268,8 +268,11 @@ def normalize_record(raw: dict) -> dict:
     record["author_url"] = blank(record["author_url"])
     record["preview"] = blank(record["preview"])
     record["video_url"] = blank(record["video_url"])
+    # The mp4 a GIF was cut from. Kept in the catalog, never rendered.
     if record["video_url"] and not is_direct_video_url(record["video_url"]):
         record["video_url"] = ""
+    if "video.twimg.com" in record["preview"]:
+        record["preview"] = ""
     record["preview_gif"] = blank(record["preview_gif"])
     if record["preview_gif"] != preview_gif_relative(blank(record["id"])):
         record["preview_gif"] = ""

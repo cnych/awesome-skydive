@@ -4,7 +4,7 @@
 
 学习辅导与无障碍。
 
-共 7 条。本页 7 条。
+共 9 条。本页 9 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <br><a href="https://x.com/OpenAI/status/2132580140375040288">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-an-82-year-old-bedridden-mother-uses-skydive-by-speaking-hin-0a4ddaea"></a>
+<a href="https://x.com/gauravkheterpal/status/2133214626737504395"><img src="https://pbs.twimg.com/amplify_video_thumb/2133214466519207936/img/T8A9jps9OHV9LDsm.jpg" width="240" alt="82 岁卧床的母亲用印地语对 Skydive 下指令"></a><br>
+<b><a href="https://x.com/gauravkheterpal/status/2133214626737504395">82 岁卧床的母亲用印地语对 Skydive 下指令</a></b><br>
+作者说，他 82 岁、卧床的母亲用大多数手机应用都很吃力，但能用印地语对 Skydive 说话，让它用 WhatsApp 给 Jyoti 打电话、在 Amazon 订燕麦片、在 YouTube 播放 Premanand Maharaj 的讲道，不用再等别人帮她做这些事。<br>
+<sub>The author says his 82-year-old bedridden mother struggles with most mobile apps but uses Skydive by speaking Hindi, asking it to call Jyoti on WhatsApp, order her oats from Amazo…</sub><br>
+<a href="https://x.com/gauravkheterpal">@gauravkheterpal</a>
+<br><a href="https://x.com/gauravkheterpal/status/2133214626737504395">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-send-a-reply-through-the-mac-s-live-speech-panel-524e1e7b"></a>
 <a href="https://x.com/_simonsmith/status/2132816781387653522"><img src="https://pbs.twimg.com/amplify_video_thumb/2132816515963469824/img/GkXPpmmXAtS2EkA5.jpg" width="240" alt="让 Skydive 通过 macOS 实时语音朗读回复"></a><br>
 <b><a href="https://x.com/_simonsmith/status/2132816781387653522">让 Skydive 通过 macOS 实时语音朗读回复</a></b><br>
@@ -26,6 +35,8 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/_simonsmith">@_simonsmith</a>
 <br><a href="https://x.com/_simonsmith/status/2132816781387653522">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-point-back-to-the-paragraph-behind-a-news-summary-ad27caaa"></a>
 <a href="https://x.com/OnlyTerp/status/2132650535106789568"><img src="https://pbs.twimg.com/amplify_video_thumb/2132644081926815744/img/Chkdyf5Rstf0rG1V.jpg" width="240" alt="标注 NASA 海鸥星云照片并画出形成过程示意图"></a><br>
@@ -35,8 +46,6 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/OnlyTerp">@OnlyTerp</a>
 <br><a href="https://x.com/OnlyTerp/status/2132650535106789568">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-navigate-a-page-in-another-language-3fc62db7"></a>
 <a href="https://x.com/miyayu_jp/status/2132724754104955261"><img src="https://pbs.twimg.com/media/HZjwlAMbUAAlXQQ.jpg" width="240" alt="在英文网站上获得带箭头的操作指引"></a><br>
@@ -46,6 +55,17 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/miyayu_jp">@miyayu_jp</a>
 <br><a href="https://x.com/miyayu_jp/status/2132724754104955261">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="x-making-a-presentation-in-under-2-minutes-with-a-neuralink-bc-9bb0c875"></a>
+<a href="https://x.com/Cyborg21/status/2133341903542521966"><img src="https://pbs.twimg.com/amplify_video_thumb/2133340791305302016/img/t_OHaxuRCUIKk8Ep.jpg" width="240" alt="用 Neuralink 脑机接口和 Skydive 在 2 分钟内做演示文稿"></a><br>
+<b><a href="https://x.com/Cyborg21/status/2133341903542521966">用 Neuralink 脑机接口和 Skydive 在 2 分钟内做演示文稿</a></b><br>
+作者称只使用 Neuralink 脑机接口和 OpenAI Skydive，用三条指令在不到 2 分钟内为 Cheryl 做好了一份演示文稿：制作演示文稿、添加背景和图片、以最适合 X 的格式录制幻灯片。<br>
+<sub>The author says that using only a Neuralink brain-computer interface and OpenAI Skydive, he made a presentation for Cheryl in under 2 minutes with three commands: make the present…</sub><br>
+<a href="https://x.com/Cyborg21">@Cyborg21</a>
+<br><a href="https://x.com/Cyborg21/status/2133341903542521966">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-learn-how-gradients-work-d26cdc8a"></a>
 <a href="https://x.com/helloitsaustin/status/2132560653336670636"><img src="https://pbs.twimg.com/amplify_video_thumb/2132560515457277952/img/F4nY-5-cndO0gGZK.jpg" width="240" alt="把 Skydive 当老师，在 Figma 里学渐变"></a><br>
@@ -64,8 +84,6 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/lnest_p">@lnest_p</a>
 <br><a href="https://x.com/lnest_p/status/2132653494448631857">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-get-a-guided-tour-of-a-newly-built-app-15985466"></a>
 <a href="https://x.com/aurelcorp/status/2132885825163780182"><img src="https://pbs.twimg.com/media/HZmIWesa0AAabQj.jpg" width="240" alt="用语音带作者熟悉自己刚做好的应用"></a><br>
@@ -75,7 +93,5 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/aurelcorp">@aurelcorp</a>
 <br><a href="https://x.com/aurelcorp/status/2132885825163780182">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

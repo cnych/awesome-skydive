@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 22 条。本页 22 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <br><a href="https://x.com/shota7180/status/2132650935478628674">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-fixing-excel-totals-and-building-an-unpaid-invoice-sheet-6dbcfe0e"></a>
+<a href="https://x.com/shota7180/status/2133034442231042303"><img src="https://pbs.twimg.com/amplify_video_thumb/2133029282436059136/img/e9sz939JBAJepzKM.jpg" width="240" alt="修正 Excel 合计错误并制作未收款管理表"></a><br>
+<b><a href="https://x.com/shota7180/status/2133034442231042303">修正 Excel 合计错误并制作未收款管理表</a></b><br>
+作者让 Skydive 修正销售管理表中的合计错误，再制作未收款管理表。列出的步骤包括：找出并修正销售合计不符的原因、提取未收款案件并按金额排序、按分店汇总件数和金额、制作图表并设置条件格式。视频为原速播放。<br>
+<sub>The author had Skydive fix a totaling error in a sales management sheet and then create an unpaid-invoice management sheet. The listed steps are finding and fixing why the sales t…</sub><br>
+<a href="https://x.com/shota7180">@shota7180</a>
+<br><a href="https://x.com/shota7180/status/2133034442231042303">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-dictate-a-line-reply-in-japanese-and-get-english-text-5186e682"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">用日语口述 LINE 回复，输入的是英文</a></b><br>
@@ -122,8 +133,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/MizumotoAtsushi">@MizumotoAtsushi</a>
 <br><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-build-a-gross-profit-dashboard-for-a-fictional-builder-abcdf114"></a>
 <a href="https://x.com/shotaro_hara/status/2132676220924154015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg" width="240" alt="约 4 分钟用 Excel 做好经营仪表盘"></a><br>
@@ -142,6 +151,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/mazzo">@mazzo</a>
 <br><a href="https://x.com/mazzo/status/2132640484355096682">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-transfer-an-image-heavy-manuscript-into-note-191d22f6"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/mnishi41">@mnishi41</a>
 <br><a href="https://x.com/mnishi41/status/2132711533448958138">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="试用 Skydive 做经费报销"></a><br>
@@ -171,6 +180,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
 <a href="https://x.com/dhruvprad/status/2132737772356243653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737302623580160/img/kL0MA6O0Nc1PP-Nx.jpg" width="240" alt="在 X 上调研 Skydive 的发布讨论并起草帖子"></a><br>
@@ -180,8 +191,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/dhruvprad">@dhruvprad</a>
 <br><a href="https://x.com/dhruvprad/status/2132737772356243653">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="浏览新闻网站，按主题汇总 G20 报道"></a><br>
@@ -200,6 +209,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="模拟并购分析：DCF 模型和幻灯片"></a><br>
@@ -209,8 +220,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="在 X 上找到 AI 相关帖子并起草乐观的回复"></a><br>
@@ -220,7 +229,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

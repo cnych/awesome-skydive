@@ -4,7 +4,7 @@
 
 Office and productivity: mail, docs, sheets, travel.
 
-22 works. This page shows 22.
+23 works. This page shows 23.
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ The Japanese author had Skydive read Word minutes, organize decisions, tasks and
 <br><a href="https://x.com/shota7180/status/2132650935478628674">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-fixing-excel-totals-and-building-an-unpaid-invoice-sheet-6dbcfe0e"></a>
+<a href="https://x.com/shota7180/status/2133034442231042303"><img src="https://pbs.twimg.com/amplify_video_thumb/2133029282436059136/img/e9sz939JBAJepzKM.jpg" width="240" alt="Fixing Excel totals and building an unpaid-invoice sheet"></a><br>
+<b><a href="https://x.com/shota7180/status/2133034442231042303">Fixing Excel totals and building an unpaid-invoice sheet</a></b><br>
+The author had Skydive fix a totaling error in a sales management sheet and then create an unpaid-invoice management sheet. The listed steps are finding and fixing why the sales t…<br>
+<sub>作者让 Skydive 修正销售管理表中的合计错误，再制作未收款管理表。列出的步骤包括：找出并修正销售合计不符的原因、提取未收款案件并按金额排序、按分店汇总件数和金额、制作图表并设置条件格式。视频为原速播放。</sub><br>
+<a href="https://x.com/shota7180">@shota7180</a>
+<br><a href="https://x.com/shota7180/status/2133034442231042303">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-dictate-a-line-reply-in-japanese-and-get-english-text-5186e682"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">Dictating a LINE reply in Japanese and getting English text</a></b><br>
@@ -122,8 +133,6 @@ The Japanese author says that when a LINE message is in English, Skydive types t
 <a href="https://x.com/MizumotoAtsushi">@MizumotoAtsushi</a>
 <br><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-build-a-gross-profit-dashboard-for-a-fictional-builder-abcdf114"></a>
 <a href="https://x.com/shotaro_hara/status/2132676220924154015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg" width="240" alt="Building an Excel management dashboard in about 4 minutes"></a><br>
@@ -142,6 +151,8 @@ An editor says proofreading and editing a contributor's article, checking consis
 <a href="https://x.com/mazzo">@mazzo</a>
 <br><a href="https://x.com/mazzo/status/2132640484355096682">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-transfer-an-image-heavy-manuscript-into-note-191d22f6"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ The author says that simply asking Skydive to put a manuscript containing many i
 <a href="https://x.com/mnishi41">@mnishi41</a>
 <br><a href="https://x.com/mnishi41/status/2132711533448958138">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="Trying expense reimbursement with Skydive"></a><br>
@@ -171,6 +180,8 @@ The Japanese author says they filled in spreadsheet fields, typed in Discord and
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
 <a href="https://x.com/dhruvprad/status/2132737772356243653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737302623580160/img/kL0MA6O0Nc1PP-Nx.jpg" width="240" alt="Researching Skydive's own launch on X to draft a post"></a><br>
@@ -180,8 +191,6 @@ The author asked Skydive to research its own launch and help write a post; it se
 <a href="https://x.com/dhruvprad">@dhruvprad</a>
 <br><a href="https://x.com/dhruvprad/status/2132737772356243653">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="Scanning news sites and summarizing G20 coverage by topic"></a><br>
@@ -200,6 +209,8 @@ The maker of Linden, audit software for CPAs, tried Skydive on it: 358 PDFs and 
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="Mock acquisition analysis: a DCF model and a slide deck"></a><br>
@@ -209,8 +220,6 @@ The author asked Skydive to act as an investment banker and prepare a mock acqui
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="Finding an AI post on X and drafting an optimistic reply"></a><br>
@@ -220,7 +229,6 @@ The author had Skydive open the browser, go to X, scroll until it found a tweet 
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-13 works. This page shows 13.
+14 works. This page shows 14.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ The author asks Skydive to beat Minecraft. In episode 1 it crafts quickly, gives
 <br><a href="https://x.com/MrTacticalX/status/2132605060572230111">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96"></a>
+<a href="https://x.com/bijanbowen/status/2133357867231224262"><img src="https://pbs.twimg.com/amplify_video_thumb/2133357261405700097/img/r6L1wxraLAQA1vGE.jpg" width="240" alt="Skydive at max speed plays PvP in Old School RuneScape"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2133357867231224262">Skydive at max speed plays PvP in Old School RuneScape</a></b><br>
+The author posts a video of OpenAI Skydive, set to max speed, playing PvP in Old School RuneScape.<br>
+<sub>作者发布了一段视频，展示设为最快速度的 OpenAI Skydive 在 Old School RuneScape 中进行 PvP 对战。</sub><br>
+<a href="https://x.com/bijanbowen">@bijanbowen</a>
+<br><a href="https://x.com/bijanbowen/status/2133357867231224262">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3"></a>
 <a href="https://x.com/riku720720/status/2132655185625563298"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655088057688064/img/qwpd3-Rf6wmwHdN4.jpg" width="240" alt="Operating a mirrored Android phone, switching from 2048 to Minesweeper"></a><br>
 <b><a href="https://x.com/riku720720/status/2132655185625563298">Operating a mirrored Android phone, switching from 2048 to Minesweeper</a></b><br>
@@ -55,6 +64,8 @@ The Japanese author says they were able to operate an Android device with Skydiv
 <a href="https://x.com/riku720720">@riku720720</a>
 <br><a href="https://x.com/riku720720/status/2132655185625563298">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-starcraft-ii-against-the-computer-08b9a1c5"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ Peter Yang says Skydive can beat the Easy and maybe Medium computer in StarCraft
 <a href="https://x.com/petergyang">@petergyang</a>
 <br><a href="https://x.com/petergyang/status/2132709803478905193">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-watch-which-tools-the-agent-chooses-fab22b90"></a>
 <a href="https://x.com/altryne/status/2132623104543424826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622000107765761/pu/img/hfeTKCp6LvkHigP-.jpg" width="240" alt="Live test: asked to win at GeoGuessr, it opened Google"></a><br>
@@ -84,6 +93,8 @@ The player, rated about 1750 Elo, says they played a full game against Skydive a
 <a href="https://x.com/rhonin">@rhonin</a>
 <br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="Guessing drawings in a live game of Drawize"></a><br>
@@ -93,8 +104,6 @@ The hosts put Skydive in a live game of Drawize. It typed “wine glass”, then
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623125582164135">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="Othello against game AI, then cropping and AirDropping the result"></a><br>
@@ -113,6 +122,8 @@ The creator built a sci-fi strategy game called Marchwire using Skydive, then as
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="Solving “find Pekora” puzzles and marking ruled-out cells"></a><br>
@@ -122,8 +133,6 @@ The Japanese author had Skydive play a “find Pekora” puzzle. It solved puzzl
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="Playing a picture-based Japanese word chain game"></a><br>
@@ -133,7 +142,6 @@ The Japanese author plays a picture shiritori game with Skydive in real time, an
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

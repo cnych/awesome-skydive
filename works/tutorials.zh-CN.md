@@ -4,7 +4,7 @@
 
 教程与上手指南。
 
-共 5 条。本页 5 条。
+共 6 条。本页 6 条。
 
 <table>
 <tr>
@@ -55,6 +55,14 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">原帖</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="guide-flavio-skydive-mac"></a>
+<a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="指南：如何用 ChatGPT Skydive 操控 Mac"></a><br>
+<b><a href="https://flaviocopes.com/skydive">指南：如何用 ChatGPT Skydive 操控 Mac</a></b><br>
+Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在“预览”中修改图片宽度的位置，再让它调整图片大小，以及如何停止它或关闭麦克风。他说明自己当时还没用过 Skydive，是按 OpenAI 的设置指南来写的，并列出了各套餐的每周使用额度。<br>
+<sub>Flavio Copes walks through enabling Skydive and its macOS permissions, asking it to show where to change an image's width in Preview, having it resize the image, and stopping it o…</sub><br>
+<a href="https://flaviocopes.com">@Flavio Copes</a>
+<br><a href="https://flaviocopes.com/skydive">原帖</a> · 2026-12-14
+</td>
 </tr>
 </table>

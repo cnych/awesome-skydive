@@ -4,7 +4,7 @@
 
 失败案例、额度与能力边界。
 
-共 13 条。本页 13 条。
+共 14 条。本页 14 条。
 
 <table>
 <tr>
@@ -133,7 +133,15 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
 <br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-silksong-stress-test-skydive-never-reached-the-first-boss-469b9e50"></a>
+<a href="https://x.com/ycaophysics/status/2133253907912720854"><img src="https://pbs.twimg.com/amplify_video_thumb/2133253604697886720/img/b3SRSbg2YxuVXGUK.jpg" width="240" alt="空洞骑士：丝之歌压力测试：Skydive 没能到达第一个 Boss"></a><br>
+<b><a href="https://x.com/ycaophysics/status/2133253907912720854">空洞骑士：丝之歌压力测试：Skydive 没能到达第一个 Boss</a></b><br>
+作者让 Skydive 玩《空洞骑士：丝之歌》并打败第一个 Boss，只依靠屏幕画面和键盘输入。Skydive 发现可以按 Esc 暂停来观察和决定下一步，但恢复后世界又会动起来。多次重试后，到达的 Boss 为 0，击败的 Boss 为 0，Hornet 回到了起始的笼子。<br>
+<sub>The author asked Skydive to play Hollow Knight: Silksong and beat the first boss, using only screen pixels and keyboard inputs. Skydive found it could pause with Esc to look and d…</sub><br>
+<a href="https://x.com/ycaophysics">@ycaophysics</a>
+<br><a href="https://x.com/ycaophysics/status/2133253907912720854">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 设计与修图：Figma、Photoshop、Lightroom 等。
 
-共 16 条。本页 16 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -47,6 +47,26 @@
 <br><a href="https://x.com/kevinjosethomas/status/2132670350932545668">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-testing-skydive-in-blender-sculpting-painting-assembly-and-a-64bd411b"></a>
+<a href="https://x.com/Stefan_3D_AI/status/2132965291277873291"><img src="https://pbs.twimg.com/amplify_video_thumb/2132964807301312512/img/yko9FedwR5WQoJi3.jpg" width="240" alt="在 Blender 中测试 Skydive：用语音雕刻、上色、组装角色并制作行走循环"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2132965291277873291">在 Blender 中测试 Skydive：用语音雕刻、上色、组装角色并制作行走循环</a></b><br>
+Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、给盔甲上色、组装角色并制作行走循环。他说有些结果出乎意料地好，有些则不然，而且 90 分钟就用掉了每周 Pro 额度的一半。<br>
+<sub>Stefan tested Skydive in Blender using only voice commands, asking it to sculpt a dragon head, paint armor, assemble a character and create a walk cycle. He says some results were…</sub><br>
+<a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
+<br><a href="https://x.com/Stefan_3D_AI/status/2132965291277873291">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-building-a-web-page-variant-by-voice-across-three-apps-cdee4b98"></a>
+<a href="https://x.com/dsaltaren/status/2133085343520010359"><img src="https://pbs.twimg.com/amplify_video_thumb/2133084695282032640/img/IQsNkdloQR3alWg1.jpg" width="240" alt="用语音跨三个应用制作网页变体"></a><br>
+<b><a href="https://x.com/dsaltaren/status/2133085343520010359">用语音跨三个应用制作网页变体</a></b><br>
+作者说 Skydive 还没在西班牙上线，于是展示了使用体验：几乎不碰鼠标就做出一个网页。他用语音让它从 Chrome 复制图片贴到 Paper，通过 T3 Code 里的对话让 Claude 把 Paper 设计变成线上网站的新版本，解释自己做了什么，并画了一张流程图。这个网站是作者自己的作品“Cielo al óleo”。<br>
+<sub>The author says Skydive has not reached Spain yet and shows what using it is like by building a web page almost without touching the mouse. By voice he had it copy an image from C…</sub><br>
+<a href="https://x.com/dsaltaren">@dsaltaren</a>
+<br><a href="https://x.com/dsaltaren/status/2133085343520010359">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-take-a-voice-directed-model-into-bambu-studio-and-start-a-pr-d284218c"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/GOROman/status/2132682968225460295">用语音建模，再在 Bambu Studio 启动打印</a></b><br>
@@ -64,8 +84,6 @@
 <a href="https://x.com/takakka_mk3">@takakka_mk3</a>
 <br><a href="https://x.com/takakka_mk3/status/2132823733408784389">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-at-a-clear-desktop-and-finish-with-a-published-desk-ph-ecc5497b"></a>
 <a href="https://x.com/fatherlog/status/2132636925966323763"><img src="https://pbs.twimg.com/media/HZilGsWasAAzBqH.jpg" width="240" alt="全程语音：在 Lightroom 修图并发布到 X"></a><br>
@@ -75,6 +93,8 @@
 <a href="https://x.com/fatherlog">@fatherlog</a>
 <br><a href="https://x.com/fatherlog/status/2132636925966323763">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-build-a-miniature-city-from-gray-blocks-978a493d"></a>
 <a href="https://x.com/Ricburton/status/2132614854410428482"><img src="https://pbs.twimg.com/amplify_video_thumb/2132614688181764096/img/GkCDgsuS_zu8uqZ6.jpg" width="240" alt="在 Blender 中搭建太阳朋克城市"></a><br>
@@ -92,6 +112,15 @@
 <sub>The developer says Skydive quickly tidied a messy home screen, then, when asked to fix an app animation, opened Blender and started editing, stopping because raising the arm would…</sub><br>
 <a href="https://x.com/tokiwa_app_jp">@tokiwa_app_jp</a>
 <br><a href="https://x.com/tokiwa_app_jp/status/2132772316195201065">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-redesigning-a-tv-show-throne-in-blender-by-voice-as-a-blende-08e70334"></a>
+<a href="https://x.com/peesamac/status/2133180027298885770"><img src="https://pbs.twimg.com/amplify_video_thumb/2133177664228012033/img/SIgvJFNUpthgjkuZ.jpg" width="240" alt="Blender 新手用语音把电视节目里的王座重新设计成 3D"></a><br>
+<b><a href="https://x.com/peesamac/status/2133180027298885770">Blender 新手用语音把电视节目里的王座重新设计成 3D</a></b><br>
+这位泰国作者和电脑聊了大约半小时，得到了一个 3D 王座。他让 Skydive 找来节目 The Social Warrior 里的王座，按无印良品风格重新设计，在 Blender 中建成 3D，把他的脸放上去做成海报，再把海报变成视频。他说自己从未用过 Blender，最喜欢的是可以边看边问这是什么。视频没有加速，只剪掉了安静等待的部分。<br>
+<sub>The Thai author spent about half an hour talking to the computer and got a 3D throne. He asked Skydive to find the throne from the show The Social Warrior, redesign it in a Muji s…</sub><br>
+<a href="https://x.com/peesamac">@peesamac</a>
+<br><a href="https://x.com/peesamac/status/2133180027298885770">原帖</a> · 2026-12-16
 </td>
 </tr>
 <tr>

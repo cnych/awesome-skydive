@@ -4,7 +4,7 @@
 
 Tutorials and how-to guides.
 
-6 works. This page shows 6.
+7 works. This page shows 7.
 
 <table>
 <tr>
@@ -64,5 +64,18 @@ Flavio Copes walks through enabling Skydive and its macOS permissions, asking it
 <a href="https://flaviocopes.com">@Flavio Copes</a>
 <br><a href="https://flaviocopes.com/skydive">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
+<a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac"></a><br>
+<b><a href="https://www.techrabbit.biz/50922">Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac</a></b><br>
+Traditional Chinese hands-on tutorial covering Skydive setup on macOS, the difference between hands-on execution and on-screen circle coaching, plan requirements, and shared quota…<br>
+<sub>繁体中文完整实测教学，详解 macOS 端 Skydive 的“帮我做”与“画圈教我做”两种用法、权限配置、Pro/Business 门槛及共享额度省流技巧。</sub><br>
+<a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
+<br><a href="https://www.techrabbit.biz/50922">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

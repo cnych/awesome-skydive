@@ -4,10 +4,20 @@
 
 Public prompts or voice commands.
 
-4 works. This page shows 4.
+6 works. This page shows 6.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-personal-software-tutor-prompt-for-any-app-21334050"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/milesdeutscher/status/2133405071320949236">Personal software tutor prompt for learning Photoshop, Excel, Blender and Premiere Pro</a></b><br>
+A reusable prompt turning Skydive into a real-time tutor that highlights where to click while letting you perform each step, explaining why and correcting mistakes.<br>
+<sub>一条可复用的实时私教提示词，让 Skydive 在屏幕上高亮下一步点击位置、由你自己亲手操作，并同步解释原因和纠正错误。</sub><br>
+<a href="https://x.com/milesdeutscher">@milesdeutscher</a>
+<br><a href="https://x.com/milesdeutscher/status/2133405071320949236">Post</a> · 2026-12-17
+<details><summary>Prompt</summary><p>Act as my personal tutor. I want to learn how to [objective]. Guide me through the entire process by highlighting exactly where I need to click. Let me perform every action myself, explain why we’re doing it, and correct me whenever I make a mistake.</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="https://pbs.twimg.com/media/HZkgqaZWoAA09QE.jpg" width="240" alt="Custom instructions so Skydive talks back to a blind user via Live Speech"></a><br>
@@ -18,6 +28,18 @@ The author shares a setup for a blind mentor: turn on macOS Live Speech, then pa
 <br><a href="https://x.com/laska2005/status/2132772063903440946">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
+<td width="33%" valign="top">
+<a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Stanleysobest/status/2133574056045904267">Chinese interactive Premiere Pro tutor prompt with live mistake correction</a></b><br>
+Chinese prompt and case study using Skydive as a live Premiere Pro coach that points out buttons, explains concepts like J-Cut, and stops the learner whenever they click the wrong…<br>
+<sub>中文实操案例与提示词：把 Premiere Pro 屏幕共享给 Skydive 当私人剪辑师，一步步指示按钮位置、讲解 J-Cut 等概念，点错菜单时实时喊停纠正。</sub><br>
+<a href="https://x.com/Stanleysobest">@Stanleysobest</a>
+<br><a href="https://x.com/Stanleysobest/status/2133574056045904267">Post</a> · 2026-12-17
+<details><summary>Prompt</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
@@ -38,8 +60,6 @@ The author had Skydive add their Hyper key shortcuts to its custom instructions,
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">Post</a> · 2026-12-14
 <details><summary>Prompt</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-robot-use"></a>
 <a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="240" alt="Skydive-Robot-Use: prompts for block sorting and opening a microwave"></a><br>
@@ -50,7 +70,5 @@ A MuJoCo Panda simulation with control panels for humans and desktop agents such
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
 <details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

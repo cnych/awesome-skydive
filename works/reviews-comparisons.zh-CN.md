@@ -4,7 +4,7 @@
 
 评测与和其他 computer use 的对比。
 
-共 15 条。本页 15 条。
+共 20 条。本页 20 条。
 
 <table>
 <tr>
@@ -76,6 +76,15 @@ Dan Shipper 分享 Every 提前体验几周后的印象：浏览、表格、邮�
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-skydive-sota-on-realtime-bench-21332366"></a>
+<a href="https://x.com/RealtimeAIAgent/status/2133236608606376441"><img src="https://pbs.twimg.com/media/HZrGJqvXcAAuOtt.jpg" width="240" alt="Skydive 在 Realtime-Bench 刷新 SOTA，游戏任务逼近人类水平"></a><br>
+<b><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Skydive 在 Realtime-Bench 刷新 SOTA，游戏任务逼近人类水平</a></b><br>
+Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操作能力，Skydive 在该基准刷新 SOTA，兼具速度与准确率，游戏表现接近人类。<br>
+<sub>Realtime-Bench evaluates streaming computer-use agents in continuously changing environments; Skydive sets a new SOTA while balancing both speed and accuracy.</sub><br>
+<a href="https://x.com/RealtimeAIAgent">@RealtimeAIAgent</a>
+<br><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132719019354370048/img/fbCzMZyI7XvYo-SC.jpg" width="240" alt="评测：Skydive 既能代做，也能教你自己做"></a><br>
 <b><a href="https://x.com/CarolMonroe/status/2132719276532412538">评测：Skydive 既能代做，也能教你自己做</a></b><br>
@@ -84,6 +93,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-review-unfinished-tickets-in-place-15eb9508"></a>
 <a href="https://x.com/theaaron/status/2132700600861417835"><img src="https://pbs.twimg.com/amplify_video_thumb/2132698770811023360/img/onjPnPoHUwbdyBh_.jpg" width="240" alt="原速测速，包括复盘 Linear 中未完成的工作"></a><br>
@@ -93,8 +104,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/theaaron">@theaaron</a>
 <br><a href="https://x.com/theaaron/status/2132700600861417835">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04"></a>
 <a href="https://x.com/Vincent_AINotes/status/2133074954057068798"><img src="https://pbs.twimg.com/amplify_video_thumb/2133074820019728384/img/PNglkVLYeXpO5Geb.jpg" width="240" alt="延迟实测：让 Skydive 自己写小程序测点击反应"></a><br>
@@ -113,6 +122,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-fleagle-7-tasks"></a>
 <a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="用语音让 Skydive 完成七项任务：从 2048 到客户调研"></a><br>
@@ -122,8 +133,6 @@ Jason Fleagle 录下屏幕和语音，在自己的 Mac 上让 Skydive 尝试七�
 <a href="https://thejasonfleagle.com/author/jason-fleagle/">@Jason Fleagle</a>
 <br><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-techradar-photoshop"></a>
 <a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds"><img src="https://cdn.mos.cms.futurecdn.net/w4ZxPPue3cEMSEY2JQLDkD-2000-80.jpg" width="240" alt="TechRadar 上手体验：不用键盘、用语音操作 Photoshop"></a><br>
@@ -132,6 +141,26 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <sub>Lance Ulanoff installed Skydive on a touchscreen MacBook Pro and used his voice for a series of tasks, including Photoshop. He notes it needs a paid Pro account, deep system acces…</sub><br>
 <a href="https://www.techradar.com/author/lance-ulanoff">@Lance Ulanoff</a>
 <br><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="review-david-bitton-skydive-business-100"></a>
+<a href="https://www.davidmbitton.com/videos/chatgpt-skydive"><img src="https://i.ytimg.com/vi/bdOSSOsW50Y/maxresdefault.jpg" width="240" alt="让 ChatGPT Skydive 语音管业务：100 美元 Pro 套餐深度实测评测"></a><br>
+<b><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">让 ChatGPT Skydive 语音管业务：100 美元 Pro 套餐深度实测评测</a></b><br>
+视频实测用语音让 Skydive 处理晨会简报、税单、银行账目、数据分析、改 PPT、订机票、写博客和做封面图，并记录 100 美元/月套餐的每周额度消耗与短板。<br>
+<sub>Video review testing Skydive by voice across morning briefings, tax bills, bank expenses, analytics, slides, flights, shopping, blog posts, and thumbnails while tracking weekly qu…</sub><br>
+<a href="https://www.davidmbitton.com/">@davidmbitton</a>
+<br><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="review-rdworld-skydive-17x-osworld-captcha"></a>
+<a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha"><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/skydive.jpg" width="240" alt="R&amp;D World 技术综述：17–26 倍提速、OSWorld 2.1、ARC-AGI 与验证码翻车"></a><br>
+<b><a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha">R&amp;D World 技术综述：17–26 倍提速、OSWorld 2.1、ARC-AGI 与验证码翻车</a></b><br>
+系统梳理 Skydive 的实时音视频感知机制、OSWorld 2.1 耗时（约 2 分钟对比此前 11 分钟）、ARC-AGI 解题表现，以及在恶搞验证码上卡壳等早期局限。<br>
+<sub>Technical overview covering Skydive's live video/audio perception loop, OSWorld 2.1 timings (~2 min vs. 11 min), ARC-AGI puzzle solving, and early limitations such as a parody CAP…</sub><br>
+<a href="https://www.rdworldonline.com/author/bbuntz/">@Brian Buntz</a>
+<br><a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
 <a id="review-verge-hands-on"></a>
@@ -143,6 +172,17 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="review-woshipm-xiaomi-remote-hands-free-skydive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://www.woshipm.com/ai/6511102.html">拿小米电视遥控器全程免键鼠实测 Skydive：23 分钟剪映粗剪与改 PPT</a></b><br>
+中文深度实测：手持小米电视遥控器纯语音操作 Mac，完成了改错字、刷 X 记选题进备忘录、23 分钟用剪映粗剪导出两分钟视频以及修改 PPT 等全流程。<br>
+<sub>Chinese hands-on test driving a Mac solely by voice via a Xiaomi TV remote—fixing typos, saving X topics to Apple Notes, rough-cutting a 2-minute video in Jianying in 23 minutes,…</sub><br>
+<a href="https://www.woshipm.com/ai/6511102.html">@卡尔的AI沃茨</a>
+<br><a href="https://www.woshipm.com/ai/6511102.html">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-claude-haiku-vs-skydive-on-10-miniwob-tasks-4feb56f5"></a>
 <a href="https://x.com/m13v_/status/2133057922750185843"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056620519370752/img/NCoGT_I2SGs3-vQW.jpg" width="240" alt="Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比"></a><br>
 <b><a href="https://x.com/m13v_/status/2133057922750185843">Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比</a></b><br>
@@ -151,5 +191,15 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://x.com/m13v_">@m13v_</a>
 <br><a href="https://x.com/m13v_/status/2133057922750185843">原帖</a> · 2026-12-16
 </td>
+<td width="33%" valign="top">
+<a id="review-gabriel-manor-astra-benchmark-skydive"></a>
+<a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket"><img src="https://substackcdn.com/image/fetch/$s_!SQno!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4545c6d-de3f-4d90-93dc-f3f7e77a3023_2400x1834.png" width="240" alt="用 GPT-6.3 Astra 给 Skydive 做基准评测：深度剖析实时操控的算力经济学"></a><br>
+<b><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">用 GPT-6.3 Astra 给 Skydive 做基准评测：深度剖析实时操控的算力经济学</a></b><br>
+Gabriel L. Manor 借助 GPT-6.3 Astra 对 Skydive 进行基准评测，深入分析持续视频流操控电脑背后的成本结构与 AI 经济规律。<br>
+<sub>Gabriel L. Manor benchmarks Skydive using GPT-6.3 Astra and examines the real-world cost structure and economic implications of continuous live-video computer control.</sub><br>
+<a href="https://thefinancialengineer.substack.com/">@Gabriel L. Manor</a>
+<br><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

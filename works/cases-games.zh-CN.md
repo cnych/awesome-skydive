@@ -4,7 +4,7 @@
 
 游戏与桌面娱乐。
 
-共 14 条。本页 14 条。
+共 15 条。本页 15 条。
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
+<a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="通过 Mac iPhone 镜像用语音指挥 Skydive 玩《皇室战争》"></a><br>
+<b><a href="https://x.com/huddyliuuu/status/2133448695282532840">通过 Mac iPhone 镜像用语音指挥 Skydive 玩《皇室战争》</a></b><br>
+把 iPhone 镜像到 Mac 上，全程只靠口头报战术，由 ChatGPT Skydive 实时在《皇室战争》里下兵对战。<br>
+<sub>Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive drops troops live in Clash Royale.</sub><br>
+<a href="https://x.com/huddyliuuu">@huddyliuuu</a>
+<br><a href="https://x.com/huddyliuuu/status/2133448695282532840">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="做好策略游戏后，让 Skydive 试玩"></a><br>
 <b><a href="https://x.com/turtleand_world/status/2132714985482530882">做好策略游戏后，让 Skydive 试玩</a></b><br>
@@ -122,8 +133,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="玩“寻找佩克拉”并给排除的格子打叉"></a><br>
@@ -142,6 +151,5 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

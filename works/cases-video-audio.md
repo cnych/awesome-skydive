@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-21 works. This page shows 21.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -209,5 +209,18 @@ The author asked Skydive by voice only to install Aqua Voice, record the screen,
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
+<a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="Editing and color-correcting a video in Premiere Pro in 25 minutes"></a><br>
+<b><a href="https://x.com/osidenko_/status/2133260305547296835">Editing and color-correcting a video in Premiere Pro in 25 minutes</a></b><br>
+Hands-on test where Skydive edited and color-corrected a scripted video in Premiere Pro in ~25 minutes (~30% of weekly quota), using features the author had not seen in 10+ years.<br>
+<sub>实测把脚本交给 Skydive，约 25 分钟在 Premiere Pro 完成剪辑与调色（消耗约 30% 每周额度），还用到了作者十年来都没用过的功能，并分享了对人类界面瓶颈的思考。</sub><br>
+<a href="https://x.com/osidenko_">@osidenko_</a>
+<br><a href="https://x.com/osidenko_/status/2133260305547296835">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

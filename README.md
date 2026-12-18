@@ -63,7 +63,7 @@ Cases you can open or watch. Each shelf below shows a short list and links to th
 
 ### Cases: Office & Productivity
 
-Office and productivity: mail, docs, sheets, travel. Showing 9 of 23.
+Office and productivity: mail, docs, sheets, travel. Showing 9 of 24.
 
 <table>
 <tr>
@@ -155,7 +155,7 @@ The author asked Skydive by voice to recreate the same event from Luma on anothe
 </tr>
 </table>
 
-[All 23](works/cases-office.md)
+[All 24](works/cases-office.md)
 
 <a id="cases-design"></a>
 
@@ -259,7 +259,7 @@ The author shares Skydive creating a solarpunk city in Blender, progressing from
 
 ### Cases: Video & Audio
 
-Video editing, camera capture, and audio work. Showing 9 of 21.
+Video editing, camera capture, and audio work. Showing 9 of 22.
 
 <table>
 <tr>
@@ -351,7 +351,7 @@ The author asked Skydive, together with OpenAI's GPT-6.3 Astra, to remove a mic 
 </tr>
 </table>
 
-[All 21](works/cases-video-audio.md)
+[All 22](works/cases-video-audio.md)
 
 <a id="cases-dev"></a>
 
@@ -651,7 +651,7 @@ The Japanese author says Skydive applied for and received roughly ¥16,000 worth
 
 ### Cases: Games
 
-Games and tabletop play. Showing 9 of 14.
+Games and tabletop play. Showing 9 of 15.
 
 <table>
 <tr>
@@ -743,7 +743,7 @@ The hosts put Skydive in a live game of Drawize. It typed “wine glass”, then
 </tr>
 </table>
 
-[All 14](works/cases-games.md)
+[All 15](works/cases-games.md)
 
 <a id="cases-robotics"></a>
 
@@ -940,7 +940,7 @@ Help Center guide: what Skydive can see and control, how to stop it, availabilit
 
 ## Tutorials & Guides
 
-Tutorials and how-to guides. Showing 6 of 6.
+Tutorials and how-to guides. Showing 6 of 7.
 
 <table>
 <tr>
@@ -992,24 +992,24 @@ Flavio Copes walks through enabling Skydive and its macOS permissions, asking it
 <br><a href="https://flaviocopes.com/skydive">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
-<a id="x-ask-codex-to-redraw-a-drag-gesture-a42624c4"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/Mileson07/status/2132704898563371235">Redraw request to Codex, an on-screen weather drawing, and a roundup of use cases</a></b><br>
-The Chinese author says they told Skydive “this image isn't good, have Codex redo it”, and it wrote a prompt and sent it; it can also draw a weather chart directly on screen. They…<br>
-<sub>中文作者说只对 Skydive 说了一句“这张图不好，让 Codex 重做”，它就自己写好提示词发了出去，还能把天气图直接画在屏幕上。作者附上了整理好的 10 多个真实案例和上手方法。</sub><br>
-<a href="https://x.com/Mileson07">@Mileson07</a>
-<br><a href="https://x.com/Mileson07/status/2132704898563371235">Post</a> · 2026-12-15
+<a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
+<a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac"></a><br>
+<b><a href="https://www.techrabbit.biz/50922">Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac</a></b><br>
+Traditional Chinese hands-on tutorial covering Skydive setup on macOS, the difference between hands-on execution and on-screen circle coaching, plan requirements, and shared quota…<br>
+<sub>繁体中文完整实测教学，详解 macOS 端 Skydive 的“帮我做”与“画圈教我做”两种用法、权限配置、Pro/Business 门槛及共享额度省流技巧。</sub><br>
+<a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
+<br><a href="https://www.techrabbit.biz/50922">Post</a> · 2026-12-16
 </td>
 </tr>
 </table>
 
-[All 6](works/tutorials.md)
+[All 7](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts & Voice Commands
 
-Public prompts or voice commands. Showing 4 of 4.
+Public prompts or voice commands. Showing 6 of 6.
 
 <table>
 <tr>
@@ -1055,18 +1055,36 @@ A MuJoCo Panda simulation with control panels for humans and desktop agents such
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
 <details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-personal-software-tutor-prompt-for-any-app-21334050"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/milesdeutscher/status/2133405071320949236">Personal software tutor prompt for learning Photoshop, Excel, Blender and Premiere Pro</a></b><br>
+A reusable prompt turning Skydive into a real-time tutor that highlights where to click while letting you perform each step, explaining why and correcting mistakes.<br>
+<sub>一条可复用的实时私教提示词，让 Skydive 在屏幕上高亮下一步点击位置、由你自己亲手操作，并同步解释原因和纠正错误。</sub><br>
+<a href="https://x.com/milesdeutscher">@milesdeutscher</a>
+<br><a href="https://x.com/milesdeutscher/status/2133405071320949236">Post</a> · 2026-12-17
+<details><summary>Prompt</summary><p>Act as my personal tutor. I want to learn how to [objective]. Guide me through the entire process by highlighting exactly where I need to click. Let me perform every action myself, explain why we’re doing it, and correct me whenever I make a mistake.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Stanleysobest/status/2133574056045904267">Chinese interactive Premiere Pro tutor prompt with live mistake correction</a></b><br>
+Chinese prompt and case study using Skydive as a live Premiere Pro coach that points out buttons, explains concepts like J-Cut, and stops the learner whenever they click the wrong…<br>
+<sub>中文实操案例与提示词：把 Premiere Pro 屏幕共享给 Skydive 当私人剪辑师，一步步指示按钮位置、讲解 J-Cut 等概念，点错菜单时实时喊停纠正。</sub><br>
+<a href="https://x.com/Stanleysobest">@Stanleysobest</a>
+<br><a href="https://x.com/Stanleysobest/status/2133574056045904267">Post</a> · 2026-12-17
+<details><summary>Prompt</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
+</td>
 </tr>
 </table>
 
-[All 4](works/prompts.md)
+[All 6](works/prompts.md)
 
 <a id="failures-limits"></a>
 
 ### Failures & Limits
 
-Failures, quotas, and capability limits. Showing 9 of 14.
+Failures, quotas, and capability limits. Showing 9 of 16.
 
 <table>
 <tr>
@@ -1147,24 +1165,24 @@ The author tried Skydive on RoboTwin and found it impressive controlling two rob
 <br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="x-fill-a-form-by-voice-9b34ca17"></a>
-<a href="https://x.com/zhaohe48138815/status/2132735605599817802"><img src="https://pbs.twimg.com/media/HZj_p9pbwAAfL52.jpg" width="240" alt="Smooth form filling, but under 5 minutes used 10% of the quota"></a><br>
-<b><a href="https://x.com/zhaohe48138815/status/2132735605599817802">Smooth form filling, but under 5 minutes used 10% of the quota</a></b><br>
-The Chinese author found filling forms, opening apps and typing smooth, and liked the on-screen text, circles and arrows, but used 10% of the quota in under 5 minutes and felt it…<br>
-<sub>中文作者觉得填表、打开软件和打字都很流畅，也喜欢它在屏幕上加文字、画圈和箭头，但聊了不到 5 分钟就用掉 10% 的额度，感觉没法一直用。</sub><br>
-<a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
-<br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">Post</a> · 2026-12-15
+<a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
+<a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h"></a><br>
+<b><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h</a></b><br>
+Chinese breakdown of Skydive's Fastest mode on Pro 500, showing weekly runtime dropping from ~25 hours on Default to ~2.7 hours while sharing quota with ChatGPT and Codex.<br>
+<sub>拆解 Pro 500 套餐中 Skydive Fastest 模式的额度消耗：默认模式每周约 25 小时，开启 Fastest 后降至约 2.7 小时，且与 ChatGPT 和 Codex 共用额度。</sub><br>
+<a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
+<br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Post</a> · 2026-12-18
 </td>
 </tr>
 </table>
 
-[All 14](works/failures-limits.md)
+[All 16](works/failures-limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ### Reviews & Comparisons
 
-Reviews and comparisons with other computer-use tools. Showing 9 of 15.
+Reviews and comparisons with other computer-use tools. Showing 9 of 20.
 
 <table>
 <tr>
@@ -1207,6 +1225,15 @@ The author says Skydive's low latency for computer use impressed him, notes Open
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-skydive-sota-on-realtime-bench-21332366"></a>
+<a href="https://x.com/RealtimeAIAgent/status/2133236608606376441"><img src="https://pbs.twimg.com/media/HZrGJqvXcAAuOtt.jpg" width="240" alt="Skydive hits SOTA on Realtime-Bench, approaching human performance on games"></a><br>
+<b><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Skydive hits SOTA on Realtime-Bench, approaching human performance on games</a></b><br>
+Realtime-Bench evaluates streaming computer-use agents in continuously changing environments; Skydive sets a new SOTA while balancing both speed and accuracy.<br>
+<sub>Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操作能力，Skydive 在该基准刷新 SOTA，兼具速度与准确率，游戏表现接近人类。</sub><br>
+<a href="https://x.com/RealtimeAIAgent">@RealtimeAIAgent</a>
+<br><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="assets/previews/x-correct-the-color-of-a-cat-mid-edit-243ea002.gif" width="240" alt="Review: Skydive can do tasks and teach you how"></a><br>
 <b><a href="https://x.com/CarolMonroe/status/2132719276532412538">Review: Skydive can do tasks and teach you how</a></b><br>
@@ -1215,6 +1242,8 @@ Carol Monroe's short review: her favorite thing is that Skydive can do things fo
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-review-unfinished-tickets-in-place-15eb9508"></a>
 <a href="https://x.com/theaaron/status/2132700600861417835"><img src="assets/previews/x-review-unfinished-tickets-in-place-15eb9508.gif" width="240" alt="Real-time speed check, including a Linear work review"></a><br>
@@ -1224,8 +1253,6 @@ The author recorded Skydive in real time, blurring parts of the screen, and says
 <a href="https://x.com/theaaron">@theaaron</a>
 <br><a href="https://x.com/theaaron/status/2132700600861417835">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04"></a>
 <a href="https://x.com/Vincent_AINotes/status/2133074954057068798"><img src="assets/previews/x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04.gif" width="240" alt="Latency test: Skydive writes a small program to time its own clicks"></a><br>
@@ -1244,25 +1271,16 @@ Jason Fleagle recorded his screen and voice while trying Skydive on seven tasks 
 <a href="https://thejasonfleagle.com/author/jason-fleagle/">@Jason Fleagle</a>
 <br><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="review-techradar-photoshop"></a>
-<a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds"><img src="https://cdn.mos.cms.futurecdn.net/w4ZxPPue3cEMSEY2JQLDkD-2000-80.jpg" width="240" alt="TechRadar hands-on: Photoshop by voice without the keyboard"></a><br>
-<b><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">TechRadar hands-on: Photoshop by voice without the keyboard</a></b><br>
-Lance Ulanoff installed Skydive on a touchscreen MacBook Pro and used his voice for a series of tasks, including Photoshop. He notes it needs a paid Pro account, deep system acces…<br>
-<sub>Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一系列任务，其中包括 Photoshop。他指出使用它需要付费 Pro 账号和较深的系统权限，它会记录语音和屏幕，而 OpenAI 表示不会保存这些数据。</sub><br>
-<a href="https://www.techradar.com/author/lance-ulanoff">@Lance Ulanoff</a>
-<br><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 15](works/reviews-comparisons.md)
+[All 20](works/reviews-comparisons.md)
 
 <a id="tools-alternatives"></a>
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 8 of 8.
+Open-source alternatives and related tools. Showing 9 of 13.
 
 <table>
 <tr>
@@ -1285,6 +1303,17 @@ Because Skydive does not natively speak its replies aloud, Benjamin Badejo used 
 <br><a href="https://x.com/BenjaminBadejo/status/2132640651036512478">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
+<a href="https://x.com/DeadlyR3309/status/2133563588958880098"><img src="assets/previews/x-cloudy-for-mac-background-4-apps-21335635.gif" width="240" alt="Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps"></a><br>
+<b><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps</a></b><br>
+Reverse-engineered macOS alternative to Skydive supporting local AI, MCP, and background tasks across up to four apps simultaneously while leaving your mouse cursor free.<br>
+<sub>面向 Mac 的开源 Skydive 替代工具，支持本地 AI 与 MCP，可同时在最多 4 个应用窗口中后台执行任务，不抢占用户自己的鼠标指针。</sub><br>
+<a href="https://x.com/DeadlyR3309">@DeadlyR3309</a>
+<br><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Post</a> · <a href="https://cloudy-for-mac.netlify.app/">Demo</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8"></a>
 <a href="https://x.com/hpx1107/status/2133195661785137527"><img src="assets/previews/x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8.gif" width="240" alt="Pixelzen: an open-source Skydive alternative built with Skydive"></a><br>
 <b><a href="https://x.com/hpx1107/status/2133195661785137527">Pixelzen: an open-source Skydive alternative built with Skydive</a></b><br>
@@ -1293,8 +1322,15 @@ The author says they used OpenAI Skydive to reverse engineer Skydive and built a
 <a href="https://x.com/hpx1107">@hpx1107</a>
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="tool-blueski-macos"></a>
+<a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS"></a><br>
+<b><a href="https://github.com/gvbytes/BlueSki">BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS</a></b><br>
+Free, open-source macOS voice-and-screen agent built natively in Swift and Rust; hold Option+Space to talk, supporting Codex, Claude Code, Gemini Live, Ollama, and local Apple Int…<br>
+<sub>基于 Swift 与 Rust 原生构建的免费开源 macOS 替代品，按住 Option+Space 即可语音操控，支持 Codex、Claude Code、Gemini Live、Ollama 及本地 Apple Intelligence。</sub><br>
+<a href="https://github.com/gvbytes">@gvbytes</a>
+<br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
+</td>
 <td width="33%" valign="top">
 <a id="tool-opendyv"></a>
 <p><em>No still preview</em></p>
@@ -1304,6 +1340,8 @@ A native Rust client for OpenAI Skydive on Linux, Windows and macOS. It streams 
 <a href="https://github.com/OttoOps">@OttoOps</a>
 <br><a href="https://github.com/OttoOps/opendyv">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>No still preview</em></p>
@@ -1322,8 +1360,6 @@ An experimental, unofficial local MCP server that lets Codex hand a short task t
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>No still preview</em></p>
@@ -1333,20 +1369,10 @@ An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a 
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="tool-skydive-mac-cli"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/PallavAg/skydive-mac-cli">skydive-mac-cli: run Skydive from a terminal or AI agent</a></b><br>
-A native macOS CLI that gives ChatGPT Skydive a task from a shell-capable agent and returns the result as text, lines or JSON, with a setup command that installs an agent skill an…<br>
-<sub>一个原生 macOS 命令行工具，让能使用 shell 的智能体给 ChatGPT Skydive 派任务，并以文本、逐行或 JSON 形式返回结果；附带安装智能体技能并检查权限的 setup 命令。README 中有一个示例出发信息板演示。</sub><br>
-<a href="https://github.com/PallavAg">@PallavAg</a>
-<br><a href="https://github.com/PallavAg/skydive-mac-cli">Post</a> · 2026-12-16
-</td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 8](works/tools-alternatives.md)
+[All 13](works/tools-alternatives.md)
 
 <a id="community"></a>
 

@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 21 条。本页 21 条。
+共 22 条。本页 22 条。
 
 <table>
 <tr>
@@ -209,5 +209,18 @@
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
+<a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="25 分钟内用 Skydive 在 Premiere Pro 完成视频剪辑与调色"></a><br>
+<b><a href="https://x.com/osidenko_/status/2133260305547296835">25 分钟内用 Skydive 在 Premiere Pro 完成视频剪辑与调色</a></b><br>
+实测把脚本交给 Skydive，约 25 分钟在 Premiere Pro 完成剪辑与调色（消耗约 30% 每周额度），还用到了作者十年来都没用过的功能，并分享了对人类界面瓶颈的思考。<br>
+<sub>Hands-on test where Skydive edited and color-corrected a scripted video in Premiere Pro in ~25 minutes (~30% of weekly quota), using features the author had not seen in 10+ years.</sub><br>
+<a href="https://x.com/osidenko_">@osidenko_</a>
+<br><a href="https://x.com/osidenko_/status/2133260305547296835">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

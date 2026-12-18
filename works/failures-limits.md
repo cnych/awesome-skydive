@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-14 works. This page shows 14.
+16 works. This page shows 16.
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ The Chinese author walked through checking and replying to email with Skydive an
 <br><a href="https://x.com/lawery_rolin/status/2132739471351366059">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
+<a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h"></a><br>
+<b><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h</a></b><br>
+Chinese breakdown of Skydive's Fastest mode on Pro 500, showing weekly runtime dropping from ~25 hours on Default to ~2.7 hours while sharing quota with ChatGPT and Codex.<br>
+<sub>拆解 Pro 500 套餐中 Skydive Fastest 模式的额度消耗：默认模式每周约 25 小时，开启 Fastest 后降至约 2.7 小时，且与 ChatGPT 和 Codex 共用额度。</sub><br>
+<a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
+<br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Analysis: Skydive's real limit is the weekly allowance</a></b><br>
@@ -122,8 +133,6 @@ An analysis arguing that reaction speed is not the constraint and that the weekl
 <a href="https://newruntime.com">@New Runtime</a>
 <br><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-fill-a-form-by-voice-9b34ca17"></a>
 <a href="https://x.com/zhaohe48138815/status/2132735605599817802"><img src="https://pbs.twimg.com/media/HZj_p9pbwAAfL52.jpg" width="240" alt="Smooth form filling, but under 5 minutes used 10% of the quota"></a><br>
@@ -142,6 +151,18 @@ The author asked Skydive to play Hollow Knight: Silksong and beat the first boss
 <a href="https://x.com/ycaophysics">@ycaophysics</a>
 <br><a href="https://x.com/ycaophysics/status/2133253907912720854">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-ebay-purchase-loop-heard-over-speakers-blocked-21337160"></a>
+<a href="https://x.com/nathanclement/status/2133716021391528290"><img src="https://pbs.twimg.com/amplify_video_thumb/2133715881050173440/img/y0UlBoB3lhRqjasi.jpg" width="240" alt="Skydive heard its own recording and tried to buy a second eBay phone stand"></a><br>
+<b><a href="https://x.com/nathanclement/status/2133716021391528290">Skydive heard its own recording and tried to buy a second eBay phone stand</a></b><br>
+After buying a $7 phone stand on eBay via Google Pay by voice, Skydive heard the playback over speakers while editing the video and tried to buy another before OpenAI blocked it a…<br>
+<sub>作者让 Skydive 语音在 eBay 用 Google Pay 买下 7 美元手机支架并剪辑过程视频，剪辑时 Skydive 听到扬声器回放又想再买一个，最终被 OpenAI 风险机制拦截。</sub><br>
+<a href="https://x.com/nathanclement">@nathanclement</a>
+<br><a href="https://x.com/nathanclement/status/2133716021391528290">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

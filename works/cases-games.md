@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-14 works. This page shows 14.
+15 works. This page shows 15.
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ The Japanese author had Skydive play Othello against a game AI: it beat the inte
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
+<a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="Playing Clash Royale by voice via iPhone Mirroring on Mac"></a><br>
+<b><a href="https://x.com/huddyliuuu/status/2133448695282532840">Playing Clash Royale by voice via iPhone Mirroring on Mac</a></b><br>
+Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive drops troops live in Clash Royale.<br>
+<sub>把 iPhone 镜像到 Mac 上，全程只靠口头报战术，由 ChatGPT Skydive 实时在《皇室战争》里下兵对战。</sub><br>
+<a href="https://x.com/huddyliuuu">@huddyliuuu</a>
+<br><a href="https://x.com/huddyliuuu/status/2133448695282532840">Post</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="Building a strategy game, then having Skydive playtest it"></a><br>
 <b><a href="https://x.com/turtleand_world/status/2132714985482530882">Building a strategy game, then having Skydive playtest it</a></b><br>
@@ -122,8 +133,6 @@ The creator built a sci-fi strategy game called Marchwire using Skydive, then as
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="Solving “find Pekora” puzzles and marking ruled-out cells"></a><br>
@@ -142,6 +151,5 @@ The Japanese author plays a picture shiritori game with Skydive in real time, an
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

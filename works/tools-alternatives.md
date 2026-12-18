@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-8 works. This page shows 8.
+13 works. This page shows 13.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ Because Skydive does not natively speak its replies aloud, Benjamin Badejo used 
 <br><a href="https://x.com/BenjaminBadejo/status/2132640651036512478">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
+<a href="https://x.com/DeadlyR3309/status/2133563588958880098"><img src="https://pbs.twimg.com/amplify_video_thumb/2133563239971917824/img/Kljf_U8bL9BL9kcJ.jpg" width="240" alt="Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps"></a><br>
+<b><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps</a></b><br>
+Reverse-engineered macOS alternative to Skydive supporting local AI, MCP, and background tasks across up to four apps simultaneously while leaving your mouse cursor free.<br>
+<sub>面向 Mac 的开源 Skydive 替代工具，支持本地 AI 与 MCP，可同时在最多 4 个应用窗口中后台执行任务，不抢占用户自己的鼠标指针。</sub><br>
+<a href="https://x.com/DeadlyR3309">@DeadlyR3309</a>
+<br><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Post</a> · <a href="https://cloudy-for-mac.netlify.app/">Demo</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8"></a>
 <a href="https://x.com/hpx1107/status/2133195661785137527"><img src="https://pbs.twimg.com/amplify_video_thumb/2133195309501349888/img/7-90jggoD7XIMcyr.jpg" width="240" alt="Pixelzen: an open-source Skydive alternative built with Skydive"></a><br>
 <b><a href="https://x.com/hpx1107/status/2133195661785137527">Pixelzen: an open-source Skydive alternative built with Skydive</a></b><br>
@@ -35,8 +46,6 @@ The author says they used OpenAI Skydive to reverse engineer Skydive and built a
 <a href="https://x.com/hpx1107">@hpx1107</a>
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-opendyv"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ An open-source macOS voice and screen agent that describes itself as an alternat
 <a href="https://github.com/walidboulanouar">@walidboulanouar</a>
 <br><a href="https://github.com/walidboulanouar/freefall">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ An experimental, unofficial local MCP server that lets Codex hand a short task t
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>No still preview</em></p>
@@ -76,6 +85,35 @@ An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a 
 <br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="tool-deskdive-rust"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/lymvista/DeskDive">DeskDive: lightweight ~17 MB Rust open-source alternative to Skydive</a></b><br>
+Open-source ~17 MB Rust desktop agent for Linux, Windows, and macOS (no Electron) with &lt;6 ms screen capture, voice/text control, DeepSeek/Gemini Live/Ollama support, and stdio MCP.<br>
+<sub>无 Electron 的轻量级 Rust 跨平台桌面智能体（支持 Linux/Windows/macOS），具备 6 ms 内截屏、语音/文字双控、多模型接入与 stdio MCP 支持。</sub><br>
+<a href="https://github.com/lymvista">@lymvista</a>
+<br><a href="https://github.com/lymvista/DeskDive">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-jetstream-local-visual-control"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/VincentLi1/Jetstream">Jetstream: local Apple Silicon visual-control agent reacting 4.5× faster than Skydive Default</a></b><br>
+Open-source local research preview using a two-layer slow/fast architecture (JevOS/Qwen + local Whisper), reporting 61.3 ms mean latency on the blue-squares test versus 276 ms for…<br>
+<sub>在 Apple Silicon 本地免费运行的双层慢/快策略视觉操控预览项目（支持 JevOS/Qwen 与本地 Whisper），蓝色方块测试平均延迟 61.3 ms（对比 Skydive 默认模式 276 ms）。</sub><br>
+<a href="https://github.com/VincentLi1">@VincentLi1</a>
+<br><a href="https://github.com/VincentLi1/Jetstream">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="tool-opensky-cross-platform"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/saadkamal/opensky">OpenSky: cross-platform open-source Skydive alternative with offline Ollama + Whisper</a></b><br>
+Open-source desktop control agent for macOS, Windows, and Linux supporting voice or text commands via ChatGPT, Gemini Live, or fully offline Ollama and Whisper.<br>
+<sub>面向 macOS、Windows 与 Linux 的开源桌面操控替代工具，支持通过语音或文字调用 ChatGPT、Gemini Live，或使用 Ollama + Whisper 离线运行。</sub><br>
+<a href="https://github.com/saadkamal">@saadkamal</a>
+<br><a href="https://github.com/saadkamal/opensky">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="tool-skydive-mac-cli"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/PallavAg/skydive-mac-cli">skydive-mac-cli: run Skydive from a terminal or AI agent</a></b><br>
@@ -84,6 +122,18 @@ A native macOS CLI that gives ChatGPT Skydive a task from a shell-capable agent 
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/skydive-mac-cli">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-blueski-macos"></a>
+<a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS"></a><br>
+<b><a href="https://github.com/gvbytes/BlueSki">BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS</a></b><br>
+Free, open-source macOS voice-and-screen agent built natively in Swift and Rust; hold Option+Space to talk, supporting Codex, Claude Code, Gemini Live, Ollama, and local Apple Int…<br>
+<sub>基于 Swift 与 Rust 原生构建的免费开源 macOS 替代品，按住 Option+Space 即可语音操控，支持 Codex、Claude Code、Gemini Live、Ollama 及本地 Apple Intelligence。</sub><br>
+<a href="https://github.com/gvbytes">@gvbytes</a>
+<br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

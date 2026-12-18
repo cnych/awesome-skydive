@@ -4,7 +4,7 @@
 
 Office and productivity: mail, docs, sheets, travel.
 
-23 works. This page shows 23.
+24 works. This page shows 24.
 
 <table>
 <tr>
@@ -163,6 +163,15 @@ The author says that simply asking Skydive to put a manuscript containing many i
 <br><a href="https://x.com/mnishi41/status/2132711533448958138">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-solo-founder-dashboard-audit-with-skydive-claude-codex-21331917"></a>
+<a href="https://x.com/RadadiyaSunny/status/2133191798671675727"><img src="https://pbs.twimg.com/media/HZqeoVubQAAKd1K.jpg" width="240" alt="Solo founder dashboard audit chaining Skydive, Claude and Codex"></a><br>
+<b><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">Solo founder dashboard audit chaining Skydive, Claude and Codex</a></b><br>
+Walked Skydive through live dashboards by voice to compile an audit, then used Claude to verify 5 of 6 findings and ship fixes after Codex code review.<br>
+<sub>通过语音带 Skydive 巡检业务看板并生成完整审计报告，随后由 Claude 逐条核验（6 项中 5 项属实）并在 Codex 审查代码后完成修复。</sub><br>
+<a href="https://x.com/RadadiyaSunny">@RadadiyaSunny</a>
+<br><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="Trying expense reimbursement with Skydive"></a><br>
 <b><a href="https://x.com/posi_posi8/status/2132684845482655897">Trying expense reimbursement with Skydive</a></b><br>
@@ -171,6 +180,8 @@ The Japanese author tried expense reimbursement with Skydive (via Codex) and fou
 <a href="https://x.com/posi_posi8">@posi_posi8</a>
 <br><a href="https://x.com/posi_posi8/status/2132684845482655897">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fill-a-spreadsheet-type-in-discord-and-send-email-without-a--877faf59"></a>
 <p><em>No still preview</em></p>
@@ -180,8 +191,6 @@ The Japanese author says they filled in spreadsheet fields, typed in Discord and
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
 <a href="https://x.com/dhruvprad/status/2132737772356243653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737302623580160/img/kL0MA6O0Nc1PP-Nx.jpg" width="240" alt="Researching Skydive's own launch on X to draft a post"></a><br>
@@ -200,6 +209,8 @@ The author describes early access to Skydive as working with the machine. In the
 <a href="https://x.com/fdaudens">@fdaudens</a>
 <br><a href="https://x.com/fdaudens/status/2132574771564929112">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="Turning 358 audit files into six work papers in audit software"></a><br>
@@ -209,8 +220,6 @@ The maker of Linden, audit software for CPAs, tried Skydive on it: 358 PDFs and 
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="Mock acquisition analysis: a DCF model and a slide deck"></a><br>
@@ -229,6 +238,5 @@ The author had Skydive open the browser, go to X, scroll until it found a tweet 
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

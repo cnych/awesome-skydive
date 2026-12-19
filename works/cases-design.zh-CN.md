@@ -4,7 +4,7 @@
 
 设计与修图：Figma、Photoshop、Lightroom 等。
 
-共 19 条。本页 19 条。
+共 20 条。本页 20 条。
 
 <table>
 <tr>
@@ -191,7 +191,15 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/akionionio">@akionionio</a>
 <br><a href="https://x.com/akionionio/status/2133023877047767311">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="yt-khajochi-photoshop-graphic-design"></a>
+<a href="https://www.youtube.com/watch?v=I162zkcyxB0"><img src="https://i.ytimg.com/vi/I162zkcyxB0/hqdefault.jpg" width="240" alt="用 ChatGPT Skydive 在 Photoshop 中做平面设计，把数小时工作压缩到几分钟"></a><br>
+<b><a href="https://www.youtube.com/watch?v=I162zkcyxB0">用 ChatGPT Skydive 在 Photoshop 中做平面设计，把数小时工作压缩到几分钟</a></b><br>
+泰国创作者 Khajorn Chiaranaipanich 演示用 ChatGPT Skydive 在 Photoshop 中处理平面设计任务，将原本需要数小时的流程缩短到几分钟。<br>
+<sub>Thai creator Khajorn Chiaranaipanich demos using ChatGPT Skydive for graphic design workflows in Photoshop, cutting tasks that usually take hours down to minutes.</sub><br>
+<a href="https://www.youtube.com/@khajochi">@khajochi</a>
+<br><a href="https://www.youtube.com/watch?v=I162zkcyxB0">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

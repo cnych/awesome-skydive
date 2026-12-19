@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 24 条。本页 24 条。
+共 26 条。本页 26 条。
 
 <table>
 <tr>
@@ -212,6 +212,15 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-semmonsmax-plumbing-job-quotes-21340408"></a>
+<a href="https://x.com/SemmonsMax/status/2134040862262988831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134040496460955648/img/yRRLeuTQ3EePZbpD.jpg" width="240" alt="结合 ChatGPT Skydive、Claude 与 VibeQuote 为管道维修公司自动制作报价单"></a><br>
+<b><a href="https://x.com/SemmonsMax/status/2134040862262988831">结合 ChatGPT Skydive、Claude 与 VibeQuote 为管道维修公司自动制作报价单</a></b><br>
+一段约 6 分半的真实小微企业工作流演示，结合 ChatGPT Skydive、Claude 与自定义报价工具为管道维修业务快速生成工单报价。<br>
+<sub>A 6.5-minute real-world small-business demo showing ChatGPT Skydive paired with Claude and a custom quoting web app to prepare job quotes for a plumbing company.</sub><br>
+<a href="https://x.com/SemmonsMax">@SemmonsMax</a>
+<br><a href="https://x.com/SemmonsMax/status/2134040862262988831">原帖</a> · <a href="https://vibequote.maxbetnz.chatgpt.site/">演示</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="在审计软件中把 358 份文件整理成六份审计底稿"></a><br>
 <b><a href="https://x.com/lindenxma/status/2132727866882466001">在审计软件中把 358 份文件整理成六份审计底稿</a></b><br>
@@ -229,6 +238,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="在 X 上找到 AI 相关帖子并起草乐观的回复"></a><br>
@@ -238,5 +249,15 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="yt-smart-robots-manage-youtube-channel"></a>
+<a href="https://www.youtube.com/watch?v=IsG_1deRjAU"><img src="https://i.ytimg.com/vi/IsG_1deRjAU/hqdefault.jpg" width="240" alt="让 ChatGPT Skydive 直接帮忙管理 YouTube 频道"></a><br>
+<b><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">让 ChatGPT Skydive 直接帮忙管理 YouTube 频道</a></b><br>
+实测演示将 YouTube 频道的日常管理操作交给 ChatGPT Skydive 处理。<br>
+<sub>Hands-on video walkthrough handing YouTube channel management tasks over to ChatGPT Skydive.</sub><br>
+<a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
+<br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

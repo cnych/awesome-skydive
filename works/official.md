@@ -4,7 +4,7 @@
 
 Pages and posts from OpenAI.
 
-4 works. This page shows 4.
+5 works. This page shows 5.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ OpenAI introduces Skydive in ChatGPT as a new way to use your computer by speaki
 <br><a href="https://x.com/OpenAI/status/2132557293476823050">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-openai-skydive-windows-support-21340396"></a>
+<a href="https://x.com/OpenAIDevs/status/2134039628982423836"><img src="https://pbs.twimg.com/amplify_video_thumb/2134039580378849280/img/UJXfKiViZaP3b3XC.jpg" width="240" alt="OpenAI announces Skydive support for Windows"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2134039628982423836">OpenAI announces Skydive support for Windows</a></b><br>
+Official OpenAI Developers announcement video introducing Skydive (computer) support on Windows, narrated by GPT-6.3 Astra.<br>
+<sub>OpenAI Developers 官方发布视频，宣布 Skydive 电脑操控功能正式支持 Windows（由 GPT-6.3 Astra 旁白介绍）。</sub><br>
+<a href="https://x.com/OpenAIDevs">@OpenAIDevs</a>
+<br><a href="https://x.com/OpenAIDevs/status/2134039628982423836">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-skydive-is-the-fastest-way-for-ai-to-operate-your-computer-217e3d2b"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/OpenAI/status/2132557295125139942">OpenAI: Skydive is the fastest way for AI to operate your computer</a></b><br>
@@ -26,6 +35,8 @@ OpenAI credits GPT-6 family advances in computer-use speed, accuracy and alignme
 <a href="https://x.com/OpenAI">@OpenAI</a>
 <br><a href="https://x.com/OpenAI/status/2132557295125139942">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-is-rolling-out-today-in-the-chatgpt-desktop-app-for--e822a527"></a>
 <p><em>No still preview</em></p>
@@ -35,8 +46,6 @@ OpenAI says Skydive is rolling out in the ChatGPT desktop app for macOS to Pro u
 <a href="https://x.com/OpenAI">@OpenAI</a>
 <br><a href="https://x.com/OpenAI/status/2132557299093017008">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="official-meet-skydive"></a>
 <a href="https://openai.com/index/meet-skydive"><img src="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" width="240" alt="Meet Skydive (OpenAI launch post)"></a><br>
@@ -46,7 +55,6 @@ OpenAI's launch post from 14 December 2026: control your Mac by speaking or typi
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://openai.com/index/meet-skydive">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

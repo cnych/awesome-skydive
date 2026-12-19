@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-22 works. This page shows 22.
+23 works. This page shows 23.
 
 <table>
 <tr>
@@ -220,7 +220,15 @@ Hands-on test where Skydive edited and color-corrected a scripted video in Premi
 <a href="https://x.com/osidenko_">@osidenko_</a>
 <br><a href="https://x.com/osidenko_/status/2133260305547296835">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="yt-ripple-training-final-cut-pro-hands-free"></a>
+<a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q"><img src="https://i.ytimg.com/vi/OnA--r2QJ7Q/hqdefault.jpg" width="240" alt="Editing in Final Cut Pro without touching the keyboard using Skydive"></a><br>
+<b><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">Editing in Final Cut Pro without touching the keyboard using Skydive</a></b><br>
+Mark Spencer (Ripple Training) demonstrates editing inside Final Cut Pro hands-free using ChatGPT Skydive without touching his keyboard.<br>
+<sub>Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 ChatGPT Skydive 直接操控 Final Cut Pro 完成视频剪辑。</sub><br>
+<a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
+<br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">Post</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

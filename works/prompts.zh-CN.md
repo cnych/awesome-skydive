@@ -4,7 +4,7 @@
 
 公开的提示词或语音指令。
 
-共 6 条。本页 6 条。
+共 7 条。本页 7 条。
 
 <table>
 <tr>
@@ -70,5 +70,18 @@
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">原帖</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">演示</a> · 2026-12-15
 <details><summary>提示词</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="prompts-openskydivehub-library"></a>
+<a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令"></a><br>
+<b><a href="https://openskydivehub.com/prompts">OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令</a></b><br>
+精选 25+ 条 Skydive 语音、Show Mode 与静默命令模板，统一采用「明确范围 + 只读/草稿边界 + 停止触发词（Confirm / 双击 Esc）」结构，减少误点并节省每周配额。<br>
+<sub>Curated prompt library of 25+ voice, Show Mode, and silent commands structured with explicit scope, read-only/draft-only boundaries, and stop triggers (Confirm / Esc×2) to avoid m…</sub><br>
+<a href="https://openskydivehub.com">@OpenSkydiveHub</a>
+<br><a href="https://openskydivehub.com/prompts">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

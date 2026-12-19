@@ -4,7 +4,7 @@
 
 OpenAI 自己的页面与官方帖。
 
-共 4 条。本页 4 条。
+共 5 条。本页 5 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ OpenAI 发布 ChatGPT 中的 Skydive，可以用说话或打字操控电脑；�
 <br><a href="https://x.com/OpenAI/status/2132557293476823050">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-openai-skydive-windows-support-21340396"></a>
+<a href="https://x.com/OpenAIDevs/status/2134039628982423836"><img src="https://pbs.twimg.com/amplify_video_thumb/2134039580378849280/img/UJXfKiViZaP3b3XC.jpg" width="240" alt="OpenAI 宣布 Skydive 正式支持 Windows"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2134039628982423836">OpenAI 宣布 Skydive 正式支持 Windows</a></b><br>
+OpenAI Developers 官方发布视频，宣布 Skydive 电脑操控功能正式支持 Windows（由 GPT-6.3 Astra 旁白介绍）。<br>
+<sub>Official OpenAI Developers announcement video introducing Skydive (computer) support on Windows, narrated by GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/OpenAIDevs">@OpenAIDevs</a>
+<br><a href="https://x.com/OpenAIDevs/status/2134039628982423836">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-skydive-is-the-fastest-way-for-ai-to-operate-your-computer-217e3d2b"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/OpenAI/status/2132557295125139942">OpenAI：Skydive 是 AI 操作电脑最快的方式</a></b><br>
@@ -26,6 +35,8 @@ OpenAI 把这归功于 GPT-6 系列在电脑操作速度、准确性和对齐上
 <a href="https://x.com/OpenAI">@OpenAI</a>
 <br><a href="https://x.com/OpenAI/status/2132557295125139942">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-is-rolling-out-today-in-the-chatgpt-desktop-app-for--e822a527"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@ OpenAI 表示 Skydive 正在 macOS 版 ChatGPT 桌面端向欧洲经济区、英
 <a href="https://x.com/OpenAI">@OpenAI</a>
 <br><a href="https://x.com/OpenAI/status/2132557299093017008">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="official-meet-skydive"></a>
 <a href="https://openai.com/index/meet-skydive"><img src="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" width="240" alt="认识 Skydive（OpenAI 发布文章）"></a><br>
@@ -46,7 +55,6 @@ OpenAI 于 2026 年 12 月 14 日发布的文章：用说话或打字操控 Mac�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://openai.com/index/meet-skydive">原帖</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

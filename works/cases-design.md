@@ -4,7 +4,7 @@
 
 Design and retouching: Figma, Photoshop, Lightroom, and similar.
 
-19 works. This page shows 19.
+20 works. This page shows 20.
 
 <table>
 <tr>
@@ -191,7 +191,15 @@ The author played instructions with the Mac's synthesized voice, and says Skydiv
 <a href="https://x.com/akionionio">@akionionio</a>
 <br><a href="https://x.com/akionionio/status/2133023877047767311">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="yt-khajochi-photoshop-graphic-design"></a>
+<a href="https://www.youtube.com/watch?v=I162zkcyxB0"><img src="https://i.ytimg.com/vi/I162zkcyxB0/hqdefault.jpg" width="240" alt="Speeding up Photoshop graphic design from hours to minutes with Skydive"></a><br>
+<b><a href="https://www.youtube.com/watch?v=I162zkcyxB0">Speeding up Photoshop graphic design from hours to minutes with Skydive</a></b><br>
+Thai creator Khajorn Chiaranaipanich demos using ChatGPT Skydive for graphic design workflows in Photoshop, cutting tasks that usually take hours down to minutes.<br>
+<sub>泰国创作者 Khajorn Chiaranaipanich 演示用 ChatGPT Skydive 在 Photoshop 中处理平面设计任务，将原本需要数小时的流程缩短到几分钟。</sub><br>
+<a href="https://www.youtube.com/@khajochi">@khajochi</a>
+<br><a href="https://www.youtube.com/watch?v=I162zkcyxB0">Post</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

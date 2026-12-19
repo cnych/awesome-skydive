@@ -4,7 +4,7 @@
 
 开通、权限与第一次使用。
 
-共 3 条。本页 3 条。
+共 4 条。本页 4 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <br><a href="https://x.com/OpenAI/status/2132557296790298748">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-testingcatalog-skydive-windows-plus-trial-21340641"></a>
+<a href="https://x.com/testingcatalog/status/2134064155552543185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134039580378849280/img/UJXfKiViZaP3b3XC.jpg" width="240" alt="Skydive 登陆 Windows，Plus 与 Business Standard 用户限时免费体验每周 60 分钟"></a><br>
+<b><a href="https://x.com/testingcatalog/status/2134064155552543185">Skydive 登陆 Windows，Plus 与 Business Standard 用户限时免费体验每周 60 分钟</a></b><br>
+整理 Skydive 登陆 Windows 版 ChatGPT 桌面端及限时试用规则：2027 年 1 月 2 日前，Windows 与 Mac 端的 Plus 及 Business Standard 用户可每周免费使用最多 60 分钟（不含欧洲经济区、英国与瑞士的 Plus 用户）。<br>
+<sub>Rollout summary covering Skydive arriving in the ChatGPT desktop app for Windows and the limited-time trial giving Plus and Business Standard users on Windows and Mac up to 60 min…</sub><br>
+<a href="https://x.com/testingcatalog">@testingcatalog</a>
+<br><a href="https://x.com/testingcatalog/status/2134064155552543185">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="official-help-mac"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">在 Mac 上使用 Skydive（OpenAI 帮助中心）</a></b><br>
@@ -26,6 +35,8 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="official-learn-skydive"></a>
 <a href="https://learn.chatgpt.com/docs/features/skydive"><img src="https://learn.chatgpt.com/og/docs/features/skydive.png" width="240" alt="ChatGPT Learn 上的 Skydive 文档"></a><br>
@@ -35,5 +46,7 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/features/skydive">原帖</a> · 2026-12-14
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

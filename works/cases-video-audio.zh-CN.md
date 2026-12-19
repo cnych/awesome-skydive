@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 22 条。本页 22 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -220,7 +220,15 @@
 <a href="https://x.com/osidenko_">@osidenko_</a>
 <br><a href="https://x.com/osidenko_/status/2133260305547296835">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="yt-ripple-training-final-cut-pro-hands-free"></a>
+<a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q"><img src="https://i.ytimg.com/vi/OnA--r2QJ7Q/hqdefault.jpg" width="240" alt="用 ChatGPT Skydive 全程不碰键盘剪辑 Final Cut Pro 视频"></a><br>
+<b><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">用 ChatGPT Skydive 全程不碰键盘剪辑 Final Cut Pro 视频</a></b><br>
+Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 ChatGPT Skydive 直接操控 Final Cut Pro 完成视频剪辑。<br>
+<sub>Mark Spencer (Ripple Training) demonstrates editing inside Final Cut Pro hands-free using ChatGPT Skydive without touching his keyboard.</sub><br>
+<a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
+<br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">原帖</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

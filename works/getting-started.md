@@ -4,7 +4,7 @@
 
 Access, permissions, and first-run setup.
 
-3 works. This page shows 3.
+4 works. This page shows 4.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ OpenAI says to update the ChatGPT desktop app, then click the new icon in the bo
 <br><a href="https://x.com/OpenAI/status/2132557296790298748">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-testingcatalog-skydive-windows-plus-trial-21340641"></a>
+<a href="https://x.com/testingcatalog/status/2134064155552543185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134039580378849280/img/UJXfKiViZaP3b3XC.jpg" width="240" alt="Skydive launches on Windows with 60 min/week free trial for Plus &amp; Business Standard"></a><br>
+<b><a href="https://x.com/testingcatalog/status/2134064155552543185">Skydive launches on Windows with 60 min/week free trial for Plus &amp; Business Standard</a></b><br>
+Rollout summary covering Skydive arriving in the ChatGPT desktop app for Windows and the limited-time trial giving Plus and Business Standard users on Windows and Mac up to 60 min…<br>
+<sub>整理 Skydive 登陆 Windows 版 ChatGPT 桌面端及限时试用规则：2027 年 1 月 2 日前，Windows 与 Mac 端的 Plus 及 Business Standard 用户可每周免费使用最多 60 分钟（不含欧洲经济区、英国与瑞士的 Plus 用户）。</sub><br>
+<a href="https://x.com/testingcatalog">@testingcatalog</a>
+<br><a href="https://x.com/testingcatalog/status/2134064155552543185">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="official-help-mac"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">Using Skydive on your Mac (OpenAI Help Center)</a></b><br>
@@ -26,6 +35,8 @@ Help Center guide: what Skydive can see and control, how to stop it, availabilit
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="official-learn-skydive"></a>
 <a href="https://learn.chatgpt.com/docs/features/skydive"><img src="https://learn.chatgpt.com/og/docs/features/skydive.png" width="240" alt="Skydive documentation on ChatGPT Learn"></a><br>
@@ -35,5 +46,7 @@ Product docs covering access rules, required permissions (screen recording, cont
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/features/skydive">Post</a> · 2026-12-14
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

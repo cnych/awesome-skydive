@@ -63,7 +63,7 @@ Skydive 是 OpenAI 放在 **ChatGPT macOS 桌面端**里的实时电脑操控界
 
 ### 热门案例：办公
 
-办公与生产力：邮件、文档、表格、行程。 这里先列 9 条，共 24 条。
+办公与生产力：邮件、文档、表格、行程。 这里先列 9 条，共 26 条。
 
 <table>
 <tr>
@@ -155,13 +155,13 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 </tr>
 </table>
 
-[全部 24 条](works/cases-office.zh-CN.md)
+[全部 26 条](works/cases-office.zh-CN.md)
 
 <a id="cases-design"></a>
 
 ### 热门案例：设计与修图
 
-设计与修图：Figma、Photoshop、Lightroom 等。 这里先列 9 条，共 19 条。
+设计与修图：Figma、Photoshop、Lightroom 等。 这里先列 9 条，共 20 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 </table>
 
-[全部 19 条](works/cases-design.zh-CN.md)
+[全部 20 条](works/cases-design.zh-CN.md)
 
 <a id="cases-video-audio"></a>
 
 ### 热门案例：视频与音频
 
-视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 22 条。
+视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 23 条。
 
 <table>
 <tr>
@@ -351,7 +351,7 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 </table>
 
-[全部 22 条](works/cases-video-audio.zh-CN.md)
+[全部 23 条](works/cases-video-audio.zh-CN.md)
 
 <a id="cases-dev"></a>
 
@@ -847,7 +847,7 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 
 ## 官方资源
 
-OpenAI 自己的页面与官方帖。 这里先列 4 条，共 4 条。
+OpenAI 自己的页面与官方帖。 这里先列 5 条，共 5 条。
 
 <table>
 <tr>
@@ -861,6 +861,15 @@ OpenAI 发布 ChatGPT 中的 Skydive，可以用说话或打字操控电脑；�
 <br><a href="https://x.com/OpenAI/status/2132557293476823050">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-openai-skydive-windows-support-21340396"></a>
+<a href="https://x.com/OpenAIDevs/status/2134039628982423836"><img src="assets/previews/x-openai-skydive-windows-support-21340396.gif" width="240" alt="OpenAI 宣布 Skydive 正式支持 Windows"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2134039628982423836">OpenAI 宣布 Skydive 正式支持 Windows</a></b><br>
+OpenAI Developers 官方发布视频，宣布 Skydive 电脑操控功能正式支持 Windows（由 GPT-6.3 Astra 旁白介绍）。<br>
+<sub>Official OpenAI Developers announcement video introducing Skydive (computer) support on Windows, narrated by GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/OpenAIDevs">@OpenAIDevs</a>
+<br><a href="https://x.com/OpenAIDevs/status/2134039628982423836">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="official-meet-skydive"></a>
 <a href="https://openai.com/index/meet-skydive"><img src="https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill" width="240" alt="认识 Skydive（OpenAI 发布文章）"></a><br>
 <b><a href="https://openai.com/index/meet-skydive">认识 Skydive（OpenAI 发布文章）</a></b><br>
@@ -869,6 +878,8 @@ OpenAI 于 2026 年 12 月 14 日发布的文章：用说话或打字操控 Mac�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://openai.com/index/meet-skydive">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-is-the-fastest-way-for-ai-to-operate-your-computer-217e3d2b"></a>
 <p><em>无静帧预览</em></p>
@@ -878,8 +889,6 @@ OpenAI 把这归功于 GPT-6 系列在电脑操作速度、准确性和对齐上
 <a href="https://x.com/OpenAI">@OpenAI</a>
 <br><a href="https://x.com/OpenAI/status/2132557295125139942">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-is-rolling-out-today-in-the-chatgpt-desktop-app-for--e822a527"></a>
 <p><em>无静帧预览</em></p>
@@ -890,17 +899,16 @@ OpenAI 表示 Skydive 正在 macOS 版 ChatGPT 桌面端向欧洲经济区、英
 <br><a href="https://x.com/OpenAI/status/2132557299093017008">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 4 条](works/official.zh-CN.md)
+[全部 5 条](works/official.zh-CN.md)
 
 <a id="getting-started"></a>
 
 ### 入门与设置
 
-开通、权限与第一次使用。 这里先列 3 条，共 3 条。
+开通、权限与第一次使用。 这里先列 4 条，共 4 条。
 
 <table>
 <tr>
@@ -914,6 +922,15 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <br><a href="https://x.com/OpenAI/status/2132557296790298748">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-testingcatalog-skydive-windows-plus-trial-21340641"></a>
+<a href="https://x.com/testingcatalog/status/2134064155552543185"><img src="assets/previews/x-testingcatalog-skydive-windows-plus-trial-21340641.gif" width="240" alt="Skydive 登陆 Windows，Plus 与 Business Standard 用户限时免费体验每周 60 分钟"></a><br>
+<b><a href="https://x.com/testingcatalog/status/2134064155552543185">Skydive 登陆 Windows，Plus 与 Business Standard 用户限时免费体验每周 60 分钟</a></b><br>
+整理 Skydive 登陆 Windows 版 ChatGPT 桌面端及限时试用规则：2027 年 1 月 2 日前，Windows 与 Mac 端的 Plus 及 Business Standard 用户可每周免费使用最多 60 分钟（不含欧洲经济区、英国与瑞士的 Plus 用户）。<br>
+<sub>Rollout summary covering Skydive arriving in the ChatGPT desktop app for Windows and the limited-time trial giving Plus and Business Standard users on Windows and Mac up to 60 min…</sub><br>
+<a href="https://x.com/testingcatalog">@testingcatalog</a>
+<br><a href="https://x.com/testingcatalog/status/2134064155552543185">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="official-learn-skydive"></a>
 <a href="https://learn.chatgpt.com/docs/features/skydive"><img src="https://learn.chatgpt.com/og/docs/features/skydive.png" width="240" alt="ChatGPT Learn 上的 Skydive 文档"></a><br>
 <b><a href="https://learn.chatgpt.com/docs/features/skydive">ChatGPT Learn 上的 Skydive 文档</a></b><br>
@@ -922,6 +939,8 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/features/skydive">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="official-help-mac"></a>
 <p><em>无静帧预览</em></p>
@@ -931,10 +950,12 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">原帖</a> · 2026-12-14
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 3 条](works/getting-started.zh-CN.md)
+[全部 4 条](works/getting-started.zh-CN.md)
 
 <a id="tutorials"></a>
 
@@ -1009,7 +1030,7 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 
 ## 提示词与语音指令
 
-公开的提示词或语音指令。 这里先列 6 条，共 6 条。
+公开的提示词或语音指令。 这里先列 7 条，共 7 条。
 
 <table>
 <tr>
@@ -1056,6 +1077,15 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <details><summary>提示词</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="prompts-openskydivehub-library"></a>
+<a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令"></a><br>
+<b><a href="https://openskydivehub.com/prompts">OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令</a></b><br>
+精选 25+ 条 Skydive 语音、Show Mode 与静默命令模板，统一采用「明确范围 + 只读/草稿边界 + 停止触发词（Confirm / 双击 Esc）」结构，减少误点并节省每周配额。<br>
+<sub>Curated prompt library of 25+ voice, Show Mode, and silent commands structured with explicit scope, read-only/draft-only boundaries, and stop triggers (Confirm / Esc×2) to avoid m…</sub><br>
+<a href="https://openskydivehub.com">@OpenSkydiveHub</a>
+<br><a href="https://openskydivehub.com/prompts">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-personal-software-tutor-prompt-for-any-app-21334050"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/milesdeutscher/status/2133405071320949236">用 Skydive 当任意软件的实时私教提示词（Photoshop / Excel / Blender / PR）</a></b><br>
@@ -1065,6 +1095,8 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <br><a href="https://x.com/milesdeutscher/status/2133405071320949236">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>Act as my personal tutor. I want to learn how to [objective]. Guide me through the entire process by highlighting exactly where I need to click. Let me perform every action myself, explain why we’re doing it, and correct me whenever I make a mistake.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>无静帧预览</em></p>
@@ -1075,10 +1107,12 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <br><a href="https://x.com/Stanleysobest/status/2133574056045904267">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 6 条](works/prompts.zh-CN.md)
+[全部 7 条](works/prompts.zh-CN.md)
 
 <a id="failures-limits"></a>
 
@@ -1182,7 +1216,7 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 
 ### 评测与对比
 
-评测与和其他 computer use 的对比。 这里先列 9 条，共 20 条。
+评测与和其他 computer use 的对比。 这里先列 9 条，共 25 条。
 
 <table>
 <tr>
@@ -1245,6 +1279,15 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-sherechozhe-webrtc-perception-loop-21335903"></a>
+<a href="https://x.com/SherechoZhe/status/2133590310177632678"><img src="assets/previews/x-sherechozhe-webrtc-perception-loop-21335903.gif" width="240" alt="深度解析：Skydive 如何用 ScreenCaptureKit + WebRTC 实时视频流追上变化的屏幕"></a><br>
+<b><a href="https://x.com/SherechoZhe/status/2133590310177632678">深度解析：Skydive 如何用 ScreenCaptureKit + WebRTC 实时视频流追上变化的屏幕</a></b><br>
+中文技术拆解与视频演示：剖析 Skydive 如何从旧版「截屏—点击」转向基于 ScreenCaptureKit 与 WebRTC 的连续音视频流，并结合 Mac 客户端逆向分析帧时间戳同步机制。<br>
+<sub>Chinese technical breakdown and video explaining how Skydive replaces screenshot-and-click loops with continuous ScreenCaptureKit video and audio over WebRTC, plus frame-timestamp…</sub><br>
+<a href="https://x.com/SherechoZhe">@SherechoZhe</a>
+<br><a href="https://x.com/SherechoZhe/status/2133590310177632678">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-review-unfinished-tickets-in-place-15eb9508"></a>
 <a href="https://x.com/theaaron/status/2132700600861417835"><img src="assets/previews/x-review-unfinished-tickets-in-place-15eb9508.gif" width="240" alt="原速测速，包括复盘 Linear 中未完成的工作"></a><br>
 <b><a href="https://x.com/theaaron/status/2132700600861417835">原速测速，包括复盘 Linear 中未完成的工作</a></b><br>
@@ -1262,19 +1305,10 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/Vincent_AINotes">@Vincent_AINotes</a>
 <br><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="review-fleagle-7-tasks"></a>
-<a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="用语音让 Skydive 完成七项任务：从 2048 到客户调研"></a><br>
-<b><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">用语音让 Skydive 完成七项任务：从 2048 到客户调研</a></b><br>
-Jason Fleagle 录下屏幕和语音，在自己的 Mac 上让 Skydive 尝试七项任务，包括玩 2048、查看公司的 AI 相关页面并建议缺少哪些页面，以及配合他的 AI 智能体工作。视频中部分等待时间经过了加速。<br>
-<sub>Jason Fleagle recorded his screen and voice while trying Skydive on seven tasks on his Mac, from having it play 2048 to reviewing his company's AI pages and suggesting missing one…</sub><br>
-<a href="https://thejasonfleagle.com/author/jason-fleagle/">@Jason Fleagle</a>
-<br><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">原帖</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[全部 20 条](works/reviews-comparisons.zh-CN.md)
+[全部 25 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-alternatives"></a>
 

@@ -4,7 +4,7 @@
 
 Office and productivity: mail, docs, sheets, travel.
 
-24 works. This page shows 24.
+26 works. This page shows 26.
 
 <table>
 <tr>
@@ -212,6 +212,15 @@ The author describes early access to Skydive as working with the machine. In the
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-semmonsmax-plumbing-job-quotes-21340408"></a>
+<a href="https://x.com/SemmonsMax/status/2134040862262988831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134040496460955648/img/yRRLeuTQ3EePZbpD.jpg" width="240" alt="Quoting plumbing jobs with ChatGPT Skydive, Claude, and VibeQuote"></a><br>
+<b><a href="https://x.com/SemmonsMax/status/2134040862262988831">Quoting plumbing jobs with ChatGPT Skydive, Claude, and VibeQuote</a></b><br>
+A 6.5-minute real-world small-business demo showing ChatGPT Skydive paired with Claude and a custom quoting web app to prepare job quotes for a plumbing company.<br>
+<sub>一段约 6 分半的真实小微企业工作流演示，结合 ChatGPT Skydive、Claude 与自定义报价工具为管道维修业务快速生成工单报价。</sub><br>
+<a href="https://x.com/SemmonsMax">@SemmonsMax</a>
+<br><a href="https://x.com/SemmonsMax/status/2134040862262988831">Post</a> · <a href="https://vibequote.maxbetnz.chatgpt.site/">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="Turning 358 audit files into six work papers in audit software"></a><br>
 <b><a href="https://x.com/lindenxma/status/2132727866882466001">Turning 358 audit files into six work papers in audit software</a></b><br>
@@ -229,6 +238,8 @@ The author asked Skydive to act as an investment banker and prepare a mock acqui
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="Finding an AI post on X and drafting an optimistic reply"></a><br>
@@ -238,5 +249,15 @@ The author had Skydive open the browser, go to X, scroll until it found a tweet 
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="yt-smart-robots-manage-youtube-channel"></a>
+<a href="https://www.youtube.com/watch?v=IsG_1deRjAU"><img src="https://i.ytimg.com/vi/IsG_1deRjAU/hqdefault.jpg" width="240" alt="Letting ChatGPT Skydive manage a YouTube channel"></a><br>
+<b><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">Letting ChatGPT Skydive manage a YouTube channel</a></b><br>
+Hands-on video walkthrough handing YouTube channel management tasks over to ChatGPT Skydive.<br>
+<sub>实测演示将 YouTube 频道的日常管理操作交给 ChatGPT Skydive 处理。</sub><br>
+<a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
+<br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

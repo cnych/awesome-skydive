@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-13 works. This page shows 13.
+14 works. This page shows 14.
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ An open-source macOS voice and screen agent that describes itself as an alternat
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="tool-localdive"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/EschatiaLabs/localdive">localdive: the #1 fully local, free and open source alternative to OpenAI Skydive</a></b><br>
+The #1 fully local, free and open source alternative to OpenAI Skydive. Voice assistant for macOS, Windows and Linux that listens, answers, points and clicks with local models thr…<br>
+<sub>排名第一的完全本地、免费开源 OpenAI Skydive 替代方案。适用于 macOS、Windows 和 Linux 的语音助手，用本机运行的模型倾听、回答并完成任务。</sub><br>
+<a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
+<br><a href="https://github.com/EschatiaLabs/localdive">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/1510207073/skydive-bridge">Skydive Bridge: Codex hands a UI task to Skydive and checks the result</a></b><br>
@@ -84,6 +93,8 @@ An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a 
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Open-source ~17 MB Rust desktop agent for Linux, Windows, and macOS (no Electron
 <a href="https://github.com/lymvista">@lymvista</a>
 <br><a href="https://github.com/lymvista/DeskDive">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-jetstream-local-visual-control"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ Open-source desktop control agent for macOS, Windows, and Linux supporting voice
 <a href="https://github.com/saadkamal">@saadkamal</a>
 <br><a href="https://github.com/saadkamal/opensky">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mac-cli"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ A native macOS CLI that gives ChatGPT Skydive a task from a shell-capable agent 
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/skydive-mac-cli">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS"></a><br>
@@ -133,7 +142,6 @@ Free, open-source macOS voice-and-screen agent built natively in Swift and Rust;
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

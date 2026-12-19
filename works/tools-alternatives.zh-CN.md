@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 13 条。本页 13 条。
+共 14 条。本页 14 条。
 
 <table>
 <tr>
@@ -67,6 +67,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="tool-localdive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/EschatiaLabs/localdive">localdive：排名第一的完全本地、免费开源 OpenAI Skydive 替代方案</a></b><br>
+排名第一的完全本地、免费开源 OpenAI Skydive 替代方案。适用于 macOS、Windows 和 Linux 的语音助手，用本机运行的模型倾听、回答并完成任务。<br>
+<sub>The #1 fully local, free and open source alternative to OpenAI Skydive. Voice assistant for macOS, Windows and Linux that listens, answers, points and clicks with local models thr…</sub><br>
+<a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
+<br><a href="https://github.com/EschatiaLabs/localdive">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/1510207073/skydive-bridge">Skydive Bridge：Codex 把界面任务交给 Skydive 并核对结果</a></b><br>
@@ -84,6 +93,8 @@
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@
 <a href="https://github.com/lymvista">@lymvista</a>
 <br><a href="https://github.com/lymvista/DeskDive">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-jetstream-local-visual-control"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@
 <a href="https://github.com/saadkamal">@saadkamal</a>
 <br><a href="https://github.com/saadkamal/opensky">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mac-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/skydive-mac-cli">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki：仅约 9 MB 的 Swift + Rust 原生 macOS 开源 Skydive 替代品"></a><br>
@@ -133,7 +142,6 @@
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

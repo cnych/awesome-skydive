@@ -1314,7 +1314,7 @@ The author had Skydive write a small program to measure its own reaction speed. 
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 9 of 13.
+Open-source alternatives and related tools. Showing 9 of 14.
 
 <table>
 <tr>
@@ -1386,6 +1386,15 @@ An open-source macOS voice and screen agent that describes itself as an alternat
 <br><a href="https://github.com/walidboulanouar/freefall">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="tool-localdive"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/EschatiaLabs/localdive">localdive: the #1 fully local, free and open source alternative to OpenAI Skydive</a></b><br>
+The #1 fully local, free and open source alternative to OpenAI Skydive. Voice assistant for macOS, Windows and Linux that listens, answers, points and clicks with local models thr…<br>
+<sub>排名第一的完全本地、免费开源 OpenAI Skydive 替代方案。适用于 macOS、Windows 和 Linux 的语音助手，用本机运行的模型倾听、回答并完成任务。</sub><br>
+<a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
+<br><a href="https://github.com/EschatiaLabs/localdive">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/1510207073/skydive-bridge">Skydive Bridge: Codex hands a UI task to Skydive and checks the result</a></b><br>
@@ -1394,19 +1403,10 @@ An experimental, unofficial local MCP server that lets Codex hand a short task t
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="tool-skydive-mcp-zaiqltd"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://github.com/zaiqltd/skydive-mcp">skydive-mcp: MCP clients hand tasks to Skydive on a Mac</a></b><br>
-An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a text task to Skydive in the ChatGPT app for Mac and get back what Skydive reports. The README shows…<br>
-<sub>一个 MCP 服务器，让 Claude、Claude Code、Cursor 等 MCP 客户端把文字任务发给 Mac 版 ChatGPT 应用中的 Skydive，并取回 Skydive 报告的结果。README 展示了一段实录：Claude Code 让 Skydive 在计算器里计算 123 × 456。</sub><br>
-<a href="https://github.com/zaiqltd">@zaiqltd</a>
-<br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 13](works/tools-alternatives.md)
+[All 14](works/tools-alternatives.md)
 
 <a id="community"></a>
 

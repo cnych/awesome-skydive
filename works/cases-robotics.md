@@ -4,7 +4,7 @@
 
 Robotics, simulation, and hardware demos.
 
-20 works. This page shows 20.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ A team tested whether Skydive could drive their Voxel robot in trash sorting usi
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-ryanrahman360-taku-dj-isaac-sim-21344313"></a>
+<a href="https://x.com/ryanrahman360/status/2134431346173100149"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412317504757760/img/QVPMWZexhQlmg1q2.jpg" width="240" alt="Turning the Taku robot into a DJ in NVIDIA Isaac Sim from a single prompt"></a><br>
+<b><a href="https://x.com/ryanrahman360/status/2134431346173100149">Turning the Taku robot into a DJ in NVIDIA Isaac Sim from a single prompt</a></b><br>
+Demo using OpenAI Skydive to drive a simulated Taku robot through an entire DJ set in NVIDIA Isaac Sim from one typed prompt, coordinating Dex's two hands to roll bass off one tra…<br>
+<sub>使用 OpenAI Skydive 在 NVIDIA Isaac Sim 中控制 Taku 机器人的演示：仅输入一条提示词，Skydive 便自主操控 Dex 双手完成整段打碟过渡（一手拉低低音，另一手同步切入下一首）。</sub><br>
+<a href="https://x.com/ryanrahman360">@ryanrahman360</a>
+<br><a href="https://x.com/ryanrahman360/status/2134431346173100149">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
 <a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="Controlling a real robot arm through a browser"></a><br>
 <b><a href="https://x.com/coksi_pella/status/2133070779948700012">Controlling a real robot arm through a browser</a></b><br>
@@ -142,6 +151,8 @@ The author says Skydive drove a humanoid robot zero-shot from one sentence, seei
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="Two simulated robot arms play “Country Roads” on a piano"></a><br>
@@ -151,8 +162,6 @@ The author shows Skydive playing “Country Roads” on a piano with two robot a
 <a href="https://x.com/huxiao93612565">@huxiao93612565</a>
 <br><a href="https://x.com/huxiao93612565/status/2132895861688488004">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
 <a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="Teleoperating a wheeled quadruped outdoors"></a><br>
@@ -171,6 +180,8 @@ With no suitable robot at hand, the author built an RC car in a simulator and te
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="Sorting a yellow block into a bin in a custom simulator"></a><br>
@@ -180,8 +191,6 @@ Before buying hardware, the author had GPT-6.3 Astra code a simulator to test Sk
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>No still preview</em></p>
@@ -200,6 +209,5 @@ A project where Skydive controls a simulated ARX X5 dual-arm robot in RoboDojo t
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

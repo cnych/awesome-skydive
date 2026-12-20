@@ -4,10 +4,20 @@
 
 公开的提示词或语音指令。
 
-共 7 条。本页 7 条。
+共 10 条。本页 10 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-konemuted-xqc-paint-3d-chessboard-21344360"></a>
+<a href="https://x.com/konemuted/status/2134436017944002766"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435595393146880/img/mBnwZXxT5ULA99cj.jpg" width="240" alt="Windows 实测：让 Skydive 在画图里手绘 3D 国际象棋并给棋子加上笑脸"></a><br>
+<b><a href="https://x.com/konemuted/status/2134436017944002766">Windows 实测：让 Skydive 在画图里手绘 3D 国际象棋并给棋子加上笑脸</a></b><br>
+主播 xQc 在 Windows 直播测试 Skydive 的热门片段：让它在系统画图中绘制 3D 国际象棋棋盘，追加提示让棋子「更有生命力」后，Skydive 直接给棋子画上了笑脸。<br>
+<sub>Livestream clip of xQc asking Skydive on Windows to draw a 3D chessboard in Microsoft Paint and then make the pieces 'more alive', prompting Skydive to draw smiley faces onto the…</sub><br>
+<a href="https://x.com/konemuted">@konemuted</a>
+<br><a href="https://x.com/konemuted/status/2134436017944002766">原帖</a> · 2026-12-19
+<details><summary>提示词</summary><p>Create a 3D chessboard using Paint; make the pieces more alive</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-personal-software-tutor-prompt-for-any-app-21334050"></a>
 <p><em>无静帧预览</em></p>
@@ -28,6 +38,8 @@
 <br><a href="https://x.com/laska2005/status/2132772063903440946">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>无静帧预览</em></p>
@@ -38,8 +50,6 @@
 <br><a href="https://x.com/Stanleysobest/status/2133574056045904267">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="在屏幕上显示进度、标记点击位置和后台处理多任务的指令"></a><br>
@@ -60,6 +70,8 @@
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">原帖</a> · 2026-12-14
 <details><summary>提示词</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-robot-use"></a>
 <a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="240" alt="Skydive-Robot-Use：方块分拣和开微波炉门的提示词"></a><br>
@@ -70,8 +82,6 @@
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">原帖</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">演示</a> · 2026-12-15
 <details><summary>提示词</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令"></a><br>
@@ -80,6 +90,28 @@
 <sub>Curated prompt library of 25+ voice, Show Mode, and silent commands structured with explicit scope, read-only/draft-only boundaries, and stop triggers (Confirm / Esc×2) to avoid m…</sub><br>
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
+<a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
+<b><a href="https://x.com/esorhjy/status/2134428112540803440">7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP</a></b><br>
+7 分钟 Windows 实录演示：涵盖 Google 表格枢轴分析表教学、中文口述改 Google 简报（改坏后要求恢复时 Skydive 自主找到原稿贴回）、双窗口并排，以及观察作者操作 Evernote 自动整理教学 SOP 并实测额度消耗。<br>
+<sub>Seven-minute Chinese hands-on Windows demo covering Google Sheets pivot-table coaching, voice-directed Google Slides edits where Skydive automatically recovers an earlier slide fr…</sub><br>
+<a href="https://x.com/esorhjy">@esorhjy</a>
+<br><a href="https://x.com/esorhjy/status/2134428112540803440">原帖</a> · 2026-12-19
+<details><summary>提示词</summary><p>算了，回到最原本的版本。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
+<a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况"></a><br>
+<b><a href="https://x.com/heyfabrika/status/2134456072261742756">让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况</a></b><br>
+生活与商业场景实测视频：让 Skydive 自主浏览 Facebook Marketplace 二手车信息，播放并聆听发动机视频音频，辅助判断哪些车源值得入手。<br>
+<sub>Video demo asking Skydive to browse used-car listings on Facebook Marketplace, listen to engine videos, and evaluate which vehicles look worth buying.</sub><br>
+<a href="https://x.com/heyfabrika">@heyfabrika</a>
+<br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
+<details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

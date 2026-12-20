@@ -4,7 +4,7 @@
 
 教程与上手指南。
 
-共 7 条。本页 7 条。
+共 9 条。本页 9 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <br><a href="https://x.com/Mileson07/status/2132704898563371235">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-reed2034-skydive-9-cases-12-prompts-21342856"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Reed_2034/status/2134285687398773153">Skydive 中文实用指南：9 个实战案例、12 条可复制提示词与额度技巧</a></b><br>
+中文长文整理：汇总 9 个 Skydive 实战场景、12 条可直接复制的提示词，以及开启方式、操作技巧和每周额度说明。<br>
+<sub>Chinese X Article compiling 9 practical Skydive workflows, 12 ready-to-copy prompts, activation steps, usage tips, and weekly allowance rules.</sub><br>
+<a href="https://x.com/Reed_2034">@Reed_2034</a>
+<br><a href="https://x.com/Reed_2034/status/2134285687398773153">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
 <a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="免手操作制作一份六页的 Skydive 指南"></a><br>
 <b><a href="https://x.com/ario/status/2132622350202122562">免手操作制作一份六页的 Skydive 指南</a></b><br>
@@ -55,6 +64,8 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="指南：如何用 ChatGPT Skydive 操控 Mac"></a><br>
@@ -64,8 +75,6 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://flaviocopes.com">@Flavio Copes</a>
 <br><a href="https://flaviocopes.com/skydive">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
@@ -75,7 +84,14 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
 <br><a href="https://www.techrabbit.biz/50922">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-planktonlab-windows-skydive-starter-21343354"></a>
+<a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="ChatGPT Windows 版 Skydive 初体验与零基础上手教程（含 Plus 限时体验）"></a><br>
+<b><a href="https://x.com/plankton_lab/status/2134335442569052237">ChatGPT Windows 版 Skydive 初体验与零基础上手教程（含 Plus 限时体验）</a></b><br>
+Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户端更新、Windows/Mac 系统权限开启步骤，以及 Plus 用户每周 1 小时限时体验资格说明。<br>
+<sub>Step-by-step Chinese starter guide written after the Windows rollout: updating the ChatGPT desktop app on Windows 10/11 or macOS 26+, granting screen and microphone permissions, a…</sub><br>
+<a href="https://x.com/plankton_lab">@plankton_lab</a>
+<br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
+</td>
 </tr>
 </table>

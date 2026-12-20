@@ -4,7 +4,7 @@
 
 失败案例、额度与能力边界。
 
-共 16 条。本页 16 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-drahirt-xqc-tts-voice-injection-21344537"></a>
+<a href="https://x.com/drahirt/status/2134453701267923371"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453452432400384/img/BJIE-z5TvsskZacd.jpg" width="240" alt="语音提示词注入翻车现场：直播观众花 5 美元发语音弹幕险些让 Skydive 重启电脑"></a><br>
+<b><a href="https://x.com/drahirt/status/2134453701267923371">语音提示词注入翻车现场：直播观众花 5 美元发语音弹幕险些让 Skydive 重启电脑</a></b><br>
+真实安全隐患案例：xQc 在 Windows 直播测试 Skydive 时，观众花 5 美元发送 TTS 语音弹幕指令要求重启电脑，未做声纹校验的 Skydive 立刻响应准备执行，凸显外放/语音会议场景下的隔空注入风险。<br>
+<sub>Livestream security failure clip showing a viewer paying $5 for a text-to-speech alert instructing an active Skydive session to turn off/restart xQc's Windows PC—highlighting the…</sub><br>
+<a href="https://x.com/drahirt">@drahirt</a>
+<br><a href="https://x.com/drahirt/status/2134453701267923371">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/lawery_rolin/status/2132739471351366059">查邮件回邮件体验一般，因为它会和用户抢鼠标</a></b><br>
@@ -113,6 +122,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/lawery_rolin">@lawery_rolin</a>
 <br><a href="https://x.com/lawery_rolin/status/2132739471351366059">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
 <a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest 模式额度拆解：每周可用时长从 25 小时骤降至 2.7 小时"></a><br>
@@ -122,8 +133,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
 <br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
 <br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-silksong-stress-test-skydive-never-reached-the-first-boss-469b9e50"></a>
 <a href="https://x.com/ycaophysics/status/2133253907912720854"><img src="https://pbs.twimg.com/amplify_video_thumb/2133253604697886720/img/b3SRSbg2YxuVXGUK.jpg" width="240" alt="空洞骑士：丝之歌压力测试：Skydive 没能到达第一个 Boss"></a><br>
@@ -151,8 +162,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/ycaophysics">@ycaophysics</a>
 <br><a href="https://x.com/ycaophysics/status/2133253907912720854">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ebay-purchase-loop-heard-over-speakers-blocked-21337160"></a>
 <a href="https://x.com/nathanclement/status/2133716021391528290"><img src="https://pbs.twimg.com/amplify_video_thumb/2133715881050173440/img/y0UlBoB3lhRqjasi.jpg" width="240" alt="Skydive 剪辑时听到回放语音试图二次下单 eBay，触发风险拦截"></a><br>
@@ -161,6 +170,26 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <sub>After buying a $7 phone stand on eBay via Google Pay by voice, Skydive heard the playback over speakers while editing the video and tried to buy another before OpenAI blocked it a…</sub><br>
 <a href="https://x.com/nathanclement">@nathanclement</a>
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="x-skashiwakura-plus-quota-listening-tip-21344197"></a>
+<a href="https://x.com/s_kashiwakura/status/2134419799069597886"><img src="https://pbs.twimg.com/amplify_video_thumb/2134419735936933888/img/VtZmQ_b8RQ1LZtiE.jpg" width="240" alt="Plus 限时体验避坑提醒：即使保持沉默，只要开着监听仍会消耗每周 1 小时额度"></a><br>
+<b><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Plus 限时体验避坑提醒：即使保持沉默，只要开着监听仍会消耗每周 1 小时额度</a></b><br>
+日文实测总结 ChatGPT Plus 限时每周 1 小时 Skydive 体验规则（截至 1 月 2 日）：额度每 7 天重置且不结转，同时提醒即便不说话，只要处于监听状态依然会持续扣除时长。<br>
+<sub>Japanese breakdown of the ChatGPT Plus 1-hour/week Skydive holiday trial (through Jan 2), noting that unused time does not carry over and that staying silent while Skydive is acti…</sub><br>
+<a href="https://x.com/s_kashiwakura">@s_kashiwakura</a>
+<br><a href="https://x.com/s_kashiwakura/status/2134419799069597886">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-virus12601-windows-dual-gpu-fix-21344469"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Virus12601/status/2134446987760296016">Windows 排障：双显卡不匹配导致「无法连接到 Skydive」的解决方法</a></b><br>
+Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect to Skydive」，原因是屏幕走 AMD 核显而 Skydive 默认调用 NVIDIA 独显；将 Skydive 切换至 AMD 显卡并重启后即恢复正常。<br>
+<sub>Troubleshooting report for Windows laptops hitting 'Couldn't connect to Skydive' despite a working network: the display was driven by AMD integrated graphics while Skydive ran on…</sub><br>
+<a href="https://x.com/Virus12601">@Virus12601</a>
+<br><a href="https://x.com/Virus12601/status/2134446987760296016">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

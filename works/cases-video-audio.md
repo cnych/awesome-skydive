@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-23 works. This page shows 23.
+24 works. This page shows 24.
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ The author says OpenAI's Skydive edited this entire video by voice using Screen 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-drahirt-xqc-fl-studio-song-21344433"></a>
+<a href="https://x.com/drahirt/status/2134443319270772923"><img src="https://pbs.twimg.com/amplify_video_thumb/2134442833343815680/img/HFX5QtZNLCfK2E0r.jpg" width="240" alt="Producing a song in FL Studio with vocals while Skydive admits it can't hear its mix"></a><br>
+<b><a href="https://x.com/drahirt/status/2134443319270772923">Producing a song in FL Studio with vocals while Skydive admits it can't hear its mix</a></b><br>
+Clip of xQc handing full control of FL Studio to Skydive to produce a song and incorporate live vocals, ending with Skydive revealing it cannot actually hear the audio it is produ…<br>
+<sub>直播实测片段：xQc 将 FL Studio 完全交给 Skydive 操控编曲并亲自配唱人声，最后 Skydive 却表示自己其实听不到正在制作的音频。</sub><br>
+<a href="https://x.com/drahirt">@drahirt</a>
+<br><a href="https://x.com/drahirt/status/2134443319270772923">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-come-back-to-two-assistants-after-checking-another-app-437be0f7"></a>
 <a href="https://x.com/fumanpnp/status/2132620358641713202"><img src="https://pbs.twimg.com/amplify_video_thumb/2132620067447963648/img/T_RrbW2IcGEuQI0j.jpg" width="240" alt="Annotating a YouTube retention curve"></a><br>
 <b><a href="https://x.com/fumanpnp/status/2132620358641713202">Annotating a YouTube retention curve</a></b><br>
@@ -142,6 +151,8 @@ The Japanese author says Skydive did a fairly good job transcribing the lyrics o
 <a href="https://x.com/EnJoyTohsan">@EnJoyTohsan</a>
 <br><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-go-from-spotlight-to-a-deep-house-playlist-76d374ed"></a>
 <a href="https://x.com/gheeunit/status/2132590886454501603"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590555041263616/img/89cwXH8r-o0sA36W.jpg" width="240" alt="Finding and playing a deep house playlist in Apple Music"></a><br>
@@ -151,8 +162,6 @@ The author's first minute with Skydive shows Spotlight opening, a deep house sea
 <a href="https://x.com/gheeunit">@gheeunit</a>
 <br><a href="https://x.com/gheeunit/status/2132590886454501603">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="Opening Ableton Live and starting a track"></a><br>
@@ -171,6 +180,8 @@ The Japanese author prepared a YouTube upload together with Skydive, from upload
 <a href="https://x.com/danielvoTech">@danielvoTech</a>
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="Playing a virtual piano and speeding up when interrupted"></a><br>
@@ -180,8 +191,6 @@ In a live test, Skydive plays a virtual piano, and Peter interrupts mid-song wit
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="Reading a skeptical live comment and answering aloud via ElevenLabs"></a><br>
@@ -200,6 +209,8 @@ The Japanese author had Skydive edit iPhone Apple Log footage in DaVinci Resolve
 <a href="https://x.com/toecheese">@toecheese</a>
 <br><a href="https://x.com/toecheese/status/2132756397737853277">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-installing-apps-recording-joining-and-masking-a-video-by-voi-a3a97cb9"></a>
 <a href="https://x.com/88_habit/status/2133336654140277204"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332868835536896/img/fzlxN_ytSfODEcmu.jpg" width="240" alt="Installing apps, recording, joining and masking a video by voice"></a><br>
@@ -209,8 +220,6 @@ The author asked Skydive by voice only to install Aqua Voice, record the screen,
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
 <a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="Editing and color-correcting a video in Premiere Pro in 25 minutes"></a><br>
@@ -229,6 +238,5 @@ Mark Spencer (Ripple Training) demonstrates editing inside Final Cut Pro hands-f
 <a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
 <br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">Post</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

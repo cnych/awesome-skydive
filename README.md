@@ -260,7 +260,7 @@ The photographer says this post was made without touching anything, by voice onl
 
 ### Cases: Video & Audio
 
-Video editing, camera capture, and audio work. Showing 9 of 24.
+Video editing, camera capture, and audio work. Showing 9 of 26.
 
 <table>
 <tr>
@@ -352,13 +352,13 @@ The author asked Skydive, together with OpenAI's GPT-6.3 Astra, to remove a mic 
 </tr>
 </table>
 
-[All 24](works/cases-video-audio.md)
+[All 26](works/cases-video-audio.md)
 
 <a id="cases-dev"></a>
 
 ### Cases: Dev & Testing
 
-Development, debugging, and testing. Showing 9 of 19.
+Development, debugging, and testing. Showing 9 of 21.
 
 <table>
 <tr>
@@ -450,7 +450,7 @@ Because Apple has no Mac app to control Apple TV, the author told Skydive to hav
 </tr>
 </table>
 
-[All 19](works/cases-dev.md)
+[All 21](works/cases-dev.md)
 
 <a id="cases-learning-a11y"></a>
 
@@ -652,7 +652,7 @@ The Japanese author says Skydive applied for and received roughly ¥16,000 worth
 
 ### Cases: Games
 
-Games and tabletop play. Showing 9 of 18.
+Games and tabletop play. Showing 9 of 19.
 
 <table>
 <tr>
@@ -675,6 +675,17 @@ The author gave Skydive an app to interact in 3D around their apartment. They pl
 <br><a href="https://x.com/h4nkdog/status/2132846356817485995">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-awk20000-xqc-tetris-ban-skydive-21347615"></a>
+<a href="https://x.com/Awk20000/status/2134761506667708662"><img src="assets/previews/x-awk20000-xqc-tetris-ban-skydive-21347615.gif" width="240" alt="xQc talks with Skydive after getting banned in Tetris for using a bot"></a><br>
+<b><a href="https://x.com/Awk20000/status/2134761506667708662">xQc talks with Skydive after getting banned in Tetris for using a bot</a></b><br>
+Viral livestream clip of xQc having a comedic heart-to-heart conversation with Skydive right after getting banned in Tetris because bots are not allowed.<br>
+<sub>热门直播片段：主播 xQc 让 Skydive 代打俄罗斯方块被判机器人封禁后，和 Skydive 展开了一段幽默的“谈心”对话。</sub><br>
+<a href="https://x.com/Awk20000">@Awk20000</a>
+<br><a href="https://x.com/Awk20000/status/2134761506667708662">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-discussinglive-xqc-geoguessr-korea-21344352"></a>
 <a href="https://x.com/DiscussingLive/status/2134435210594771254"><img src="assets/previews/x-discussinglive-xqc-geoguessr-korea-21344352.gif" width="240" alt="Playing GeoGuessr live and pinning South Korea within 6.9 miles in under 15 seconds"></a><br>
 <b><a href="https://x.com/DiscussingLive/status/2134435210594771254">Playing GeoGuessr live and pinning South Korea within 6.9 miles in under 15 seconds</a></b><br>
@@ -683,8 +694,6 @@ Clip of Skydive playing GeoGuessr on xQc's livestream, reading a street sign in 
 <a href="https://x.com/DiscussingLive">@DiscussingLive</a>
 <br><a href="https://x.com/DiscussingLive/status/2134435210594771254">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-chess-with-silent-speech-input-66604e04"></a>
 <a href="https://x.com/ashayathalye/status/2132665799538299304"><img src="assets/previews/x-play-chess-with-silent-speech-input-66604e04.gif" width="240" alt="Hands-free chess with silent speech and Skydive"></a><br>
@@ -703,6 +712,8 @@ The author asks Skydive to beat Minecraft. In episode 1 it crafts quickly, gives
 <a href="https://x.com/MrTacticalX">@MrTacticalX</a>
 <br><a href="https://x.com/MrTacticalX/status/2132605060572230111">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96"></a>
 <a href="https://x.com/bijanbowen/status/2133357867231224262"><img src="assets/previews/x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96.gif" width="240" alt="Skydive at max speed plays PvP in Old School RuneScape"></a><br>
@@ -712,8 +723,6 @@ The author posts a video of OpenAI Skydive, set to max speed, playing PvP in Old
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2133357867231224262">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3"></a>
 <a href="https://x.com/riku720720/status/2132655185625563298"><img src="assets/previews/x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3.gif" width="240" alt="Operating a mirrored Android phone, switching from 2048 to Minesweeper"></a><br>
@@ -732,19 +741,10 @@ altryne shares a thread of five things found while live testing Skydive with pet
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623104543424826">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top">
-<a id="x-play-the-agent-through-an-endgame-8a2d0ab1"></a>
-<a href="https://x.com/rhonin/status/2132625655229739243"><img src="assets/previews/x-play-the-agent-through-an-endgame-8a2d0ab1.gif" width="240" alt="A full chess game against Skydive, won by the human"></a><br>
-<b><a href="https://x.com/rhonin/status/2132625655229739243">A full chess game against Skydive, won by the human</a></b><br>
-The player, rated about 1750 Elo, says they played a full game against Skydive and won in the end.<br>
-<sub>这位等级分约 1750 的棋手说，自己和 Skydive 下完了整盘棋，最后赢了。</sub><br>
-<a href="https://x.com/rhonin">@rhonin</a>
-<br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[All 18](works/cases-games.md)
+[All 19](works/cases-games.md)
 
 <a id="cases-robotics"></a>
 
@@ -1044,7 +1044,7 @@ Step-by-step Chinese starter guide written after the Windows rollout: updating t
 
 ## Prompts & Voice Commands
 
-Public prompts or voice commands. Showing 8 of 10.
+Public prompts or voice commands. Showing 9 of 11.
 
 <table>
 <tr>
@@ -1059,6 +1059,16 @@ Livestream clip of xQc asking Skydive on Windows to draw a 3D chessboard in Micr
 <details><summary>Prompt</summary><p>Create a 3D chessboard using Paint; make the pieces more alive</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-argona0x-codex-astra-skydive-jarvis-prompt-21347480"></a>
+<a href="https://x.com/Argona0x/status/2134748018255466904"><img src="assets/previews/x-argona0x-codex-astra-skydive-jarvis-prompt-21347480.gif" width="240" alt="Brain-to-Hands setup prompt: wiring Codex (GPT-6.3 Astra) to Skydive with checkpoints"></a><br>
+<b><a href="https://x.com/Argona0x/status/2134748018255466904">Brain-to-Hands setup prompt: wiring Codex (GPT-6.3 Astra) to Skydive with checkpoints</a></b><br>
+Copy-paste Codex setup prompt and architecture connecting GPT-6.3 Astra (persistent mode) to OpenAI Skydive via skydive-cli or MCP, adding a Brain-to-Hands routing policy, three v…<br>
+<sub>可直接粘贴到 Codex 的配置提示词与架构方案：用 GPT-6.3 Astra 持久模式当大脑、skydive-cli/MCP 调 Skydive 当双手，并在 AGENTS.md 中写入三级检查点与发送/付款/删除前的人工确认门禁。</sub><br>
+<a href="https://x.com/Argona0x">@Argona0x</a>
+<br><a href="https://x.com/Argona0x/status/2134748018255466904">Post</a> · 2026-12-20
+<details><summary>Prompt</summary><p>Wire my Codex workspace so GPT-6.3 Astra can call OpenAI Skydive directly as a real Jarvis loop:<br>1. Detect my OS and install the right screen bridge:<br>&gt; On macOS with official Skydive: install Wangnov/skydive-cli (brew install wangnov/tap/skydive-cli) and run its Codex skill installer (https://install-skill.sh codex)<br>&gt; On Windows, Linux, or for cursor-free background mode: wire freefall mcp in ~/.codex/config.toml or run deskdive connect codex<br>2. Add a Brain -&gt; Hands routing policy to AGENTS.md:<br>&gt; Keep research, file parsing, code, and multi-step planning inside GPT-6.3 Astra with a time-based constraint per stage<br>&gt; Dispatch visual and no-API apps (Excel, Figma, Premiere, browsers, mirrored iPhone) to Skydive via skydive frame &lt;bundle_id&gt; &quot;&lt;step&gt;&quot; or MCP<br>&gt; Never send vague goals to Skydive: pass one verified checklist with exact field labels and stop rules first<br>3. Lock three automatic Astra checkpoints:<br>&gt; Verify the numbered plan before the first Skydive call<br>&gt; Escalate back to Astra automatically if the same UI action fails twice<br>&gt; Inspect the returned window screenshot with Astra before marking any task complete<br>4. Enforce a hard human Confirm gate:<br>&gt; Pause immediately before Send, Pay, Post, Submit, or Delete and wait for my explicit yes<br>Show every install command and AGENTS.md / config diff first. Do not run installs or touch any live app until confirmed</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="assets/previews/x-custom-instructions-for-a-blind-user-live-speech.gif" width="240" alt="Custom instructions so Skydive talks back to a blind user via Live Speech"></a><br>
 <b><a href="https://x.com/laska2005/status/2132772063903440946">Custom instructions so Skydive talks back to a blind user via Live Speech</a></b><br>
@@ -1068,6 +1078,8 @@ The author shares a setup for a blind mentor: turn on macOS Live Speech, then pa
 <br><a href="https://x.com/laska2005/status/2132772063903440946">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
@@ -1078,8 +1090,6 @@ The Japanese author lists instructions that worked well: show the request as on-
 <br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
 <a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="Hyper key app shortcuts stored in Skydive custom instructions"></a><br>
@@ -1100,6 +1110,8 @@ A MuJoCo Panda simulation with control panels for humans and desktop agents such
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
 <details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub Prompt Library: 25+ safe voice, Show Mode &amp; silent commands"></a><br>
@@ -1109,8 +1121,6 @@ Curated prompt library of 25+ voice, Show Mode, and silent commands structured w
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="assets/previews/x-esorhjy-windows-slides-sheets-evernote-sop-21344281.gif" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
@@ -1131,17 +1141,16 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 10](works/prompts.md)
+[All 11](works/prompts.md)
 
 <a id="failures-limits"></a>
 
 ### Failures & Limits
 
-Failures, quotas, and capability limits. Showing 9 of 19.
+Failures, quotas, and capability limits. Showing 9 of 22.
 
 <table>
 <tr>
@@ -1175,6 +1184,15 @@ The author shares a short demo of Skydive's speed, moving from X to a YouTube li
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-singulantchain-stop-not-permission-boundary-21344820"></a>
+<a href="https://x.com/SingulantChain/status/2134482040162779350"><img src="https://pbs.twimg.com/media/HZ8z9trXsAABCk9.jpg" width="240" alt="Security critique: “Stop it at any time” is not a permission boundary"></a><br>
+<b><a href="https://x.com/SingulantChain/status/2134482040162779350">Security critique: “Stop it at any time” is not a permission boundary</a></b><br>
+Security analysis pointing out that as Skydive rolls out to Windows for Plus and Business Standard users, a live desktop agent inherits every logged-in app session and human super…<br>
+<sub>针对 Skydive 登陆 Windows 的安全评论：桌面级 Agent 默认继承所有已登录应用的会话权限，仅靠人工肉眼盯屏与“随时停止”并不能替代真正的权限边界。</sub><br>
+<a href="https://x.com/SingulantChain">@SingulantChain</a>
+<br><a href="https://x.com/SingulantChain/status/2134482040162779350">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
 <a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="Skydive asks before continuing once weekly usage hits 50%"></a><br>
 <b><a href="https://x.com/taromatsumura/status/2132769714489434292">Skydive asks before continuing once weekly usage hits 50%</a></b><br>
@@ -1183,6 +1201,17 @@ While migrating a group of websites away from Lolipop!, the author says Skydive,
 <a href="https://x.com/taromatsumura">@taromatsumura</a>
 <br><a href="https://x.com/taromatsumura/status/2132769714489434292">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="x-shin1-0308-cam-software-knowledge-bottleneck-21344610"></a>
+<a href="https://x.com/shin1_0308/status/2134461031485513744"><img src="https://pbs.twimg.com/media/HZ8g_d4asAIvW-e.jpg" width="240" alt="CAM software test: why Skydive lags behind CLI agents on large domain knowledge"></a><br>
+<b><a href="https://x.com/shin1_0308/status/2134461031485513744">CAM software test: why Skydive lags behind CLI agents on large domain knowledge</a></b><br>
+Hands-on test driving CAM software with Skydive: reading large volumes of technical reference data page-by-page via GUI is slow compared to CLI agents like Claude Code or Codex th…<br>
+<sub>使用 Skydive 操作 CAM 专业软件的实测反馈：需要读取大量专业知识数据时，Skydive 只能像翻书一样逐页浏览，效率远不如可直接把命令结果载入上下文的 Claude Code/Codex 类 CLI Agent。</sub><br>
+<a href="https://x.com/shin1_0308">@shin1_0308</a>
+<br><a href="https://x.com/shin1_0308/status/2134461031485513744">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
 <a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="assets/previews/x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d.gif" width="240" alt="Marking callouts on a mock drawing: still slower than by hand"></a><br>
@@ -1201,8 +1230,6 @@ Michael Francis had Astra build a driving simulator and let Skydive control the 
 <a href="https://x.com/MFrancis107">@MFrancis107</a>
 <br><a href="https://x.com/MFrancis107/status/2132910988781367302">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-keep-up-with-a-moving-snake-3341ec22"></a>
 <a href="https://x.com/a_uselis/status/2132728311348330811"><img src="assets/previews/x-keep-up-with-a-moving-snake-3341ec22.gif" width="240" alt="Cannot play Snake in real time, and solved Sudoku via a web solver"></a><br>
@@ -1212,34 +1239,16 @@ The author says Skydive can't play Snake in real time yet, but was surprised it 
 <a href="https://x.com/a_uselis">@a_uselis</a>
 <br><a href="https://x.com/a_uselis/status/2132728311348330811">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-open-a-drawer-and-put-a-cube-inside-7dedfa8e"></a>
-<a href="https://x.com/PLUS_W8VE/status/2132810554477867477"><img src="assets/previews/x-open-a-drawer-and-put-a-cube-inside-7dedfa8e.gif" width="240" alt="RoboTwin dual-arm test with several failures"></a><br>
-<b><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">RoboTwin dual-arm test with several failures</a></b><br>
-The author tried Skydive on RoboTwin and found it impressive controlling two robot arms with the keyboard, but saw plenty of failure cases, suggesting it had not gotten used to th…<br>
-<sub>作者在 RoboTwin 上试用 Skydive，觉得它用键盘控制两条机械臂挺厉害，但也出现了不少失败案例，推测它还没适应这个身体。</sub><br>
-<a href="https://x.com/PLUS_W8VE">@PLUS_W8VE</a>
-<br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">Post</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="x-drahirt-xqc-tts-voice-injection-21344537"></a>
-<a href="https://x.com/drahirt/status/2134453701267923371"><img src="assets/previews/x-drahirt-xqc-tts-voice-injection-21344537.gif" width="240" alt="Voice prompt injection on livestream: $5 TTS donation tells Skydive to restart the PC"></a><br>
-<b><a href="https://x.com/drahirt/status/2134453701267923371">Voice prompt injection on livestream: $5 TTS donation tells Skydive to restart the PC</a></b><br>
-Livestream security failure clip showing a viewer paying $5 for a text-to-speech alert instructing an active Skydive session to turn off/restart xQc's Windows PC—highlighting the…<br>
-<sub>真实安全隐患案例：xQc 在 Windows 直播测试 Skydive 时，观众花 5 美元发送 TTS 语音弹幕指令要求重启电脑，未做声纹校验的 Skydive 立刻响应准备执行，凸显外放/语音会议场景下的隔空注入风险。</sub><br>
-<a href="https://x.com/drahirt">@drahirt</a>
-<br><a href="https://x.com/drahirt/status/2134453701267923371">Post</a> · 2026-12-20
-</td>
 </tr>
 </table>
 
-[All 19](works/failures-limits.md)
+[All 22](works/failures-limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ### Reviews & Comparisons
 
-Reviews and comparisons with other computer-use tools. Showing 9 of 26.
+Reviews and comparisons with other computer-use tools. Showing 9 of 27.
 
 <table>
 <tr>
@@ -1320,24 +1329,24 @@ The author recorded Skydive in real time, blurring parts of the screen, and says
 <br><a href="https://x.com/theaaron/status/2132700600861417835">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04"></a>
-<a href="https://x.com/Vincent_AINotes/status/2133074954057068798"><img src="assets/previews/x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04.gif" width="240" alt="Latency test: Skydive writes a small program to time its own clicks"></a><br>
-<b><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">Latency test: Skydive writes a small program to time its own clicks</a></b><br>
-The author had Skydive write a small program to measure its own reaction speed. With about 300 ms of network latency on the author's side, the fastest time from a dot appearing on…<br>
-<sub>作者让 Skydive 自己写了一个小程序，测它的反应速度。作者这边网络延迟约 300 毫秒，从屏幕上出现圆点到 Skydive 点中，最快 589 毫秒；连续点了 20 次全部命中，平均 959 毫秒。</sub><br>
-<a href="https://x.com/Vincent_AINotes">@Vincent_AINotes</a>
-<br><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">Post</a> · 2026-12-16
+<a id="x-andarkfomo-skydive-vs-4-oss-alternatives-21345519"></a>
+<a href="https://x.com/AndarkFomo/status/2134551974901149722"><img src="assets/previews/x-andarkfomo-skydive-vs-4-oss-alternatives-21345519.gif" width="240" alt="Comparison of OpenAI Skydive vs. its 4 largest open-source alternatives"></a><br>
+<b><a href="https://x.com/AndarkFomo/status/2134551974901149722">Comparison of OpenAI Skydive vs. its 4 largest open-source alternatives</a></b><br>
+Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four biggest open-source alternatives (including freefall and opensky), detailing hardware limits, previe…<br>
+<sub>梳理 OpenAI Skydive 的套餐与系统门槛，并逐一对比 freefall、opensky 等四款热门开源替代项目的硬件限制、跨平台状态及未签名安装包等实际注意事项。</sub><br>
+<a href="https://x.com/AndarkFomo">@AndarkFomo</a>
+<br><a href="https://x.com/AndarkFomo/status/2134551974901149722">Post</a> · 2026-12-20
 </td>
 </tr>
 </table>
 
-[All 26](works/reviews-comparisons.md)
+[All 27](works/reviews-comparisons.md)
 
 <a id="tools-alternatives"></a>
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 9 of 13.
+Open-source alternatives and related tools. Showing 9 of 17.
 
 <table>
 <tr>
@@ -1389,47 +1398,47 @@ Free, open-source macOS voice-and-screen agent built natively in Swift and Rust;
 <br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
-<a id="tool-opendyv"></a>
+<a id="tool-nvidia-noca"></a>
 <p><em>No still preview</em></p>
-<b><a href="https://github.com/OttoOps/opendyv">opendyv: a cross-platform native client for OpenAI Skydive</a></b><br>
-A native Rust client for OpenAI Skydive on Linux, Windows and macOS. It streams the screen to a Skydive session over WebRTC and turns the session's desktop commands into pointer a…<br>
-<sub>一个面向 Linux、Windows 和 macOS 的 OpenAI Skydive 原生 Rust 客户端。它通过 WebRTC 把屏幕画面传给 Skydive 会话，并把会话的桌面指令转成鼠标和键盘输入，支持 dry-run 模式。README 称其协议是从 macOS 版 Skydive 应用逆向得到的，目前是早期原型。</sub><br>
-<a href="https://github.com/OttoOps">@OttoOps</a>
-<br><a href="https://github.com/OttoOps/opendyv">Post</a> · 2026-12-14
+<b><a href="https://github.com/NVIDIA/NOCA">NVIDIA NOCA: Open computer-use agent for isolated desktop, browser, and terminal workflows</a></b><br>
+NVIDIA Open Computer Agent (NOCA), an open-source computer-use agent and CLI for running desktop, browser, and terminal workflows on isolated target machines rather than directly…<br>
+<sub>英伟达开源的 Computer-Use Agent 与 CLI 工具，支持在隔离目标机器上执行桌面、浏览器和终端工作流，相比直接在宿主机运行的 Skydive 更强调沙箱安全隔离。</sub><br>
+<a href="https://github.com/NVIDIA">@NVIDIA</a>
+<br><a href="https://github.com/NVIDIA/NOCA">Post</a> · 2026-12-20
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a id="tool-freefall"></a>
+<a id="tool-steelman-labs-open-skydive"></a>
 <p><em>No still preview</em></p>
-<b><a href="https://github.com/walidboulanouar/freefall">Freefall: an open-source voice and screen agent for macOS</a></b><br>
-An open-source macOS voice and screen agent that describes itself as an alternative to OpenAI Skydive and works with any model.<br>
-<sub>一个开源的 macOS 语音加屏幕代理，自称是 OpenAI Skydive 的替代品，可搭配任意模型使用。</sub><br>
-<a href="https://github.com/walidboulanouar">@walidboulanouar</a>
-<br><a href="https://github.com/walidboulanouar/freefall">Post</a> · 2026-12-15
+<b><a href="https://github.com/Steelman-Labs/open-skydive">Steelman-Labs/open-skydive: Open-source agentic voice control for macOS</a></b><br>
+Open-source macOS analog to OpenAI Skydive providing agentic voice control over desktop apps.<br>
+<sub>对标 OpenAI Skydive 的开源 macOS 语音控制项目，通过语音指令驱动 Agent 操作桌面应用。</sub><br>
+<a href="https://github.com/Steelman-Labs">@Steelman-Labs</a>
+<br><a href="https://github.com/Steelman-Labs/open-skydive">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
-<a id="tool-skydive-bridge"></a>
+<a id="tool-abuzar0013-spacedive"></a>
 <p><em>No still preview</em></p>
-<b><a href="https://github.com/1510207073/skydive-bridge">Skydive Bridge: Codex hands a UI task to Skydive and checks the result</a></b><br>
-An experimental, unofficial local MCP server that lets Codex hand a short task to Skydive on a Mac and get the result back in the same conversation. It uses macOS Accessibility to…<br>
-<sub>一个实验性的非官方本地 MCP 服务器，让 Codex 把简短任务交给 Mac 上的 Skydive，并在同一对话中取回结果。它通过 macOS 辅助功能向 Skydive 界面输入内容，README 介绍了一个实时验证演示：Skydive 输入随机验证码并点击 Verify。</sub><br>
-<a href="https://github.com/1510207073">@1510207073</a>
-<br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
+<b><a href="https://github.com/abuzar0013/spacedive">spacedive: Native Swift macOS voice computer-use agent over Gemini Live API</a></b><br>
+Native Swift open-source alternative to OpenAI Skydive for macOS using the Gemini Live API (BYOK) to watch your screen, click, type, scroll, and open apps by voice.<br>
+<sub>使用原生 Swift 编写的 OpenAI Skydive 开源平替，接入 Gemini Live API（自带 Key）实现实时看屏、语音点击、输入、滚动与打开 Mac 应用。</sub><br>
+<a href="https://github.com/abuzar0013">@abuzar0013</a>
+<br><a href="https://github.com/abuzar0013/spacedive">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="tool-skydive-mcp-zaiqltd"></a>
+<a id="tool-wangnov-skydive-cli"></a>
 <p><em>No still preview</em></p>
-<b><a href="https://github.com/zaiqltd/skydive-mcp">skydive-mcp: MCP clients hand tasks to Skydive on a Mac</a></b><br>
-An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a text task to Skydive in the ChatGPT app for Mac and get back what Skydive reports. The README shows…<br>
-<sub>一个 MCP 服务器，让 Claude、Claude Code、Cursor 等 MCP 客户端把文字任务发给 Mac 版 ChatGPT 应用中的 Skydive，并取回 Skydive 报告的结果。README 展示了一段实录：Claude Code 让 Skydive 在计算器里计算 123 × 456。</sub><br>
-<a href="https://github.com/zaiqltd">@zaiqltd</a>
-<br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
+<b><a href="https://github.com/Wangnov/skydive-cli">skydive-cli: Cross-platform CLI and Agent Skill to call OpenAI Skydive from Codex or Claude Code</a></b><br>
+Cross-platform CLI and Agent Skill (macOS and Windows x64) that lets Codex, Claude Code, Antigravity, and other AI agents invoke OpenAI Skydive directly with one-prompt setup.<br>
+<sub>支持 macOS 与 Windows x64 的跨平台 CLI 和 Agent Skill，让 Codex、Claude Code、Antigravity 等外部编程 Agent 直接调用 OpenAI Skydive 执行桌面操作。</sub><br>
+<a href="https://github.com/Wangnov">@Wangnov</a>
+<br><a href="https://github.com/Wangnov/skydive-cli">Post</a> · 2026-12-19
 </td>
 </tr>
 </table>
 
-[All 13](works/tools-alternatives.md)
+[All 17](works/tools-alternatives.md)
 
 <a id="community"></a>
 

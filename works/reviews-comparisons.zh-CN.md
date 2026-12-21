@@ -4,7 +4,7 @@
 
 评测与和其他 computer use 的对比。
 
-共 26 条。本页 26 条。
+共 27 条。本页 27 条。
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-andarkfomo-skydive-vs-4-oss-alternatives-21345519"></a>
+<a href="https://x.com/AndarkFomo/status/2134551974901149722"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134551958560088064/pu/img/kDc7TPaIzg17NVgW.jpg" width="240" alt="OpenAI Skydive 与四大高星开源平替横向对比（含系统与签名坑点）"></a><br>
+<b><a href="https://x.com/AndarkFomo/status/2134551974901149722">OpenAI Skydive 与四大高星开源平替横向对比（含系统与签名坑点）</a></b><br>
+梳理 OpenAI Skydive 的套餐与系统门槛，并逐一对比 freefall、opensky 等四款热门开源替代项目的硬件限制、跨平台状态及未签名安装包等实际注意事项。<br>
+<sub>Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four biggest open-source alternatives (including freefall and opensky), detailing hardware limits, previe…</sub><br>
+<a href="https://x.com/AndarkFomo">@AndarkFomo</a>
+<br><a href="https://x.com/AndarkFomo/status/2134551974901149722">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04"></a>
 <a href="https://x.com/Vincent_AINotes/status/2133074954057068798"><img src="https://pbs.twimg.com/amplify_video_thumb/2133074820019728384/img/PNglkVLYeXpO5Geb.jpg" width="240" alt="延迟实测：让 Skydive 自己写小程序测点击反应"></a><br>
 <b><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">延迟实测：让 Skydive 自己写小程序测点击反应</a></b><br>
@@ -142,6 +151,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/apunlisted">@apunlisted</a>
 <br><a href="https://x.com/apunlisted/status/2134065939217817955">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-qasimhammadai-five-skydive-clones-21338302"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/qasimhammadai">@qasimhammadai</a>
 <br><a href="https://x.com/qasimhammadai/status/2133830289604673982">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-techbithq-gemini-vs-skydive-21335559"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +180,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-fleagle-7-tasks"></a>
 <a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="用语音让 Skydive 完成七项任务：从 2048 到客户调研"></a><br>
@@ -180,8 +191,6 @@ Jason Fleagle 录下屏幕和语音，在自己的 Mac 上让 Skydive 尝试七�
 <a href="https://thejasonfleagle.com/author/jason-fleagle/">@Jason Fleagle</a>
 <br><a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-techradar-photoshop"></a>
 <a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds"><img src="https://cdn.mos.cms.futurecdn.net/w4ZxPPue3cEMSEY2JQLDkD-2000-80.jpg" width="240" alt="TechRadar 上手体验：不用键盘、用语音操作 Photoshop"></a><br>
@@ -200,6 +209,8 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <a href="https://www.davidmbitton.com/">@davidmbitton</a>
 <br><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-rdworld-skydive-17x-osworld-captcha"></a>
 <a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha"><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/skydive.jpg" width="240" alt="R&amp;D World 技术综述：17–26 倍提速、OSWorld 2.1、ARC-AGI 与验证码翻车"></a><br>
@@ -209,8 +220,6 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <a href="https://www.rdworldonline.com/author/bbuntz/">@Brian Buntz</a>
 <br><a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-verge-hands-on"></a>
 <a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg" width="240" alt="The Verge 上手体验：安静干活的 Skydive"></a><br>
@@ -229,6 +238,8 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://www.woshipm.com/ai/6511102.html">@卡尔的AI沃茨</a>
 <br><a href="https://www.woshipm.com/ai/6511102.html">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-claude-haiku-vs-skydive-on-10-miniwob-tasks-4feb56f5"></a>
 <a href="https://x.com/m13v_/status/2133057922750185843"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056620519370752/img/NCoGT_I2SGs3-vQW.jpg" width="240" alt="Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比"></a><br>
@@ -238,8 +249,6 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://x.com/m13v_">@m13v_</a>
 <br><a href="https://x.com/m13v_/status/2133057922750185843">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-gabriel-manor-astra-benchmark-skydive"></a>
 <a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket"><img src="https://substackcdn.com/image/fetch/$s_!SQno!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4545c6d-de3f-4d90-93dc-f3f7e77a3023_2400x1834.png" width="240" alt="用 GPT-6.3 Astra 给 Skydive 做基准评测：深度剖析实时操控的算力经济学"></a><br>
@@ -258,6 +267,5 @@ Gabriel L. Manor 借助 GPT-6.3 Astra 对 Skydive 进行基准评测，深入分
 <a href="https://karozieminski.substack.com">@karozieminski</a>
 <br><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">原帖</a> · 2026-12-19
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-19 works. This page shows 19.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ Nuseir Yassin says Skydive moves faster than he can follow and set up a new Goog
 <br><a href="https://x.com/nasdaily/status/2132874530548826196">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-singulantchain-stop-not-permission-boundary-21344820"></a>
+<a href="https://x.com/SingulantChain/status/2134482040162779350"><img src="https://pbs.twimg.com/media/HZ8z9trXsAABCk9.jpg" width="240" alt="Security critique: “Stop it at any time” is not a permission boundary"></a><br>
+<b><a href="https://x.com/SingulantChain/status/2134482040162779350">Security critique: “Stop it at any time” is not a permission boundary</a></b><br>
+Security analysis pointing out that as Skydive rolls out to Windows for Plus and Business Standard users, a live desktop agent inherits every logged-in app session and human super…<br>
+<sub>针对 Skydive 登陆 Windows 的安全评论：桌面级 Agent 默认继承所有已登录应用的会话权限，仅靠人工肉眼盯屏与“随时停止”并不能替代真正的权限边界。</sub><br>
+<a href="https://x.com/SingulantChain">@SingulantChain</a>
+<br><a href="https://x.com/SingulantChain/status/2134482040162779350">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-try-to-obtain-an-arrival-qr-code-while-muse-runs-on-a-phone-1c6d19c8"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/GOROman/status/2133050927569584615">Entry QR code at the Macao–Shenzhen border: Skydive paused for confirmations</a></b><br>
@@ -55,6 +64,8 @@ Traveling from Macao to Shenzhen, the author ran the immigration QR task in Skyd
 <a href="https://x.com/GOROman">@GOROman</a>
 <br><a href="https://x.com/GOROman/status/2133050927569584615">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
 <a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="Skydive asks before continuing once weekly usage hits 50%"></a><br>
@@ -64,8 +75,15 @@ While migrating a group of websites away from Lolipop!, the author says Skydive,
 <a href="https://x.com/taromatsumura">@taromatsumura</a>
 <br><a href="https://x.com/taromatsumura/status/2132769714489434292">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-shin1-0308-cam-software-knowledge-bottleneck-21344610"></a>
+<a href="https://x.com/shin1_0308/status/2134461031485513744"><img src="https://pbs.twimg.com/media/HZ8g_d4asAIvW-e.jpg" width="240" alt="CAM software test: why Skydive lags behind CLI agents on large domain knowledge"></a><br>
+<b><a href="https://x.com/shin1_0308/status/2134461031485513744">CAM software test: why Skydive lags behind CLI agents on large domain knowledge</a></b><br>
+Hands-on test driving CAM software with Skydive: reading large volumes of technical reference data page-by-page via GUI is slow compared to CLI agents like Claude Code or Codex th…<br>
+<sub>使用 Skydive 操作 CAM 专业软件的实测反馈：需要读取大量专业知识数据时，Skydive 只能像翻书一样逐页浏览，效率远不如可直接把命令结果载入上下文的 Claude Code/Codex 类 CLI Agent。</sub><br>
+<a href="https://x.com/shin1_0308">@shin1_0308</a>
+<br><a href="https://x.com/shin1_0308/status/2134461031485513744">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
 <a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg" width="240" alt="Marking callouts on a mock drawing: still slower than by hand"></a><br>
@@ -75,6 +93,8 @@ The Japanese author tested marking a mock drawing and says they are still faster
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2132829740931449000">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
 <a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv.jpg" width="240" alt="Driving a simulator with hotkeys: poor lane keeping"></a><br>
@@ -93,8 +113,6 @@ The author says Skydive can't play Snake in real time yet, but was surprised it 
 <a href="https://x.com/a_uselis">@a_uselis</a>
 <br><a href="https://x.com/a_uselis/status/2132728311348330811">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-open-a-drawer-and-put-a-cube-inside-7dedfa8e"></a>
 <a href="https://x.com/PLUS_W8VE/status/2132810554477867477"><img src="https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm.jpg" width="240" alt="RoboTwin dual-arm test with several failures"></a><br>
@@ -104,6 +122,8 @@ The author tried Skydive on RoboTwin and found it impressive controlling two rob
 <a href="https://x.com/PLUS_W8VE">@PLUS_W8VE</a>
 <br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-drahirt-xqc-tts-voice-injection-21344537"></a>
 <a href="https://x.com/drahirt/status/2134453701267923371"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453452432400384/img/BJIE-z5TvsskZacd.jpg" width="240" alt="Voice prompt injection on livestream: $5 TTS donation tells Skydive to restart the PC"></a><br>
@@ -122,8 +142,6 @@ The Chinese author walked through checking and replying to email with Skydive an
 <a href="https://x.com/lawery_rolin">@lawery_rolin</a>
 <br><a href="https://x.com/lawery_rolin/status/2132739471351366059">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
 <a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h"></a><br>
@@ -133,6 +151,8 @@ Chinese breakdown of Skydive's Fastest mode on Pro 500, showing weekly runtime d
 <a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
 <br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +171,6 @@ The Chinese author found filling forms, opening apps and typing smooth, and like
 <a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
 <br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-silksong-stress-test-skydive-never-reached-the-first-boss-469b9e50"></a>
 <a href="https://x.com/ycaophysics/status/2133253907912720854"><img src="https://pbs.twimg.com/amplify_video_thumb/2133253604697886720/img/b3SRSbg2YxuVXGUK.jpg" width="240" alt="Silksong stress test: Skydive never reached the first boss"></a><br>
@@ -162,6 +180,8 @@ The author asked Skydive to play Hollow Knight: Silksong and beat the first boss
 <a href="https://x.com/ycaophysics">@ycaophysics</a>
 <br><a href="https://x.com/ycaophysics/status/2133253907912720854">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ebay-purchase-loop-heard-over-speakers-blocked-21337160"></a>
 <a href="https://x.com/nathanclement/status/2133716021391528290"><img src="https://pbs.twimg.com/amplify_video_thumb/2133715881050173440/img/y0UlBoB3lhRqjasi.jpg" width="240" alt="Skydive heard its own recording and tried to buy a second eBay phone stand"></a><br>
@@ -180,8 +200,6 @@ Japanese breakdown of the ChatGPT Plus 1-hour/week Skydive holiday trial (throug
 <a href="https://x.com/s_kashiwakura">@s_kashiwakura</a>
 <br><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-virus12601-windows-dual-gpu-fix-21344469"></a>
 <p><em>No still preview</em></p>
@@ -190,6 +208,17 @@ Troubleshooting report for Windows laptops hitting 'Couldn't connect to Skydive'
 <sub>Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect to Skydive」，原因是屏幕走 AMD 核显而 Skydive 默认调用 NVIDIA 独显；将 Skydive 切换至 AMD 显卡并重启后即恢复正常。</sub><br>
 <a href="https://x.com/Virus12601">@Virus12601</a>
 <br><a href="https://x.com/Virus12601/status/2134446987760296016">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-kinzhixun-wechat-read-vs-wechat-crash-21348161"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Kinzhixun/status/2134816123657019769">WeChat Read vs. WeChat desktop test: smooth book sorting, instant crash on WeChat</a></b><br>
+Chinese desktop compatibility test showing Skydive smoothly organizing 200+ books in WeChat Read faster than the user could follow, while attempting to control WeChat desktop trig…<br>
+<sub>中文常用软件兼容性实测：Skydive 整理微信读书 200 多本书籍时鼠标操控极快且顺滑，但尝试操控微信桌面端会直接闪退且无法读取窗口。</sub><br>
+<a href="https://x.com/Kinzhixun">@Kinzhixun</a>
+<br><a href="https://x.com/Kinzhixun/status/2134816123657019769">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

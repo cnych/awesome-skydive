@@ -4,7 +4,7 @@
 
 Reviews and comparisons with other computer-use tools.
 
-26 works. This page shows 26.
+27 works. This page shows 27.
 
 <table>
 <tr>
@@ -258,6 +258,14 @@ Gabriel L. Manor benchmarks Skydive using GPT-6.3 Astra and examines the real-wo
 <a href="https://thefinancialengineer.substack.com/">@Gabriel L. Manor</a>
 <br><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="review-karozieminski-4-days-with-skydive"></a>
+<a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review"><img src="https://substackcdn.com/image/fetch/$s_!ybuO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce97a390-077d-4544-bb01-862476206478_1728x911.png" width="240" alt="I Let OpenAI Skydive Run My Mac for 4 Days: what worked, what didn't, and real costs"></a><br>
+<b><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">I Let OpenAI Skydive Run My Mac for 4 Days: what worked, what didn't, and real costs</a></b><br>
+Detailed four-day hands-on review of OpenAI Skydive on macOS covering live video streaming latency (Default vs. Fastest tiers), what succeeded and broke in real daily work, and th…<br>
+<sub>连续 4 天在 Mac 上重度使用 OpenAI Skydive 的深度长文评测，详析实时视频流默认档与极速档体验、日常工作中的成功与失败案例，以及 Pro 与 Business 各档位的真实每周时长与成本账。</sub><br>
+<a href="https://karozieminski.substack.com">@karozieminski</a>
+<br><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">Post</a> · 2026-12-19
+</td>
 </tr>
 </table>

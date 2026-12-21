@@ -4,10 +4,20 @@
 
 Public prompts or voice commands.
 
-8 works. This page shows 8.
+11 works. This page shows 11.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-konemuted-xqc-paint-3d-chessboard-21344360"></a>
+<a href="https://x.com/konemuted/status/2134436017944002766"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435595393146880/img/mBnwZXxT5ULA99cj.jpg" width="240" alt="Drawing a 3D chessboard in MS Paint and making the pieces 'more alive'"></a><br>
+<b><a href="https://x.com/konemuted/status/2134436017944002766">Drawing a 3D chessboard in MS Paint and making the pieces 'more alive'</a></b><br>
+Livestream clip of xQc asking Skydive on Windows to draw a 3D chessboard in Microsoft Paint and then make the pieces 'more alive', prompting Skydive to draw smiley faces onto the…<br>
+<sub>主播 xQc 在 Windows 直播测试 Skydive 的热门片段：让它在系统画图中绘制 3D 国际象棋棋盘，追加提示让棋子「更有生命力」后，Skydive 直接给棋子画上了笑脸。</sub><br>
+<a href="https://x.com/konemuted">@konemuted</a>
+<br><a href="https://x.com/konemuted/status/2134436017944002766">Post</a> · 2026-12-19
+<details><summary>Prompt</summary><p>Create a 3D chessboard using Paint; make the pieces more alive</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-personal-software-tutor-prompt-for-any-app-21334050"></a>
 <p><em>No still preview</em></p>
@@ -28,6 +38,8 @@ Copy-paste Codex setup prompt and architecture connecting GPT-6.3 Astra (persist
 <br><a href="https://x.com/Argona0x/status/2134748018255466904">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Wire my Codex workspace so GPT-6.3 Astra can call OpenAI Skydive directly as a real Jarvis loop:<br>1. Detect my OS and install the right screen bridge:<br>&gt; On macOS with official Skydive: install Wangnov/skydive-cli (brew install wangnov/tap/skydive-cli) and run its Codex skill installer (https://install-skill.sh codex)<br>&gt; On Windows, Linux, or for cursor-free background mode: wire freefall mcp in ~/.codex/config.toml or run deskdive connect codex<br>2. Add a Brain -&gt; Hands routing policy to AGENTS.md:<br>&gt; Keep research, file parsing, code, and multi-step planning inside GPT-6.3 Astra with a time-based constraint per stage<br>&gt; Dispatch visual and no-API apps (Excel, Figma, Premiere, browsers, mirrored iPhone) to Skydive via skydive frame &lt;bundle_id&gt; &quot;&lt;step&gt;&quot; or MCP<br>&gt; Never send vague goals to Skydive: pass one verified checklist with exact field labels and stop rules first<br>3. Lock three automatic Astra checkpoints:<br>&gt; Verify the numbered plan before the first Skydive call<br>&gt; Escalate back to Astra automatically if the same UI action fails twice<br>&gt; Inspect the returned window screenshot with Astra before marking any task complete<br>4. Enforce a hard human Confirm gate:<br>&gt; Pause immediately before Send, Pay, Post, Submit, or Delete and wait for my explicit yes<br>Show every install command and AGENTS.md / config diff first. Do not run installs or touch any live app until confirmed</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="https://pbs.twimg.com/media/HZkgqaZWoAA09QE.jpg" width="240" alt="Custom instructions so Skydive talks back to a blind user via Live Speech"></a><br>
@@ -38,8 +50,6 @@ The author shares a setup for a blind mentor: turn on macOS Live Speech, then pa
 <br><a href="https://x.com/laska2005/status/2132772063903440946">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>No still preview</em></p>
@@ -60,6 +70,8 @@ The Japanese author lists instructions that worked well: show the request as on-
 <br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
 <a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="Hyper key app shortcuts stored in Skydive custom instructions"></a><br>
@@ -70,8 +82,6 @@ The author had Skydive add their Hyper key shortcuts to its custom instructions,
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">Post</a> · 2026-12-14
 <details><summary>Prompt</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-robot-use"></a>
 <a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="240" alt="Skydive-Robot-Use: prompts for block sorting and opening a microwave"></a><br>
@@ -90,6 +100,28 @@ Curated prompt library of 25+ voice, Show Mode, and silent commands structured w
 <sub>精选 25+ 条 Skydive 语音、Show Mode 与静默命令模板，统一采用「明确范围 + 只读/草稿边界 + 停止触发词（Confirm / 双击 Esc）」结构，减少误点并节省每周配额。</sub><br>
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
+<a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
+<b><a href="https://x.com/esorhjy/status/2134428112540803440">7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)</a></b><br>
+Seven-minute Chinese hands-on Windows demo covering Google Sheets pivot-table coaching, voice-directed Google Slides edits where Skydive automatically recovers an earlier slide fr…<br>
+<sub>7 分钟 Windows 实录演示：涵盖 Google 表格枢轴分析表教学、中文口述改 Google 简报（改坏后要求恢复时 Skydive 自主找到原稿贴回）、双窗口并排，以及观察作者操作 Evernote 自动整理教学 SOP 并实测额度消耗。</sub><br>
+<a href="https://x.com/esorhjy">@esorhjy</a>
+<br><a href="https://x.com/esorhjy/status/2134428112540803440">Post</a> · 2026-12-19
+<details><summary>Prompt</summary><p>算了，回到最原本的版本。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
+<a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="Screening used cars on Facebook Marketplace and listening to engine audio"></a><br>
+<b><a href="https://x.com/heyfabrika/status/2134456072261742756">Screening used cars on Facebook Marketplace and listening to engine audio</a></b><br>
+Video demo asking Skydive to browse used-car listings on Facebook Marketplace, listen to engine videos, and evaluate which vehicles look worth buying.<br>
+<sub>生活与商业场景实测视频：让 Skydive 自主浏览 Facebook Marketplace 二手车信息，播放并聆听发动机视频音频，辅助判断哪些车源值得入手。</sub><br>
+<a href="https://x.com/heyfabrika">@heyfabrika</a>
+<br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
+<details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
 <td width="33%" valign="top"></td>
 </tr>

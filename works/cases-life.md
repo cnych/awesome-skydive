@@ -4,7 +4,7 @@
 
 Everyday life tasks.
 
-18 works. This page shows 18.
+19 works. This page shows 19.
 
 <table>
 <tr>
@@ -180,5 +180,19 @@ The Japanese author says Skydive is very helpful while looking after a child in 
 <a href="https://x.com/yuzunose">@yuzunose</a>
 <br><a href="https://x.com/yuzunose/status/2132805228193796438">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
+<a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="Screening used cars on Facebook Marketplace and listening to engine audio"></a><br>
+<b><a href="https://x.com/heyfabrika/status/2134456072261742756">Screening used cars on Facebook Marketplace and listening to engine audio</a></b><br>
+Video demo asking Skydive to browse used-car listings on Facebook Marketplace, listen to engine videos, and evaluate which vehicles look worth buying.<br>
+<sub>生活与商业场景实测视频：让 Skydive 自主浏览 Facebook Marketplace 二手车信息，播放并聆听发动机视频音频，辅助判断哪些车源值得入手。</sub><br>
+<a href="https://x.com/heyfabrika">@heyfabrika</a>
+<br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
+<details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

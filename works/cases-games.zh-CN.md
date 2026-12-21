@@ -4,7 +4,7 @@
 
 游戏与桌面娱乐。
 
-共 16 条。本页 16 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -38,6 +38,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-discussinglive-xqc-geoguessr-korea-21344352"></a>
+<a href="https://x.com/DiscussingLive/status/2134435210594771254"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435130416513024/img/R7_zSPob0bgppKdG.jpg" width="240" alt="直播玩 GeoGuessr：读取路牌后不到 15 秒锁定韩国坐标，误差仅 6.9 英里"></a><br>
+<b><a href="https://x.com/DiscussingLive/status/2134435210594771254">直播玩 GeoGuessr：读取路牌后不到 15 秒锁定韩国坐标，误差仅 6.9 英里</a></b><br>
+xQc 直播实测 Skydive 玩 GeoGuessr 的片段：Skydive 实时识别街景路牌，在不到 15 秒内将韩国位置标定在距真实地点仅 6.9 英里处。<br>
+<sub>Clip of Skydive playing GeoGuessr on xQc's livestream, reading a street sign in real time and pinning a location in South Korea just 6.9 miles from the target in under 15 seconds.</sub><br>
+<a href="https://x.com/DiscussingLive">@DiscussingLive</a>
+<br><a href="https://x.com/DiscussingLive/status/2134435210594771254">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-play-chess-with-silent-speech-input-66604e04"></a>
 <a href="https://x.com/ashayathalye/status/2132665799538299304"><img src="https://pbs.twimg.com/amplify_video_thumb/2132664968692846592/img/f-nUTTYvztVnH_iz.jpg" width="240" alt="无声语音加 Skydive 的免手操作下棋"></a><br>
 <b><a href="https://x.com/ashayathalye/status/2132665799538299304">无声语音加 Skydive 的免手操作下棋</a></b><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/MrTacticalX">@MrTacticalX</a>
 <br><a href="https://x.com/MrTacticalX/status/2132605060572230111">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96"></a>
 <a href="https://x.com/bijanbowen/status/2133357867231224262"><img src="https://pbs.twimg.com/amplify_video_thumb/2133357261405700097/img/r6L1wxraLAQA1vGE.jpg" width="240" alt="Skydive 以最快速度在 Old School RuneScape 中进行 PvP"></a><br>
@@ -64,8 +75,6 @@
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2133357867231224262">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3"></a>
 <a href="https://x.com/riku720720/status/2132655185625563298"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655088057688064/img/qwpd3-Rf6wmwHdN4.jpg" width="240" alt="操作镜像的安卓手机，从 2048 换到扫雷"></a><br>
@@ -84,6 +93,8 @@ Peter Yang 说 Skydive 在星际争霸 II 中能打败简单难度、也许还�
 <a href="https://x.com/petergyang">@petergyang</a>
 <br><a href="https://x.com/petergyang/status/2132709803478905193">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-watch-which-tools-the-agent-chooses-fab22b90"></a>
 <a href="https://x.com/altryne/status/2132623104543424826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622000107765761/pu/img/hfeTKCp6LvkHigP-.jpg" width="240" alt="直播测试：让它赢 GeoGuessr，它打开了 Google"></a><br>
@@ -93,8 +104,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623104543424826">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-the-agent-through-an-endgame-8a2d0ab1"></a>
 <a href="https://x.com/rhonin/status/2132625655229739243"><img src="https://pbs.twimg.com/amplify_video_thumb/2132625613186084864/img/D_CULEpQEV-g1uAy.jpg" width="240" alt="和 Skydive 下完整盘棋，人类获胜"></a><br>
@@ -113,6 +122,8 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623125582164135">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="和游戏 AI 下黑白棋，再裁剪战绩截图并隔空投送"></a><br>
@@ -122,8 +133,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="通过 Mac iPhone 镜像用语音指挥 Skydive 玩《皇室战争》"></a><br>
@@ -132,6 +141,26 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <sub>Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive drops troops live in Clash Royale.</sub><br>
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="x-yazgan-pes-2013-match-21344371"></a>
+<a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="用 ChatGPT Skydive 实测游玩《实况足球 2013》对战皇马电脑"></a><br>
+<b><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">用 ChatGPT Skydive 实测游玩《实况足球 2013》对战皇马电脑</a></b><br>
+使用 ChatGPT Skydive 操控《实况足球 2013》比赛的实录片段，记录操控 Man Blue 对战高难度皇马电脑前 17 分钟的实时操作。<br>
+<sub>Gameplay recording of ChatGPT Skydive controlling Man Blue against the Real Madrid AI bot in PES 2013 through the first 17 minutes of the match.</sub><br>
+<a href="https://x.com/yazgan_emi83460">@yazgan_emi83460</a>
+<br><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-l98808lju-windows-lol-bot-match-21344563"></a>
+<a href="https://x.com/L98808Lju/status/2134456346561118440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455800932519936/img/zjkIxRxC_QMVBjno.jpg" width="240" alt="Windows 版 Skydive 实测打《英雄联盟》自定义人机对局"></a><br>
+<b><a href="https://x.com/L98808Lju/status/2134456346561118440">Windows 版 Skydive 实测打《英雄联盟》自定义人机对局</a></b><br>
+中文 Windows 版 Skydive 游戏实测：开启《英雄联盟》自定义人机对局，展示 Skydive 在己方辅助挂机的情况下实时走位与对线操作。<br>
+<sub>Chinese Windows Skydive gameplay clip showing Skydive playing a custom League of Legends bot match and holding its own even while an allied support is AFK.</sub><br>
+<a href="https://x.com/L98808Lju">@L98808Lju</a>
+<br><a href="https://x.com/L98808Lju/status/2134456346561118440">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>

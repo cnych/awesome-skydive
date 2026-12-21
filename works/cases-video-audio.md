@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-25 works. This page shows 25.
+26 works. This page shows 26.
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ The author says OpenAI's Skydive edited this entire video by voice using Screen 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-drahirt-xqc-fl-studio-song-21344433"></a>
+<a href="https://x.com/drahirt/status/2134443319270772923"><img src="https://pbs.twimg.com/amplify_video_thumb/2134442833343815680/img/HFX5QtZNLCfK2E0r.jpg" width="240" alt="Producing a song in FL Studio with vocals while Skydive admits it can't hear its mix"></a><br>
+<b><a href="https://x.com/drahirt/status/2134443319270772923">Producing a song in FL Studio with vocals while Skydive admits it can't hear its mix</a></b><br>
+Clip of xQc handing full control of FL Studio to Skydive to produce a song and incorporate live vocals, ending with Skydive revealing it cannot actually hear the audio it is produ…<br>
+<sub>直播实测片段：xQc 将 FL Studio 完全交给 Skydive 操控编曲并亲自配唱人声，最后 Skydive 却表示自己其实听不到正在制作的音频。</sub><br>
+<a href="https://x.com/drahirt">@drahirt</a>
+<br><a href="https://x.com/drahirt/status/2134443319270772923">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-come-back-to-two-assistants-after-checking-another-app-437be0f7"></a>
 <a href="https://x.com/fumanpnp/status/2132620358641713202"><img src="https://pbs.twimg.com/amplify_video_thumb/2132620067447963648/img/T_RrbW2IcGEuQI0j.jpg" width="240" alt="Annotating a YouTube retention curve"></a><br>
 <b><a href="https://x.com/fumanpnp/status/2132620358641713202">Annotating a YouTube retention curve</a></b><br>
@@ -142,6 +151,8 @@ Hands-free video editing demo where Skydive reads raw dive footage from an SD ca
 <a href="https://x.com/AhsonBuilds">@AhsonBuilds</a>
 <br><a href="https://x.com/AhsonBuilds/status/2134751512253681842">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-transcribe-a-song-playing-through-speakers-b16246b4"></a>
 <a href="https://x.com/EnJoyTohsan/status/2132748478942228873"><img src="https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg" width="240" alt="Transcribing lyrics of a song played through speakers"></a><br>
@@ -151,8 +162,6 @@ The Japanese author says Skydive did a fairly good job transcribing the lyrics o
 <a href="https://x.com/EnJoyTohsan">@EnJoyTohsan</a>
 <br><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-go-from-spotlight-to-a-deep-house-playlist-76d374ed"></a>
 <a href="https://x.com/gheeunit/status/2132590886454501603"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590555041263616/img/89cwXH8r-o0sA36W.jpg" width="240" alt="Finding and playing a deep house playlist in Apple Music"></a><br>
@@ -171,6 +180,8 @@ The author had Skydive open Ableton Live and start creating a track.<br>
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-video-upload-a7ac071b"></a>
 <a href="https://x.com/danielvoTech/status/2132723418479067563"><img src="https://pbs.twimg.com/amplify_video_thumb/2132723147220942848/img/8DegqRsedtrVhwtL.jpg" width="240" alt="Preparing a YouTube upload: title, description and thumbnail"></a><br>
@@ -180,8 +191,6 @@ The Japanese author prepared a YouTube upload together with Skydive, from upload
 <a href="https://x.com/danielvoTech">@danielvoTech</a>
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="Playing a virtual piano and speeding up when interrupted"></a><br>
@@ -200,6 +209,8 @@ During a live stream, the hosts asked Skydive to read comments and answer people
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="Cutting, grading and exporting iPhone Apple Log footage in DaVinci Resolve"></a><br>
@@ -209,8 +220,6 @@ The Japanese author had Skydive edit iPhone Apple Log footage in DaVinci Resolve
 <a href="https://x.com/toecheese">@toecheese</a>
 <br><a href="https://x.com/toecheese/status/2132756397737853277">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-installing-apps-recording-joining-and-masking-a-video-by-voi-a3a97cb9"></a>
 <a href="https://x.com/88_habit/status/2133336654140277204"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332868835536896/img/fzlxN_ytSfODEcmu.jpg" width="240" alt="Installing apps, recording, joining and masking a video by voice"></a><br>
@@ -229,6 +238,8 @@ Hands-on test where Skydive edited and color-corrected a scripted video in Premi
 <a href="https://x.com/osidenko_">@osidenko_</a>
 <br><a href="https://x.com/osidenko_/status/2133260305547296835">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yt-ripple-training-final-cut-pro-hands-free"></a>
 <a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q"><img src="https://i.ytimg.com/vi/OnA--r2QJ7Q/hqdefault.jpg" width="240" alt="Editing in Final Cut Pro without touching the keyboard using Skydive"></a><br>
@@ -238,8 +249,6 @@ Mark Spencer (Ripple Training) demonstrates editing inside Final Cut Pro hands-f
 <a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
 <br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rogeremmer-fenceos-video-claude-blender-21347942"></a>
 <a href="https://x.com/rogeremmer/status/2134794221492277379"><img src="https://pbs.twimg.com/media/HaBPElLa8AAsqpR.jpg" width="240" alt="Producing a FenceOS promo video by voice via Skydive + Claude + Blender"></a><br>
@@ -249,7 +258,6 @@ Voice-driven video production workflow where Skydive controls Claude on macOS to
 <a href="https://x.com/rogeremmer">@rogeremmer</a>
 <br><a href="https://x.com/rogeremmer/status/2134794221492277379">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

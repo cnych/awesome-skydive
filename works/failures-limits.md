@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-19 works. This page shows 19.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ The author tried Skydive on RoboTwin and found it impressive controlling two rob
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-drahirt-xqc-tts-voice-injection-21344537"></a>
+<a href="https://x.com/drahirt/status/2134453701267923371"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453452432400384/img/BJIE-z5TvsskZacd.jpg" width="240" alt="Voice prompt injection on livestream: $5 TTS donation tells Skydive to restart the PC"></a><br>
+<b><a href="https://x.com/drahirt/status/2134453701267923371">Voice prompt injection on livestream: $5 TTS donation tells Skydive to restart the PC</a></b><br>
+Livestream security failure clip showing a viewer paying $5 for a text-to-speech alert instructing an active Skydive session to turn off/restart xQc's Windows PC—highlighting the…<br>
+<sub>真实安全隐患案例：xQc 在 Windows 直播测试 Skydive 时，观众花 5 美元发送 TTS 语音弹幕指令要求重启电脑，未做声纹校验的 Skydive 立刻响应准备执行，凸显外放/语音会议场景下的隔空注入风险。</sub><br>
+<a href="https://x.com/drahirt">@drahirt</a>
+<br><a href="https://x.com/drahirt/status/2134453701267923371">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/lawery_rolin/status/2132739471351366059">Checking and replying to email felt worse because it competes for the mouse</a></b><br>
@@ -142,6 +151,8 @@ Chinese breakdown of Skydive's Fastest mode on Pro 500, showing weekly runtime d
 <a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
 <br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ An analysis arguing that reaction speed is not the constraint and that the weekl
 <a href="https://newruntime.com">@New Runtime</a>
 <br><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-fill-a-form-by-voice-9b34ca17"></a>
 <a href="https://x.com/zhaohe48138815/status/2132735605599817802"><img src="https://pbs.twimg.com/media/HZj_p9pbwAAfL52.jpg" width="240" alt="Smooth form filling, but under 5 minutes used 10% of the quota"></a><br>
@@ -171,6 +180,8 @@ The author asked Skydive to play Hollow Knight: Silksong and beat the first boss
 <a href="https://x.com/ycaophysics">@ycaophysics</a>
 <br><a href="https://x.com/ycaophysics/status/2133253907912720854">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ebay-purchase-loop-heard-over-speakers-blocked-21337160"></a>
 <a href="https://x.com/nathanclement/status/2133716021391528290"><img src="https://pbs.twimg.com/amplify_video_thumb/2133715881050173440/img/y0UlBoB3lhRqjasi.jpg" width="240" alt="Skydive heard its own recording and tried to buy a second eBay phone stand"></a><br>
@@ -179,6 +190,24 @@ After buying a $7 phone stand on eBay via Google Pay by voice, Skydive heard the
 <sub>作者让 Skydive 语音在 eBay 用 Google Pay 买下 7 美元手机支架并剪辑过程视频，剪辑时 Skydive 听到扬声器回放又想再买一个，最终被 OpenAI 风险机制拦截。</sub><br>
 <a href="https://x.com/nathanclement">@nathanclement</a>
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="x-skashiwakura-plus-quota-listening-tip-21344197"></a>
+<a href="https://x.com/s_kashiwakura/status/2134419799069597886"><img src="https://pbs.twimg.com/amplify_video_thumb/2134419735936933888/img/VtZmQ_b8RQ1LZtiE.jpg" width="240" alt="Quota caveat for the Plus holiday trial: idle listening time still burns your weekly hour"></a><br>
+<b><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Quota caveat for the Plus holiday trial: idle listening time still burns your weekly hour</a></b><br>
+Japanese breakdown of the ChatGPT Plus 1-hour/week Skydive holiday trial (through Jan 2), noting that unused time does not carry over and that staying silent while Skydive is acti…<br>
+<sub>日文实测总结 ChatGPT Plus 限时每周 1 小时 Skydive 体验规则（截至 1 月 2 日）：额度每 7 天重置且不结转，同时提醒即便不说话，只要处于监听状态依然会持续扣除时长。</sub><br>
+<a href="https://x.com/s_kashiwakura">@s_kashiwakura</a>
+<br><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-virus12601-windows-dual-gpu-fix-21344469"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Virus12601/status/2134446987760296016">Windows fix: 'Couldn't connect to Skydive' caused by AMD/NVIDIA dual-GPU mismatch</a></b><br>
+Troubleshooting report for Windows laptops hitting 'Couldn't connect to Skydive' despite a working network: the display was driven by AMD integrated graphics while Skydive ran on…<br>
+<sub>Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect to Skydive」，原因是屏幕走 AMD 核显而 Skydive 默认调用 NVIDIA 独显；将 Skydive 切换至 AMD 显卡并重启后即恢复正常。</sub><br>
+<a href="https://x.com/Virus12601">@Virus12601</a>
+<br><a href="https://x.com/Virus12601/status/2134446987760296016">Post</a> · 2026-12-20
 </td>
 </tr>
 <tr>

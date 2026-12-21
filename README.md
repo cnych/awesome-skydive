@@ -63,7 +63,7 @@ Cases you can open or watch. Each shelf below shows a short list and links to th
 
 ### Cases: Office & Productivity
 
-Office and productivity: mail, docs, sheets, travel. Showing 9 of 26.
+Office and productivity: mail, docs, sheets, travel. Showing 9 of 28.
 
 <table>
 <tr>
@@ -155,13 +155,13 @@ The author asked Skydive by voice to recreate the same event from Luma on anothe
 </tr>
 </table>
 
-[All 26](works/cases-office.md)
+[All 28](works/cases-office.md)
 
 <a id="cases-design"></a>
 
 ### Cases: Design & Photo
 
-Design and retouching: Figma, Photoshop, Lightroom, and similar. Showing 9 of 20.
+Design and retouching: Figma, Photoshop, Lightroom, and similar. Showing 9 of 22.
 
 <table>
 <tr>
@@ -175,6 +175,16 @@ The author says Skydive works well in Hindi too. In the clip a video is paused, 
 <br><a href="https://x.com/arsh_goyal/status/2132730073371546066">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-konemuted-xqc-paint-3d-chessboard-21344360"></a>
+<a href="https://x.com/konemuted/status/2134436017944002766"><img src="assets/previews/x-konemuted-xqc-paint-3d-chessboard-21344360.gif" width="240" alt="Drawing a 3D chessboard in MS Paint and making the pieces 'more alive'"></a><br>
+<b><a href="https://x.com/konemuted/status/2134436017944002766">Drawing a 3D chessboard in MS Paint and making the pieces 'more alive'</a></b><br>
+Livestream clip of xQc asking Skydive on Windows to draw a 3D chessboard in Microsoft Paint and then make the pieces 'more alive', prompting Skydive to draw smiley faces onto the…<br>
+<sub>主播 xQc 在 Windows 直播测试 Skydive 的热门片段：让它在系统画图中绘制 3D 国际象棋棋盘，追加提示让棋子「更有生命力」后，Skydive 直接给棋子画上了笑脸。</sub><br>
+<a href="https://x.com/konemuted">@konemuted</a>
+<br><a href="https://x.com/konemuted/status/2134436017944002766">Post</a> · 2026-12-19
+<details><summary>Prompt</summary><p>Create a 3D chessboard using Paint; make the pieces more alive</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-rig-a-mechanical-scorpion-4505bce2"></a>
 <a href="https://x.com/emmanuel_2m/status/2132738801915105691"><img src="assets/previews/x-rig-a-mechanical-scorpion-4505bce2.gif" width="240" alt="Rigging a mechanical scorpion using only voice"></a><br>
 <b><a href="https://x.com/emmanuel_2m/status/2132738801915105691">Rigging a mechanical scorpion using only voice</a></b><br>
@@ -183,6 +193,8 @@ The creator says they made a fully rigged scorpion mech using nothing but their 
 <a href="https://x.com/emmanuel_2m">@emmanuel_2m</a>
 <br><a href="https://x.com/emmanuel_2m/status/2132738801915105691">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sort-model-icons-by-feel-0a74e42c"></a>
 <a href="https://x.com/Angaisb_/status/2132649080178233367"><img src="assets/previews/x-sort-model-icons-by-feel-0a74e42c.gif" width="240" alt="Ranking OpenAI model icons by vibes"></a><br>
@@ -192,8 +204,6 @@ The author asked Skydive to rank all OpenAI models based on vibes, with model ic
 <a href="https://x.com/Angaisb_">@Angaisb_</a>
 <br><a href="https://x.com/Angaisb_/status/2132649080178233367">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-co-design-a-biped-on-a-call-5027b1ae"></a>
 <a href="https://x.com/kevinjosethomas/status/2132670350932545668"><img src="assets/previews/x-co-design-a-biped-on-a-call-5027b1ae.gif" width="240" alt="Autonomous CAD and collaborative prompting"></a><br>
@@ -212,6 +222,8 @@ Stefan tested Skydive in Blender using only voice commands, asking it to sculpt 
 <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
 <br><a href="https://x.com/Stefan_3D_AI/status/2132965291277873291">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-building-a-web-page-variant-by-voice-across-three-apps-cdee4b98"></a>
 <a href="https://x.com/dsaltaren/status/2133085343520010359"><img src="assets/previews/x-building-a-web-page-variant-by-voice-across-three-apps-cdee4b98.gif" width="240" alt="Building a web page variant by voice across three apps"></a><br>
@@ -221,8 +233,6 @@ The author says Skydive has not reached Spain yet and shows what using it is lik
 <a href="https://x.com/dsaltaren">@dsaltaren</a>
 <br><a href="https://x.com/dsaltaren/status/2133085343520010359">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-no-blender-on-the-demo-machine-so-draw-a-face-in-spreadsheet-9f2264d7"></a>
 <a href="https://x.com/takakka_mk3/status/2132823733408784389"><img src="https://pbs.twimg.com/media/HZlP4LYbgAE28Mm.jpg" width="240" alt="Drawing a cat-eared character in Numbers when Blender was missing"></a><br>
@@ -241,25 +251,16 @@ The photographer says this post was made without touching anything, by voice onl
 <a href="https://x.com/fatherlog">@fatherlog</a>
 <br><a href="https://x.com/fatherlog/status/2132636925966323763">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-build-a-miniature-city-from-gray-blocks-978a493d"></a>
-<a href="https://x.com/Ricburton/status/2132614854410428482"><img src="assets/previews/x-build-a-miniature-city-from-gray-blocks-978a493d.gif" width="240" alt="Building a solarpunk city in Blender"></a><br>
-<b><a href="https://x.com/Ricburton/status/2132614854410428482">Building a solarpunk city in Blender</a></b><br>
-The author shares Skydive creating a solarpunk city in Blender, progressing from gray blocks to buildings with blue roofs, trees and wind turbines.<br>
-<sub>作者分享 Skydive 在 Blender 中创建太阳朋克城市的过程，从灰色体块逐步做到带蓝色屋顶、树木和风机的建筑。</sub><br>
-<a href="https://x.com/Ricburton">@Ricburton</a>
-<br><a href="https://x.com/Ricburton/status/2132614854410428482">Post</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[All 20](works/cases-design.md)
+[All 22](works/cases-design.md)
 
 <a id="cases-video-audio"></a>
 
 ### Cases: Video & Audio
 
-Video editing, camera capture, and audio work. Showing 9 of 25.
+Video editing, camera capture, and audio work. Showing 9 of 26.
 
 <table>
 <tr>
@@ -351,7 +352,7 @@ The author asked Skydive, together with OpenAI's GPT-6.3 Astra, to remove a mic 
 </tr>
 </table>
 
-[All 25](works/cases-video-audio.md)
+[All 26](works/cases-video-audio.md)
 
 <a id="cases-dev"></a>
 
@@ -553,7 +554,7 @@ The author had Astra build a photo and video culling app, then asked Skydive for
 
 ### Cases: Life & Everyday
 
-Everyday life tasks. Showing 9 of 18.
+Everyday life tasks. Showing 9 of 19.
 
 <table>
 <tr>
@@ -645,13 +646,13 @@ The Japanese author says Skydive applied for and received roughly ¥16,000 worth
 </tr>
 </table>
 
-[All 18](works/cases-life.md)
+[All 19](works/cases-life.md)
 
 <a id="cases-games"></a>
 
 ### Cases: Games
 
-Games and tabletop play. Showing 9 of 16.
+Games and tabletop play. Showing 9 of 19.
 
 <table>
 <tr>
@@ -685,6 +686,15 @@ Viral livestream clip of xQc having a comedic heart-to-heart conversation with S
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-discussinglive-xqc-geoguessr-korea-21344352"></a>
+<a href="https://x.com/DiscussingLive/status/2134435210594771254"><img src="assets/previews/x-discussinglive-xqc-geoguessr-korea-21344352.gif" width="240" alt="Playing GeoGuessr live and pinning South Korea within 6.9 miles in under 15 seconds"></a><br>
+<b><a href="https://x.com/DiscussingLive/status/2134435210594771254">Playing GeoGuessr live and pinning South Korea within 6.9 miles in under 15 seconds</a></b><br>
+Clip of Skydive playing GeoGuessr on xQc's livestream, reading a street sign in real time and pinning a location in South Korea just 6.9 miles from the target in under 15 seconds.<br>
+<sub>xQc 直播实测 Skydive 玩 GeoGuessr 的片段：Skydive 实时识别街景路牌，在不到 15 秒内将韩国位置标定在距真实地点仅 6.9 英里处。</sub><br>
+<a href="https://x.com/DiscussingLive">@DiscussingLive</a>
+<br><a href="https://x.com/DiscussingLive/status/2134435210594771254">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-play-chess-with-silent-speech-input-66604e04"></a>
 <a href="https://x.com/ashayathalye/status/2132665799538299304"><img src="assets/previews/x-play-chess-with-silent-speech-input-66604e04.gif" width="240" alt="Hands-free chess with silent speech and Skydive"></a><br>
 <b><a href="https://x.com/ashayathalye/status/2132665799538299304">Hands-free chess with silent speech and Skydive</a></b><br>
@@ -702,6 +712,8 @@ The author asks Skydive to beat Minecraft. In episode 1 it crafts quickly, gives
 <a href="https://x.com/MrTacticalX">@MrTacticalX</a>
 <br><a href="https://x.com/MrTacticalX/status/2132605060572230111">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96"></a>
 <a href="https://x.com/bijanbowen/status/2133357867231224262"><img src="assets/previews/x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96.gif" width="240" alt="Skydive at max speed plays PvP in Old School RuneScape"></a><br>
@@ -711,8 +723,6 @@ The author posts a video of OpenAI Skydive, set to max speed, playing PvP in Old
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2133357867231224262">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3"></a>
 <a href="https://x.com/riku720720/status/2132655185625563298"><img src="assets/previews/x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3.gif" width="240" alt="Operating a mirrored Android phone, switching from 2048 to Minesweeper"></a><br>
@@ -731,25 +741,16 @@ altryne shares a thread of five things found while live testing Skydive with pet
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623104543424826">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top">
-<a id="x-play-the-agent-through-an-endgame-8a2d0ab1"></a>
-<a href="https://x.com/rhonin/status/2132625655229739243"><img src="assets/previews/x-play-the-agent-through-an-endgame-8a2d0ab1.gif" width="240" alt="A full chess game against Skydive, won by the human"></a><br>
-<b><a href="https://x.com/rhonin/status/2132625655229739243">A full chess game against Skydive, won by the human</a></b><br>
-The player, rated about 1750 Elo, says they played a full game against Skydive and won in the end.<br>
-<sub>这位等级分约 1750 的棋手说，自己和 Skydive 下完了整盘棋，最后赢了。</sub><br>
-<a href="https://x.com/rhonin">@rhonin</a>
-<br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[All 16](works/cases-games.md)
+[All 19](works/cases-games.md)
 
 <a id="cases-robotics"></a>
 
 ### Cases: Robotics & Hardware
 
-Robotics, simulation, and hardware demos. Showing 9 of 20.
+Robotics, simulation, and hardware demos. Showing 9 of 21.
 
 <table>
 <tr>
@@ -841,7 +842,7 @@ The author says Skydive controls a simulated G1's walking velocity and arm movem
 </tr>
 </table>
 
-[All 20](works/cases-robotics.md)
+[All 21](works/cases-robotics.md)
 
 <a id="official"></a>
 
@@ -961,7 +962,7 @@ Help Center guide: what Skydive can see and control, how to stop it, availabilit
 
 ## Tutorials & Guides
 
-Tutorials and how-to guides. Showing 6 of 7.
+Tutorials and how-to guides. Showing 7 of 9.
 
 <table>
 <tr>
@@ -1022,18 +1023,41 @@ Traditional Chinese hands-on tutorial covering Skydive setup on macOS, the diffe
 <br><a href="https://www.techrabbit.biz/50922">Post</a> · 2026-12-16
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-planktonlab-windows-skydive-starter-21343354"></a>
+<a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="Windows Skydive first-hands-on starter guide for ChatGPT Plus users (zh)"></a><br>
+<b><a href="https://x.com/plankton_lab/status/2134335442569052237">Windows Skydive first-hands-on starter guide for ChatGPT Plus users (zh)</a></b><br>
+Step-by-step Chinese starter guide written after the Windows rollout: updating the ChatGPT desktop app on Windows 10/11 or macOS 26+, granting screen and microphone permissions, a…<br>
+<sub>Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户端更新、Windows/Mac 系统权限开启步骤，以及 Plus 用户每周 1 小时限时体验资格说明。</sub><br>
+<a href="https://x.com/plankton_lab">@plankton_lab</a>
+<br><a href="https://x.com/plankton_lab/status/2134335442569052237">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
-[All 7](works/tutorials.md)
+[All 9](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts & Voice Commands
 
-Public prompts or voice commands. Showing 6 of 8.
+Public prompts or voice commands. Showing 9 of 11.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-konemuted-xqc-paint-3d-chessboard-21344360"></a>
+<a href="https://x.com/konemuted/status/2134436017944002766"><img src="assets/previews/x-konemuted-xqc-paint-3d-chessboard-21344360.gif" width="240" alt="Drawing a 3D chessboard in MS Paint and making the pieces 'more alive'"></a><br>
+<b><a href="https://x.com/konemuted/status/2134436017944002766">Drawing a 3D chessboard in MS Paint and making the pieces 'more alive'</a></b><br>
+Livestream clip of xQc asking Skydive on Windows to draw a 3D chessboard in Microsoft Paint and then make the pieces 'more alive', prompting Skydive to draw smiley faces onto the…<br>
+<sub>主播 xQc 在 Windows 直播测试 Skydive 的热门片段：让它在系统画图中绘制 3D 国际象棋棋盘，追加提示让棋子「更有生命力」后，Skydive 直接给棋子画上了笑脸。</sub><br>
+<a href="https://x.com/konemuted">@konemuted</a>
+<br><a href="https://x.com/konemuted/status/2134436017944002766">Post</a> · 2026-12-19
+<details><summary>Prompt</summary><p>Create a 3D chessboard using Paint; make the pieces more alive</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-argona0x-codex-astra-skydive-jarvis-prompt-21347480"></a>
 <a href="https://x.com/Argona0x/status/2134748018255466904"><img src="assets/previews/x-argona0x-codex-astra-skydive-jarvis-prompt-21347480.gif" width="240" alt="Brain-to-Hands setup prompt: wiring Codex (GPT-6.3 Astra) to Skydive with checkpoints"></a><br>
@@ -1054,6 +1078,8 @@ The author shares a setup for a blind mentor: turn on macOS Live Speech, then pa
 <br><a href="https://x.com/laska2005/status/2132772063903440946">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
@@ -1064,8 +1090,6 @@ The Japanese author lists instructions that worked well: show the request as on-
 <br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
 <a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="Hyper key app shortcuts stored in Skydive custom instructions"></a><br>
@@ -1086,6 +1110,8 @@ A MuJoCo Panda simulation with control panels for humans and desktop agents such
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
 <details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub Prompt Library: 25+ safe voice, Show Mode &amp; silent commands"></a><br>
@@ -1095,16 +1121,36 @@ Curated prompt library of 25+ voice, Show Mode, and silent commands structured w
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">Post</a> · 2026-12-18
 </td>
+<td width="33%" valign="top">
+<a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
+<a href="https://x.com/esorhjy/status/2134428112540803440"><img src="assets/previews/x-esorhjy-windows-slides-sheets-evernote-sop-21344281.gif" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
+<b><a href="https://x.com/esorhjy/status/2134428112540803440">7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)</a></b><br>
+Seven-minute Chinese hands-on Windows demo covering Google Sheets pivot-table coaching, voice-directed Google Slides edits where Skydive automatically recovers an earlier slide fr…<br>
+<sub>7 分钟 Windows 实录演示：涵盖 Google 表格枢轴分析表教学、中文口述改 Google 简报（改坏后要求恢复时 Skydive 自主找到原稿贴回）、双窗口并排，以及观察作者操作 Evernote 自动整理教学 SOP 并实测额度消耗。</sub><br>
+<a href="https://x.com/esorhjy">@esorhjy</a>
+<br><a href="https://x.com/esorhjy/status/2134428112540803440">Post</a> · 2026-12-19
+<details><summary>Prompt</summary><p>算了，回到最原本的版本。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
+<a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="assets/previews/x-heyfabrika-fb-marketplace-used-cars-21344560.gif" width="240" alt="Screening used cars on Facebook Marketplace and listening to engine audio"></a><br>
+<b><a href="https://x.com/heyfabrika/status/2134456072261742756">Screening used cars on Facebook Marketplace and listening to engine audio</a></b><br>
+Video demo asking Skydive to browse used-car listings on Facebook Marketplace, listen to engine videos, and evaluate which vehicles look worth buying.<br>
+<sub>生活与商业场景实测视频：让 Skydive 自主浏览 Facebook Marketplace 二手车信息，播放并聆听发动机视频音频，辅助判断哪些车源值得入手。</sub><br>
+<a href="https://x.com/heyfabrika">@heyfabrika</a>
+<br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
+<details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
+</td>
 </tr>
 </table>
 
-[All 8](works/prompts.md)
+[All 11](works/prompts.md)
 
 <a id="failures-limits"></a>
 
 ### Failures & Limits
 
-Failures, quotas, and capability limits. Showing 9 of 19.
+Failures, quotas, and capability limits. Showing 9 of 22.
 
 <table>
 <tr>
@@ -1196,13 +1242,13 @@ The author says Skydive can't play Snake in real time yet, but was surprised it 
 </tr>
 </table>
 
-[All 19](works/failures-limits.md)
+[All 22](works/failures-limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ### Reviews & Comparisons
 
-Reviews and comparisons with other computer-use tools. Showing 9 of 26.
+Reviews and comparisons with other computer-use tools. Showing 9 of 27.
 
 <table>
 <tr>
@@ -1294,7 +1340,7 @@ Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four b
 </tr>
 </table>
 
-[All 26](works/reviews-comparisons.md)
+[All 27](works/reviews-comparisons.md)
 
 <a id="tools-alternatives"></a>
 

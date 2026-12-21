@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-17 works. This page shows 17.
+18 works. This page shows 18.
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ An open-source macOS voice and screen agent that describes itself as an alternat
 <br><a href="https://github.com/walidboulanouar/freefall">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="tool-localdive"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/EschatiaLabs/localdive">localdive: the #1 fully local, free and open source alternative to OpenAI Skydive</a></b><br>
+The #1 fully local, free and open source alternative to OpenAI Skydive. Voice assistant for macOS, Windows and Linux that listens, answers, points and clicks with local models thr…<br>
+<sub>排名第一的完全本地、免费开源 OpenAI Skydive 替代方案。适用于 macOS、Windows 和 Linux 的语音助手，用本机运行的模型倾听、回答并完成任务。</sub><br>
+<a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
+<br><a href="https://github.com/EschatiaLabs/localdive">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/1510207073/skydive-bridge">Skydive Bridge: Codex hands a UI task to Skydive and checks the result</a></b><br>
@@ -113,6 +122,8 @@ An experimental, unofficial local MCP server that lets Codex hand a short task t
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a 
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>No still preview</em></p>
@@ -142,6 +151,8 @@ Open-source local research preview using a two-layer slow/fast architecture (Jev
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ Open-source desktop control agent for macOS, Windows, and Linux supporting voice
 <a href="https://github.com/saadkamal">@saadkamal</a>
 <br><a href="https://github.com/saadkamal/opensky">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mac-cli"></a>
 <p><em>No still preview</em></p>
@@ -171,6 +180,5 @@ Free, open-source macOS voice-and-screen agent built natively in Swift and Rust;
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

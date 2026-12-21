@@ -16,5 +16,5 @@
 - [Cases: Robotics & Hardware](cases-robotics.md) (21)
 - [Failures & Limits](failures-limits.md) (22)
 - [Reviews & Comparisons](reviews-comparisons.md) (27)
-- [Open Alternatives & Tools](tools-alternatives.md) (17)
+- [Open Alternatives & Tools](tools-alternatives.md) (18)
 - [Community & News](community.md) (1)

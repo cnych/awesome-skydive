@@ -16,5 +16,5 @@
 - [热门案例：机器人与硬件](cases-robotics.zh-CN.md) (21)
 - [失败案例与限制](failures-limits.zh-CN.md) (22)
 - [评测与对比](reviews-comparisons.zh-CN.md) (27)
-- [开源替代品与工具](tools-alternatives.zh-CN.md) (17)
+- [开源替代品与工具](tools-alternatives.zh-CN.md) (18)
 - [社区与新闻](community.zh-CN.md) (1)

@@ -1346,7 +1346,7 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 
 ### 开源替代品与工具
 
-开源替代品与周边工具。 这里先列 9 条，共 17 条。
+开源替代品与周边工具。 这里先列 9 条，共 18 条。
 
 <table>
 <tr>
@@ -1438,7 +1438,7 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 </tr>
 </table>
 
-[全部 17 条](works/tools-alternatives.zh-CN.md)
+[全部 18 条](works/tools-alternatives.zh-CN.md)
 
 <a id="community"></a>
 

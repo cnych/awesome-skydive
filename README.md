@@ -1346,7 +1346,7 @@ Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four b
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 9 of 17.
+Open-source alternatives and related tools. Showing 9 of 18.
 
 <table>
 <tr>
@@ -1438,7 +1438,7 @@ Cross-platform CLI and Agent Skill (macOS and Windows x64) that lets Codex, Clau
 </tr>
 </table>
 
-[All 17](works/tools-alternatives.md)
+[All 18](works/tools-alternatives.md)
 
 <a id="community"></a>
 

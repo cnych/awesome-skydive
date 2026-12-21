@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 17 条。本页 17 条。
+共 18 条。本页 18 条。
 
 <table>
 <tr>
@@ -105,6 +105,15 @@
 <br><a href="https://github.com/walidboulanouar/freefall">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="tool-localdive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/EschatiaLabs/localdive">localdive：排名第一的完全本地、免费开源 OpenAI Skydive 替代方案</a></b><br>
+排名第一的完全本地、免费开源 OpenAI Skydive 替代方案。适用于 macOS、Windows 和 Linux 的语音助手，用本机运行的模型倾听、回答并完成任务。<br>
+<sub>The #1 fully local, free and open source alternative to OpenAI Skydive. Voice assistant for macOS, Windows and Linux that listens, answers, points and clicks with local models thr…</sub><br>
+<a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
+<br><a href="https://github.com/EschatiaLabs/localdive">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/1510207073/skydive-bridge">Skydive Bridge：Codex 把界面任务交给 Skydive 并核对结果</a></b><br>
@@ -113,6 +122,8 @@
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,8 @@
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@
 <a href="https://github.com/saadkamal">@saadkamal</a>
 <br><a href="https://github.com/saadkamal/opensky">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mac-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +180,5 @@
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

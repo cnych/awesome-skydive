@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 26 条。本页 26 条。
+共 28 条。本页 28 条。
 
 <table>
 <tr>
@@ -163,6 +163,15 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <br><a href="https://x.com/mnishi41/status/2132711533448958138">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-milksandmatcha-prompt-writer-threads-21344441"></a>
+<a href="https://x.com/MilksandMatcha/status/2134444162590408872"><img src="https://pbs.twimg.com/amplify_video_thumb/2134443942993358848/img/DYHcS1YxPActrRI_.jpg" width="240" alt="省额度工作流：让 Skydive 跨浏览器与本地文件搜集上下文，批量写提示词开 ChatGPT 线程"></a><br>
+<b><a href="https://x.com/MilksandMatcha/status/2134444162590408872">省额度工作流：让 Skydive 跨浏览器与本地文件搜集上下文，批量写提示词开 ChatGPT 线程</a></b><br>
+针对 Skydive 额度消耗快的实用技巧视频：让 Skydive 跨本地文件与 Chrome 搜集参考链接和资料，代写高质量提示词并批量开启多个 ChatGPT 桌面端对话线程。<br>
+<sub>Short workflow video showing how to stretch Skydive credits by having it pull reference links and sources across Chrome and local files, write detailed prompts, and spin up multip…</sub><br>
+<a href="https://x.com/MilksandMatcha">@MilksandMatcha</a>
+<br><a href="https://x.com/MilksandMatcha/status/2134444162590408872">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-solo-founder-dashboard-audit-with-skydive-claude-codex-21331917"></a>
 <a href="https://x.com/RadadiyaSunny/status/2133191798671675727"><img src="https://pbs.twimg.com/media/HZqeoVubQAAKd1K.jpg" width="240" alt="独立创始人用 Skydive 语音巡检看板，串联 Claude 与 Codex 修复问题"></a><br>
 <b><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">独立创始人用 Skydive 语音巡检看板，串联 Claude 与 Codex 修复问题</a></b><br>
@@ -171,6 +180,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/RadadiyaSunny">@RadadiyaSunny</a>
 <br><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="试用 Skydive 做经费报销"></a><br>
@@ -180,8 +191,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/posi_posi8">@posi_posi8</a>
 <br><a href="https://x.com/posi_posi8/status/2132684845482655897">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-fill-a-spreadsheet-type-in-discord-and-send-email-without-a--877faf59"></a>
 <p><em>无静帧预览</em></p>
@@ -200,6 +209,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/dhruvprad">@dhruvprad</a>
 <br><a href="https://x.com/dhruvprad/status/2132737772356243653">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="浏览新闻网站，按主题汇总 G20 报道"></a><br>
@@ -209,8 +220,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/fdaudens">@fdaudens</a>
 <br><a href="https://x.com/fdaudens/status/2132574771564929112">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-semmonsmax-plumbing-job-quotes-21340408"></a>
 <a href="https://x.com/SemmonsMax/status/2134040862262988831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134040496460955648/img/yRRLeuTQ3EePZbpD.jpg" width="240" alt="结合 ChatGPT Skydive、Claude 与 VibeQuote 为管道维修公司自动制作报价单"></a><br>
@@ -229,6 +238,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="模拟并购分析：DCF 模型和幻灯片"></a><br>
@@ -238,8 +249,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="在 X 上找到 AI 相关帖子并起草乐观的回复"></a><br>
@@ -258,6 +267,19 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
+<a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
+<b><a href="https://x.com/esorhjy/status/2134428112540803440">7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP</a></b><br>
+7 分钟 Windows 实录演示：涵盖 Google 表格枢轴分析表教学、中文口述改 Google 简报（改坏后要求恢复时 Skydive 自主找到原稿贴回）、双窗口并排，以及观察作者操作 Evernote 自动整理教学 SOP 并实测额度消耗。<br>
+<sub>Seven-minute Chinese hands-on Windows demo covering Google Sheets pivot-table coaching, voice-directed Google Slides edits where Skydive automatically recovers an earlier slide fr…</sub><br>
+<a href="https://x.com/esorhjy">@esorhjy</a>
+<br><a href="https://x.com/esorhjy/status/2134428112540803440">原帖</a> · 2026-12-19
+<details><summary>提示词</summary><p>算了，回到最原本的版本。</p></details>
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

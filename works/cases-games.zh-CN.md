@@ -4,7 +4,7 @@
 
 游戏与桌面娱乐。
 
-共 15 条。本页 15 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -27,6 +27,26 @@
 <br><a href="https://x.com/h4nkdog/status/2132846356817485995">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-awk20000-xqc-tetris-ban-skydive-21347615"></a>
+<a href="https://x.com/Awk20000/status/2134761506667708662"><img src="https://pbs.twimg.com/amplify_video_thumb/2134761417048027136/img/JDNSrO8EWoUnl_BQ.jpg" width="240" alt="主播 xQc 用 Skydive 玩俄罗斯方块遭反作弊封禁后的趣味对话"></a><br>
+<b><a href="https://x.com/Awk20000/status/2134761506667708662">主播 xQc 用 Skydive 玩俄罗斯方块遭反作弊封禁后的趣味对话</a></b><br>
+热门直播片段：主播 xQc 让 Skydive 代打俄罗斯方块被判机器人封禁后，和 Skydive 展开了一段幽默的“谈心”对话。<br>
+<sub>Viral livestream clip of xQc having a comedic heart-to-heart conversation with Skydive right after getting banned in Tetris because bots are not allowed.</sub><br>
+<a href="https://x.com/Awk20000">@Awk20000</a>
+<br><a href="https://x.com/Awk20000/status/2134761506667708662">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-discussinglive-xqc-geoguessr-korea-21344352"></a>
+<a href="https://x.com/DiscussingLive/status/2134435210594771254"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435130416513024/img/R7_zSPob0bgppKdG.jpg" width="240" alt="直播玩 GeoGuessr：读取路牌后不到 15 秒锁定韩国坐标，误差仅 6.9 英里"></a><br>
+<b><a href="https://x.com/DiscussingLive/status/2134435210594771254">直播玩 GeoGuessr：读取路牌后不到 15 秒锁定韩国坐标，误差仅 6.9 英里</a></b><br>
+xQc 直播实测 Skydive 玩 GeoGuessr 的片段：Skydive 实时识别街景路牌，在不到 15 秒内将韩国位置标定在距真实地点仅 6.9 英里处。<br>
+<sub>Clip of Skydive playing GeoGuessr on xQc's livestream, reading a street sign in real time and pinning a location in South Korea just 6.9 miles from the target in under 15 seconds.</sub><br>
+<a href="https://x.com/DiscussingLive">@DiscussingLive</a>
+<br><a href="https://x.com/DiscussingLive/status/2134435210594771254">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-play-chess-with-silent-speech-input-66604e04"></a>
 <a href="https://x.com/ashayathalye/status/2132665799538299304"><img src="https://pbs.twimg.com/amplify_video_thumb/2132664968692846592/img/f-nUTTYvztVnH_iz.jpg" width="240" alt="无声语音加 Skydive 的免手操作下棋"></a><br>
 <b><a href="https://x.com/ashayathalye/status/2132665799538299304">无声语音加 Skydive 的免手操作下棋</a></b><br>
@@ -35,8 +55,6 @@
 <a href="https://x.com/ashayathalye">@ashayathalye</a>
 <br><a href="https://x.com/ashayathalye/status/2132665799538299304">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-survive-a-creeper-blast-and-set-a-respawn-point-76ae5539"></a>
 <a href="https://x.com/MrTacticalX/status/2132605060572230111"><img src="https://pbs.twimg.com/amplify_video_thumb/2132604151351713792/img/-ugns6Zxn_vNxTl9.jpg" width="240" alt="我的世界第一集：合成、坐船和被苦力怕炸"></a><br>
@@ -46,6 +64,8 @@
 <a href="https://x.com/MrTacticalX">@MrTacticalX</a>
 <br><a href="https://x.com/MrTacticalX/status/2132605060572230111">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96"></a>
 <a href="https://x.com/bijanbowen/status/2133357867231224262"><img src="https://pbs.twimg.com/amplify_video_thumb/2133357261405700097/img/r6L1wxraLAQA1vGE.jpg" width="240" alt="Skydive 以最快速度在 Old School RuneScape 中进行 PvP"></a><br>
@@ -64,8 +84,6 @@
 <a href="https://x.com/riku720720">@riku720720</a>
 <br><a href="https://x.com/riku720720/status/2132655185625563298">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-starcraft-ii-against-the-computer-08b9a1c5"></a>
 <p><em>无静帧预览</em></p>
@@ -75,6 +93,8 @@ Peter Yang 说 Skydive 在星际争霸 II 中能打败简单难度、也许还�
 <a href="https://x.com/petergyang">@petergyang</a>
 <br><a href="https://x.com/petergyang/status/2132709803478905193">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-watch-which-tools-the-agent-chooses-fab22b90"></a>
 <a href="https://x.com/altryne/status/2132623104543424826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622000107765761/pu/img/hfeTKCp6LvkHigP-.jpg" width="240" alt="直播测试：让它赢 GeoGuessr，它打开了 Google"></a><br>
@@ -93,8 +113,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/rhonin">@rhonin</a>
 <br><a href="https://x.com/rhonin/status/2132625655229739243">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="在 Drawize 直播对局中猜画"></a><br>
@@ -104,6 +122,8 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623125582164135">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="和游戏 AI 下黑白棋，再裁剪战绩截图并隔空投送"></a><br>
@@ -122,8 +142,26 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">原帖</a> · 2026-12-17
 </td>
+<td width="33%" valign="top">
+<a id="x-yazgan-pes-2013-match-21344371"></a>
+<a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="用 ChatGPT Skydive 实测游玩《实况足球 2013》对战皇马电脑"></a><br>
+<b><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">用 ChatGPT Skydive 实测游玩《实况足球 2013》对战皇马电脑</a></b><br>
+使用 ChatGPT Skydive 操控《实况足球 2013》比赛的实录片段，记录操控 Man Blue 对战高难度皇马电脑前 17 分钟的实时操作。<br>
+<sub>Gameplay recording of ChatGPT Skydive controlling Man Blue against the Real Madrid AI bot in PES 2013 through the first 17 minutes of the match.</sub><br>
+<a href="https://x.com/yazgan_emi83460">@yazgan_emi83460</a>
+<br><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">原帖</a> · 2026-12-19
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="x-l98808lju-windows-lol-bot-match-21344563"></a>
+<a href="https://x.com/L98808Lju/status/2134456346561118440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455800932519936/img/zjkIxRxC_QMVBjno.jpg" width="240" alt="Windows 版 Skydive 实测打《英雄联盟》自定义人机对局"></a><br>
+<b><a href="https://x.com/L98808Lju/status/2134456346561118440">Windows 版 Skydive 实测打《英雄联盟》自定义人机对局</a></b><br>
+中文 Windows 版 Skydive 游戏实测：开启《英雄联盟》自定义人机对局，展示 Skydive 在己方辅助挂机的情况下实时走位与对线操作。<br>
+<sub>Chinese Windows Skydive gameplay clip showing Skydive playing a custom League of Legends bot match and holding its own even while an allied support is AFK.</sub><br>
+<a href="https://x.com/L98808Lju">@L98808Lju</a>
+<br><a href="https://x.com/L98808Lju/status/2134456346561118440">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="做好策略游戏后，让 Skydive 试玩"></a><br>
@@ -142,6 +180,8 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="和 Skydive 玩用图画接龙的日语词语接龙"></a><br>
@@ -151,5 +191,7 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

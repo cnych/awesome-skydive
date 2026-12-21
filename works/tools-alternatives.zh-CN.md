@@ -4,10 +4,19 @@
 
 开源替代品与周边工具。
 
-共 14 条。本页 14 条。
+共 18 条。本页 18 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="tool-nvidia-noca"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/NVIDIA/NOCA">NVIDIA NOCA：面向隔离环境桌面、浏览器与终端任务的开源 Computer-Use Agent</a></b><br>
+英伟达开源的 Computer-Use Agent 与 CLI 工具，支持在隔离目标机器上执行桌面、浏览器和终端工作流，相比直接在宿主机运行的 Skydive 更强调沙箱安全隔离。<br>
+<sub>NVIDIA Open Computer Agent (NOCA), an open-source computer-use agent and CLI for running desktop, browser, and terminal workflows on isolated target machines rather than directly…</sub><br>
+<a href="https://github.com/NVIDIA">@NVIDIA</a>
+<br><a href="https://github.com/NVIDIA/NOCA">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="x-pocketdive-controlling-skydive-on-a-mac-by-voice-from-a-phon-5ba316d1"></a>
 <a href="https://x.com/samraaj/status/2133274246801707243"><img src="https://pbs.twimg.com/amplify_video_thumb/2133272398459961344/img/3rSUNiaiDBiN_2KA.jpg" width="240" alt="pocketdive：用手机语音远程操控 Mac 上的 Skydive"></a><br>
@@ -18,6 +27,17 @@
 <br><a href="https://x.com/samraaj/status/2133274246801707243">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="tool-steelman-labs-open-skydive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/Steelman-Labs/open-skydive">Steelman-Labs/open-skydive：面向 macOS 的开源语音桌面控制 Agent</a></b><br>
+对标 OpenAI Skydive 的开源 macOS 语音控制项目，通过语音指令驱动 Agent 操作桌面应用。<br>
+<sub>Open-source macOS analog to OpenAI Skydive providing agentic voice control over desktop apps.</sub><br>
+<a href="https://github.com/Steelman-Labs">@Steelman-Labs</a>
+<br><a href="https://github.com/Steelman-Labs/open-skydive">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-read-on-screen-replies-aloud-cd531434"></a>
 <a href="https://x.com/BenjaminBadejo/status/2132640651036512478"><img src="https://pbs.twimg.com/amplify_video_thumb/2132626074068561920/img/MKclkcSbdQHfNIJK.jpg" width="240" alt="Skydive Speech：把 Skydive 的回复朗读出来的免费工具"></a><br>
 <b><a href="https://x.com/BenjaminBadejo/status/2132640651036512478">Skydive Speech：把 Skydive 的回复朗读出来的免费工具</a></b><br>
@@ -25,6 +45,15 @@
 <sub>Because Skydive does not natively speak its replies aloud, Benjamin Badejo used Codex to build “Skydive Speech” and says he will share it as a free tool. A bug seen in the video h…</sub><br>
 <a href="https://x.com/BenjaminBadejo">@BenjaminBadejo</a>
 <br><a href="https://x.com/BenjaminBadejo/status/2132640651036512478">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="tool-abuzar0013-spacedive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/abuzar0013/spacedive">spacedive：基于 Gemini Live API 的原生 Swift macOS 语音控屏平替</a></b><br>
+使用原生 Swift 编写的 OpenAI Skydive 开源平替，接入 Gemini Live API（自带 Key）实现实时看屏、语音点击、输入、滚动与打开 Mac 应用。<br>
+<sub>Native Swift open-source alternative to OpenAI Skydive for macOS using the Gemini Live API (BYOK) to watch your screen, click, type, scroll, and open apps by voice.</sub><br>
+<a href="https://github.com/abuzar0013">@abuzar0013</a>
+<br><a href="https://github.com/abuzar0013/spacedive">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
 <a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
@@ -37,6 +66,15 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="tool-wangnov-skydive-cli"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/Wangnov/skydive-cli">skydive-cli：让 Codex、Claude Code 等任意 AI Agent 调用 OpenAI Skydive 的跨平台 CLI 与 Skill</a></b><br>
+支持 macOS 与 Windows x64 的跨平台 CLI 和 Agent Skill，让 Codex、Claude Code、Antigravity 等外部编程 Agent 直接调用 OpenAI Skydive 执行桌面操作。<br>
+<sub>Cross-platform CLI and Agent Skill (macOS and Windows x64) that lets Codex, Claude Code, Antigravity, and other AI agents invoke OpenAI Skydive directly with one-prompt setup.</sub><br>
+<a href="https://github.com/Wangnov">@Wangnov</a>
+<br><a href="https://github.com/Wangnov/skydive-cli">原帖</a> · 2026-12-19
+</td>
 <td width="33%" valign="top">
 <a id="x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8"></a>
 <a href="https://x.com/hpx1107/status/2133195661785137527"><img src="https://pbs.twimg.com/amplify_video_thumb/2133195309501349888/img/7-90jggoD7XIMcyr.jpg" width="240" alt="Pixelzen：用 Skydive 逆向做出的开源替代品"></a><br>
@@ -55,6 +93,8 @@
 <a href="https://github.com/OttoOps">@OttoOps</a>
 <br><a href="https://github.com/OttoOps/opendyv">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +104,6 @@
 <a href="https://github.com/walidboulanouar">@walidboulanouar</a>
 <br><a href="https://github.com/walidboulanouar/freefall">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-localdive"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +122,8 @@
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +133,6 @@
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +151,8 @@
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +162,6 @@
 <a href="https://github.com/saadkamal">@saadkamal</a>
 <br><a href="https://github.com/saadkamal/opensky">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mac-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +180,5 @@
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

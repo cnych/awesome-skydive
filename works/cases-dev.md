@@ -4,7 +4,7 @@
 
 Development, debugging, and testing.
 
-19 works. This page shows 19.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ The Japanese author says they spoke to Skydive and it opened Claude Code and sen
 <br><a href="https://x.com/shupeiman/status/2132704174001500580">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-marouane53-codex-skill-skydive-delegation-21345558"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/marouane53/status/2134555866313736405">Codex skill that delegates GUI tasks with full context to Skydive</a></b><br>
+Open-source macOS Codex skill letting GPT-6.3 Astra hand off a goal and relevant session context to Skydive, receive execution results or screenshots back, and shut Skydive down a…<br>
+<sub>开源 macOS Codex Skill：解决长会话上下文割裂痛点，让 GPT-6.3 Astra 直接把目标和上下文交给 Skydive 执行桌面操作，并在返回结果或截图后自动关闭 Skydive。</sub><br>
+<a href="https://x.com/marouane53">@marouane53</a>
+<br><a href="https://x.com/marouane53/status/2134555866313736405">Post</a> · <a href="https://github.com/marouane53/skydive">Demo</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-draw-a-nand2-layout-64499a03"></a>
 <a href="https://x.com/Dr_happymouse/status/2132723675443171469"><img src="https://pbs.twimg.com/media/HZj04B6aIAASNUS.jpg" width="240" alt="Drawing a NAND2 layout in KLayout"></a><br>
 <b><a href="https://x.com/Dr_happymouse/status/2132723675443171469">Drawing a NAND2 layout in KLayout</a></b><br>
@@ -35,8 +46,6 @@ The Japanese author says Skydive can make a NAND2 layout very quickly in KLayout
 <a href="https://x.com/Dr_happymouse">@Dr_happymouse</a>
 <br><a href="https://x.com/Dr_happymouse/status/2132723675443171469">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-price-range-and-watch-counties-drop-off-a-map-14ea7640"></a>
 <a href="https://x.com/kyle_e_walker/status/2132592022380745062"><img src="https://pbs.twimg.com/amplify_video_thumb/2132591988385939456/img/qq2Hgk4HYcHIg4lL.jpg" width="240" alt="Analyzing Census data with R in Positron and exploring a county map"></a><br>
@@ -55,6 +64,8 @@ The developer had an agent test UI changes such as text labels on buttons and co
 <a href="https://x.com/sqs">@sqs</a>
 <br><a href="https://x.com/sqs/status/2132768300996165922">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sign-a-mac-app-and-set-up-automatic-releases-bd4dc304"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ Sergio Mattei says that in an hour, Skydive plus ChatGPT got him a personal Mac 
 <a href="https://x.com/matteing">@matteing</a>
 <br><a href="https://x.com/matteing/status/2132945678905254033">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-change-browsers-when-a-speed-test-hangs-c4e13784"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ On a first run, Josh Kubicki had Skydive find a Big Law encyclopedia he had post
 <a href="https://x.com/jkubicki">@jkubicki</a>
 <br><a href="https://x.com/jkubicki/status/2132604862269378727">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-one-verified-file-why-does-export-show-zero-c55f1c56"></a>
 <a href="https://x.com/coopernusbaum/status/2132695508145590569"><img src="https://pbs.twimg.com/amplify_video_thumb/2132693020596162560/img/jfn1vkxY49pqtKL1.jpg" width="240" alt="Finding and recording a possible bug in an app"></a><br>
@@ -93,8 +104,6 @@ The author asked Skydive to find a bug in their app and record it, using the app
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2132695508145590569">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-set-up-a-new-linux-desktop-remotely-91e5a49b"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ The creator of a drone system-identification tool says other computer-use agents
 <a href="https://x.com/jonas_eschmann">@jonas_eschmann</a>
 <br><a href="https://x.com/jonas_eschmann/status/2132588702560117086">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-build-and-use-a-remote-control-b556e4a2"></a>
 <a href="https://x.com/dakdevs/status/2132729796702687366"><img src="https://pbs.twimg.com/media/HZj6NerbMAAWwQb.jpg" width="240" alt="Having a coding tool build a Mac app to control Apple TV"></a><br>
@@ -122,8 +133,6 @@ Because Apple has no Mac app to control Apple TV, the author told Skydive to hav
 <a href="https://x.com/dakdevs">@dakdevs</a>
 <br><a href="https://x.com/dakdevs/status/2132729796702687366">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-recover-from-a-dead-end-while-building-a-shortcut-on-a-mirro-0da2421d"></a>
 <a href="https://x.com/tamenaru_taka/status/2132815888470696324"><img src="https://pbs.twimg.com/media/HZlIvuEagAEd1-n.jpg" width="240" alt="Writing a Shortcut on a mirrored iPhone and recovering after getting stuck"></a><br>
@@ -142,6 +151,8 @@ The author says Skydive asked ChatGPT for advice, then went to GitHub and commit
 <a href="https://x.com/mustafaergisi">@mustafaergisi</a>
 <br><a href="https://x.com/mustafaergisi/status/2132631802858856933">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-use-wrong-turns-as-usability-feedback-78e26522"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ The developer gives Skydive intentionally vague instructions on their own app an
 <a href="https://x.com/arhansinghal">@arhansinghal</a>
 <br><a href="https://x.com/arhansinghal/status/2132736592934821994">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-inspect-a-mobile-site-through-iphone-mirroring-ac6708d7"></a>
 <a href="https://x.com/vanveluwen/status/2132731455478563033"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731094541971456/img/VDxd22QeXFHP28jS.jpg" width="240" alt="Browsing a mobile site through iPhone Mirroring for mobile QA"></a><br>
@@ -171,6 +180,8 @@ The author says that just asking Skydive to write reports into Dots' text field 
 <a href="https://x.com/soh_______">@soh_______</a>
 <br><a href="https://x.com/soh_______/status/2132655750728327407">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
 <a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="Investigating a test error and producing a diagram"></a><br>
@@ -180,8 +191,6 @@ The author asked Skydive to investigate an error set up for testing, and it prod
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code hands app user testing to Skydive"></a><br>
@@ -191,7 +200,14 @@ The author set things up so Claude Code types a testing task, Skydive clicks thr
 <a href="https://x.com/EnviousLabs">@EnviousLabs</a>
 <br><a href="https://x.com/EnviousLabs/status/2132688899231437136">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-coopernusbaum-vscode-live-review-claude-21347803"></a>
+<a href="https://x.com/coopernusbaum/status/2134780307878355454"><img src="https://pbs.twimg.com/amplify_video_thumb/2134777541256761344/img/50DhBrFmvkVavoX5.jpg" width="240" alt="Using Skydive to live-review Claude Opus 5.5's work inside VS Code"></a><br>
+<b><a href="https://x.com/coopernusbaum/status/2134780307878355454">Using Skydive to live-review Claude Opus 5.5's work inside VS Code</a></b><br>
+Demo pairing Skydive with Claude Opus 5.5 in VS Code: Skydive watches the terminal, code, and live diffs on screen faster than a human can read and sends independent review feedba…<br>
+<sub>将 Skydive 与 Claude Opus 5.5 协同开发的演示：当 Claude 编写应用时，Skydive 直接在 VS Code 界面观察终端、代码和变更并向 Claude 发送独立审查反馈，多次发现遗漏问题。</sub><br>
+<a href="https://x.com/coopernusbaum">@coopernusbaum</a>
+<br><a href="https://x.com/coopernusbaum/status/2134780307878355454">Post</a> · 2026-12-20
+</td>
 </tr>
 </table>

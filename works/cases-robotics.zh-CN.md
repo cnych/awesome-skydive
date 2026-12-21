@@ -4,7 +4,7 @@
 
 机器人、仿真与硬件相关演示。
 
-共 20 条。本页 20 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-ryanrahman360-taku-dj-isaac-sim-21344313"></a>
+<a href="https://x.com/ryanrahman360/status/2134431346173100149"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412317504757760/img/QVPMWZexhQlmg1q2.jpg" width="240" alt="单条提示词驱动 Skydive 在 NVIDIA Isaac Sim 中让 Taku 机器人打碟"></a><br>
+<b><a href="https://x.com/ryanrahman360/status/2134431346173100149">单条提示词驱动 Skydive 在 NVIDIA Isaac Sim 中让 Taku 机器人打碟</a></b><br>
+使用 OpenAI Skydive 在 NVIDIA Isaac Sim 中控制 Taku 机器人的演示：仅输入一条提示词，Skydive 便自主操控 Dex 双手完成整段打碟过渡（一手拉低低音，另一手同步切入下一首）。<br>
+<sub>Demo using OpenAI Skydive to drive a simulated Taku robot through an entire DJ set in NVIDIA Isaac Sim from one typed prompt, coordinating Dex's two hands to roll bass off one tra…</sub><br>
+<a href="https://x.com/ryanrahman360">@ryanrahman360</a>
+<br><a href="https://x.com/ryanrahman360/status/2134431346173100149">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
 <a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="通过浏览器控制真实机械臂"></a><br>
 <b><a href="https://x.com/coksi_pella/status/2133070779948700012">通过浏览器控制真实机械臂</a></b><br>
@@ -142,6 +151,8 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="两条仿真机械臂在钢琴上弹《乡村路带我回家》"></a><br>
@@ -151,8 +162,6 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/huxiao93612565">@huxiao93612565</a>
 <br><a href="https://x.com/huxiao93612565/status/2132895861688488004">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
 <a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="在户外遥操轮式四足机器人"></a><br>
@@ -171,6 +180,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="在自建模拟器中把黄色积木放进收纳箱"></a><br>
@@ -180,8 +191,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>无静帧预览</em></p>
@@ -200,6 +209,5 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

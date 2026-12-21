@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-15 works. This page shows 15.
+16 works. This page shows 16.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ The author gave Skydive an app to interact in 3D around their apartment. They pl
 <br><a href="https://x.com/h4nkdog/status/2132846356817485995">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-awk20000-xqc-tetris-ban-skydive-21347615"></a>
+<a href="https://x.com/Awk20000/status/2134761506667708662"><img src="https://pbs.twimg.com/amplify_video_thumb/2134761417048027136/img/JDNSrO8EWoUnl_BQ.jpg" width="240" alt="xQc talks with Skydive after getting banned in Tetris for using a bot"></a><br>
+<b><a href="https://x.com/Awk20000/status/2134761506667708662">xQc talks with Skydive after getting banned in Tetris for using a bot</a></b><br>
+Viral livestream clip of xQc having a comedic heart-to-heart conversation with Skydive right after getting banned in Tetris because bots are not allowed.<br>
+<sub>热门直播片段：主播 xQc 让 Skydive 代打俄罗斯方块被判机器人封禁后，和 Skydive 展开了一段幽默的“谈心”对话。</sub><br>
+<a href="https://x.com/Awk20000">@Awk20000</a>
+<br><a href="https://x.com/Awk20000/status/2134761506667708662">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-play-chess-with-silent-speech-input-66604e04"></a>
 <a href="https://x.com/ashayathalye/status/2132665799538299304"><img src="https://pbs.twimg.com/amplify_video_thumb/2132664968692846592/img/f-nUTTYvztVnH_iz.jpg" width="240" alt="Hands-free chess with silent speech and Skydive"></a><br>
 <b><a href="https://x.com/ashayathalye/status/2132665799538299304">Hands-free chess with silent speech and Skydive</a></b><br>
@@ -35,8 +46,6 @@ The author combines silent speech with Skydive for hands-free chess and asks whe
 <a href="https://x.com/ashayathalye">@ashayathalye</a>
 <br><a href="https://x.com/ashayathalye/status/2132665799538299304">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-survive-a-creeper-blast-and-set-a-respawn-point-76ae5539"></a>
 <a href="https://x.com/MrTacticalX/status/2132605060572230111"><img src="https://pbs.twimg.com/amplify_video_thumb/2132604151351713792/img/-ugns6Zxn_vNxTl9.jpg" width="240" alt="Minecraft episode 1: crafting, a boat and a creeper blast"></a><br>
@@ -55,6 +64,8 @@ The author posts a video of OpenAI Skydive, set to max speed, playing PvP in Old
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2133357867231224262">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-switch-games-on-a-mirrored-android-phone-after-a-browser-err-7130f9e3"></a>
 <a href="https://x.com/riku720720/status/2132655185625563298"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655088057688064/img/qwpd3-Rf6wmwHdN4.jpg" width="240" alt="Operating a mirrored Android phone, switching from 2048 to Minesweeper"></a><br>
@@ -64,8 +75,6 @@ The Japanese author says they were able to operate an Android device with Skydiv
 <a href="https://x.com/riku720720">@riku720720</a>
 <br><a href="https://x.com/riku720720/status/2132655185625563298">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-starcraft-ii-against-the-computer-08b9a1c5"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ altryne shares a thread of five things found while live testing Skydive with pet
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623104543424826">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-the-agent-through-an-endgame-8a2d0ab1"></a>
 <a href="https://x.com/rhonin/status/2132625655229739243"><img src="https://pbs.twimg.com/amplify_video_thumb/2132625613186084864/img/D_CULEpQEV-g1uAy.jpg" width="240" alt="A full chess game against Skydive, won by the human"></a><br>
@@ -93,8 +104,6 @@ The player, rated about 1750 Elo, says they played a full game against Skydive a
 <a href="https://x.com/rhonin">@rhonin</a>
 <br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="Guessing drawings in a live game of Drawize"></a><br>
@@ -113,6 +122,8 @@ The Japanese author had Skydive play Othello against a game AI: it beat the inte
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="Playing Clash Royale by voice via iPhone Mirroring on Mac"></a><br>
@@ -122,8 +133,6 @@ Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive dr
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="Building a strategy game, then having Skydive playtest it"></a><br>
@@ -142,6 +151,8 @@ The Japanese author had Skydive play a “find Pekora” puzzle. It solved puzzl
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="Playing a picture-based Japanese word chain game"></a><br>
@@ -151,5 +162,7 @@ The Japanese author plays a picture shiritori game with Skydive in real time, an
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

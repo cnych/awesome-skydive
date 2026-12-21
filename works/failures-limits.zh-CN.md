@@ -4,7 +4,7 @@
 
 失败案例、额度与能力边界。
 
-共 16 条。本页 16 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <br><a href="https://x.com/nasdaily/status/2132874530548826196">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-singulantchain-stop-not-permission-boundary-21344820"></a>
+<a href="https://x.com/SingulantChain/status/2134482040162779350"><img src="https://pbs.twimg.com/media/HZ8z9trXsAABCk9.jpg" width="240" alt="安全边界反思：“随时可停止”并不等于桌面 Agent 的权限隔离"></a><br>
+<b><a href="https://x.com/SingulantChain/status/2134482040162779350">安全边界反思：“随时可停止”并不等于桌面 Agent 的权限隔离</a></b><br>
+针对 Skydive 登陆 Windows 的安全评论：桌面级 Agent 默认继承所有已登录应用的会话权限，仅靠人工肉眼盯屏与“随时停止”并不能替代真正的权限边界。<br>
+<sub>Security analysis pointing out that as Skydive rolls out to Windows for Plus and Business Standard users, a live desktop agent inherits every logged-in app session and human super…</sub><br>
+<a href="https://x.com/SingulantChain">@SingulantChain</a>
+<br><a href="https://x.com/SingulantChain/status/2134482040162779350">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-try-to-obtain-an-arrival-qr-code-while-muse-runs-on-a-phone-1c6d19c8"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/GOROman/status/2133050927569584615">澳门到深圳的入境二维码：Skydive 因反复确认而变慢</a></b><br>
@@ -55,6 +64,8 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/GOROman">@GOROman</a>
 <br><a href="https://x.com/GOROman/status/2133050927569584615">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
 <a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="每周用量到 50% 时，Skydive 主动询问是否继续"></a><br>
@@ -64,8 +75,15 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/taromatsumura">@taromatsumura</a>
 <br><a href="https://x.com/taromatsumura/status/2132769714489434292">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-shin1-0308-cam-software-knowledge-bottleneck-21344610"></a>
+<a href="https://x.com/shin1_0308/status/2134461031485513744"><img src="https://pbs.twimg.com/media/HZ8g_d4asAIvW-e.jpg" width="240" alt="CAM 专业软件实测：Skydive 逐页读取大量知识数据不如 CLI Agent 高效"></a><br>
+<b><a href="https://x.com/shin1_0308/status/2134461031485513744">CAM 专业软件实测：Skydive 逐页读取大量知识数据不如 CLI Agent 高效</a></b><br>
+使用 Skydive 操作 CAM 专业软件的实测反馈：需要读取大量专业知识数据时，Skydive 只能像翻书一样逐页浏览，效率远不如可直接把命令结果载入上下文的 Claude Code/Codex 类 CLI Agent。<br>
+<sub>Hands-on test driving CAM software with Skydive: reading large volumes of technical reference data page-by-page via GUI is slow compared to CLI agents like Claude Code or Codex th…</sub><br>
+<a href="https://x.com/shin1_0308">@shin1_0308</a>
+<br><a href="https://x.com/shin1_0308/status/2134461031485513744">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
 <a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg" width="240" alt="在模拟图纸上做标记：仍比手动慢"></a><br>
@@ -75,6 +93,8 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2132829740931449000">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
 <a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv.jpg" width="240" alt="用快捷键驾驶模拟器：很难保持在车道内"></a><br>
@@ -93,8 +113,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/a_uselis">@a_uselis</a>
 <br><a href="https://x.com/a_uselis/status/2132728311348330811">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-open-a-drawer-and-put-a-cube-inside-7dedfa8e"></a>
 <a href="https://x.com/PLUS_W8VE/status/2132810554477867477"><img src="https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm.jpg" width="240" alt="RoboTwin 双臂测试，出现不少失败"></a><br>
@@ -104,6 +122,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/PLUS_W8VE">@PLUS_W8VE</a>
 <br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +142,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
 <br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>无静帧预览</em></p>
@@ -133,6 +151,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://newruntime.com">@New Runtime</a>
 <br><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fill-a-form-by-voice-9b34ca17"></a>
 <a href="https://x.com/zhaohe48138815/status/2132735605599817802"><img src="https://pbs.twimg.com/media/HZj_p9pbwAAfL52.jpg" width="240" alt="填表流畅，但不到 5 分钟用掉 10% 额度"></a><br>
@@ -151,8 +171,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/ycaophysics">@ycaophysics</a>
 <br><a href="https://x.com/ycaophysics/status/2133253907912720854">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ebay-purchase-loop-heard-over-speakers-blocked-21337160"></a>
 <a href="https://x.com/nathanclement/status/2133716021391528290"><img src="https://pbs.twimg.com/amplify_video_thumb/2133715881050173440/img/y0UlBoB3lhRqjasi.jpg" width="240" alt="Skydive 剪辑时听到回放语音试图二次下单 eBay，触发风险拦截"></a><br>
@@ -161,6 +179,17 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <sub>After buying a $7 phone stand on eBay via Google Pay by voice, Skydive heard the playback over speakers while editing the video and tried to buy another before OpenAI blocked it a…</sub><br>
 <a href="https://x.com/nathanclement">@nathanclement</a>
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-kinzhixun-wechat-read-vs-wechat-crash-21348161"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Kinzhixun/status/2134816123657019769">微信读书 vs 微信桌面端实测：整理 200+ 本书极顺滑，操作微信立即闪退</a></b><br>
+中文常用软件兼容性实测：Skydive 整理微信读书 200 多本书籍时鼠标操控极快且顺滑，但尝试操控微信桌面端会直接闪退且无法读取窗口。<br>
+<sub>Chinese desktop compatibility test showing Skydive smoothly organizing 200+ books in WeChat Read faster than the user could follow, while attempting to control WeChat desktop trig…</sub><br>
+<a href="https://x.com/Kinzhixun">@Kinzhixun</a>
+<br><a href="https://x.com/Kinzhixun/status/2134816123657019769">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

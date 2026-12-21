@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 23 条。本页 23 条。
+共 25 条。本页 25 条。
 
 <table>
 <tr>
@@ -134,6 +134,15 @@
 <br><a href="https://x.com/fumanpnp/status/2132620358641713202">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-ahsonbuilds-davinci-resolve-dive-footage-21347515"></a>
+<a href="https://x.com/AhsonBuilds/status/2134751512253681842"><img src="https://pbs.twimg.com/amplify_video_thumb/2134548174450937856/img/AtSkhNEjeKPKSrxE.jpg" width="240" alt="插卡自动剪辑：让 Skydive 在 DaVinci Resolve 中筛选潜水素材并标注物种"></a><br>
+<b><a href="https://x.com/AhsonBuilds/status/2134751512253681842">插卡自动剪辑：让 Skydive 在 DaVinci Resolve 中筛选潜水素材并标注物种</a></b><br>
+零触碰鼠标的剪辑演示：插上存有潜水原片的 SD 卡后，Skydive 自主操控 DaVinci Resolve 挑选最佳镜头、搭建时间线、完成剪辑并标注海洋物种。<br>
+<sub>Hands-free video editing demo where Skydive reads raw dive footage from an SD card and drives DaVinci Resolve on its own to pick the best shots, build a timeline, make cuts, and a…</sub><br>
+<a href="https://x.com/AhsonBuilds">@AhsonBuilds</a>
+<br><a href="https://x.com/AhsonBuilds/status/2134751512253681842">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-transcribe-a-song-playing-through-speakers-b16246b4"></a>
 <a href="https://x.com/EnJoyTohsan/status/2132748478942228873"><img src="https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg" width="240" alt="转写扬声器里播放的歌曲歌词"></a><br>
 <b><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">转写扬声器里播放的歌曲歌词</a></b><br>
@@ -142,6 +151,8 @@
 <a href="https://x.com/EnJoyTohsan">@EnJoyTohsan</a>
 <br><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-go-from-spotlight-to-a-deep-house-playlist-76d374ed"></a>
 <a href="https://x.com/gheeunit/status/2132590886454501603"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590555041263616/img/89cwXH8r-o0sA36W.jpg" width="240" alt="在 Apple Music 中找到并播放 deep house 歌单"></a><br>
@@ -151,8 +162,6 @@
 <a href="https://x.com/gheeunit">@gheeunit</a>
 <br><a href="https://x.com/gheeunit/status/2132590886454501603">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="打开 Ableton Live 并开始做一首曲子"></a><br>
@@ -171,6 +180,8 @@
 <a href="https://x.com/danielvoTech">@danielvoTech</a>
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="弹虚拟钢琴，被打断后加快速度"></a><br>
@@ -180,8 +191,6 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="读到质疑的直播评论，并通过 ElevenLabs 语音回答"></a><br>
@@ -200,6 +209,8 @@
 <a href="https://x.com/toecheese">@toecheese</a>
 <br><a href="https://x.com/toecheese/status/2132756397737853277">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-installing-apps-recording-joining-and-masking-a-video-by-voi-a3a97cb9"></a>
 <a href="https://x.com/88_habit/status/2133336654140277204"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332868835536896/img/fzlxN_ytSfODEcmu.jpg" width="240" alt="用语音安装应用、录屏、合并视频并打马赛克"></a><br>
@@ -209,8 +220,6 @@
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
 <a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="25 分钟内用 Skydive 在 Premiere Pro 完成视频剪辑与调色"></a><br>
@@ -229,6 +238,18 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
 <br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-rogeremmer-fenceos-video-claude-blender-21347942"></a>
+<a href="https://x.com/rogeremmer/status/2134794221492277379"><img src="https://pbs.twimg.com/media/HaBPElLa8AAsqpR.jpg" width="240" alt="纯语音制作 FenceOS 宣传片：Skydive 操控 Claude 联动 Blender、Python 与 FFmpeg"></a><br>
+<b><a href="https://x.com/rogeremmer/status/2134794221492277379">纯语音制作 FenceOS 宣传片：Skydive 操控 Claude 联动 Blender、Python 与 FFmpeg</a></b><br>
+纯语音驱动的 Mac 视频制作案例：通过语音让 Skydive 操控 Claude，进而调用 Blender、Python、FFmpeg、应用录屏及 Apple Loops 鼓组/808 音轨合成 FenceOS 宣传片。<br>
+<sub>Voice-driven video production workflow where Skydive controls Claude on macOS to orchestrate Blender, Python, FFmpeg, app footage, and Apple Loops drums/808 into a finished FenceO…</sub><br>
+<a href="https://x.com/rogeremmer">@rogeremmer</a>
+<br><a href="https://x.com/rogeremmer/status/2134794221492277379">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

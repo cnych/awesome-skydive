@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 26 条。本页 26 条。
+共 27 条。本页 27 条。
 
 <table>
 <tr>
@@ -192,6 +192,15 @@
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-iambenslater-skydive-logic-pro-webcam-music-21351350"></a>
+<a href="https://x.com/iambenslater/status/2135135002887373216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135134790336823296/img/2vQx-RGbAMKBAdls.jpg" width="240" alt="用摄像头手势配合 Skydive 在 Mac 上操控 Logic Pro 做音乐制作"></a><br>
+<b><a href="https://x.com/iambenslater/status/2135135002887373216">用摄像头手势配合 Skydive 在 Mac 上操控 Logic Pro 做音乐制作</a></b><br>
+作者用手势说明一首已用真实乐器录好的歌该如何呈现听感，OpenAI Skydive 通过摄像头观看，并在 Mac 上的 Logic Pro 中完成制作。<br>
+<sub>The author explains with hand gestures how a song recorded with real instruments should feel, while OpenAI Skydive watches through the webcam and does the production work in Logic…</sub><br>
+<a href="https://x.com/iambenslater">@iambenslater</a>
+<br><a href="https://x.com/iambenslater/status/2135135002887373216">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="弹虚拟钢琴，被打断后加快速度"></a><br>
 <b><a href="https://x.com/altryne/status/2132623118292443409">弹虚拟钢琴，被打断后加快速度</a></b><br>
@@ -200,6 +209,8 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="读到质疑的直播评论，并通过 ElevenLabs 语音回答"></a><br>
@@ -209,8 +220,6 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="在 DaVinci Resolve 中剪辑、调色并导出 iPhone Apple Log 素材"></a><br>
@@ -229,6 +238,8 @@
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
 <a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="25 分钟内用 Skydive 在 Premiere Pro 完成视频剪辑与调色"></a><br>
@@ -238,8 +249,6 @@
 <a href="https://x.com/osidenko_">@osidenko_</a>
 <br><a href="https://x.com/osidenko_/status/2133260305547296835">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yt-ripple-training-final-cut-pro-hands-free"></a>
 <a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q"><img src="https://i.ytimg.com/vi/OnA--r2QJ7Q/hqdefault.jpg" width="240" alt="用 ChatGPT Skydive 全程不碰键盘剪辑 Final Cut Pro 视频"></a><br>
@@ -258,6 +267,5 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/rogeremmer">@rogeremmer</a>
 <br><a href="https://x.com/rogeremmer/status/2134794221492277379">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-22 works. This page shows 22.
+23 works. This page shows 23.
 
 <table>
 <tr>
@@ -192,6 +192,15 @@ After buying a $7 phone stand on eBay via Google Pay by voice, Skydive heard the
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="failure-axios-skydive-security-nightmare"></a>
+<a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"><img src="https://images.axios.com/YgcVI-u-pSHj2EzpPHKHMuoySek=/0x0:1920x1080/1366x768/2026/10/21/1792610587634.jpeg" width="240" alt="Axios: The security nightmare hiding inside OpenAI's Skydive"></a><br>
+<b><a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare">Axios: The security nightmare hiding inside OpenAI's Skydive</a></b><br>
+Ina Fried reports that Skydive acts inside a user's already logged-in sessions, including banking, shopping and news sites, so defenses aimed at bots often do not apply. In Axios…<br>
+<sub>Ina Fried 报道 Skydive 会在用户已登录的会话中操作，包括网银、购物和新闻网站，因此针对机器人的防护往往不适用。Axios 实测中，部分涉及资金的步骤仍要求用户自己登录或确认。</sub><br>
+<a href="https://www.axios.com/authors/inafried">@Ina Fried</a>
+<br><a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-skashiwakura-plus-quota-listening-tip-21344197"></a>
 <a href="https://x.com/s_kashiwakura/status/2134419799069597886"><img src="https://pbs.twimg.com/amplify_video_thumb/2134419735936933888/img/VtZmQ_b8RQ1LZtiE.jpg" width="240" alt="Quota caveat for the Plus holiday trial: idle listening time still burns your weekly hour"></a><br>
 <b><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Quota caveat for the Plus holiday trial: idle listening time still burns your weekly hour</a></b><br>
@@ -200,6 +209,8 @@ Japanese breakdown of the ChatGPT Plus 1-hour/week Skydive holiday trial (throug
 <a href="https://x.com/s_kashiwakura">@s_kashiwakura</a>
 <br><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-virus12601-windows-dual-gpu-fix-21344469"></a>
 <p><em>No still preview</em></p>
@@ -209,8 +220,6 @@ Troubleshooting report for Windows laptops hitting 'Couldn't connect to Skydive'
 <a href="https://x.com/Virus12601">@Virus12601</a>
 <br><a href="https://x.com/Virus12601/status/2134446987760296016">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kinzhixun-wechat-read-vs-wechat-crash-21348161"></a>
 <p><em>No still preview</em></p>
@@ -220,7 +229,6 @@ Chinese desktop compatibility test showing Skydive smoothly organizing 200+ book
 <a href="https://x.com/Kinzhixun">@Kinzhixun</a>
 <br><a href="https://x.com/Kinzhixun/status/2134816123657019769">Post</a> · 2026-12-21
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

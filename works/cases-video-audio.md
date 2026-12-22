@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-26 works. This page shows 26.
+27 works. This page shows 27.
 
 <table>
 <tr>
@@ -192,6 +192,15 @@ The Japanese author prepared a YouTube upload together with Skydive, from upload
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-iambenslater-skydive-logic-pro-webcam-music-21351350"></a>
+<a href="https://x.com/iambenslater/status/2135135002887373216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135134790336823296/img/2vQx-RGbAMKBAdls.jpg" width="240" alt="Directing Logic Pro music production with webcam hand gestures via Skydive"></a><br>
+<b><a href="https://x.com/iambenslater/status/2135135002887373216">Directing Logic Pro music production with webcam hand gestures via Skydive</a></b><br>
+The author explains with hand gestures how a song recorded with real instruments should feel, while OpenAI Skydive watches through the webcam and does the production work in Logic…<br>
+<sub>作者用手势说明一首已用真实乐器录好的歌该如何呈现听感，OpenAI Skydive 通过摄像头观看，并在 Mac 上的 Logic Pro 中完成制作。</sub><br>
+<a href="https://x.com/iambenslater">@iambenslater</a>
+<br><a href="https://x.com/iambenslater/status/2135135002887373216">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="Playing a virtual piano and speeding up when interrupted"></a><br>
 <b><a href="https://x.com/altryne/status/2132623118292443409">Playing a virtual piano and speeding up when interrupted</a></b><br>
@@ -200,6 +209,8 @@ In a live test, Skydive plays a virtual piano, and Peter interrupts mid-song wit
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="Reading a skeptical live comment and answering aloud via ElevenLabs"></a><br>
@@ -209,8 +220,6 @@ During a live stream, the hosts asked Skydive to read comments and answer people
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="Cutting, grading and exporting iPhone Apple Log footage in DaVinci Resolve"></a><br>
@@ -229,6 +238,8 @@ The author asked Skydive by voice only to install Aqua Voice, record the screen,
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
 <a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="Editing and color-correcting a video in Premiere Pro in 25 minutes"></a><br>
@@ -238,8 +249,6 @@ Hands-on test where Skydive edited and color-corrected a scripted video in Premi
 <a href="https://x.com/osidenko_">@osidenko_</a>
 <br><a href="https://x.com/osidenko_/status/2133260305547296835">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yt-ripple-training-final-cut-pro-hands-free"></a>
 <a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q"><img src="https://i.ytimg.com/vi/OnA--r2QJ7Q/hqdefault.jpg" width="240" alt="Editing in Final Cut Pro without touching the keyboard using Skydive"></a><br>
@@ -258,6 +267,5 @@ Voice-driven video production workflow where Skydive controls Claude on macOS to
 <a href="https://x.com/rogeremmer">@rogeremmer</a>
 <br><a href="https://x.com/rogeremmer/status/2134794221492277379">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

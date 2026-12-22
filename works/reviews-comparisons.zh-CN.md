@@ -4,7 +4,7 @@
 
 评测与和其他 computer use 的对比。
 
-共 27 条。本页 27 条。
+共 29 条。本页 29 条。
 
 <table>
 <tr>
@@ -172,6 +172,17 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <br><a href="https://x.com/TechBitHQ/status/2133555966612242716">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-linmi7362-noca-vs-skydive-comparison-21349682"></a>
+<a href="https://x.com/LinMI7362/status/2134968276338003983"><img src="https://pbs.twimg.com/media/HaDuTOaawAED6lt.jpg" width="240" alt="技术对比：为什么英伟达开源 NOCA 与 OpenAI Skydive 压根不是同一类产品"></a><br>
+<b><a href="https://x.com/LinMI7362/status/2134968276338003983">技术对比：为什么英伟达开源 NOCA 与 OpenAI Skydive 压根不是同一类产品</a></b><br>
+基于英伟达 NOCA 官方 README 的中文对比：NOCA 被写成面向研究者的实验工具包，把代理放进沙箱且不打包模型权重；Skydive 则被写成开箱即用的桌面实时操控。作者说明自己没有在本地拉起 OpenShell 实跑。<br>
+<sub>Chinese comparison based on NVIDIA NOCA's official README: NOCA is described as an experimental research toolkit that sandboxes the agent and does not bundle model weights, while…</sub><br>
+<a href="https://x.com/LinMI7362">@LinMI7362</a>
+<br><a href="https://x.com/LinMI7362/status/2134968276338003983">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="compare-skydive-vs-claude"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">OpenAI Skydive 与 Claude 电脑操作并排对比</a></b><br>
@@ -180,8 +191,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-fleagle-7-tasks"></a>
 <a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="用语音让 Skydive 完成七项任务：从 2048 到客户调研"></a><br>
@@ -200,6 +209,8 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <a href="https://www.techradar.com/author/lance-ulanoff">@Lance Ulanoff</a>
 <br><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-david-bitton-skydive-business-100"></a>
 <a href="https://www.davidmbitton.com/videos/chatgpt-skydive"><img src="https://i.ytimg.com/vi/bdOSSOsW50Y/maxresdefault.jpg" width="240" alt="让 ChatGPT Skydive 语音管业务：100 美元 Pro 套餐深度实测评测"></a><br>
@@ -209,8 +220,6 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <a href="https://www.davidmbitton.com/">@davidmbitton</a>
 <br><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-rdworld-skydive-17x-osworld-captcha"></a>
 <a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha"><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/skydive.jpg" width="240" alt="R&amp;D World 技术综述：17–26 倍提速、OSWorld 2.1、ARC-AGI 与验证码翻车"></a><br>
@@ -229,6 +238,8 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://www.theverge.com/authors/allison-johnson">@Allison Johnson</a>
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-woshipm-xiaomi-remote-hands-free-skydive"></a>
 <p><em>无静帧预览</em></p>
@@ -238,8 +249,6 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://www.woshipm.com/ai/6511102.html">@卡尔的AI沃茨</a>
 <br><a href="https://www.woshipm.com/ai/6511102.html">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-claude-haiku-vs-skydive-on-10-miniwob-tasks-4feb56f5"></a>
 <a href="https://x.com/m13v_/status/2133057922750185843"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056620519370752/img/NCoGT_I2SGs3-vQW.jpg" width="240" alt="Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比"></a><br>
@@ -258,6 +267,8 @@ Gabriel L. Manor 借助 GPT-6.3 Astra 对 Skydive 进行基准评测，深入分
 <a href="https://thefinancialengineer.substack.com/">@Gabriel L. Manor</a>
 <br><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-karozieminski-4-days-with-skydive"></a>
 <a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review"><img src="https://substackcdn.com/image/fetch/$s_!ybuO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce97a390-077d-4544-bb01-862476206478_1728x911.png" width="240" alt="深度评测：让 OpenAI Skydive 接管 Mac 4 天后，哪些好用、哪些翻车及真实成本"></a><br>
@@ -267,5 +278,15 @@ Gabriel L. Manor 借助 GPT-6.3 Astra 对 Skydive 进行基准评测，深入分
 <a href="https://karozieminski.substack.com">@karozieminski</a>
 <br><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">原帖</a> · 2026-12-19
 </td>
+<td width="33%" valign="top">
+<a id="review-max-productive-4-real-tests"></a>
+<a href="https://max-productive.ai/blog/chatgpt-skydive-review"><img src="https://max-productive.ai/wp-content/uploads/2026/12/chatgpt-skydive-review-cover.webp" width="240" alt="ChatGPT Skydive 深度评测：4 项日常任务实测、成本分析与主力使用局限"></a><br>
+<b><a href="https://max-productive.ai/blog/chatgpt-skydive-review">ChatGPT Skydive 深度评测：4 项日常任务实测、成本分析与主力使用局限</a></b><br>
+Armin 的图文与视频评测，在 Mac 上实测 4 项任务：500 行 Numbers 表格、把线索填进表单、对照 PDF 改邮件、在 CapCut 加标题。4 项都完成了；成本和执行时占用屏幕，是作者暂不把它当日常主力的原因。<br>
+<sub>Armin's written and video review of four Mac tests: a 500-row Numbers sheet, copying leads into a form, fixing an email against a PDF, and adding a CapCut title. All four came out…</sub><br>
+<a href="https://max-productive.ai">@Armin</a>
+<br><a href="https://max-productive.ai/blog/chatgpt-skydive-review">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

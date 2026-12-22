@@ -4,7 +4,7 @@
 
 教程与上手指南。
 
-共 9 条。本页 9 条。
+共 11 条。本页 11 条。
 
 <table>
 <tr>
@@ -76,6 +76,15 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <br><a href="https://flaviocopes.com/skydive">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="tutorial-dotai-hk-skydive-mac-6-cases"></a>
+<a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao"><img src="https://framerusercontent.com/images/l36tt1IrW7J6tTWPXHYkRTWJNI.png?width=1672&amp;height=941" width="240" alt="ChatGPT Skydive 语音操作 Mac 六组实用案例实测与上手攻略"></a><br>
+<b><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">ChatGPT Skydive 语音操作 Mac 六组实用案例实测与上手攻略</a></b><br>
+繁体中文教程，梳理六组 Mac 实用流程，包括把 X 帖文整理进 Google 文件、Illustrator 改稿，以及在屏幕上画箭头指引。文章写于 12 月 15 日，当时称 Windows 版仍在开发。<br>
+<sub>Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive, including sorting X posts into a Google Doc, iterative Illustrator drafts, and on-screen arrows.…</sub><br>
+<a href="https://dotai.hk">@dotai.hk</a>
+<br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
 <b><a href="https://www.techrabbit.biz/50922">ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南</a></b><br>
@@ -84,6 +93,8 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
 <br><a href="https://www.techrabbit.biz/50922">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-planktonlab-windows-skydive-starter-21343354"></a>
 <a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="ChatGPT Windows 版 Skydive 初体验与零基础上手教程（含 Plus 限时体验）"></a><br>
@@ -93,5 +104,15 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
 </td>
+<td width="33%" valign="top">
+<a id="tutorial-ainativeoperators-skydive-guide"></a>
+<a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务"></a><br>
+<b><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务</a></b><br>
+Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（含 1 月 2 日前 Plus 用户每周 1 小时免费额度）、Mac 与 Windows 配置、快捷键、用量暂停、隐私要点，以及 5 个建议先做的任务。页面写明这 5 项是建议，并非该站实测结果。<br>
+<sub>Amir's guide covering what OpenAI Skydive does, plan eligibility including the free weekly hour for Plus until January 2, Mac and Windows setup, shortcuts, usage pauses, privacy,…</sub><br>
+<a href="https://ainativeoperators.ai">@Amir</a>
+<br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

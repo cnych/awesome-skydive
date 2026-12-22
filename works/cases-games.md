@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-19 works. This page shows 19.
+20 works. This page shows 20.
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ The player, rated about 1750 Elo, says they played a full game against Skydive a
 <br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-himanshulabs-skydive-plays-chess-1500-elo-21350884"></a>
+<a href="https://x.com/himanshulabs/status/2135088416614441360"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081767237554177/img/K6T0BKFG0b5Fbzmb.jpg" width="240" alt="ChatGPT Skydive plays Chess.com bot Wendy (1500) and wins by checkmate"></a><br>
+<b><a href="https://x.com/himanshulabs/status/2135088416614441360">ChatGPT Skydive plays Chess.com bot Wendy (1500) and wins by checkmate</a></b><br>
+Screen recording of ChatGPT Skydive playing Chess.com bot Wendy, labeled 1500. The clip ends on the result screen “You Beat Wendy! By Checkmate.”<br>
+<sub>ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏。片段结尾出现结果页 “You Beat Wendy! By Checkmate.”</sub><br>
+<a href="https://x.com/himanshulabs">@himanshulabs</a>
+<br><a href="https://x.com/himanshulabs/status/2135088416614441360">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="Guessing drawings in a live game of Drawize"></a><br>
 <b><a href="https://x.com/altryne/status/2132623125582164135">Guessing drawings in a live game of Drawize</a></b><br>
@@ -122,8 +133,6 @@ The hosts put Skydive in a live game of Drawize. It typed “wine glass”, then
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623125582164135">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="Othello against game AI, then cropping and AirDropping the result"></a><br>
@@ -142,6 +151,8 @@ Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive dr
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yazgan-pes-2013-match-21344371"></a>
 <a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="Playing PES 2013 against the Real Madrid AI bot with ChatGPT Skydive"></a><br>
@@ -151,8 +162,6 @@ Gameplay recording of ChatGPT Skydive controlling Man Blue against the Real Madr
 <a href="https://x.com/yazgan_emi83460">@yazgan_emi83460</a>
 <br><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-l98808lju-windows-lol-bot-match-21344563"></a>
 <a href="https://x.com/L98808Lju/status/2134456346561118440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455800932519936/img/zjkIxRxC_QMVBjno.jpg" width="240" alt="Playing a custom League of Legends bot match with Skydive on Windows (zh)"></a><br>
@@ -171,6 +180,8 @@ The creator built a sci-fi strategy game called Marchwire using Skydive, then as
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="Solving “find Pekora” puzzles and marking ruled-out cells"></a><br>
@@ -180,8 +191,6 @@ The Japanese author had Skydive play a “find Pekora” puzzle. It solved puzzl
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="Playing a picture-based Japanese word chain game"></a><br>
@@ -191,7 +200,6 @@ The Japanese author plays a picture shiritori game with Skydive in real time, an
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

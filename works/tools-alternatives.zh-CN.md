@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 18 条。本页 18 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
@@ -179,6 +179,35 @@
 <sub>Free, open-source macOS voice-and-screen agent built natively in Swift and Rust; hold Option+Space to talk, supporting Codex, Claude Code, Gemini Live, Ollama, and local Apple Int…</sub><br>
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-divemakeup-go"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/web-casa/divemakeup">divemakeup：约 30 MB 的 Go 跨平台 Skydive 替代工具（支持 BYOK 与 MCP）</a></b><br>
+面向 macOS 14+、Windows 与 Linux 的约 30 MB Go 版 Skydive 替代工具，源码可获取（项目自称 MITNC-1.0），提供实时语音、点击穿透屏幕标注、默认只读、自带 Key 与 MCP。<br>
+<sub>Source-available ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows and Linux, with real-time voice, click-through screen annotation, a read-only default mode, BYOK an…</sub><br>
+<a href="https://github.com/web-casa">@web-casa</a>
+<br><a href="https://github.com/web-casa/divemakeup">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="tool-mobile-dive-ios"></a>
+<a href="https://github.com/PallavAg/mobile-dive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135160264534454272/img/sS062M46e6ipn7vn.jpg" width="240" alt="mobile-dive：在 iPhone 本机独立运行的开源 Skydive 语音控屏应用"></a><br>
+<b><a href="https://github.com/PallavAg/mobile-dive">mobile-dive：在 iPhone 本机独立运行的开源 Skydive 语音控屏应用</a></b><br>
+独立 iOS 应用，在 iPhone 本机连接 ChatGPT Skydive，支持设备端配对、实时屏幕共享与触控。README 写明无需桌面中继；需 iOS 27 或更高版本、开发者模式，以及具备 Skydive 权限的 ChatGPT 账号。<br>
+<sub>Independent iOS app that connects to ChatGPT Skydive on the iPhone itself, with on-device pairing, live screen sharing and touch control. The README says there is no desktop relay…</sub><br>
+<a href="https://github.com/PallavAg">@PallavAg</a>
+<br><a href="https://github.com/PallavAg/mobile-dive">原帖</a> · <a href="https://x.com/pallavmac/status/2135160371736670487">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="tool-skyphone-android"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/qybaihe/skyphone">skyphone：通过 WebRTC 将 ChatGPT Skydive 实时控屏带到安卓手机的 Rust CLI</a></b><br>
+Rust 命令行工具，通过 WebRTC 将安卓手机或模拟器画面传给 ChatGPT Skydive，并用语音或文字执行操作。README 还写了 iPhone 支持与桌面应用。<br>
+<sub>Rust CLI that streams an Android phone or emulator screen to ChatGPT Skydive over WebRTC and carries out voice or text commands. The README also lists iPhone support and a desktop…</sub><br>
+<a href="https://github.com/qybaihe">@qybaihe</a>
+<br><a href="https://github.com/qybaihe/skyphone">原帖</a> · <a href="https://skyphone.dev/">演示</a> · 2026-12-21
 </td>
 </tr>
 </table>

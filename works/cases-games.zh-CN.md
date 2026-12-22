@@ -4,7 +4,7 @@
 
 游戏与桌面娱乐。
 
-共 19 条。本页 19 条。
+共 20 条。本页 20 条。
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <br><a href="https://x.com/rhonin/status/2132625655229739243">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-himanshulabs-skydive-plays-chess-1500-elo-21350884"></a>
+<a href="https://x.com/himanshulabs/status/2135088416614441360"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081767237554177/img/K6T0BKFG0b5Fbzmb.jpg" width="240" alt="ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（1500）并以将杀获胜"></a><br>
+<b><a href="https://x.com/himanshulabs/status/2135088416614441360">ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（1500）并以将杀获胜</a></b><br>
+ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏。片段结尾出现结果页 “You Beat Wendy! By Checkmate.”<br>
+<sub>Screen recording of ChatGPT Skydive playing Chess.com bot Wendy, labeled 1500. The clip ends on the result screen “You Beat Wendy! By Checkmate.”</sub><br>
+<a href="https://x.com/himanshulabs">@himanshulabs</a>
+<br><a href="https://x.com/himanshulabs/status/2135088416614441360">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="在 Drawize 直播对局中猜画"></a><br>
 <b><a href="https://x.com/altryne/status/2132623125582164135">在 Drawize 直播对局中猜画</a></b><br>
@@ -122,8 +133,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623125582164135">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="和游戏 AI 下黑白棋，再裁剪战绩截图并隔空投送"></a><br>
@@ -142,6 +151,8 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yazgan-pes-2013-match-21344371"></a>
 <a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="用 ChatGPT Skydive 实测游玩《实况足球 2013》对战皇马电脑"></a><br>
@@ -151,8 +162,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/yazgan_emi83460">@yazgan_emi83460</a>
 <br><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-l98808lju-windows-lol-bot-match-21344563"></a>
 <a href="https://x.com/L98808Lju/status/2134456346561118440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455800932519936/img/zjkIxRxC_QMVBjno.jpg" width="240" alt="Windows 版 Skydive 实测打《英雄联盟》自定义人机对局"></a><br>
@@ -171,6 +180,8 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="玩“寻找佩克拉”并给排除的格子打叉"></a><br>
@@ -180,8 +191,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="和 Skydive 玩用图画接龙的日语词语接龙"></a><br>
@@ -191,7 +200,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

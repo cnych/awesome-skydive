@@ -4,7 +4,7 @@
 
 Reviews and comparisons with other computer-use tools.
 
-27 works. This page shows 27.
+29 works. This page shows 29.
 
 <table>
 <tr>
@@ -172,6 +172,17 @@ Source-backed comparison of Google's free Gemini computer-use feature against Op
 <br><a href="https://x.com/TechBitHQ/status/2133555966612242716">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-linmi7362-noca-vs-skydive-comparison-21349682"></a>
+<a href="https://x.com/LinMI7362/status/2134968276338003983"><img src="https://pbs.twimg.com/media/HaDuTOaawAED6lt.jpg" width="240" alt="Technical comparison: why NVIDIA NOCA and OpenAI Skydive solve different problems"></a><br>
+<b><a href="https://x.com/LinMI7362/status/2134968276338003983">Technical comparison: why NVIDIA NOCA and OpenAI Skydive solve different problems</a></b><br>
+Chinese comparison based on NVIDIA NOCA's official README: NOCA is described as an experimental research toolkit that sandboxes the agent and does not bundle model weights, while…<br>
+<sub>基于英伟达 NOCA 官方 README 的中文对比：NOCA 被写成面向研究者的实验工具包，把代理放进沙箱且不打包模型权重；Skydive 则被写成开箱即用的桌面实时操控。作者说明自己没有在本地拉起 OpenShell 实跑。</sub><br>
+<a href="https://x.com/LinMI7362">@LinMI7362</a>
+<br><a href="https://x.com/LinMI7362/status/2134968276338003983">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="compare-skydive-vs-claude"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">OpenAI Skydive vs Claude computer use, side by side</a></b><br>
@@ -180,8 +191,6 @@ A guide comparing Skydive with Claude's computer-use agent workflows side by sid
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-fleagle-7-tasks"></a>
 <a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="Seven Skydive tasks by voice, from 2048 to prospect research"></a><br>
@@ -200,6 +209,8 @@ Lance Ulanoff installed Skydive on a touchscreen MacBook Pro and used his voice 
 <a href="https://www.techradar.com/author/lance-ulanoff">@Lance Ulanoff</a>
 <br><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-david-bitton-skydive-business-100"></a>
 <a href="https://www.davidmbitton.com/videos/chatgpt-skydive"><img src="https://i.ytimg.com/vi/bdOSSOsW50Y/maxresdefault.jpg" width="240" alt="I Let ChatGPT Skydive Run My Business: $100/month Pro hands-on review"></a><br>
@@ -209,8 +220,6 @@ Video review testing Skydive by voice across morning briefings, tax bills, bank 
 <a href="https://www.davidmbitton.com/">@davidmbitton</a>
 <br><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-rdworld-skydive-17x-osworld-captcha"></a>
 <a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha"><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/skydive.jpg" width="240" alt="R&amp;D World technical review: 17×–26× speedup, OSWorld 2.1, ARC-AGI and CAPTCHA stumbles"></a><br>
@@ -229,6 +238,8 @@ Allison Johnson's hands-on review. Usually averse to talking to technology, she 
 <a href="https://www.theverge.com/authors/allison-johnson">@Allison Johnson</a>
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-woshipm-xiaomi-remote-hands-free-skydive"></a>
 <p><em>No still preview</em></p>
@@ -238,8 +249,6 @@ Chinese hands-on test driving a Mac solely by voice via a Xiaomi TV remote—fix
 <a href="https://www.woshipm.com/ai/6511102.html">@卡尔的AI沃茨</a>
 <br><a href="https://www.woshipm.com/ai/6511102.html">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-claude-haiku-vs-skydive-on-10-miniwob-tasks-4feb56f5"></a>
 <a href="https://x.com/m13v_/status/2133057922750185843"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056620519370752/img/NCoGT_I2SGs3-vQW.jpg" width="240" alt="Claude Haiku vs Skydive on 10 MiniWoB++ tasks"></a><br>
@@ -258,6 +267,8 @@ Gabriel L. Manor benchmarks Skydive using GPT-6.3 Astra and examines the real-wo
 <a href="https://thefinancialengineer.substack.com/">@Gabriel L. Manor</a>
 <br><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-karozieminski-4-days-with-skydive"></a>
 <a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review"><img src="https://substackcdn.com/image/fetch/$s_!ybuO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce97a390-077d-4544-bb01-862476206478_1728x911.png" width="240" alt="I Let OpenAI Skydive Run My Mac for 4 Days: what worked, what didn't, and real costs"></a><br>
@@ -267,5 +278,15 @@ Detailed four-day hands-on review of OpenAI Skydive on macOS covering live video
 <a href="https://karozieminski.substack.com">@karozieminski</a>
 <br><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">Post</a> · 2026-12-19
 </td>
+<td width="33%" valign="top">
+<a id="review-max-productive-4-real-tests"></a>
+<a href="https://max-productive.ai/blog/chatgpt-skydive-review"><img src="https://max-productive.ai/wp-content/uploads/2026/12/chatgpt-skydive-review-cover.webp" width="240" alt="ChatGPT Skydive Review: 4 real everyday tests, cost breakdown and daily-driver limits"></a><br>
+<b><a href="https://max-productive.ai/blog/chatgpt-skydive-review">ChatGPT Skydive Review: 4 real everyday tests, cost breakdown and daily-driver limits</a></b><br>
+Armin's written and video review of four Mac tests: a 500-row Numbers sheet, copying leads into a form, fixing an email against a PDF, and adding a CapCut title. All four came out…<br>
+<sub>Armin 的图文与视频评测，在 Mac 上实测 4 项任务：500 行 Numbers 表格、把线索填进表单、对照 PDF 改邮件、在 CapCut 加标题。4 项都完成了；成本和执行时占用屏幕，是作者暂不把它当日常主力的原因。</sub><br>
+<a href="https://max-productive.ai">@Armin</a>
+<br><a href="https://max-productive.ai/blog/chatgpt-skydive-review">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

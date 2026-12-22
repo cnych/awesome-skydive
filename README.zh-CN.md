@@ -260,7 +260,7 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 
 ### 热门案例：视频与音频
 
-视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 26 条。
+视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 27 条。
 
 <table>
 <tr>
@@ -352,7 +352,7 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 </table>
 
-[全部 26 条](works/cases-video-audio.zh-CN.md)
+[全部 27 条](works/cases-video-audio.zh-CN.md)
 
 <a id="cases-dev"></a>
 
@@ -652,7 +652,7 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 
 ### 热门案例：游戏
 
-游戏与桌面娱乐。 这里先列 9 条，共 19 条。
+游戏与桌面娱乐。 这里先列 9 条，共 20 条。
 
 <table>
 <tr>
@@ -744,7 +744,7 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 </tr>
 </table>
 
-[全部 19 条](works/cases-games.zh-CN.md)
+[全部 20 条](works/cases-games.zh-CN.md)
 
 <a id="cases-robotics"></a>
 
@@ -962,7 +962,7 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 
 ## 教程与指南
 
-教程与上手指南。 这里先列 7 条，共 9 条。
+教程与上手指南。 这里先列 9 条，共 11 条。
 
 <table>
 <tr>
@@ -1014,6 +1014,17 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <br><a href="https://flaviocopes.com/skydive">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="tutorial-dotai-hk-skydive-mac-6-cases"></a>
+<a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao"><img src="https://framerusercontent.com/images/l36tt1IrW7J6tTWPXHYkRTWJNI.png?width=1672&amp;height=941" width="240" alt="ChatGPT Skydive 语音操作 Mac 六组实用案例实测与上手攻略"></a><br>
+<b><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">ChatGPT Skydive 语音操作 Mac 六组实用案例实测与上手攻略</a></b><br>
+繁体中文教程，梳理六组 Mac 实用流程，包括把 X 帖文整理进 Google 文件、Illustrator 改稿，以及在屏幕上画箭头指引。文章写于 12 月 15 日，当时称 Windows 版仍在开发。<br>
+<sub>Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive, including sorting X posts into a Google Doc, iterative Illustrator drafts, and on-screen arrows.…</sub><br>
+<a href="https://dotai.hk">@dotai.hk</a>
+<br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
 <b><a href="https://www.techrabbit.biz/50922">ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南</a></b><br>
@@ -1022,8 +1033,6 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
 <br><a href="https://www.techrabbit.biz/50922">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-planktonlab-windows-skydive-starter-21343354"></a>
 <a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="ChatGPT Windows 版 Skydive 初体验与零基础上手教程（含 Plus 限时体验）"></a><br>
@@ -1033,12 +1042,19 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="tutorial-ainativeoperators-skydive-guide"></a>
+<a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务"></a><br>
+<b><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务</a></b><br>
+Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（含 1 月 2 日前 Plus 用户每周 1 小时免费额度）、Mac 与 Windows 配置、快捷键、用量暂停、隐私要点，以及 5 个建议先做的任务。页面写明这 5 项是建议，并非该站实测结果。<br>
+<sub>Amir's guide covering what OpenAI Skydive does, plan eligibility including the free weekly hour for Plus until January 2, Mac and Windows setup, shortcuts, usage pauses, privacy,…</sub><br>
+<a href="https://ainativeoperators.ai">@Amir</a>
+<br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
+</td>
 </tr>
 </table>
 
-[全部 9 条](works/tutorials.zh-CN.md)
+[全部 11 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
@@ -1150,7 +1166,7 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 
 ### 失败案例与限制
 
-失败案例、额度与能力边界。 这里先列 9 条，共 22 条。
+失败案例、额度与能力边界。 这里先列 9 条，共 23 条。
 
 <table>
 <tr>
@@ -1242,13 +1258,13 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 </tr>
 </table>
 
-[全部 22 条](works/failures-limits.zh-CN.md)
+[全部 23 条](works/failures-limits.zh-CN.md)
 
 <a id="reviews-comparisons"></a>
 
 ### 评测与对比
 
-评测与和其他 computer use 的对比。 这里先列 9 条，共 27 条。
+评测与和其他 computer use 的对比。 这里先列 9 条，共 29 条。
 
 <table>
 <tr>
@@ -1340,13 +1356,13 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 </tr>
 </table>
 
-[全部 27 条](works/reviews-comparisons.zh-CN.md)
+[全部 29 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-alternatives"></a>
 
 ### 开源替代品与工具
 
-开源替代品与周边工具。 这里先列 9 条，共 18 条。
+开源替代品与周边工具。 这里先列 6 条，共 21 条。
 
 <table>
 <tr>
@@ -1398,47 +1414,18 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
-<a id="tool-nvidia-noca"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/NVIDIA/NOCA">NVIDIA NOCA：面向隔离环境桌面、浏览器与终端任务的开源 Computer-Use Agent</a></b><br>
-英伟达开源的 Computer-Use Agent 与 CLI 工具，支持在隔离目标机器上执行桌面、浏览器和终端工作流，相比直接在宿主机运行的 Skydive 更强调沙箱安全隔离。<br>
-<sub>NVIDIA Open Computer Agent (NOCA), an open-source computer-use agent and CLI for running desktop, browser, and terminal workflows on isolated target machines rather than directly…</sub><br>
-<a href="https://github.com/NVIDIA">@NVIDIA</a>
-<br><a href="https://github.com/NVIDIA/NOCA">原帖</a> · 2026-12-20
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="tool-steelman-labs-open-skydive"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/Steelman-Labs/open-skydive">Steelman-Labs/open-skydive：面向 macOS 的开源语音桌面控制 Agent</a></b><br>
-对标 OpenAI Skydive 的开源 macOS 语音控制项目，通过语音指令驱动 Agent 操作桌面应用。<br>
-<sub>Open-source macOS analog to OpenAI Skydive providing agentic voice control over desktop apps.</sub><br>
-<a href="https://github.com/Steelman-Labs">@Steelman-Labs</a>
-<br><a href="https://github.com/Steelman-Labs/open-skydive">原帖</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="tool-abuzar0013-spacedive"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/abuzar0013/spacedive">spacedive：基于 Gemini Live API 的原生 Swift macOS 语音控屏平替</a></b><br>
-使用原生 Swift 编写的 OpenAI Skydive 开源平替，接入 Gemini Live API（自带 Key）实现实时看屏、语音点击、输入、滚动与打开 Mac 应用。<br>
-<sub>Native Swift open-source alternative to OpenAI Skydive for macOS using the Gemini Live API (BYOK) to watch your screen, click, type, scroll, and open apps by voice.</sub><br>
-<a href="https://github.com/abuzar0013">@abuzar0013</a>
-<br><a href="https://github.com/abuzar0013/spacedive">原帖</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="tool-wangnov-skydive-cli"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://github.com/Wangnov/skydive-cli">skydive-cli：让 Codex、Claude Code 等任意 AI Agent 调用 OpenAI Skydive 的跨平台 CLI 与 Skill</a></b><br>
-支持 macOS 与 Windows x64 的跨平台 CLI 和 Agent Skill，让 Codex、Claude Code、Antigravity 等外部编程 Agent 直接调用 OpenAI Skydive 执行桌面操作。<br>
-<sub>Cross-platform CLI and Agent Skill (macOS and Windows x64) that lets Codex, Claude Code, Antigravity, and other AI agents invoke OpenAI Skydive directly with one-prompt setup.</sub><br>
-<a href="https://github.com/Wangnov">@Wangnov</a>
-<br><a href="https://github.com/Wangnov/skydive-cli">原帖</a> · 2026-12-19
+<a id="tool-mobile-dive-ios"></a>
+<a href="https://github.com/PallavAg/mobile-dive"><img src="assets/previews/tool-mobile-dive-ios.gif" width="240" alt="mobile-dive：在 iPhone 本机独立运行的开源 Skydive 语音控屏应用"></a><br>
+<b><a href="https://github.com/PallavAg/mobile-dive">mobile-dive：在 iPhone 本机独立运行的开源 Skydive 语音控屏应用</a></b><br>
+独立 iOS 应用，在 iPhone 本机连接 ChatGPT Skydive，支持设备端配对、实时屏幕共享与触控。README 写明无需桌面中继；需 iOS 27 或更高版本、开发者模式，以及具备 Skydive 权限的 ChatGPT 账号。<br>
+<sub>Independent iOS app that connects to ChatGPT Skydive on the iPhone itself, with on-device pairing, live screen sharing and touch control. The README says there is no desktop relay…</sub><br>
+<a href="https://github.com/PallavAg">@PallavAg</a>
+<br><a href="https://github.com/PallavAg/mobile-dive">原帖</a> · <a href="https://x.com/pallavmac/status/2135160371736670487">演示</a> · 2026-12-21
 </td>
 </tr>
 </table>
 
-[全部 18 条](works/tools-alternatives.zh-CN.md)
+[全部 21 条](works/tools-alternatives.zh-CN.md)
 
 <a id="community"></a>
 

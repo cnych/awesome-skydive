@@ -4,7 +4,7 @@
 
 失败案例、额度与能力边界。
 
-共 22 条。本页 22 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -192,6 +192,15 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="failure-axios-skydive-security-nightmare"></a>
+<a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"><img src="https://images.axios.com/YgcVI-u-pSHj2EzpPHKHMuoySek=/0x0:1920x1080/1366x768/2026/10/21/1792610587634.jpeg" width="240" alt="Axios 深度报道：OpenAI Skydive 背后隐藏的安全噩梦"></a><br>
+<b><a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare">Axios 深度报道：OpenAI Skydive 背后隐藏的安全噩梦</a></b><br>
+Ina Fried 报道 Skydive 会在用户已登录的会话中操作，包括网银、购物和新闻网站，因此针对机器人的防护往往不适用。Axios 实测中，部分涉及资金的步骤仍要求用户自己登录或确认。<br>
+<sub>Ina Fried reports that Skydive acts inside a user's already logged-in sessions, including banking, shopping and news sites, so defenses aimed at bots often do not apply. In Axios…</sub><br>
+<a href="https://www.axios.com/authors/inafried">@Ina Fried</a>
+<br><a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-skashiwakura-plus-quota-listening-tip-21344197"></a>
 <a href="https://x.com/s_kashiwakura/status/2134419799069597886"><img src="https://pbs.twimg.com/amplify_video_thumb/2134419735936933888/img/VtZmQ_b8RQ1LZtiE.jpg" width="240" alt="Plus 限时体验避坑提醒：即使保持沉默，只要开着监听仍会消耗每周 1 小时额度"></a><br>
 <b><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Plus 限时体验避坑提醒：即使保持沉默，只要开着监听仍会消耗每周 1 小时额度</a></b><br>
@@ -200,6 +209,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/s_kashiwakura">@s_kashiwakura</a>
 <br><a href="https://x.com/s_kashiwakura/status/2134419799069597886">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-virus12601-windows-dual-gpu-fix-21344469"></a>
 <p><em>无静帧预览</em></p>
@@ -209,8 +220,6 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/Virus12601">@Virus12601</a>
 <br><a href="https://x.com/Virus12601/status/2134446987760296016">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kinzhixun-wechat-read-vs-wechat-crash-21348161"></a>
 <p><em>无静帧预览</em></p>
@@ -220,7 +229,6 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/Kinzhixun">@Kinzhixun</a>
 <br><a href="https://x.com/Kinzhixun/status/2134816123657019769">原帖</a> · 2026-12-21
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -15,6 +15,8 @@ user_agent = "Mozilla/5.0 (compatible; awesome-skydive-linkcheck/1.0; +https://g
 # thefinancialengineer.substack.com and karozieminski.substack.com return 403
 # to GitHub Actions and 200 to a normal client. Cover images on substackcdn.com
 # stay in the check.
+# www.axios.com returns 403 to automated checkers. Cover images on
+# images.axios.com stay in the check.
 exclude = [
   '^https?://(www\.)?(x|twitter)\.com',
   '^https?://mobile\.twitter\.com',
@@ -22,4 +24,5 @@ exclude = [
   '^https?://t\.co',
   '^https?://thefinancialengineer\.substack\.com',
   '^https?://karozieminski\.substack\.com',
+  '^https?://(www\.)?axios\.com',
 ]

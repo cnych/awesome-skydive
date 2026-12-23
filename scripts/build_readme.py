@@ -87,7 +87,8 @@ def is_image_preview(url: str) -> bool:
     if path.endswith(IMAGE_SUFFIXES):
         return True
     host = parts.netloc.lower()
-    return host == "pbs.twimg.com"
+    # LinkedIn article covers are signed image URLs without a file suffix.
+    return host in {"pbs.twimg.com", "media.licdn.com"}
 
 
 def work_url(entry: dict, lang: str) -> str:

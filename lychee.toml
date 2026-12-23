@@ -17,6 +17,9 @@ user_agent = "Mozilla/5.0 (compatible; awesome-skydive-linkcheck/1.0; +https://g
 # stay in the check.
 # www.axios.com returns 403 to automated checkers. Cover images on
 # images.axios.com stay in the check.
+# www.androidauthority.com returns 403 to automated checkers for both the
+# article and its cover image. The article body is readable through a
+# normal web fetch.
 exclude = [
   '^https?://(www\.)?(x|twitter)\.com',
   '^https?://mobile\.twitter\.com',
@@ -25,4 +28,5 @@ exclude = [
   '^https?://thefinancialengineer\.substack\.com',
   '^https?://karozieminski\.substack\.com',
   '^https?://(www\.)?axios\.com',
+  '^https?://(www\.)?androidauthority\.com',
 ]

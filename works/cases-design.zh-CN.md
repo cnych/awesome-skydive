@@ -4,7 +4,7 @@
 
 设计与修图：Figma、Photoshop、Lightroom 等。
 
-共 22 条。本页 22 条。
+共 30 条。本页 30 条。
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-hrkrshnn-tldraw-self-portrait-21350081"></a>
+<a href="https://x.com/hrkrshnn/status/2135008153578471642"><img src="https://pbs.twimg.com/amplify_video_thumb/2135008135542984704/img/hM7kJuRXslGkdT27.jpg" width="240" alt="让 Skydive 在 tldraw 里画一幅自画像"></a><br>
+<b><a href="https://x.com/hrkrshnn/status/2135008153578471642">让 Skydive 在 tldraw 里画一幅自画像</a></b><br>
+作者让 Skydive 在 tldraw 里画自己，并分享了 17 秒的成品片段。<br>
+<sub>The author asked Skydive to draw itself in tldraw and shares a 17-second clip of the result.</sub><br>
+<a href="https://x.com/hrkrshnn">@hrkrshnn</a>
+<br><a href="https://x.com/hrkrshnn/status/2135008153578471642">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-building-a-web-page-variant-by-voice-across-three-apps-cdee4b98"></a>
 <a href="https://x.com/dsaltaren/status/2133085343520010359"><img src="https://pbs.twimg.com/amplify_video_thumb/2133084695282032640/img/IQsNkdloQR3alWg1.jpg" width="240" alt="用语音跨三个应用制作网页变体"></a><br>
 <b><a href="https://x.com/dsaltaren/status/2133085343520010359">用语音跨三个应用制作网页变体</a></b><br>
@@ -84,6 +93,26 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <sub>The Japanese author says they got as far as modeling by voice with Skydive, opening Bambu Studio and starting a print on their home printer. A finished part is not shown.</sub><br>
 <a href="https://x.com/GOROman">@GOROman</a>
 <br><a href="https://x.com/GOROman/status/2132682968225460295">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-onihachi-blender-voice-only-desk-chair-21353178"></a>
+<a href="https://x.com/onihachi/status/2135317839053738310"><img src="https://pbs.twimg.com/amplify_video_thumb/2135317655754342400/img/IKJZC-tjJvmhAjnx.jpg" width="240" alt="只动口不动手，用 Skydive 操作 Blender（日语）"></a><br>
+<b><a href="https://x.com/onihachi/status/2135317839053738310">只动口不动手，用 Skydive 操作 Blender（日语）</a></b><br>
+日本创作者只靠语音，通过 Skydive 操作 Blender。视频第一步是为一个坐姿人物制作桌子和椅子。<br>
+<sub>A Japanese creator runs Blender by voice alone through Skydive. The video opens with a first step of making a desk and chair next to a seated figure.</sub><br>
+<a href="https://x.com/onihachi">@onihachi</a>
+<br><a href="https://x.com/onihachi/status/2135317839053738310">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-elizaveta_ai-tokyo-tower-cherry-blossoms-paint-21350269"></a>
+<a href="https://x.com/Elizaveta_ai/status/2135026921885123036"><img src="https://pbs.twimg.com/amplify_video_thumb/2135026775847493632/img/MWXDNny6rI3VQRUj.jpg" width="240" alt="让 Skydive 画出东京塔、动漫广告牌和樱花"></a><br>
+<b><a href="https://x.com/Elizaveta_ai/status/2135026921885123036">让 Skydive 画出东京塔、动漫广告牌和樱花</a></b><br>
+一段 35 秒的录屏：从空白画图画布开始，作者让 ChatGPT Skydive 画出东京塔、动漫广告牌和樱花。<br>
+<sub>A 35-second recording of a blank Paint canvas that the author has ChatGPT Skydive fill with Tokyo Tower, an anime billboard and cherry blossoms.</sub><br>
+<a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a>
+<br><a href="https://x.com/Elizaveta_ai/status/2135026921885123036">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="x-no-blender-on-the-demo-machine-so-draw-a-face-in-spreadsheet-9f2264d7"></a>
@@ -213,6 +242,24 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-bniewood-solidworks-12-tooth-gear-21350476"></a>
+<a href="https://x.com/bniewood/status/2135047664308048171"><img src="https://pbs.twimg.com/amplify_video_thumb/2135046908812865536/img/YZAs07_cvRe7RJYB.jpg" width="240" alt="一句语音，让 Skydive 在 SOLIDWORKS 里从零设计 12 齿齿轮"></a><br>
+<b><a href="https://x.com/bniewood/status/2135047664308048171">一句语音，让 Skydive 在 SOLIDWORKS 里从零设计 12 齿齿轮</a></b><br>
+Skydive 在 SOLIDWORKS 中从零建出一个 12 齿齿轮，没有使用 Toolbox。作者说明速度仍然偏慢，视频是 4 倍速播放。<br>
+<sub>Skydive models a 12-tooth gear from scratch in SOLIDWORKS without the Toolbox. The author notes it is still slow: the video runs at 4× speed.</sub><br>
+<a href="https://x.com/bniewood">@bniewood</a>
+<br><a href="https://x.com/bniewood/status/2135047664308048171">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-ainewsbyensxr-guts-berserk-ms-paint-21354236"></a>
+<a href="https://x.com/Ainewsbyensxr/status/2135423680792408512"><img src="https://pbs.twimg.com/amplify_video_thumb/2135423664438788096/img/Pk2cRKUXC26FSzOm.jpg" width="240" alt="约 7 分钟，在微软画图里重画《剑风传奇》的格斯"></a><br>
+<b><a href="https://x.com/Ainewsbyensxr/status/2135423680792408512">约 7 分钟，在微软画图里重画《剑风传奇》的格斯</a></b><br>
+作者让 Skydive 在微软画图里从零画出格斯，不写代码、不用图像生成、也不粘贴。作者称全程约 7 分钟。<br>
+<sub>The author challenged Skydive to draw Guts from scratch in Microsoft Paint with no code, image generation or pasting, and says it took around seven minutes.</sub><br>
+<a href="https://x.com/Ainewsbyensxr">@Ainewsbyensxr</a>
+<br><a href="https://x.com/Ainewsbyensxr/status/2135423680792408512">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="yt-khajochi-photoshop-graphic-design"></a>
 <a href="https://www.youtube.com/watch?v=I162zkcyxB0"><img src="https://i.ytimg.com/vi/I162zkcyxB0/hqdefault.jpg" width="240" alt="用 ChatGPT Skydive 在 Photoshop 中做平面设计，把数小时工作压缩到几分钟"></a><br>
 <b><a href="https://www.youtube.com/watch?v=I162zkcyxB0">用 ChatGPT Skydive 在 Photoshop 中做平面设计，把数小时工作压缩到几分钟</a></b><br>
@@ -221,7 +268,35 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://www.youtube.com/@khajochi">@khajochi</a>
 <br><a href="https://www.youtube.com/watch?v=I162zkcyxB0">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-ai_samerhaddad-arabic-chatgpt-drawing-to-excalidraw-21349988"></a>
+<a href="https://x.com/ai_samerhaddad/status/2134998881704231178"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134998772069412865/pu/img/xoP0T3ZNMyFvOwkM.jpg" width="240" alt="用阿拉伯语指挥 Skydive，把 ChatGPT 里的图搬到 Excalidraw"></a><br>
+<b><a href="https://x.com/ai_samerhaddad/status/2134998881704231178">用阿拉伯语指挥 Skydive，把 ChatGPT 里的图搬到 Excalidraw</a></b><br>
+作者用阿拉伯语让 Skydive 把一张图从 ChatGPT 搬到 Excalidraw。作者认为最关键的一刻，是叫它“等一下”，由自己完成登录。<br>
+<sub>The author asks in Arabic for a drawing to be moved from ChatGPT to Excalidraw. The key moment, they say, was telling it to wait so they could sign in themselves.</sub><br>
+<a href="https://x.com/ai_samerhaddad">@ai_samerhaddad</a>
+<br><a href="https://x.com/ai_samerhaddad/status/2134998881704231178">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-yasiten-js-paint-self-portrait-and-post-21350575"></a>
+<a href="https://x.com/yasiten/status/2135057568154407119"><img src="https://pbs.twimg.com/amplify_video_thumb/2135057080860233728/img/JM4Dw8P0K4Atg_E9.jpg" width="240" alt="没装画图软件：Skydive 自己打开 JS Paint 画自画像并发帖"></a><br>
+<b><a href="https://x.com/yasiten/status/2135057568154407119">没装画图软件：Skydive 自己打开 JS Paint 画自画像并发帖</a></b><br>
+作者要一幅自画像，但电脑没装画图。Skydive 在 Chrome 中打开 JS Paint，画出带电路背景的肖像。作者称录制过程和发布帖子也是它完成的。<br>
+<sub>Asked for a self-portrait on a machine without Paint, Skydive opened JS Paint in Chrome and drew a portrait with a circuit background. The author says it also recorded the process…</sub><br>
+<a href="https://x.com/yasiten">@yasiten</a>
+<br><a href="https://x.com/yasiten/status/2135057568154407119">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
+<a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="用摩洛哥方言按位置指挥 Photoshop：不用说图层名"></a><br>
+<b><a href="https://x.com/saadlamaizi/status/2135480879556243509">用摩洛哥方言按位置指挥 Photoshop：不用说图层名</a></b><br>
+Photoshop 里有两个 Logo，作者用摩洛哥方言让 Skydive 把右上方那个隐藏再恢复，全程没有说图层名称。<br>
+<sub>With two logos open in Photoshop, the author asks in Darija to hide the one at the top right and bring it back, without naming the layer.</sub><br>
+<a href="https://x.com/saadlamaizi">@saadlamaizi</a>
+<br><a href="https://x.com/saadlamaizi/status/2135480879556243509">原帖</a> · 2026-12-22
+<details><summary>提示词</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
+</td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Robotics, simulation, and hardware demos.
 
-21 works. This page shows 21.
+23 works. This page shows 23.
 
 <table>
 <tr>
@@ -125,6 +125,16 @@ A team tested whether Skydive could drive their Voxel robot in trash sorting usi
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124"></a>
+<a href="https://x.com/seeedstudio/status/2135012427896910042"><img src="https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8.jpg" width="240" alt="Skydive moves fruit with a real robot arm through SenseCraft Robotics"></a><br>
+<b><a href="https://x.com/seeedstudio/status/2135012427896910042">Skydive moves fruit with a real robot arm through SenseCraft Robotics</a></b><br>
+Seeed Studio has Skydive drive a real robotic arm through its web-based teleoperation platform to place a red fruit in a yellow basket from one prompt. The post links a live demo…<br>
+<sub>Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂，用一句提示把红色水果放进黄色篮子。帖子附有在线演示和 Wiki。</sub><br>
+<a href="https://x.com/seeedstudio">@seeedstudio</a>
+<br><a href="https://x.com/seeedstudio/status/2135012427896910042">Post</a> · 2026-12-21
+<details><summary>Prompt</summary><p>Put the red fruit in the yellow basket.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-ryanrahman360-taku-dj-isaac-sim-21344313"></a>
 <a href="https://x.com/ryanrahman360/status/2134431346173100149"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412317504757760/img/QVPMWZexhQlmg1q2.jpg" width="240" alt="Turning the Taku robot into a DJ in NVIDIA Isaac Sim from a single prompt"></a><br>
 <b><a href="https://x.com/ryanrahman360/status/2134431346173100149">Turning the Taku robot into a DJ in NVIDIA Isaac Sim from a single prompt</a></b><br>
@@ -142,6 +152,8 @@ The author asked Skydive to control a real robot through a browser, using a web 
 <a href="https://x.com/coksi_pella">@coksi_pella</a>
 <br><a href="https://x.com/coksi_pella/status/2133070779948700012">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-close-a-drawer-from-three-camera-views-8d486e68"></a>
 <a href="https://x.com/Nag1ovo/status/2133007888306049083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133007781686874112/img/578MAHSe1EpIgedj.jpg" width="240" alt="A simulated humanoid closes a drawer from its own cameras"></a><br>
@@ -151,8 +163,6 @@ The author says Skydive drove a humanoid robot zero-shot from one sentence, seei
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="Two simulated robot arms play “Country Roads” on a piano"></a><br>
@@ -171,6 +181,8 @@ Taylor Hou reports using Skydive to teleoperate a wheeled quadruped. The onboard
 <a href="https://x.com/taylorhou">@taylorhou</a>
 <br><a href="https://x.com/taylorhou/status/2132929720824041853">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
 <a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="Driving a simulated RC car to a red ball, then to a bookshelf"></a><br>
@@ -180,8 +192,6 @@ With no suitable robot at hand, the author built an RC car in a simulator and te
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="Sorting a yellow block into a bin in a custom simulator"></a><br>
@@ -200,6 +210,8 @@ An open-source browser simulator asking whether Skydive can complete simulated r
 <a href="https://github.com/619lyz">@619lyz</a>
 <br><a href="https://github.com/619lyz/skydive-in-robotics">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive2robot"></a>
 <p><em>No still preview</em></p>
@@ -209,5 +221,15 @@ A project where Skydive controls a simulated ARX X5 dual-arm robot in RoboDojo t
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="case-junha-lee-dexjoco-robot-hand"></a>
+<a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive operates a simulated dexterous robot hand through a GUI"></a><br>
+<b><a href="https://junha-l.github.io/post/skydive-dexjoco">Skydive operates a simulated dexterous robot hand through a GUI</a></b><br>
+Junha Lee gives Skydive on-screen joysticks and 31 grasp buttons for a simulated Allegro Hand in DexJoCo. In his 1× video it drives a nail into a board in under a minute with no e…<br>
+<sub>Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓取按钮的界面，交给 Skydive 操作。原速视频中，它未经额外训练，不到一分钟就把钉子敲进木板。文章涵盖 6 个单臂任务和界面设计。</sub><br>
+<a href="https://x.com/junha__lee">@junha__lee</a>
+<br><a href="https://junha-l.github.io/post/skydive-dexjoco">Post</a> · <a href="https://x.com/junha__lee/status/2135372321615728694">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

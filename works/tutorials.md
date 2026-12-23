@@ -4,10 +4,20 @@
 
 Tutorials and how-to guides.
 
-11 works. This page shows 11.
+15 works. This page shows 15.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-gregisenberg-20-use-cases-21350193"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/gregisenberg/status/2135019374993940492">20 Skydive use cases, from vendor invoices to spreadsheet checks</a></b><br>
+Greg Isenberg lists 20 ideas, including collecting vendor invoices, finding unused software seats, circling inconsistent spreadsheet formulas and using Skydive as an on-screen tut…<br>
+<sub>Greg Isenberg 列出 20 个用法，包括汇总供应商发票、找出闲置的软件席位、圈出不一致的表格公式，以及把 Skydive 当作屏幕上的老师。内容是思路建议，不是实录演示。</sub><br>
+<a href="https://x.com/gregisenberg">@gregisenberg</a>
+<br><a href="https://x.com/gregisenberg/status/2135019374993940492">Post</a> · 2026-12-21
+<details><summary>Prompt</summary><p>show me how to do this.</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-talk-to-a-mac-from-an-iphone-b0f246dd"></a>
 <a href="https://x.com/rileybrown/status/2132711970751082558"><img src="https://pbs.twimg.com/amplify_video_thumb/2132710519421149184/img/L6EWd0sFsIFd29vI.jpg" width="240" alt="Controlling Skydive on a Mac from an iPhone"></a><br>
@@ -26,6 +36,8 @@ A Chinese-language explainer covering how Skydive works, availability (Mac only;
 <a href="https://x.com/dotey">@dotey</a>
 <br><a href="https://x.com/dotey/status/2132572492434682273">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-find-a-meal-under-300-and-check-the-total-50bc4ea4"></a>
 <a href="https://x.com/arsh_goyal/status/2132847106742460514"><img src="https://pbs.twimg.com/amplify_video_thumb/2132846297627660288/img/hwUMz_xqpv282ZiD.jpg" width="240" alt="Walkthrough: several tasks by voice, including in Hindi, and four at once"></a><br>
@@ -35,8 +47,6 @@ The author gave Skydive tasks such as building websites, designing thumbnails, s
 <a href="https://x.com/arsh_goyal">@arsh_goyal</a>
 <br><a href="https://x.com/arsh_goyal/status/2132847106742460514">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-codex-to-redraw-a-drag-gesture-a42624c4"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +65,8 @@ Chinese X Article compiling 9 practical Skydive workflows, 12 ready-to-copy prom
 <a href="https://x.com/Reed_2034">@Reed_2034</a>
 <br><a href="https://x.com/Reed_2034/status/2134285687398773153">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
 <a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="Making a six-page guide to Skydive hands-free"></a><br>
@@ -64,8 +76,6 @@ The author asked Skydive how it works and how to use it, then made a guide and t
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="Guide: how to use ChatGPT Skydive to control your Mac"></a><br>
@@ -84,6 +94,17 @@ Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tutorial-eddie-ai-skydive-video-editing"></a>
+<a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="Using Skydive for video editing: setup, sample prompts and limits"></a><br>
+<b><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">Using Skydive for video editing: setup, sample prompts and limits</a></b><br>
+A guide from Eddie AI, an editing-tool maker, with setup, safety steps and prompts for Premiere Pro, DaVinci Resolve and Final Cut Pro. Most prompts are marked as untested, and it…<br>
+<sub>剪辑工具厂商 Eddie AI 的教程，包含设置、安全准备，以及适用于 Premiere Pro、DaVinci Resolve 和 Final Cut Pro 的提示词。文中注明多数提示词尚未实测，且内容早于 Windows 版发布。</sub><br>
+<a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
+<br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">Post</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac"></a><br>
@@ -93,8 +114,6 @@ Traditional Chinese hands-on tutorial covering Skydive setup on macOS, the diffe
 <a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
 <br><a href="https://www.techrabbit.biz/50922">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-planktonlab-windows-skydive-starter-21343354"></a>
 <a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="Windows Skydive first-hands-on starter guide for ChatGPT Plus users (zh)"></a><br>
@@ -104,6 +123,8 @@ Step-by-step Chinese starter guide written after the Windows rollout: updating t
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-ainativeoperators-skydive-guide"></a>
 <a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="How to use ChatGPT Skydive: setup, costs, shortcuts and 5 starter tasks"></a><br>
@@ -113,6 +134,23 @@ Amir's guide covering what OpenAI Skydive does, plan eligibility including the f
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">Post</a> · 2026-12-21
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
+<a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="Hindi starter video: opening and using Skydive on Windows (hi)"></a><br>
+<b><a href="https://x.com/IMNITISHVERMA/status/2135101322546602125">Hindi starter video: opening and using Skydive on Windows (hi)</a></b><br>
+The author tests Skydive on a Windows PC and shows where to open it and how to give voice or text commands, in Hindi.<br>
+<sub>作者在 Windows 电脑上测试 Skydive，用印地语演示从哪里打开，以及如何下达语音或文字指令。</sub><br>
+<a href="https://x.com/IMNITISHVERMA">@IMNITISHVERMA</a>
+<br><a href="https://x.com/IMNITISHVERMA/status/2135101322546602125">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-nitaextraai-thai-setup-walkthrough-21352400"></a>
+<a href="https://x.com/Nitaextraai/status/2135240073138639190"><img src="https://pbs.twimg.com/amplify_video_thumb/2135239658128953344/img/_vydOXnlTKVBnkis.jpg" width="240" alt="Thai setup walkthrough: enabling Skydive, clearing the desktop, checking CapCut (th)"></a><br>
+<b><a href="https://x.com/Nitaextraai/status/2135240073138639190">Thai setup walkthrough: enabling Skydive, clearing the desktop, checking CapCut (th)</a></b><br>
+A Thai-language video that sets up ChatGPT Skydive from start to finish, then tries voice commands to tidy the desktop and check for CapCut updates.<br>
+<sub>泰语视频教程：从头到尾演示如何设置 ChatGPT Skydive，并现场用语音整理桌面、检查 CapCut 更新。</sub><br>
+<a href="https://x.com/Nitaextraai">@Nitaextraai</a>
+<br><a href="https://x.com/Nitaextraai/status/2135240073138639190">Post</a> · 2026-12-22
+</td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 游戏与桌面娱乐。
 
-共 20 条。本页 20 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -134,6 +134,15 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <br><a href="https://x.com/altryne/status/2132623125582164135">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-emberinho-drawfare-tutorial-then-win-21354041"></a>
+<a href="https://x.com/emberinho/status/2135404181536317822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135403926153199616/img/2IuG6qpKH6DDkNo7.jpg" width="240" alt="Skydive 先打完 Drawfare 教程，再录下自己赢得对局"></a><br>
+<b><a href="https://x.com/emberinho/status/2135404181536317822">Skydive 先打完 Drawfare 教程，再录下自己赢得对局</a></b><br>
+作者让 Skydive 先完成 Drawfare 的教程学会规则，再在正式对局中尽力发挥并录下过程。结果它赢了。<br>
+<sub>The author told Skydive to complete the Drawfare tutorial to learn the rules, then record itself doing its best in a real game. It won.</sub><br>
+<a href="https://x.com/emberinho">@emberinho</a>
+<br><a href="https://x.com/emberinho/status/2135404181536317822">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="和游戏 AI 下黑白棋，再裁剪战绩截图并隔空投送"></a><br>
 <b><a href="https://x.com/dnk115wtk/status/2132735128762036677">和游戏 AI 下黑白棋，再裁剪战绩截图并隔空投送</a></b><br>
@@ -142,6 +151,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="通过 Mac iPhone 镜像用语音指挥 Skydive 玩《皇室战争》"></a><br>
@@ -151,8 +162,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yazgan-pes-2013-match-21344371"></a>
 <a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="用 ChatGPT Skydive 实测游玩《实况足球 2013》对战皇马电脑"></a><br>
@@ -171,6 +180,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/L98808Lju">@L98808Lju</a>
 <br><a href="https://x.com/L98808Lju/status/2134456346561118440">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="做好策略游戏后，让 Skydive 试玩"></a><br>
@@ -180,8 +191,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="玩“寻找佩克拉”并给排除的格子打叉"></a><br>
@@ -199,6 +208,26 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <sub>The Japanese author plays a picture shiritori game with Skydive in real time, and when not looking at the screen has the Mac speak replies with the say command.</sub><br>
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-checkingnews10-nba-2k27-remapped-controls-21352010"></a>
+<a href="https://x.com/CheckingNews10/status/2135201088878022780"><img src="https://pbs.twimg.com/amplify_video_thumb/2135201046599528448/img/RukRtv4lXC6lT07W.jpg" width="240" alt="Skydive 在《NBA 2K27》里自己改键并投进一球"></a><br>
+<b><a href="https://x.com/CheckingNews10/status/2135201088878022780">Skydive 在《NBA 2K27》里自己改键并投进一球</a></b><br>
+两段 Skydive 玩《NBA 2K27》的短片。作者称它自己重新映射了按键，并成功得分。<br>
+<sub>Two short clips of Skydive playing NBA 2K27. The author says it remapped its own controls and scored a bucket.</sub><br>
+<a href="https://x.com/CheckingNews10">@CheckingNews10</a>
+<br><a href="https://x.com/CheckingNews10/status/2135201088878022780">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-v_shal_-battlefield-1-gameplay-21352994"></a>
+<a href="https://x.com/v_shal_/status/2135299403372253227"><img src="https://pbs.twimg.com/amplify_video_thumb/2135298208809259008/img/51f_31Rf0kVEeyiM.jpg" width="240" alt="让 Skydive 玩《战地 1》"></a><br>
+<b><a href="https://x.com/v_shal_/status/2135299403372253227">让 Skydive 玩《战地 1》</a></b><br>
+一段约 4 分半的录屏，记录作者让 ChatGPT Skydive 玩《战地 1》的过程。<br>
+<sub>A four-and-a-half-minute recording of what happened when the author told ChatGPT Skydive to play Battlefield 1.</sub><br>
+<a href="https://x.com/v_shal_">@v_shal_</a>
+<br><a href="https://x.com/v_shal_/status/2135299403372253227">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top"></td>
 </tr>

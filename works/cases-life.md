@@ -4,7 +4,7 @@
 
 Everyday life tasks.
 
-19 works. This page shows 19.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -143,6 +143,17 @@ The Japanese author made a booklet for a February trip to Nagasaki with their da
 <br><a href="https://x.com/Yuka_23_www/status/2132740468375253465">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-genai_is_real-cat-insurance-claim-21353130"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/GenAI_is_real/status/2135313003998597458">Filing a cat's health insurance claim with Skydive</a></b><br>
+A long first-person account: Skydive answered questions while reviewing documents, ignored side chatter, compared phone and computer files, and stopped for signatures. The author…<br>
+<sub>一篇第一人称长文：Skydive 一边审核材料一边回答提问，不受旁人聊天干扰，会比对手机和电脑里的文件，并在签名处停下等待。作者自己隔空投送了一个缺失的文件，并按它的建议绕过了保险软件的故障。</sub><br>
+<a href="https://x.com/GenAI_is_real">@GenAI_is_real</a>
+<br><a href="https://x.com/GenAI_is_real/status/2135313003998597458">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-book-a-work-trip-with-a-handoff-for-verification-5209f93a"></a>
 <a href="https://x.com/yusukeohtaki/status/2132853398462681137"><img src="https://pbs.twimg.com/media/HZlpo9YaAAAXf_7.jpg" width="240" alt="Arranging a business trip: transport, hotel and rental car"></a><br>
 <b><a href="https://x.com/yusukeohtaki/status/2132853398462681137">Arranging a business trip: transport, hotel and rental car</a></b><br>
@@ -151,8 +162,6 @@ The Japanese author asked Skydive to arrange transport, lodging and a rental car
 <a href="https://x.com/yusukeohtaki">@yusukeohtaki</a>
 <br><a href="https://x.com/yusukeohtaki/status/2132853398462681137">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-catch-um-again-after-a-game-12e69d63"></a>
 <a href="https://x.com/altryne/status/2132623111292145728"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622022396231680/pu/img/sNatjCVPG8YwKDwS.jpg" width="240" alt="Labeling “um” on screen, and remembering it 13 minutes later"></a><br>
@@ -171,6 +180,8 @@ A clip of a live demo by @mvkaran on the @waiting4_asi channel, in which ChatGPT
 <a href="https://x.com/VinodAchar985">@VinodAchar985</a>
 <br><a href="https://x.com/VinodAchar985/status/2133186609940168776">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="Using Skydive hands-free while parenting in the living room"></a><br>
@@ -180,8 +191,6 @@ The Japanese author says Skydive is very helpful while looking after a child in 
 <a href="https://x.com/yuzunose">@yuzunose</a>
 <br><a href="https://x.com/yuzunose/status/2132805228193796438">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
 <a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="Screening used cars on Facebook Marketplace and listening to engine audio"></a><br>
@@ -192,7 +201,14 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
+<a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="Moving only Galaxy Fold photos into Apple Photos"></a><br>
+<b><a href="https://x.com/dgalarza/status/2135483073860899213">Moving only Galaxy Fold photos into Apple Photos</a></b><br>
+After switching phones, the author asked Skydive out loud to move just their Galaxy Fold photos into Apple Photos. They report full resolution and no duplicates, and link a page o…<br>
+<sub>作者换手机后，用语音让 Skydive 只把 Galaxy Fold 拍的照片移到 Apple 照片。作者称保留了原始分辨率且没有重复，并附上开启 Skydive 的说明页。</sub><br>
+<a href="https://x.com/dgalarza">@dgalarza</a>
+<br><a href="https://x.com/dgalarza/status/2135483073860899213">Post</a> · 2026-12-22
+</td>
 </tr>
 </table>

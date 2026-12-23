@@ -4,7 +4,7 @@
 
 Reviews and comparisons with other computer-use tools.
 
-29 works. This page shows 29.
+34 works. This page shows 34.
 
 <table>
 <tr>
@@ -76,6 +76,15 @@ The author says Skydive's low latency for computer use impressed him, notes Open
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-business-bloomberg-hands-on-video-21354168"></a>
+<a href="https://x.com/business/status/2135416806676287506"><img src="https://pbs.twimg.com/media/HaKGRO4WsAAwCON.jpg" width="240" alt="Bloomberg's hands-on video with Skydive"></a><br>
+<b><a href="https://x.com/business/status/2135416806676287506">Bloomberg's hands-on video with Skydive</a></b><br>
+Bloomberg's @natlungfy tries Skydive in a 96-second video on controlling a computer by voice.<br>
+<sub>彭博社记者（@natlungfy）在 96 秒的视频里上手体验用语音控制电脑的 Skydive。</sub><br>
+<a href="https://x.com/business">@business</a>
+<br><a href="https://x.com/business/status/2135416806676287506">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-skydive-sota-on-realtime-bench-21332366"></a>
 <a href="https://x.com/RealtimeAIAgent/status/2133236608606376441"><img src="https://pbs.twimg.com/media/HZrGJqvXcAAuOtt.jpg" width="240" alt="Skydive hits SOTA on Realtime-Bench, approaching human performance on games"></a><br>
 <b><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Skydive hits SOTA on Realtime-Bench, approaching human performance on games</a></b><br>
@@ -84,6 +93,8 @@ Realtime-Bench evaluates streaming computer-use agents in continuously changing 
 <a href="https://x.com/RealtimeAIAgent">@RealtimeAIAgent</a>
 <br><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132719019354370048/img/fbCzMZyI7XvYo-SC.jpg" width="240" alt="Review: Skydive can do tasks and teach you how"></a><br>
@@ -93,8 +104,6 @@ Carol Monroe's short review: her favorite thing is that Skydive can do things fo
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sherechozhe-webrtc-perception-loop-21335903"></a>
 <a href="https://x.com/SherechoZhe/status/2133590310177632678"><img src="https://pbs.twimg.com/amplify_video_thumb/2133590094900813824/img/DvdEUKSZz8yEEk1_.jpg" width="240" alt="How Skydive's ScreenCaptureKit + WebRTC loop tracks a moving screen (zh)"></a><br>
@@ -113,6 +122,8 @@ The author recorded Skydive in real time, blurring parts of the screen, and says
 <a href="https://x.com/theaaron">@theaaron</a>
 <br><a href="https://x.com/theaaron/status/2132700600861417835">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-simonsterrific-realtime-systems-story-21335773"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ Technical essay arguing Skydive's leap comes from rebuilding the real-time perce
 <a href="https://x.com/Simonsterrific">@Simonsterrific</a>
 <br><a href="https://x.com/Simonsterrific/status/2133577328429355488">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-andarkfomo-skydive-vs-4-oss-alternatives-21345519"></a>
 <a href="https://x.com/AndarkFomo/status/2134551974901149722"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134551958560088064/pu/img/kDc7TPaIzg17NVgW.jpg" width="240" alt="Comparison of OpenAI Skydive vs. its 4 largest open-source alternatives"></a><br>
@@ -142,6 +151,8 @@ The author had Skydive write a small program to measure its own reaction speed. 
 <a href="https://x.com/Vincent_AINotes">@Vincent_AINotes</a>
 <br><a href="https://x.com/Vincent_AINotes/status/2133074954057068798">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-apunlisted-skydive-video-review-21340659"></a>
 <a href="https://x.com/apunlisted/status/2134065939217817955"><img src="https://pbs.twimg.com/amplify_video_thumb/2134065773844873216/img/IQ7xM0_XvT9_SV5j.jpg" width="240" alt="Chaptered video review of Skydive: speed, limits, games, and Premiere Pro"></a><br>
@@ -151,8 +162,6 @@ Chaptered video review covering how Skydive works, response speed, weekly usage 
 <a href="https://x.com/apunlisted">@apunlisted</a>
 <br><a href="https://x.com/apunlisted/status/2134065939217817955">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-qasimhammadai-five-skydive-clones-21338302"></a>
 <p><em>No still preview</em></p>
@@ -162,6 +171,17 @@ Detailed comparison of five open-source Skydive clones (including OpenSky and Fr
 <a href="https://x.com/qasimhammadai">@qasimhammadai</a>
 <br><a href="https://x.com/qasimhammadai/status/2133830289604673982">Post</a> · 2026-12-18
 </td>
+<td width="33%" valign="top">
+<a id="x-axeldesigns-skydive-vs-codex-blender-icons-21351634"></a>
+<a href="https://x.com/axeldesigns/status/2135163448833237012"><img src="https://pbs.twimg.com/media/HaGf11NaQAEE0-d.jpg" width="240" alt="Skydive vs. Codex: recreating 3D icons in Blender from the same Figma references"></a><br>
+<b><a href="https://x.com/axeldesigns/status/2135163448833237012">Skydive vs. Codex: recreating 3D icons in Blender from the same Figma references</a></b><br>
+Both agents got the same brief and Figma references and were asked to match the materials, lighting and perspective of a 3D icon set. The author says one got surprisingly close an…<br>
+<sub>两个代理拿到相同的需求和 Figma 参考，要求还原一组 3D 图标的材质、光照和透视。作者称其中一个惊人地接近，并让读者看图评判。</sub><br>
+<a href="https://x.com/axeldesigns">@axeldesigns</a>
+<br><a href="https://x.com/axeldesigns/status/2135163448833237012">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-techbithq-gemini-vs-skydive-21335559"></a>
 <p><em>No still preview</em></p>
@@ -179,6 +199,15 @@ Chinese comparison based on NVIDIA NOCA's official README: NOCA is described as 
 <sub>基于英伟达 NOCA 官方 README 的中文对比：NOCA 被写成面向研究者的实验工具包，把代理放进沙箱且不打包模型权重；Skydive 则被写成开箱即用的桌面实时操控。作者说明自己没有在本地拉起 OpenShell 实跑。</sub><br>
 <a href="https://x.com/LinMI7362">@LinMI7362</a>
 <br><a href="https://x.com/LinMI7362/status/2134968276338003983">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-masterdiverhrsh-heyclicky-vs-skydive-vs-hey-ida-21354098"></a>
+<a href="https://x.com/masterdiverhrsh/status/2135409859990524083"><img src="https://pbs.twimg.com/media/HaJ7ea_a8AA18uZ.jpg" width="240" alt="Three on-screen assistants tested: HeyClicky, ChatGPT Skydive and Hey Ida"></a><br>
+<b><a href="https://x.com/masterdiverhrsh/status/2135409859990524083">Three on-screen assistants tested: HeyClicky, ChatGPT Skydive and Hey Ida</a></b><br>
+Harsh installed HeyClicky and reviewed docs, pricing and reviews for ChatGPT Skydive and Hey Ida. He calls Skydive the most powerful of the three but the least welcoming in the fi…<br>
+<sub>Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档、定价和评测。他认为 Skydive 是三者中能力最强、但前 10 分钟最不友好的，并称 HeyClicky 赢在上手引导。他也写明自己没有完整安装 Skydive 和 Hey Ida。</sub><br>
+<a href="https://x.com/masterdiverhrsh">@masterdiverhrsh</a>
+<br><a href="https://x.com/masterdiverhrsh/status/2135409859990524083">Post</a> · 2026-12-22
 </td>
 </tr>
 <tr>
@@ -279,6 +308,15 @@ Detailed four-day hands-on review of OpenAI Skydive on macOS covering live video
 <br><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="review-wired-skydive-iphone-mirroring"></a>
+<a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up"><img src="https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/191:100/w_1280,c_limit/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg" width="240" alt="WIRED: four iPhone tests with Skydive, from TikTok DMs to Candy Crush"></a><br>
+<b><a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up">WIRED: four iPhone tests with Skydive, from TikTok DMs to Candy Crush</a></b><br>
+Using iPhone Mirroring on a Mac, Reece Rogers has Skydive reply to TikTok messages, cut a CapCut video, haggle Doc Martens from $70 to $50 on Depop and clear three Candy Crush lev…<br>
+<sub>Reece Rogers 通过 Mac 的 iPhone 镜像，让 Skydive 回复 TikTok 私信、用 CapCut 剪视频、在 Depop 上把一双 Doc Martens 从 70 美元砍到 50 美元，并通过 Candy Crush 前三关。他认为速度惊人，但因所需权限过多，不推荐读者尝试。</sub><br>
+<a href="https://www.wired.com/author/reece-rogers/">@Reece Rogers</a>
+<br><a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="review-max-productive-4-real-tests"></a>
 <a href="https://max-productive.ai/blog/chatgpt-skydive-review"><img src="https://max-productive.ai/wp-content/uploads/2026/12/chatgpt-skydive-review-cover.webp" width="240" alt="ChatGPT Skydive Review: 4 real everyday tests, cost breakdown and daily-driver limits"></a><br>
 <b><a href="https://max-productive.ai/blog/chatgpt-skydive-review">ChatGPT Skydive Review: 4 real everyday tests, cost breakdown and daily-driver limits</a></b><br>
@@ -287,6 +325,18 @@ Armin's written and video review of four Mac tests: a 500-row Numbers sheet, cop
 <a href="https://max-productive.ai">@Armin</a>
 <br><a href="https://max-productive.ai/blog/chatgpt-skydive-review">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="review-android-authority-skydive-mac"></a>
+<a href="https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612"><img src="https://www.androidauthority.com/wp-content/uploads/2026/12/skydive-hands-on-1.jpg" width="240" alt="Android Authority: a week with Skydive on a Mac"></a><br>
+<b><a href="https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612">Android Authority: a week with Skydive on a Mac</a></b><br>
+Sanuj Bhatia covers setup and daily use. His most useful task was sorting tax files from Downloads into folders in under a minute; he also flags shared usage limits, background li…<br>
+<sub>Sanuj Bhatia 介绍设置步骤和日常使用感受。他认为最实用的是在一分钟内把下载文件夹里的税务文件归类，同时提醒注意共享用量、后台监听计费和隐私问题。</sub><br>
+<a href="https://www.androidauthority.com">@Sanuj Bhatia</a>
+<br><a href="https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

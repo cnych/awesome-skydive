@@ -4,10 +4,19 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 27 条。本页 27 条。
+共 33 条。本页 33 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-chatgpt-chatgpt-live-music-visualizer-21354578"></a>
+<a href="https://x.com/ChatGPT/status/2135457865817039297"><img src="https://pbs.twimg.com/amplify_video_thumb/2135456772991180800/img/by8KWUDThOjuMB4h.jpg" width="240" alt="官方演示：一镜到底，边演唱边用语音修改实时音乐可视化"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2135457865817039297">官方演示：一镜到底，边演唱边用语音修改实时音乐可视化</a></b><br>
+ChatGPT 官方账号的演示：用 Skydive 在演出过程中实时修改音乐可视化画面，官方称这是一首歌、一段视频、一次拍完。<br>
+<sub>ChatGPT's official account shows a live visualizer edited in the moment with Skydive, billed as one song, one video and one take.</sub><br>
+<a href="https://x.com/ChatGPT">@ChatGPT</a>
+<br><a href="https://x.com/ChatGPT/status/2135457865817039297">原帖</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-handing-twitch-live-stream-directing-to-skydive-c61fa7cb"></a>
 <a href="https://x.com/RomainLanery/status/2133279088311984231"><img src="https://pbs.twimg.com/amplify_video_thumb/2133279031646633984/img/_hkdQUyyocWduSTm.jpg" width="240" alt="把 Twitch 直播导播交给 Skydive"></a><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/Ishansharma7390">@Ishansharma7390</a>
 <br><a href="https://x.com/Ishansharma7390/status/2132717848091132293">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-script-and-cut-a-vertical-fitness-clip-ddf6e507"></a>
 <a href="https://x.com/greybtc/status/2132756191449338010"><img src="https://pbs.twimg.com/amplify_video_thumb/2132755092281720832/img/egI64NTFLRHM3B5l.jpg" width="240" alt="录屏、写脚本并在 CapCut 剪出竖屏短片"></a><br>
@@ -35,8 +46,6 @@
 <a href="https://x.com/greybtc">@greybtc</a>
 <br><a href="https://x.com/greybtc/status/2132756191449338010">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-dj-set-with-skydive-53f6e310"></a>
 <a href="https://x.com/_julianschiavo/status/2132605618137727013"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605426957250560/img/d4ZSqeWYwNh5VgUa.jpg" width="240" alt="和 Skydive 共用 DJ 台一起打碟"></a><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/daniel_mac8">@daniel_mac8</a>
 <br><a href="https://x.com/daniel_mac8/status/2132631545164755007">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-use-recent-views-to-pick-the-next-topic-d45cdebf"></a>
 <a href="https://x.com/Ishansharma7390/status/2132717594612474016"><img src="https://pbs.twimg.com/amplify_video_thumb/2132717318895808512/img/GwkqIMhaPyKa5FDw.jpg" width="240" alt="分析近期 YouTube 视频并推荐下一个选题"></a><br>
@@ -64,8 +75,6 @@
 <a href="https://x.com/Ishansharma7390">@Ishansharma7390</a>
 <br><a href="https://x.com/Ishansharma7390/status/2132717594612474016">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-a-song-idea-moving-from-suno-through-skydive-to-touchdesigne-72f25329"></a>
 <a href="https://x.com/justinblau/status/2133118662127370280"><img src="https://pbs.twimg.com/amplify_video_thumb/2133118591717564416/img/JZmyu0Je85urUHP9.jpg" width="240" alt="一个歌曲灵感从 Suno 经 Skydive 到 TouchDesigner"></a><br>
@@ -75,6 +84,17 @@
 <a href="https://x.com/justinblau">@justinblau</a>
 <br><a href="https://x.com/justinblau/status/2133118662127370280">原帖</a> · 2026-12-16
 </td>
+<td width="33%" valign="top">
+<a id="x-midnight_captl-midnight-captl-video-edited-by-skydive-21352426"></a>
+<a href="https://x.com/Midnight_Captl/status/2135242629805969417"><img src="https://pbs.twimg.com/amplify_video_thumb/2135242533479608320/img/X5XhEutHIpF_F0WE.jpg" width="240" alt="作者称 100% 由 Skydive 剪辑的两分钟视频"></a><br>
+<b><a href="https://x.com/Midnight_Captl/status/2135242629805969417">作者称 100% 由 Skydive 剪辑的两分钟视频</a></b><br>
+一段 1 分 56 秒的视频，讲述与“Semi Analysis 团队”较量的感受。作者称剪辑全部由 OpenAI Skydive 完成，帖子没有说明具体剪辑步骤。<br>
+<sub>A 1:56 video about going up against “the Semi Analysis gang”. The author credits the whole edit to OpenAI Skydive; the post does not describe the editing steps.</sub><br>
+<a href="https://x.com/Midnight_Captl">@Midnight_Captl</a>
+<br><a href="https://x.com/Midnight_Captl/status/2135242629805969417">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-restore-the-missing-debate-audio-in-a-live-stream-clip-d52745e2"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +113,6 @@
 <a href="https://x.com/AlexFinn">@AlexFinn</a>
 <br><a href="https://x.com/AlexFinn/status/2133368235294966096">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-removing-a-microphone-from-a-recorded-video-in-under-30-seco-dcdf508e"></a>
 <a href="https://x.com/lenadroid/status/2133307301297819740"><img src="https://pbs.twimg.com/amplify_video_thumb/2133305353970593793/img/fqviJk2rxEvtGizN.jpg" width="240" alt="不到 30 秒从已录好的视频中去掉麦克风"></a><br>
@@ -104,6 +122,8 @@
 <a href="https://x.com/lenadroid">@lenadroid</a>
 <br><a href="https://x.com/lenadroid/status/2133307301297819740">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-mix-a-live-stream-with-a-microphone-b22b1876"></a>
 <a href="https://x.com/OnlyTerp/status/2132732334587662343"><img src="https://pbs.twimg.com/media/HZj7UYQWcAA-vH-.jpg" width="240" alt="把 Twitch 直播声音和麦克风一起送进 Skydive"></a><br>
@@ -122,8 +142,6 @@
 <a href="https://x.com/KCG3D">@KCG3D</a>
 <br><a href="https://x.com/KCG3D/status/2132619506459787302">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-drahirt-xqc-fl-studio-song-21344433"></a>
 <a href="https://x.com/drahirt/status/2134443319270772923"><img src="https://pbs.twimg.com/amplify_video_thumb/2134442833343815680/img/HFX5QtZNLCfK2E0r.jpg" width="240" alt="用 Skydive 全程操控 FL Studio 编曲并录人声，结束后才坦言听不到自己做的曲子"></a><br>
@@ -133,6 +151,8 @@
 <a href="https://x.com/drahirt">@drahirt</a>
 <br><a href="https://x.com/drahirt/status/2134443319270772923">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-come-back-to-two-assistants-after-checking-another-app-437be0f7"></a>
 <a href="https://x.com/fumanpnp/status/2132620358641713202"><img src="https://pbs.twimg.com/amplify_video_thumb/2132620067447963648/img/T_RrbW2IcGEuQI0j.jpg" width="240" alt="标注 YouTube 观众留存曲线"></a><br>
@@ -151,8 +171,6 @@
 <a href="https://x.com/AhsonBuilds">@AhsonBuilds</a>
 <br><a href="https://x.com/AhsonBuilds/status/2134751512253681842">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-transcribe-a-song-playing-through-speakers-b16246b4"></a>
 <a href="https://x.com/EnJoyTohsan/status/2132748478942228873"><img src="https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg" width="240" alt="转写扬声器里播放的歌曲歌词"></a><br>
@@ -162,6 +180,8 @@
 <a href="https://x.com/EnJoyTohsan">@EnJoyTohsan</a>
 <br><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-go-from-spotlight-to-a-deep-house-playlist-76d374ed"></a>
 <a href="https://x.com/gheeunit/status/2132590886454501603"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590555041263616/img/89cwXH8r-o0sA36W.jpg" width="240" alt="在 Apple Music 中找到并播放 deep house 歌单"></a><br>
@@ -180,8 +200,6 @@
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-video-upload-a7ac071b"></a>
 <a href="https://x.com/danielvoTech/status/2132723418479067563"><img src="https://pbs.twimg.com/amplify_video_thumb/2132723147220942848/img/8DegqRsedtrVhwtL.jpg" width="240" alt="准备 YouTube 投稿：标题、简介和缩略图"></a><br>
@@ -191,6 +209,8 @@
 <a href="https://x.com/danielvoTech">@danielvoTech</a>
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-iambenslater-skydive-logic-pro-webcam-music-21351350"></a>
 <a href="https://x.com/iambenslater/status/2135135002887373216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135134790336823296/img/2vQx-RGbAMKBAdls.jpg" width="240" alt="用摄像头手势配合 Skydive 在 Mac 上操控 Logic Pro 做音乐制作"></a><br>
@@ -209,8 +229,6 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="读到质疑的直播评论，并通过 ElevenLabs 语音回答"></a><br>
@@ -220,6 +238,8 @@
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="在 DaVinci Resolve 中剪辑、调色并导出 iPhone Apple Log 素材"></a><br>
@@ -237,6 +257,15 @@
 <sub>The author asked Skydive by voice only to install Aqua Voice, record the screen, join and mosaic the video, and prepare an X post, without detailed step instructions. The recordin…</sub><br>
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-zhendouai-voice-astra-christmas-tree-and-edit-21350262"></a>
+<a href="https://x.com/ZhenDouAI/status/2135026243385102668"><img src="https://pbs.twimg.com/media/HaEi6FZa8AAzm6a.jpg" width="240" alt="用 Skydive 语音指挥 Astra：做圣诞树，再剪近 18 分钟实拍素材"></a><br>
+<b><a href="https://x.com/ZhenDouAI/status/2135026243385102668">用 Skydive 语音指挥 Astra：做圣诞树，再剪近 18 分钟实拍素材</a></b><br>
+作者通过 Skydive 语音指挥 GPT-6.3 Astra 做了一棵奶蛙圣诞树，又让 Astra 剪辑 17 分 57 秒的实拍素材，改了 4 版。作者称全程用掉 4% 的周限额。<br>
+<sub>The author directs GPT-6.3 Astra by voice through Skydive to make a Christmas tree scene, then has Astra edit 17:57 of raw footage over four versions. They report using 4% of thei…</sub><br>
+<a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
+<br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">原帖</a> · 2026-12-21
 </td>
 </tr>
 <tr>
@@ -266,6 +295,35 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <sub>Voice-driven video production workflow where Skydive controls Claude on macOS to orchestrate Blender, Python, FFmpeg, app footage, and Apple Loops drums/808 into a finished FenceO…</sub><br>
 <a href="https://x.com/rogeremmer">@rogeremmer</a>
 <br><a href="https://x.com/rogeremmer/status/2134794221492277379">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-dr_puri-skydive-djs-in-djay-pro-21351709"></a>
+<a href="https://x.com/Dr_Puri/status/2135170958780719292"><img src="https://pbs.twimg.com/amplify_video_thumb/2135066975957307392/img/jsCBECsfiirfgXVp.jpg" width="240" alt="只给几条简单要求，让 Skydive 在 djay Pro 里打碟"></a><br>
+<b><a href="https://x.com/Dr_Puri/status/2135170958780719292">只给几条简单要求，让 Skydive 在 djay Pro 里打碟</a></b><br>
+作者让 Skydive 在 djay Pro 里手动混音：速度约 127 BPM、按调性接歌、使用效果器并把乐句放完。作者称片段中自己全程没碰键盘。<br>
+<sub>The author asked Skydive to mix manually in djay Pro at around 127 BPM, mix in key, use effects and finish musical phrases, and says they did not touch the keyboard during any of…</sub><br>
+<a href="https://x.com/Dr_Puri">@Dr_Puri</a>
+<br><a href="https://x.com/Dr_Puri/status/2135170958780719292">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-kate_k5699-three-minute-ai-short-drama-21352624"></a>
+<a href="https://x.com/Kate_K5699/status/2135262451549773890"><img src="https://pbs.twimg.com/amplify_video_thumb/2135259843921694720/img/HZwAW9wXSUDDZNgD.jpg" width="240" alt="全程口述，用 Skydive 做出一部 3 分钟 AI 短剧"></a><br>
+<b><a href="https://x.com/Kate_K5699/status/2135262451549773890">全程口述，用 Skydive 做出一部 3 分钟 AI 短剧</a></b><br>
+作者用语音指挥 Skydive，走完剧本、分镜、角色与场景生成、视频制作、配乐和剪辑。作者认为剪辑比自己操作快很多，缺点是费口水。<br>
+<sub>The author talks Skydive through script, storyboard, characters and scenes, video generation, music and editing. They say editing was much faster than doing it by hand, at the cos…</sub><br>
+<a href="https://x.com/Kate_K5699">@Kate_K5699</a>
+<br><a href="https://x.com/Kate_K5699/status/2135262451549773890">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-sudhanshu_gtm-openai-2026-releases-research-video-21352917"></a>
+<a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065343613906945/img/TGYPdL9mFYnhThKE.jpg" width="240" alt="Skydive 调研 OpenAI 2026 年发布内容，Astra 做成视频"></a><br>
+<b><a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756">Skydive 调研 OpenAI 2026 年发布内容，Astra 做成视频</a></b><br>
+作者让 Skydive 调研 OpenAI 在 2026 年的全部发布，再由 Astra 做成一段 51 秒的时间线视频。<br>
+<sub>The author asked Skydive to research everything OpenAI released in 2026, then had Astra make a 51-second timeline video from it.</sub><br>
+<a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
+<br><a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756">原帖</a> · 2026-12-22
 </td>
 </tr>
 </table>

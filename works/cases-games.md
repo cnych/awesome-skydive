@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-20 works. This page shows 20.
+23 works. This page shows 23.
 
 <table>
 <tr>
@@ -134,6 +134,15 @@ The hosts put Skydive in a live game of Drawize. It typed “wine glass”, then
 <br><a href="https://x.com/altryne/status/2132623125582164135">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-emberinho-drawfare-tutorial-then-win-21354041"></a>
+<a href="https://x.com/emberinho/status/2135404181536317822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135403926153199616/img/2IuG6qpKH6DDkNo7.jpg" width="240" alt="Skydive learns Drawfare from its tutorial, then records itself winning"></a><br>
+<b><a href="https://x.com/emberinho/status/2135404181536317822">Skydive learns Drawfare from its tutorial, then records itself winning</a></b><br>
+The author told Skydive to complete the Drawfare tutorial to learn the rules, then record itself doing its best in a real game. It won.<br>
+<sub>作者让 Skydive 先完成 Drawfare 的教程学会规则，再在正式对局中尽力发挥并录下过程。结果它赢了。</sub><br>
+<a href="https://x.com/emberinho">@emberinho</a>
+<br><a href="https://x.com/emberinho/status/2135404181536317822">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="Othello against game AI, then cropping and AirDropping the result"></a><br>
 <b><a href="https://x.com/dnk115wtk/status/2132735128762036677">Othello against game AI, then cropping and AirDropping the result</a></b><br>
@@ -142,6 +151,8 @@ The Japanese author had Skydive play Othello against a game AI: it beat the inte
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="Playing Clash Royale by voice via iPhone Mirroring on Mac"></a><br>
@@ -151,8 +162,6 @@ Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive dr
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yazgan-pes-2013-match-21344371"></a>
 <a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="Playing PES 2013 against the Real Madrid AI bot with ChatGPT Skydive"></a><br>
@@ -171,6 +180,8 @@ Chinese Windows Skydive gameplay clip showing Skydive playing a custom League of
 <a href="https://x.com/L98808Lju">@L98808Lju</a>
 <br><a href="https://x.com/L98808Lju/status/2134456346561118440">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="Building a strategy game, then having Skydive playtest it"></a><br>
@@ -180,8 +191,6 @@ The creator built a sci-fi strategy game called Marchwire using Skydive, then as
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="Solving “find Pekora” puzzles and marking ruled-out cells"></a><br>
@@ -199,6 +208,26 @@ The Japanese author plays a picture shiritori game with Skydive in real time, an
 <sub>日本作者和 Skydive 实时玩用图画进行的词语接龙，不看屏幕、只用声音交流时，会让 Mac 用 say 命令读出回复。</sub><br>
 <a href="https://x.com/mihilopps">@mihilopps</a>
 <br><a href="https://x.com/mihilopps/status/2132843167657664845">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-checkingnews10-nba-2k27-remapped-controls-21352010"></a>
+<a href="https://x.com/CheckingNews10/status/2135201088878022780"><img src="https://pbs.twimg.com/amplify_video_thumb/2135201046599528448/img/RukRtv4lXC6lT07W.jpg" width="240" alt="Skydive scores in NBA 2K27 after remapping its controls"></a><br>
+<b><a href="https://x.com/CheckingNews10/status/2135201088878022780">Skydive scores in NBA 2K27 after remapping its controls</a></b><br>
+Two short clips of Skydive playing NBA 2K27. The author says it remapped its own controls and scored a bucket.<br>
+<sub>两段 Skydive 玩《NBA 2K27》的短片。作者称它自己重新映射了按键，并成功得分。</sub><br>
+<a href="https://x.com/CheckingNews10">@CheckingNews10</a>
+<br><a href="https://x.com/CheckingNews10/status/2135201088878022780">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-v_shal_-battlefield-1-gameplay-21352994"></a>
+<a href="https://x.com/v_shal_/status/2135299403372253227"><img src="https://pbs.twimg.com/amplify_video_thumb/2135298208809259008/img/51f_31Rf0kVEeyiM.jpg" width="240" alt="Telling Skydive to play Battlefield 1"></a><br>
+<b><a href="https://x.com/v_shal_/status/2135299403372253227">Telling Skydive to play Battlefield 1</a></b><br>
+A four-and-a-half-minute recording of what happened when the author told ChatGPT Skydive to play Battlefield 1.<br>
+<sub>一段约 4 分半的录屏，记录作者让 ChatGPT Skydive 玩《战地 1》的过程。</sub><br>
+<a href="https://x.com/v_shal_">@v_shal_</a>
+<br><a href="https://x.com/v_shal_/status/2135299403372253227">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top"></td>
 </tr>

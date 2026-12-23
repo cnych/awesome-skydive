@@ -4,10 +4,20 @@
 
 公开的提示词或语音指令。
 
-共 11 条。本页 11 条。
+共 14 条。本页 14 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-gregisenberg-20-use-cases-21350193"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/gregisenberg/status/2135019374993940492">20 个 Skydive 用法：从下载供应商发票到检查表格公式</a></b><br>
+Greg Isenberg 列出 20 个用法，包括汇总供应商发票、找出闲置的软件席位、圈出不一致的表格公式，以及把 Skydive 当作屏幕上的老师。内容是思路建议，不是实录演示。<br>
+<sub>Greg Isenberg lists 20 ideas, including collecting vendor invoices, finding unused software seats, circling inconsistent spreadsheet formulas and using Skydive as an on-screen tut…</sub><br>
+<a href="https://x.com/gregisenberg">@gregisenberg</a>
+<br><a href="https://x.com/gregisenberg/status/2135019374993940492">原帖</a> · 2026-12-21
+<details><summary>提示词</summary><p>show me how to do this.</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-konemuted-xqc-paint-3d-chessboard-21344360"></a>
 <a href="https://x.com/konemuted/status/2134436017944002766"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435595393146880/img/mBnwZXxT5ULA99cj.jpg" width="240" alt="Windows 实测：让 Skydive 在画图里手绘 3D 国际象棋并给棋子加上笑脸"></a><br>
@@ -28,6 +38,8 @@
 <br><a href="https://x.com/milesdeutscher/status/2133405071320949236">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>Act as my personal tutor. I want to learn how to [objective]. Guide me through the entire process by highlighting exactly where I need to click. Let me perform every action myself, explain why we’re doing it, and correct me whenever I make a mistake.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-argona0x-codex-astra-skydive-jarvis-prompt-21347480"></a>
 <a href="https://x.com/Argona0x/status/2134748018255466904"><img src="https://pbs.twimg.com/amplify_video_thumb/2134747974932606977/img/d1_iXJx-5EJfcd1Z.jpg" width="240" alt="“大脑 + 双手”配置提示词：将 Codex（GPT-6.3 Astra）接入 Skydive 并加装确认护栏"></a><br>
@@ -38,8 +50,16 @@
 <br><a href="https://x.com/Argona0x/status/2134748018255466904">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>Wire my Codex workspace so GPT-6.3 Astra can call OpenAI Skydive directly as a real Jarvis loop:<br>1. Detect my OS and install the right screen bridge:<br>&gt; On macOS with official Skydive: install Wangnov/skydive-cli (brew install wangnov/tap/skydive-cli) and run its Codex skill installer (https://install-skill.sh codex)<br>&gt; On Windows, Linux, or for cursor-free background mode: wire freefall mcp in ~/.codex/config.toml or run deskdive connect codex<br>2. Add a Brain -&gt; Hands routing policy to AGENTS.md:<br>&gt; Keep research, file parsing, code, and multi-step planning inside GPT-6.3 Astra with a time-based constraint per stage<br>&gt; Dispatch visual and no-API apps (Excel, Figma, Premiere, browsers, mirrored iPhone) to Skydive via skydive frame &lt;bundle_id&gt; &quot;&lt;step&gt;&quot; or MCP<br>&gt; Never send vague goals to Skydive: pass one verified checklist with exact field labels and stop rules first<br>3. Lock three automatic Astra checkpoints:<br>&gt; Verify the numbered plan before the first Skydive call<br>&gt; Escalate back to Astra automatically if the same UI action fails twice<br>&gt; Inspect the returned window screenshot with Astra before marking any task complete<br>4. Enforce a hard human Confirm gate:<br>&gt; Pause immediately before Send, Pay, Post, Submit, or Delete and wait for my explicit yes<br>Show every install command and AGENTS.md / config diff first. Do not run installs or touch any live app until confirmed</p></details>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124"></a>
+<a href="https://x.com/seeedstudio/status/2135012427896910042"><img src="https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8.jpg" width="240" alt="Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果"></a><br>
+<b><a href="https://x.com/seeedstudio/status/2135012427896910042">Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果</a></b><br>
+Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂，用一句提示把红色水果放进黄色篮子。帖子附有在线演示和 Wiki。<br>
+<sub>Seeed Studio has Skydive drive a real robotic arm through its web-based teleoperation platform to place a red fruit in a yellow basket from one prompt. The post links a live demo…</sub><br>
+<a href="https://x.com/seeedstudio">@seeedstudio</a>
+<br><a href="https://x.com/seeedstudio/status/2135012427896910042">原帖</a> · 2026-12-21
+<details><summary>提示词</summary><p>Put the red fruit in the yellow basket.</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="https://pbs.twimg.com/media/HZkgqaZWoAA09QE.jpg" width="240" alt="为视障用户设置自定义指令，让 Skydive 通过实时语音回话"></a><br>
@@ -50,6 +70,8 @@
 <br><a href="https://x.com/laska2005/status/2132772063903440946">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>无静帧预览</em></p>
@@ -70,8 +92,6 @@
 <br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
 <a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="把 Hyper 键应用快捷键写进 Skydive 自定义指令"></a><br>
@@ -82,6 +102,8 @@
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">原帖</a> · 2026-12-14
 <details><summary>提示词</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-robot-use"></a>
 <a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="240" alt="Skydive-Robot-Use：方块分拣和开微波炉门的提示词"></a><br>
@@ -101,8 +123,6 @@
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
@@ -113,6 +133,8 @@
 <br><a href="https://x.com/esorhjy/status/2134428112540803440">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>算了，回到最原本的版本。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
 <a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况"></a><br>
@@ -122,6 +144,16 @@
 <a href="https://x.com/heyfabrika">@heyfabrika</a>
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
+<a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="用摩洛哥方言按位置指挥 Photoshop：不用说图层名"></a><br>
+<b><a href="https://x.com/saadlamaizi/status/2135480879556243509">用摩洛哥方言按位置指挥 Photoshop：不用说图层名</a></b><br>
+Photoshop 里有两个 Logo，作者用摩洛哥方言让 Skydive 把右上方那个隐藏再恢复，全程没有说图层名称。<br>
+<sub>With two logos open in Photoshop, the author asks in Darija to hide the one at the top right and bring it back, without naming the layer.</sub><br>
+<a href="https://x.com/saadlamaizi">@saadlamaizi</a>
+<br><a href="https://x.com/saadlamaizi/status/2135480879556243509">原帖</a> · 2026-12-22
+<details><summary>提示词</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
 <td width="33%" valign="top"></td>
 </tr>

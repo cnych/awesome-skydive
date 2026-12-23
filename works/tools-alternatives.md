@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-21 works. This page shows 21.
+25 works. This page shows 25.
 
 <table>
 <tr>
@@ -85,6 +85,17 @@ The author says they used OpenAI Skydive to reverse engineer Skydive and built a
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-singhgagan-llynx-voice-widget-for-skydive-21351041"></a>
+<a href="https://x.com/singhgagan/status/2135104146470797418"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948094240587776/img/3ezoVJvx0k7AFNKg.jpg" width="240" alt="Giving Skydive a voice with a Llynx widget"></a><br>
+<b><a href="https://x.com/singhgagan/status/2135104146470797418">Giving Skydive a voice with a Llynx widget</a></b><br>
+The author demos a widget that connects Skydive to their voice AI platform, Llynx, so it can speak. They say the widget is being open-sourced; the post text gives no repository li…<br>
+<sub>作者演示一个把 Skydive 接入自家语音 AI 平台 Llynx 的小组件，让它能开口说话。作者称正在开源，帖子正文没有给出仓库链接。</sub><br>
+<a href="https://x.com/singhgagan">@singhgagan</a>
+<br><a href="https://x.com/singhgagan/status/2135104146470797418">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tool-opendyv"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/OttoOps/opendyv">opendyv: a cross-platform native client for OpenAI Skydive</a></b><br>
@@ -93,8 +104,6 @@ A native Rust client for OpenAI Skydive on Linux, Windows and macOS. It streams 
 <a href="https://github.com/OttoOps">@OttoOps</a>
 <br><a href="https://github.com/OttoOps/opendyv">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ The #1 fully local, free and open source alternative to OpenAI Skydive. Voice as
 <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
 <br><a href="https://github.com/EschatiaLabs/localdive">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ An experimental, unofficial local MCP server that lets Codex hand a short task t
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>No still preview</em></p>
@@ -142,6 +151,8 @@ Open-source ~17 MB Rust desktop agent for Linux, Windows, and macOS (no Electron
 <a href="https://github.com/lymvista">@lymvista</a>
 <br><a href="https://github.com/lymvista/DeskDive">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-jetstream-local-visual-control"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ Open-source local research preview using a two-layer slow/fast architecture (Jev
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
 <p><em>No still preview</em></p>
@@ -171,6 +180,8 @@ A native macOS CLI that gives ChatGPT Skydive a task from a shell-capable agent 
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/skydive-mac-cli">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS"></a><br>
@@ -180,8 +191,6 @@ Free, open-source macOS voice-and-screen agent built natively in Swift and Rust;
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-divemakeup-go"></a>
 <p><em>No still preview</em></p>
@@ -192,6 +201,17 @@ Source-available ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows 
 <br><a href="https://github.com/web-casa/divemakeup">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
+<a id="tool-droidrun-ios-autopilot"></a>
+<a href="https://github.com/droidrun/ios-autopilot"><img src="https://pbs.twimg.com/media/HaFemY9bUAA0WF6.jpg" width="240" alt="Autopilot: ChatGPT Skydive sessions on iPhone and iPad"></a><br>
+<b><a href="https://github.com/droidrun/ios-autopilot">Autopilot: ChatGPT Skydive sessions on iPhone and iPad</a></b><br>
+An open-source app that lets ChatGPT see an iPhone or iPad screen, tap and type while you talk. It needs a one-time developer pairing (from a Mac before iOS 27); its author says n…<br>
+<sub>一款开源应用：你说话，ChatGPT 查看 iPhone 或 iPad 屏幕并代为点按和输入。需要一次性的开发者配对（iOS 27 之前需借助 Mac），作者称无需越狱。</sub><br>
+<a href="https://github.com/droidrun">@droidrun</a>
+<br><a href="https://github.com/droidrun/ios-autopilot">Post</a> · <a href="https://x.com/Rasul_/status/2135092336044683705">Demo</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tool-mobile-dive-ios"></a>
 <a href="https://github.com/PallavAg/mobile-dive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135160264534454272/img/sS062M46e6ipn7vn.jpg" width="240" alt="mobile-dive: standalone on-device Skydive voice control for iPhone"></a><br>
 <b><a href="https://github.com/PallavAg/mobile-dive">mobile-dive: standalone on-device Skydive voice control for iPhone</a></b><br>
@@ -199,6 +219,15 @@ Independent iOS app that connects to ChatGPT Skydive on the iPhone itself, with 
 <sub>独立 iOS 应用，在 iPhone 本机连接 ChatGPT Skydive，支持设备端配对、实时屏幕共享与触控。README 写明无需桌面中继；需 iOS 27 或更高版本、开发者模式，以及具备 Skydive 权限的 ChatGPT 账号。</sub><br>
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/mobile-dive">Post</a> · <a href="https://x.com/pallavmac/status/2135160371736670487">Demo</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="tool-ripcord-wake-word"></a>
+<a href="https://ripcordlabs.app/"><img src="https://pbs.twimg.com/amplify_video_thumb/2135092455435649024/img/L2NkOlQxpdIF5C-2.jpg" width="240" alt="Ripcord: a “Hey Computer” wake word for Skydive on Mac"></a><br>
+<b><a href="https://ripcordlabs.app/">Ripcord: a “Hey Computer” wake word for Skydive on Mac</a></b><br>
+A free app for macOS 26+ that starts Skydive with a wake word. Its “Save tokens” option hangs up after about 30 idle seconds.<br>
+<sub>适用于 macOS 26 及以上的免费应用，可用唤醒词启动 Skydive。开启“Save tokens”后，闲置约 30 秒会自动挂断。</sub><br>
+<a href="https://x.com/falling_duke">@falling_duke</a>
+<br><a href="https://ripcordlabs.app/">Post</a> · <a href="https://x.com/falling_duke/status/2135093232753357003">Demo</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="tool-skyphone-android"></a>
@@ -209,5 +238,18 @@ Rust CLI that streams an Android phone or emulator screen to ChatGPT Skydive ove
 <a href="https://github.com/qybaihe">@qybaihe</a>
 <br><a href="https://github.com/qybaihe/skyphone">Post</a> · <a href="https://skyphone.dev/">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-jd-anydive"></a>
+<a href="https://github.com/jd-opensource/AnyDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135384612662878208/img/2GaInaP5Aj9So5Wq.jpg" width="240" alt="AnyDive: open-source voice control for computers, phones and robots"></a><br>
+<b><a href="https://github.com/jd-opensource/AnyDive">AnyDive: open-source voice control for computers, phones and robots</a></b><br>
+A framework from Joy Future Academy for real-time voice control that can be interrupted and corrected mid-task. The README lists a macOS preview, Android control via AndroidWorld…<br>
+<sub>Joy Future Academy 推出的实时语音操控框架，任务执行中可随时打断和纠正。README 列出 macOS 预览版、通过 AndroidWorld 控制 Android，以及仿真机械臂支持。</sub><br>
+<a href="https://github.com/jd-opensource">@jd-opensource</a>
+<br><a href="https://github.com/jd-opensource/AnyDive">Post</a> · <a href="https://x.com/Chary_Lin/status/2135384822134772038">Demo</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

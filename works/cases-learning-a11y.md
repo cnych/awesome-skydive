@@ -4,7 +4,7 @@
 
 Learning support and accessibility.
 
-9 works. This page shows 9.
+12 works. This page shows 12.
 
 <table>
 <tr>
@@ -76,6 +76,26 @@ The author, who is not a Figma pro, asks Skydive to walk them through how gradie
 <br><a href="https://x.com/helloitsaustin/status/2132560653336670636">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139"></a>
+<a href="https://x.com/msjiaozhu/status/2135313982097600809"><img src="https://pbs.twimg.com/amplify_video_thumb/2135034007930941440/img/WncdFoSYR7ddy5MX.jpg" width="240" alt="Speaking Teochew to Skydive: QQ Music requests and a Blender Pikachu (zh)"></a><br>
+<b><a href="https://x.com/msjiaozhu/status/2135313982097600809">Speaking Teochew to Skydive: QQ Music requests and a Blender Pikachu (zh)</a></b><br>
+The author speaks only the Teochew dialect to Skydive, asking it to play songs in QQ Music and model a Pikachu step by step in Blender, and says it understood without trouble.<br>
+<sub>作者全程用潮汕话和 Skydive 沟通，让它在 QQ 音乐点歌，并在 Blender 里一步步建模皮卡丘。作者称它听懂毫无压力。</sub><br>
+<a href="https://x.com/msjiaozhu">@msjiaozhu</a>
+<br><a href="https://x.com/msjiaozhu/status/2135313982097600809">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-the_startup_eng-ableton-tutor-and-track-organizer-21351905"></a>
+<a href="https://x.com/the_startup_eng/status/2135190573816721533"><img src="https://pbs.twimg.com/media/HaG3_KaWUAA91At.jpg" width="240" alt="Using Skydive as an Ableton tutor and project organizer"></a><br>
+<b><a href="https://x.com/the_startup_eng/status/2135190573816721533">Using Skydive as an Ableton tutor and project organizer</a></b><br>
+The author uses Skydive to learn Ableton and to tidy projects, such as grouping drums and chords and renaming tracks in bulk. The screenshot shows on-screen guidance over a synth.<br>
+<sub>作者用 Skydive 学习 Ableton，也让它整理工程，例如给鼓组、和弦等元素编组，以及批量重命名音轨。截图中可以看到叠加在合成器界面上的文字指引。</sub><br>
+<a href="https://x.com/the_startup_eng">@the_startup_eng</a>
+<br><a href="https://x.com/the_startup_eng/status/2135190573816721533">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-adapt-a-school-commute-lesson-for-three-age-groups-51541554"></a>
 <a href="https://x.com/lnest_p/status/2132653494448631857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132653381068189696/img/UkaVs7xkUADJJtDI.jpg" width="240" alt="Making school safety videos for three elementary grade bands"></a><br>
 <b><a href="https://x.com/lnest_p/status/2132653494448631857">Making school safety videos for three elementary grade bands</a></b><br>
@@ -92,6 +112,15 @@ The author had Astra build a photo and video culling app, then asked Skydive for
 <sub>作者先让 Astra 做了一个照片和视频筛选应用，然后请 Skydive 带自己熟悉它；Skydive 用语音逐项介绍功能，并记下已经讲过的内容清单。</sub><br>
 <a href="https://x.com/aurelcorp">@aurelcorp</a>
 <br><a href="https://x.com/aurelcorp/status/2132885825163780182">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="case-david-dame-voice-user-windows"></a>
+<a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc"><img src="https://media.licdn.com/dms/image/v2/D5612AQH41IQ6QWtU7w/article-cover_image-shrink_720_1280/B56aKZ0xnbKgAQ-/0/1797877083947?e=2147483647&amp;v=beta&amp;t=LNPwkOo_dD9WHv_AFeBYPHOpRw51xBKdcZoT1woGT40" width="240" alt="A 20-year voice user on Skydive for Windows: from commands to intent"></a><br>
+<b><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">A 20-year voice user on Skydive for Windows: from commands to intent</a></b><br>
+David Dame describes opening apps across monitors, editing PowerPoint comments and moving between AI agents by voice. He calls it a huge accessibility change, and notes microphone…<br>
+<sub>David Dame 讲述如何用语音在多个显示器上打开应用、编辑 PowerPoint 批注、在多个 AI 代理间切换。他认为这对无障碍意义重大，也提到与 Whisper 抢占麦克风的问题，以及对成本和隐私的疑问。</sub><br>
+<a href="https://x.com/DDame">@DDame</a>
+<br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">Post</a> · <a href="https://x.com/DDame/status/2135079762649346544">Demo</a> · 2026-12-21
 </td>
 </tr>
 </table>

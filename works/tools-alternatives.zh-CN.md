@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 21 条。本页 21 条。
+共 25 条。本页 25 条。
 
 <table>
 <tr>
@@ -85,6 +85,17 @@
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-singhgagan-llynx-voice-widget-for-skydive-21351041"></a>
+<a href="https://x.com/singhgagan/status/2135104146470797418"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948094240587776/img/3ezoVJvx0k7AFNKg.jpg" width="240" alt="用 Llynx 小组件给 Skydive 配上声音"></a><br>
+<b><a href="https://x.com/singhgagan/status/2135104146470797418">用 Llynx 小组件给 Skydive 配上声音</a></b><br>
+作者演示一个把 Skydive 接入自家语音 AI 平台 Llynx 的小组件，让它能开口说话。作者称正在开源，帖子正文没有给出仓库链接。<br>
+<sub>The author demos a widget that connects Skydive to their voice AI platform, Llynx, so it can speak. They say the widget is being open-sourced; the post text gives no repository li…</sub><br>
+<a href="https://x.com/singhgagan">@singhgagan</a>
+<br><a href="https://x.com/singhgagan/status/2135104146470797418">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tool-opendyv"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/OttoOps/opendyv">opendyv：跨平台的 OpenAI Skydive 原生客户端</a></b><br>
@@ -93,8 +104,6 @@
 <a href="https://github.com/OttoOps">@OttoOps</a>
 <br><a href="https://github.com/OttoOps/opendyv">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@
 <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
 <br><a href="https://github.com/EschatiaLabs/localdive">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,8 @@
 <a href="https://github.com/lymvista">@lymvista</a>
 <br><a href="https://github.com/lymvista/DeskDive">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-jetstream-local-visual-control"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +180,8 @@
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/skydive-mac-cli">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki：仅约 9 MB 的 Swift + Rust 原生 macOS 开源 Skydive 替代品"></a><br>
@@ -180,8 +191,6 @@
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-divemakeup-go"></a>
 <p><em>无静帧预览</em></p>
@@ -192,6 +201,17 @@
 <br><a href="https://github.com/web-casa/divemakeup">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
+<a id="tool-droidrun-ios-autopilot"></a>
+<a href="https://github.com/droidrun/ios-autopilot"><img src="https://pbs.twimg.com/media/HaFemY9bUAA0WF6.jpg" width="240" alt="Autopilot：在 iPhone 和 iPad 上使用 ChatGPT Skydive 会话"></a><br>
+<b><a href="https://github.com/droidrun/ios-autopilot">Autopilot：在 iPhone 和 iPad 上使用 ChatGPT Skydive 会话</a></b><br>
+一款开源应用：你说话，ChatGPT 查看 iPhone 或 iPad 屏幕并代为点按和输入。需要一次性的开发者配对（iOS 27 之前需借助 Mac），作者称无需越狱。<br>
+<sub>An open-source app that lets ChatGPT see an iPhone or iPad screen, tap and type while you talk. It needs a one-time developer pairing (from a Mac before iOS 27); its author says n…</sub><br>
+<a href="https://github.com/droidrun">@droidrun</a>
+<br><a href="https://github.com/droidrun/ios-autopilot">原帖</a> · <a href="https://x.com/Rasul_/status/2135092336044683705">演示</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tool-mobile-dive-ios"></a>
 <a href="https://github.com/PallavAg/mobile-dive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135160264534454272/img/sS062M46e6ipn7vn.jpg" width="240" alt="mobile-dive：在 iPhone 本机独立运行的开源 Skydive 语音控屏应用"></a><br>
 <b><a href="https://github.com/PallavAg/mobile-dive">mobile-dive：在 iPhone 本机独立运行的开源 Skydive 语音控屏应用</a></b><br>
@@ -199,6 +219,15 @@
 <sub>Independent iOS app that connects to ChatGPT Skydive on the iPhone itself, with on-device pairing, live screen sharing and touch control. The README says there is no desktop relay…</sub><br>
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/mobile-dive">原帖</a> · <a href="https://x.com/pallavmac/status/2135160371736670487">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="tool-ripcord-wake-word"></a>
+<a href="https://ripcordlabs.app/"><img src="https://pbs.twimg.com/amplify_video_thumb/2135092455435649024/img/L2NkOlQxpdIF5C-2.jpg" width="240" alt="Ripcord：用“Hey Computer”唤醒 Mac 上的 Skydive"></a><br>
+<b><a href="https://ripcordlabs.app/">Ripcord：用“Hey Computer”唤醒 Mac 上的 Skydive</a></b><br>
+适用于 macOS 26 及以上的免费应用，可用唤醒词启动 Skydive。开启“Save tokens”后，闲置约 30 秒会自动挂断。<br>
+<sub>A free app for macOS 26+ that starts Skydive with a wake word. Its “Save tokens” option hangs up after about 30 idle seconds.</sub><br>
+<a href="https://x.com/falling_duke">@falling_duke</a>
+<br><a href="https://ripcordlabs.app/">原帖</a> · <a href="https://x.com/falling_duke/status/2135093232753357003">演示</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="tool-skyphone-android"></a>
@@ -209,5 +238,18 @@ Rust 命令行工具，通过 WebRTC 将安卓手机或模拟器画面传给 Cha
 <a href="https://github.com/qybaihe">@qybaihe</a>
 <br><a href="https://github.com/qybaihe/skyphone">原帖</a> · <a href="https://skyphone.dev/">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-jd-anydive"></a>
+<a href="https://github.com/jd-opensource/AnyDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135384612662878208/img/2GaInaP5Aj9So5Wq.jpg" width="240" alt="AnyDive：京东开源的电脑、手机与机器人语音操控框架"></a><br>
+<b><a href="https://github.com/jd-opensource/AnyDive">AnyDive：京东开源的电脑、手机与机器人语音操控框架</a></b><br>
+Joy Future Academy 推出的实时语音操控框架，任务执行中可随时打断和纠正。README 列出 macOS 预览版、通过 AndroidWorld 控制 Android，以及仿真机械臂支持。<br>
+<sub>A framework from Joy Future Academy for real-time voice control that can be interrupted and corrected mid-task. The README lists a macOS preview, Android control via AndroidWorld…</sub><br>
+<a href="https://github.com/jd-opensource">@jd-opensource</a>
+<br><a href="https://github.com/jd-opensource/AnyDive">原帖</a> · <a href="https://x.com/Chary_Lin/status/2135384822134772038">演示</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

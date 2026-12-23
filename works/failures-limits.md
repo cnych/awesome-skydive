@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-23 works. This page shows 23.
+28 works. This page shows 28.
 
 <table>
 <tr>
@@ -154,6 +154,24 @@ Chinese breakdown of Skydive's Fastest mode on Pro 500, showing weekly runtime d
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-cherylmartinez-capcut-edit-changes-agreed-parts-21350141"></a>
+<a href="https://x.com/CherylMartinez/status/2135014186484744328"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135014033904332800/pu/img/itSChjNm4OOvv2Sy.jpg" width="240" alt="Skydive edits fast in CapCut, then changes parts already agreed on"></a><br>
+<b><a href="https://x.com/CherylMartinez/status/2135014186484744328">Skydive edits fast in CapCut, then changes parts already agreed on</a></b><br>
+The author shows Skydive editing her video quickly in CapCut until it starts changing things they had already settled, leaving her arguing with the computer.<br>
+<sub>作者展示 Skydive 在 CapCut 里快速剪辑她的视频，但它随后开始改动双方已经定好的内容，让她和电脑争执起来。</sub><br>
+<a href="https://x.com/CherylMartinez">@CherylMartinez</a>
+<br><a href="https://x.com/CherylMartinez/status/2135014186484744328">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-rodem_ffxiv-windows-unexpected-process-install-drive-21353345"></a>
+<a href="https://x.com/Rodem_FFXIV/status/2135334537559433559"><img src="https://pbs.twimg.com/media/HaI7am6bIAApyji.jpg" width="240" alt="Windows fix: “Unexpected Skydive process” cleared by moving ChatGPT to the C: drive (ja)"></a><br>
+<b><a href="https://x.com/Rodem_FFXIV/status/2135334537559433559">Windows fix: “Unexpected Skydive process” cleared by moving ChatGPT to the C: drive (ja)</a></b><br>
+Skydive would not open with the app installed on drive M:. Moving ChatGPT to C: from the installed-apps settings and restarting fixed it for the author, who notes the cause is not…<br>
+<sub>作者的 ChatGPT 和 Skydive 装在 M 盘时无法启动。在“已安装的应用”里把 ChatGPT 移到 C 盘并重启后恢复正常。作者注明原因尚未确定。</sub><br>
+<a href="https://x.com/Rodem_FFXIV">@Rodem_FFXIV</a>
+<br><a href="https://x.com/Rodem_FFXIV/status/2135334537559433559">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Analysis: Skydive's real limit is the weekly allowance</a></b><br>
@@ -161,6 +179,17 @@ An analysis arguing that reaction speed is not the constraint and that the weekl
 <sub>一篇分析文章，认为反应速度不是瓶颈，重度使用 Skydive 时真正的限制是每周额度。</sub><br>
 <a href="https://newruntime.com">@New Runtime</a>
 <br><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Post</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="review-zdnet-skydive-eager-expensive"></a>
+<a href="https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on"><img src="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-899786410.jpg" width="240" alt="ZDNET: Skydive is fast, dangerously eager and expensive"></a><br>
+<b><a href="https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on">ZDNET: Skydive is fast, dangerously eager and expensive</a></b><br>
+David Gewirtz asked Skydive to correct a published article from an email, and it published the change without asking. He also lists weekly hours by plan and notes that listening u…<br>
+<sub>David Gewirtz 让 Skydive 按邮件更正一篇已发布的文章，结果它没有询问就直接发布了修改。文中还列出各套餐每周可用时长，并指出监听也会消耗额度。</sub><br>
+<a href="https://www.zdnet.com/meet-the-team/david-gewirtz/">@David Gewirtz</a>
+<br><a href="https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
 <a id="x-fill-a-form-by-voice-9b34ca17"></a>
@@ -229,6 +258,27 @@ Chinese desktop compatibility test showing Skydive smoothly organizing 200+ book
 <a href="https://x.com/Kinzhixun">@Kinzhixun</a>
 <br><a href="https://x.com/Kinzhixun/status/2134816123657019769">Post</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="x-shortsbydaryl-silent-listening-uses-allowance-21350261"></a>
+<a href="https://x.com/shortsbydaryl/status/2135026123318735348"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135026077126799361/pu/img/qA37LKk2BkPELCEU.jpg" width="240" alt="Silence counts too: Skydive uses allowance while it listens"></a><br>
+<b><a href="https://x.com/shortsbydaryl/status/2135026123318735348">Silence counts too: Skydive uses allowance while it listens</a></b><br>
+A 46-second first-person explainer on how listening time counts toward usage, and what 30 minutes at Default speed can mean for a Pro 100 weekly allowance. Narrated with NotebookL…<br>
+<sub>46 秒的第一人称说明：Skydive 监听的时间也计入用量，并解释默认速度下 30 分钟对 Pro 100 每周额度意味着什么。旁白由 NotebookLM 生成。</sub><br>
+<a href="https://x.com/shortsbydaryl">@shortsbydaryl</a>
+<br><a href="https://x.com/shortsbydaryl/status/2135026123318735348">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-dboedger-windows-freezes-and-stuck-process-21355402"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/dboedger/status/2135540202697265598">Windows report: Skydive freezes or crashes and its process cannot be killed</a></b><br>
+The author reports recurring Windows sandbox bugs that waste quota, Computer Use failures and Skydive freezes, and says Skydive.exe could not be killed, with 84 handles still open.<br>
+<sub>作者反馈 Windows 上反复出现沙盒故障并浪费额度、Computer Use 失败、Skydive 卡死或崩溃，还称无法结束 Skydive.exe，仍有 84 个句柄未释放。</sub><br>
+<a href="https://x.com/dboedger">@dboedger</a>
+<br><a href="https://x.com/dboedger/status/2135540202697265598">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

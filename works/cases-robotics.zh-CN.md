@@ -4,7 +4,7 @@
 
 机器人、仿真与硬件相关演示。
 
-共 21 条。本页 21 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -125,6 +125,16 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124"></a>
+<a href="https://x.com/seeedstudio/status/2135012427896910042"><img src="https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8.jpg" width="240" alt="Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果"></a><br>
+<b><a href="https://x.com/seeedstudio/status/2135012427896910042">Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果</a></b><br>
+Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂，用一句提示把红色水果放进黄色篮子。帖子附有在线演示和 Wiki。<br>
+<sub>Seeed Studio has Skydive drive a real robotic arm through its web-based teleoperation platform to place a red fruit in a yellow basket from one prompt. The post links a live demo…</sub><br>
+<a href="https://x.com/seeedstudio">@seeedstudio</a>
+<br><a href="https://x.com/seeedstudio/status/2135012427896910042">原帖</a> · 2026-12-21
+<details><summary>提示词</summary><p>Put the red fruit in the yellow basket.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-ryanrahman360-taku-dj-isaac-sim-21344313"></a>
 <a href="https://x.com/ryanrahman360/status/2134431346173100149"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412317504757760/img/QVPMWZexhQlmg1q2.jpg" width="240" alt="单条提示词驱动 Skydive 在 NVIDIA Isaac Sim 中让 Taku 机器人打碟"></a><br>
 <b><a href="https://x.com/ryanrahman360/status/2134431346173100149">单条提示词驱动 Skydive 在 NVIDIA Isaac Sim 中让 Taku 机器人打碟</a></b><br>
@@ -142,6 +152,8 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/coksi_pella">@coksi_pella</a>
 <br><a href="https://x.com/coksi_pella/status/2133070779948700012">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-close-a-drawer-from-three-camera-views-8d486e68"></a>
 <a href="https://x.com/Nag1ovo/status/2133007888306049083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133007781686874112/img/578MAHSe1EpIgedj.jpg" width="240" alt="仿真人形机器人只用自身相机视角关上抽屉"></a><br>
@@ -151,8 +163,6 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="两条仿真机械臂在钢琴上弹《乡村路带我回家》"></a><br>
@@ -171,6 +181,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/taylorhou">@taylorhou</a>
 <br><a href="https://x.com/taylorhou/status/2132929720824041853">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
 <a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="驾驶仿真遥控车先找红球，再找书架"></a><br>
@@ -180,8 +192,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="在自建模拟器中把黄色积木放进收纳箱"></a><br>
@@ -200,6 +210,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://github.com/619lyz">@619lyz</a>
 <br><a href="https://github.com/619lyz/skydive-in-robotics">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive2robot"></a>
 <p><em>无静帧预览</em></p>
@@ -209,5 +221,15 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="case-junha-lee-dexjoco-robot-hand"></a>
+<a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive 通过图形界面操控仿真灵巧手"></a><br>
+<b><a href="https://junha-l.github.io/post/skydive-dexjoco">Skydive 通过图形界面操控仿真灵巧手</a></b><br>
+Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓取按钮的界面，交给 Skydive 操作。原速视频中，它未经额外训练，不到一分钟就把钉子敲进木板。文章涵盖 6 个单臂任务和界面设计。<br>
+<sub>Junha Lee gives Skydive on-screen joysticks and 31 grasp buttons for a simulated Allegro Hand in DexJoCo. In his 1× video it drives a nail into a board in under a minute with no e…</sub><br>
+<a href="https://x.com/junha__lee">@junha__lee</a>
+<br><a href="https://junha-l.github.io/post/skydive-dexjoco">原帖</a> · <a href="https://x.com/junha__lee/status/2135372321615728694">演示</a> · 2026-12-18
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

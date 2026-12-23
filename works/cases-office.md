@@ -4,7 +4,7 @@
 
 Office and productivity: mail, docs, sheets, travel.
 
-28 works. This page shows 28.
+31 works. This page shows 31.
 
 <table>
 <tr>
@@ -172,6 +172,17 @@ Short workflow video showing how to stretch Skydive credits by having it pull re
 <br><a href="https://x.com/MilksandMatcha/status/2134444162590408872">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
+<a id="x-sharepointfocus-sharepoint-copilot-view-21354668"></a>
+<a href="https://x.com/sharepointfocus/status/2135466866160415107"><img src="https://pbs.twimg.com/amplify_video_thumb/2135466559237951488/img/fRGVW3loTByVmPdW.jpg" width="240" alt="Asking Skydive to ask Copilot for a SharePoint view"></a><br>
+<b><a href="https://x.com/sharepointfocus/status/2135466866160415107">Asking Skydive to ask Copilot for a SharePoint view</a></b><br>
+Skydive types the prompt into Copilot in SharePoint as the author talks. Copilot uses two content types as tabs and Document Status as a filter, so contract amendments in review a…<br>
+<sub>作者边说，Skydive 边把提示词输入 SharePoint 的 Copilot。Copilot 用两种内容类型做标签页、用文档状态做筛选，便于直接找到仍在审阅的合同修订。</sub><br>
+<a href="https://x.com/sharepointfocus">@sharepointfocus</a>
+<br><a href="https://x.com/sharepointfocus/status/2135466866160415107">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-solo-founder-dashboard-audit-with-skydive-claude-codex-21331917"></a>
 <a href="https://x.com/RadadiyaSunny/status/2133191798671675727"><img src="https://pbs.twimg.com/media/HZqeoVubQAAKd1K.jpg" width="240" alt="Solo founder dashboard audit chaining Skydive, Claude and Codex"></a><br>
 <b><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">Solo founder dashboard audit chaining Skydive, Claude and Codex</a></b><br>
@@ -180,8 +191,6 @@ Walked Skydive through live dashboards by voice to compile an audit, then used C
 <a href="https://x.com/RadadiyaSunny">@RadadiyaSunny</a>
 <br><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="Trying expense reimbursement with Skydive"></a><br>
@@ -200,6 +209,17 @@ The Japanese author says they filled in spreadsheet fields, typed in Discord and
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-jacobmolbio-molecular-biology-notebook-obsidian-21350513"></a>
+<a href="https://x.com/JacobMolBio/status/2135051395200065898"><img src="https://pbs.twimg.com/amplify_video_thumb/2135050818219085824/img/KjL6_NSv1ybjqHVS.jpg" width="240" alt="Building a beta-carotene pathway notebook in Chrome and Obsidian"></a><br>
+<b><a href="https://x.com/JacobMolBio/status/2135051395200065898">Building a beta-carotene pathway notebook in Chrome and Obsidian</a></b><br>
+GPT-6.3 Astra iteratively prompts Skydive, which works across Chrome and Obsidian with a MolBio plugin to create a molecular biology notebook on the beta-carotene pathway.<br>
+<sub>由 GPT-6.3 Astra 反复给 Skydive 下指令，Skydive 在 Chrome 和装有 MolBio 插件的 Obsidian 之间操作，做出一份关于 β-胡萝卜素通路的分子生物学笔记。</sub><br>
+<a href="https://x.com/JacobMolBio">@JacobMolBio</a>
+<br><a href="https://x.com/JacobMolBio/status/2135051395200065898">Post</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
 <a href="https://x.com/dhruvprad/status/2132737772356243653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737302623580160/img/kL0MA6O0Nc1PP-Nx.jpg" width="240" alt="Researching Skydive's own launch on X to draft a post"></a><br>
@@ -209,8 +229,6 @@ The author asked Skydive to research its own launch and help write a post; it se
 <a href="https://x.com/dhruvprad">@dhruvprad</a>
 <br><a href="https://x.com/dhruvprad/status/2132737772356243653">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="Scanning news sites and summarizing G20 coverage by topic"></a><br>
@@ -220,6 +238,8 @@ The author describes early access to Skydive as working with the machine. In the
 <a href="https://x.com/fdaudens">@fdaudens</a>
 <br><a href="https://x.com/fdaudens/status/2132574771564929112">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-semmonsmax-plumbing-job-quotes-21340408"></a>
 <a href="https://x.com/SemmonsMax/status/2134040862262988831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134040496460955648/img/yRRLeuTQ3EePZbpD.jpg" width="240" alt="Quoting plumbing jobs with ChatGPT Skydive, Claude, and VibeQuote"></a><br>
@@ -238,8 +258,6 @@ The maker of Linden, audit software for CPAs, tried Skydive on it: 358 PDFs and 
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="Mock acquisition analysis: a DCF model and a slide deck"></a><br>
@@ -249,6 +267,8 @@ The author asked Skydive to act as an investment banker and prepare a mock acqui
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="Finding an AI post on X and drafting an optimistic reply"></a><br>
@@ -267,8 +287,6 @@ Hands-on video walkthrough handing YouTube channel management tasks over to Chat
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
@@ -278,6 +296,17 @@ Seven-minute Chinese hands-on Windows demo covering Google Sheets pivot-table co
 <a href="https://x.com/esorhjy">@esorhjy</a>
 <br><a href="https://x.com/esorhjy/status/2134428112540803440">Post</a> · 2026-12-19
 <details><summary>Prompt</summary><p>算了，回到最原本的版本。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-wingenieur-audit-test-case-audavis-windows-21353728"></a>
+<a href="https://x.com/WIngenieur/status/2135372883891216790"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135372708871274498/pu/img/nck7GcDdhNJdxzWb.jpg" width="240" alt="Creating an audit test case in AUDAVIS on Windows (de)"></a><br>
+<b><a href="https://x.com/WIngenieur/status/2135372883891216790">Creating an audit test case in AUDAVIS on Windows (de)</a></b><br>
+A German-language video of Skydive using the audit tool AUDAVIS on the author's PC to create a test case. The author's claim that 2027 audits will be fully automated is opinion.<br>
+<sub>德语视频：Skydive 在作者的 PC 上操作审计工具 AUDAVIS，新建一个测试用例。帖中“2027 年年报审计将完全自动化”是作者个人观点。</sub><br>
+<a href="https://x.com/WIngenieur">@WIngenieur</a>
+<br><a href="https://x.com/WIngenieur/status/2135372883891216790">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

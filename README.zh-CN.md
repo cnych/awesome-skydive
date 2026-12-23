@@ -63,7 +63,7 @@ Skydive 是 OpenAI 放在 **ChatGPT macOS 桌面端**里的实时电脑操控界
 
 ### 热门案例：办公
 
-办公与生产力：邮件、文档、表格、行程。 这里先列 9 条，共 28 条。
+办公与生产力：邮件、文档、表格、行程。 这里先列 9 条，共 31 条。
 
 <table>
 <tr>
@@ -155,13 +155,13 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 </tr>
 </table>
 
-[全部 28 条](works/cases-office.zh-CN.md)
+[全部 31 条](works/cases-office.zh-CN.md)
 
 <a id="cases-design"></a>
 
 ### 热门案例：设计与修图
 
-设计与修图：Figma、Photoshop、Lightroom 等。 这里先列 9 条，共 22 条。
+设计与修图：Figma、Photoshop、Lightroom 等。 这里先列 9 条，共 30 条。
 
 <table>
 <tr>
@@ -225,6 +225,15 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-hrkrshnn-tldraw-self-portrait-21350081"></a>
+<a href="https://x.com/hrkrshnn/status/2135008153578471642"><img src="assets/previews/x-hrkrshnn-tldraw-self-portrait-21350081.gif" width="240" alt="让 Skydive 在 tldraw 里画一幅自画像"></a><br>
+<b><a href="https://x.com/hrkrshnn/status/2135008153578471642">让 Skydive 在 tldraw 里画一幅自画像</a></b><br>
+作者让 Skydive 在 tldraw 里画自己，并分享了 17 秒的成品片段。<br>
+<sub>The author asked Skydive to draw itself in tldraw and shares a 17-second clip of the result.</sub><br>
+<a href="https://x.com/hrkrshnn">@hrkrshnn</a>
+<br><a href="https://x.com/hrkrshnn/status/2135008153578471642">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-building-a-web-page-variant-by-voice-across-three-apps-cdee4b98"></a>
 <a href="https://x.com/dsaltaren/status/2133085343520010359"><img src="assets/previews/x-building-a-web-page-variant-by-voice-across-three-apps-cdee4b98.gif" width="240" alt="用语音跨三个应用制作网页变体"></a><br>
 <b><a href="https://x.com/dsaltaren/status/2133085343520010359">用语音跨三个应用制作网页变体</a></b><br>
@@ -234,36 +243,36 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <br><a href="https://x.com/dsaltaren/status/2133085343520010359">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
-<a id="x-no-blender-on-the-demo-machine-so-draw-a-face-in-spreadsheet-9f2264d7"></a>
-<a href="https://x.com/takakka_mk3/status/2132823733408784389"><img src="https://pbs.twimg.com/media/HZlP4LYbgAE28Mm.jpg" width="240" alt="演示机没装 Blender，改在 Numbers 里画猫耳人物"></a><br>
-<b><a href="https://x.com/takakka_mk3/status/2132823733408784389">演示机没装 Blender，改在 Numbers 里画猫耳人物</a></b><br>
-在一次线下聚会上，演示者因为没装 Blender，让 Skydive 在 Numbers 里画猫耳美少女；发帖的观众也提到了 Codex。<br>
-<sub>At a meetup, a presenter asked Skydive to draw a cat-eared girl in Numbers because Blender was not installed, and the attendee who posted credits Codex as well.</sub><br>
-<a href="https://x.com/takakka_mk3">@takakka_mk3</a>
-<br><a href="https://x.com/takakka_mk3/status/2132823733408784389">原帖</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="x-start-at-a-clear-desktop-and-finish-with-a-published-desk-ph-ecc5497b"></a>
-<a href="https://x.com/fatherlog/status/2132636925966323763"><img src="https://pbs.twimg.com/media/HZilGsWasAAzBqH.jpg" width="240" alt="全程语音：在 Lightroom 修图并发布到 X"></a><br>
-<b><a href="https://x.com/fatherlog/status/2132636925966323763">全程语音：在 Lightroom 修图并发布到 X</a></b><br>
-摄影者说这条帖子完全没碰任何东西，只用语音完成：从空桌面开始，打开 Lightroom，选片、修图、导出，再在 Chrome 打开 X，写帖子、附图并发布。作者提到额度消耗很大。<br>
-<sub>The photographer says this post was made without touching anything, by voice only: from an empty desktop, open Lightroom, pick and develop a photo, export, then open X in Chrome,…</sub><br>
-<a href="https://x.com/fatherlog">@fatherlog</a>
-<br><a href="https://x.com/fatherlog/status/2132636925966323763">原帖</a> · 2026-12-15
+<a id="x-onihachi-blender-voice-only-desk-chair-21353178"></a>
+<a href="https://x.com/onihachi/status/2135317839053738310"><img src="assets/previews/x-onihachi-blender-voice-only-desk-chair-21353178.gif" width="240" alt="只动口不动手，用 Skydive 操作 Blender（日语）"></a><br>
+<b><a href="https://x.com/onihachi/status/2135317839053738310">只动口不动手，用 Skydive 操作 Blender（日语）</a></b><br>
+日本创作者只靠语音，通过 Skydive 操作 Blender。视频第一步是为一个坐姿人物制作桌子和椅子。<br>
+<sub>A Japanese creator runs Blender by voice alone through Skydive. The video opens with a first step of making a desk and chair next to a seated figure.</sub><br>
+<a href="https://x.com/onihachi">@onihachi</a>
+<br><a href="https://x.com/onihachi/status/2135317839053738310">原帖</a> · 2026-12-22
 </td>
 </tr>
 </table>
 
-[全部 22 条](works/cases-design.zh-CN.md)
+[全部 30 条](works/cases-design.zh-CN.md)
 
 <a id="cases-video-audio"></a>
 
 ### 热门案例：视频与音频
 
-视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 27 条。
+视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 33 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-chatgpt-chatgpt-live-music-visualizer-21354578"></a>
+<a href="https://x.com/ChatGPT/status/2135457865817039297"><img src="assets/previews/x-chatgpt-chatgpt-live-music-visualizer-21354578.gif" width="240" alt="官方演示：一镜到底，边演唱边用语音修改实时音乐可视化"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2135457865817039297">官方演示：一镜到底，边演唱边用语音修改实时音乐可视化</a></b><br>
+ChatGPT 官方账号的演示：用 Skydive 在演出过程中实时修改音乐可视化画面，官方称这是一首歌、一段视频、一次拍完。<br>
+<sub>ChatGPT's official account shows a live visualizer edited in the moment with Skydive, billed as one song, one video and one take.</sub><br>
+<a href="https://x.com/ChatGPT">@ChatGPT</a>
+<br><a href="https://x.com/ChatGPT/status/2135457865817039297">原帖</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-handing-twitch-live-stream-directing-to-skydive-c61fa7cb"></a>
 <a href="https://x.com/RomainLanery/status/2133279088311984231"><img src="assets/previews/x-handing-twitch-live-stream-directing-to-skydive-c61fa7cb.gif" width="240" alt="把 Twitch 直播导播交给 Skydive"></a><br>
@@ -282,6 +291,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/Ishansharma7390">@Ishansharma7390</a>
 <br><a href="https://x.com/Ishansharma7390/status/2132717848091132293">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-script-and-cut-a-vertical-fitness-clip-ddf6e507"></a>
 <a href="https://x.com/greybtc/status/2132756191449338010"><img src="assets/previews/x-script-and-cut-a-vertical-fitness-clip-ddf6e507.gif" width="240" alt="录屏、写脚本并在 CapCut 剪出竖屏短片"></a><br>
@@ -291,8 +302,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/greybtc">@greybtc</a>
 <br><a href="https://x.com/greybtc/status/2132756191449338010">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-dj-set-with-skydive-53f6e310"></a>
 <a href="https://x.com/_julianschiavo/status/2132605618137727013"><img src="assets/previews/x-share-a-dj-set-with-skydive-53f6e310.gif" width="240" alt="和 Skydive 共用 DJ 台一起打碟"></a><br>
@@ -311,6 +320,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/daniel_mac8">@daniel_mac8</a>
 <br><a href="https://x.com/daniel_mac8/status/2132631545164755007">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-use-recent-views-to-pick-the-next-topic-d45cdebf"></a>
 <a href="https://x.com/Ishansharma7390/status/2132717594612474016"><img src="assets/previews/x-use-recent-views-to-pick-the-next-topic-d45cdebf.gif" width="240" alt="分析近期 YouTube 视频并推荐下一个选题"></a><br>
@@ -320,8 +331,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/Ishansharma7390">@Ishansharma7390</a>
 <br><a href="https://x.com/Ishansharma7390/status/2132717594612474016">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-a-song-idea-moving-from-suno-through-skydive-to-touchdesigne-72f25329"></a>
 <a href="https://x.com/justinblau/status/2133118662127370280"><img src="assets/previews/x-a-song-idea-moving-from-suno-through-skydive-to-touchdesigne-72f25329.gif" width="240" alt="一个歌曲灵感从 Suno 经 Skydive 到 TouchDesigner"></a><br>
@@ -332,33 +341,24 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <br><a href="https://x.com/justinblau/status/2133118662127370280">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
-<a id="x-breaking-down-a-football-game-in-real-time-with-skydive-939abdc0"></a>
-<a href="https://x.com/AlexFinn/status/2133368235294966096"><img src="assets/previews/x-breaking-down-a-football-game-in-real-time-with-skydive-939abdc0.gif" width="240" alt="让 Skydive 实时解说一场橄榄球比赛"></a><br>
-<b><a href="https://x.com/AlexFinn/status/2133368235294966096">让 Skydive 实时解说一场橄榄球比赛</a></b><br>
-作者打开一场橄榄球比赛，让 Skydive 实时讲解场上局势、阵型和各个回合的影响，并称它做得完全正确。他设想运动员可以用它回看比赛录像、挥杆或棋局，获得指导。<br>
-<sub>The author pulled up a football game and had Skydive break down in real time what was happening on the field, the formations and the impact of the plays, and says it did it perfec…</sub><br>
-<a href="https://x.com/AlexFinn">@AlexFinn</a>
-<br><a href="https://x.com/AlexFinn/status/2133368235294966096">原帖</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="x-removing-a-microphone-from-a-recorded-video-in-under-30-seco-dcdf508e"></a>
-<a href="https://x.com/lenadroid/status/2133307301297819740"><img src="assets/previews/x-removing-a-microphone-from-a-recorded-video-in-under-30-seco-dcdf508e.gif" width="240" alt="不到 30 秒从已录好的视频中去掉麦克风"></a><br>
-<b><a href="https://x.com/lenadroid/status/2133307301297819740">不到 30 秒从已录好的视频中去掉麦克风</a></b><br>
-作者让 Skydive 配合 OpenAI 的 GPT-6.3 Astra，从一段已录好的视频中去掉麦克风，称不到 30 秒就完成了。她说全程没碰键盘来指挥，速度很快，而且这段视频也是它剪辑的。<br>
-<sub>The author asked Skydive, together with OpenAI's GPT-6.3 Astra, to remove a mic from an already recorded video, and says it did it in under 30 seconds. She says she directed it wi…</sub><br>
-<a href="https://x.com/lenadroid">@lenadroid</a>
-<br><a href="https://x.com/lenadroid/status/2133307301297819740">原帖</a> · 2026-12-16
+<a id="x-midnight_captl-midnight-captl-video-edited-by-skydive-21352426"></a>
+<a href="https://x.com/Midnight_Captl/status/2135242629805969417"><img src="assets/previews/x-midnight_captl-midnight-captl-video-edited-by-skydive-21352426.gif" width="240" alt="作者称 100% 由 Skydive 剪辑的两分钟视频"></a><br>
+<b><a href="https://x.com/Midnight_Captl/status/2135242629805969417">作者称 100% 由 Skydive 剪辑的两分钟视频</a></b><br>
+一段 1 分 56 秒的视频，讲述与“Semi Analysis 团队”较量的感受。作者称剪辑全部由 OpenAI Skydive 完成，帖子没有说明具体剪辑步骤。<br>
+<sub>A 1:56 video about going up against “the Semi Analysis gang”. The author credits the whole edit to OpenAI Skydive; the post does not describe the editing steps.</sub><br>
+<a href="https://x.com/Midnight_Captl">@Midnight_Captl</a>
+<br><a href="https://x.com/Midnight_Captl/status/2135242629805969417">原帖</a> · 2026-12-22
 </td>
 </tr>
 </table>
 
-[全部 27 条](works/cases-video-audio.zh-CN.md)
+[全部 33 条](works/cases-video-audio.zh-CN.md)
 
 <a id="cases-dev"></a>
 
 ### 热门案例：开发与测试
 
-开发、调试与测试。 这里先列 9 条，共 21 条。
+开发、调试与测试。 这里先列 9 条，共 24 条。
 
 <table>
 <tr>
@@ -410,6 +410,17 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <br><a href="https://x.com/sqs/status/2132768300996165922">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-arenaphysica-x-band-antenna-tuning-atlas-fields-21354202"></a>
+<a href="https://x.com/arenaphysica/status/2135420218356686980"><img src="assets/previews/x-arenaphysica-x-band-antenna-tuning-atlas-fields-21354202.gif" width="240" alt="两分钟内把 X 波段天线调到 9 GHz"></a><br>
+<b><a href="https://x.com/arenaphysica/status/2135420218356686980">两分钟内把 X 波段天线调到 9 GHz</a></b><br>
+Skydive 在 Atlas Fields Studio 里缩短单极天线，把谐振频率从 7.5 GHz 调到 9 GHz，再调整几何尺寸，让预测效率从 86% 升到 91%。数据为模型预测值，由该工具的开发方 Arena Physica 公布。<br>
+<sub>Skydive shortens a monopole in Atlas Fields Studio to move its resonance from 7.5 to 9 GHz, then adjusts geometry to lift predicted efficiency from 86% to 91%. Figures are model p…</sub><br>
+<a href="https://x.com/arenaphysica">@arenaphysica</a>
+<br><a href="https://x.com/arenaphysica/status/2135420218356686980">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
 <a href="https://x.com/jkubicki/status/2132604862269378727"><img src="assets/previews/x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d.gif" width="240" alt="从对话历史取回文档，交给 Gemini 质检"></a><br>
 <b><a href="https://x.com/jkubicki/status/2132604862269378727">从对话历史取回文档，交给 Gemini 质检</a></b><br>
@@ -418,8 +429,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/jkubicki">@jkubicki</a>
 <br><a href="https://x.com/jkubicki/status/2132604862269378727">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-verified-file-why-does-export-show-zero-c55f1c56"></a>
 <a href="https://x.com/coopernusbaum/status/2132695508145590569"><img src="assets/previews/x-one-verified-file-why-does-export-show-zero-c55f1c56.gif" width="240" alt="找出并录下应用中可能存在的 bug"></a><br>
@@ -430,33 +439,24 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <br><a href="https://x.com/coopernusbaum/status/2132695508145590569">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="x-fit-a-model-to-sample-data-in-a-browser-c527a7c2"></a>
-<a href="https://x.com/jonas_eschmann/status/2132588702560117086"><img src="assets/previews/x-fit-a-model-to-sample-data-in-a-browser-c527a7c2.gif" width="240" alt="在网页应用中做无人机系统辨识"></a><br>
-<b><a href="https://x.com/jonas_eschmann/status/2132588702560117086">在网页应用中做无人机系统辨识</a></b><br>
-一位无人机系统辨识工具的作者说，其他电脑操作代理常在模型参数或拖拽选择时间段上出错，而 Skydive 操作这个网页应用非常出色。<br>
-<sub>The creator of a drone system-identification tool says other computer-use agents tripped up on model parameters or click-and-drag time selection, while Skydive operated the web ap…</sub><br>
-<a href="https://x.com/jonas_eschmann">@jonas_eschmann</a>
-<br><a href="https://x.com/jonas_eschmann/status/2132588702560117086">原帖</a> · 2026-12-14
-</td>
-<td width="33%" valign="top">
-<a id="x-build-and-use-a-remote-control-b556e4a2"></a>
-<a href="https://x.com/dakdevs/status/2132729796702687366"><img src="https://pbs.twimg.com/media/HZj6NerbMAAWwQb.jpg" width="240" alt="让编程工具做一个 Mac 应用来控制 Apple TV"></a><br>
-<b><a href="https://x.com/dakdevs/status/2132729796702687366">让编程工具做一个 Mac 应用来控制 Apple TV</a></b><br>
-因为 Apple 没有能控制 Apple TV 的 Mac 应用，作者让 Skydive 指挥 t3.codes 做一个，现在可以通过 Skydive 用语音控制 Apple TV。<br>
-<sub>Because Apple has no Mac app to control Apple TV, the author told Skydive to have t3.codes make one, and now controls the Apple TV by voice through Skydive.</sub><br>
-<a href="https://x.com/dakdevs">@dakdevs</a>
-<br><a href="https://x.com/dakdevs/status/2132729796702687366">原帖</a> · 2026-12-15
+<a id="x-iwaken71-unity-game-with-claude-opus-21354514"></a>
+<a href="https://x.com/iwaken71/status/2135451489451815325"><img src="assets/previews/x-iwaken71-unity-game-with-claude-opus-21354514.gif" width="240" alt="通过 Skydive 指挥 Claude Opus 5.6，用 Unity 做游戏（日语）"></a><br>
+<b><a href="https://x.com/iwaken71/status/2135451489451815325">通过 Skydive 指挥 Claude Opus 5.6，用 Unity 做游戏（日语）</a></b><br>
+作者用 Skydive 让 Claude Opus 5.6 在 Unity 里做了一款游戏，并分享成品《逆さ花火》（倒着的烟花）的 24 秒试玩画面。<br>
+<sub>The author used Skydive to have Claude Opus 5.6 make a Unity game and shares 24 seconds of gameplay from the result, “Upside-down Fireworks” (逆さ花火).</sub><br>
+<a href="https://x.com/iwaken71">@iwaken71</a>
+<br><a href="https://x.com/iwaken71/status/2135451489451815325">原帖</a> · 2026-12-22
 </td>
 </tr>
 </table>
 
-[全部 21 条](works/cases-dev.zh-CN.md)
+[全部 24 条](works/cases-dev.zh-CN.md)
 
 <a id="cases-learning-a11y"></a>
 
 ### 热门案例：学习与无障碍
 
-学习辅导与无障碍。 这里先列 9 条，共 9 条。
+学习辅导与无障碍。 这里先列 9 条，共 12 条。
 
 <table>
 <tr>
@@ -528,33 +528,33 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <br><a href="https://x.com/helloitsaustin/status/2132560653336670636">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
-<a id="x-adapt-a-school-commute-lesson-for-three-age-groups-51541554"></a>
-<a href="https://x.com/lnest_p/status/2132653494448631857"><img src="assets/previews/x-adapt-a-school-commute-lesson-for-three-age-groups-51541554.gif" width="240" alt="为小学三个年级段制作安全教育视频"></a><br>
-<b><a href="https://x.com/lnest_p/status/2132653494448631857">为小学三个年级段制作安全教育视频</a></b><br>
-日本作者让 Skydive 找一段 YouTube 上小学生被卷入事件的视频，再分别做成面向小学 1–2 年级、3–4 年级和 5–6 年级的教材视频，之后自己稍微调整了版式。<br>
-<sub>The Japanese author asked Skydive to find a YouTube video about an incident involving elementary pupils and turn it into teaching material for grades 1–2, 3–4 and 5–6, then adjust…</sub><br>
-<a href="https://x.com/lnest_p">@lnest_p</a>
-<br><a href="https://x.com/lnest_p/status/2132653494448631857">原帖</a> · 2026-12-15
+<a id="x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139"></a>
+<a href="https://x.com/msjiaozhu/status/2135313982097600809"><img src="assets/previews/x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139.gif" width="240" alt="全程讲潮汕话指挥 Skydive：QQ 音乐点歌、Blender 捏皮卡丘"></a><br>
+<b><a href="https://x.com/msjiaozhu/status/2135313982097600809">全程讲潮汕话指挥 Skydive：QQ 音乐点歌、Blender 捏皮卡丘</a></b><br>
+作者全程用潮汕话和 Skydive 沟通，让它在 QQ 音乐点歌，并在 Blender 里一步步建模皮卡丘。作者称它听懂毫无压力。<br>
+<sub>The author speaks only the Teochew dialect to Skydive, asking it to play songs in QQ Music and model a Pikachu step by step in Blender, and says it understood without trouble.</sub><br>
+<a href="https://x.com/msjiaozhu">@msjiaozhu</a>
+<br><a href="https://x.com/msjiaozhu/status/2135313982097600809">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
-<a id="x-get-a-guided-tour-of-a-newly-built-app-15985466"></a>
-<a href="https://x.com/aurelcorp/status/2132885825163780182"><img src="https://pbs.twimg.com/media/HZmIWesa0AAabQj.jpg" width="240" alt="用语音带作者熟悉自己刚做好的应用"></a><br>
-<b><a href="https://x.com/aurelcorp/status/2132885825163780182">用语音带作者熟悉自己刚做好的应用</a></b><br>
-作者先让 Astra 做了一个照片和视频筛选应用，然后请 Skydive 带自己熟悉它；Skydive 用语音逐项介绍功能，并记下已经讲过的内容清单。<br>
-<sub>The author had Astra build a photo and video culling app, then asked Skydive for a personalized tour; it walked through the features by voice and kept a checklist of what had been…</sub><br>
-<a href="https://x.com/aurelcorp">@aurelcorp</a>
-<br><a href="https://x.com/aurelcorp/status/2132885825163780182">原帖</a> · 2026-12-15
+<a id="x-the_startup_eng-ableton-tutor-and-track-organizer-21351905"></a>
+<a href="https://x.com/the_startup_eng/status/2135190573816721533"><img src="https://pbs.twimg.com/media/HaG3_KaWUAA91At.jpg" width="240" alt="把 Skydive 当作 Ableton 老师和工程整理助手"></a><br>
+<b><a href="https://x.com/the_startup_eng/status/2135190573816721533">把 Skydive 当作 Ableton 老师和工程整理助手</a></b><br>
+作者用 Skydive 学习 Ableton，也让它整理工程，例如给鼓组、和弦等元素编组，以及批量重命名音轨。截图中可以看到叠加在合成器界面上的文字指引。<br>
+<sub>The author uses Skydive to learn Ableton and to tidy projects, such as grouping drums and chords and renaming tracks in bulk. The screenshot shows on-screen guidance over a synth.</sub><br>
+<a href="https://x.com/the_startup_eng">@the_startup_eng</a>
+<br><a href="https://x.com/the_startup_eng/status/2135190573816721533">原帖</a> · 2026-12-22
 </td>
 </tr>
 </table>
 
-[全部 9 条](works/cases-learning-a11y.zh-CN.md)
+[全部 12 条](works/cases-learning-a11y.zh-CN.md)
 
 <a id="cases-life"></a>
 
 ### 热门案例：生活
 
-生活与日常事务。 这里先列 9 条，共 19 条。
+生活与日常事务。 这里先列 9 条，共 21 条。
 
 <table>
 <tr>
@@ -646,13 +646,13 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 </tr>
 </table>
 
-[全部 19 条](works/cases-life.zh-CN.md)
+[全部 21 条](works/cases-life.zh-CN.md)
 
 <a id="cases-games"></a>
 
 ### 热门案例：游戏
 
-游戏与桌面娱乐。 这里先列 9 条，共 20 条。
+游戏与桌面娱乐。 这里先列 9 条，共 23 条。
 
 <table>
 <tr>
@@ -744,13 +744,13 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 </tr>
 </table>
 
-[全部 20 条](works/cases-games.zh-CN.md)
+[全部 23 条](works/cases-games.zh-CN.md)
 
 <a id="cases-robotics"></a>
 
 ### 热门案例：机器人与硬件
 
-机器人、仿真与硬件相关演示。 这里先列 9 条，共 21 条。
+机器人、仿真与硬件相关演示。 这里先列 9 条，共 23 条。
 
 <table>
 <tr>
@@ -842,7 +842,7 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 </tr>
 </table>
 
-[全部 21 条](works/cases-robotics.zh-CN.md)
+[全部 23 条](works/cases-robotics.zh-CN.md)
 
 <a id="official"></a>
 
@@ -962,7 +962,7 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 
 ## 教程与指南
 
-教程与上手指南。 这里先列 9 条，共 11 条。
+教程与上手指南。 这里先列 9 条，共 15 条。
 
 <table>
 <tr>
@@ -1025,6 +1025,15 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="tutorial-eddie-ai-skydive-video-editing"></a>
+<a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="用 Skydive 剪视频：设置方法、示例提示词与局限"></a><br>
+<b><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">用 Skydive 剪视频：设置方法、示例提示词与局限</a></b><br>
+剪辑工具厂商 Eddie AI 的教程，包含设置、安全准备，以及适用于 Premiere Pro、DaVinci Resolve 和 Final Cut Pro 的提示词。文中注明多数提示词尚未实测，且内容早于 Windows 版发布。<br>
+<sub>A guide from Eddie AI, an editing-tool maker, with setup, safety steps and prompts for Premiere Pro, DaVinci Resolve and Final Cut Pro. Most prompts are marked as untested, and it…</sub><br>
+<a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
+<br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
 <b><a href="https://www.techrabbit.biz/50922">ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南</a></b><br>
@@ -1042,25 +1051,16 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
 </td>
-<td width="33%" valign="top">
-<a id="tutorial-ainativeoperators-skydive-guide"></a>
-<a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务"></a><br>
-<b><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务</a></b><br>
-Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（含 1 月 2 日前 Plus 用户每周 1 小时免费额度）、Mac 与 Windows 配置、快捷键、用量暂停、隐私要点，以及 5 个建议先做的任务。页面写明这 5 项是建议，并非该站实测结果。<br>
-<sub>Amir's guide covering what OpenAI Skydive does, plan eligibility including the free weekly hour for Plus until January 2, Mac and Windows setup, shortcuts, usage pauses, privacy,…</sub><br>
-<a href="https://ainativeoperators.ai">@Amir</a>
-<br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
-</td>
 </tr>
 </table>
 
-[全部 11 条](works/tutorials.zh-CN.md)
+[全部 15 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词与语音指令
 
-公开的提示词或语音指令。 这里先列 9 条，共 11 条。
+公开的提示词或语音指令。 这里先列 9 条，共 14 条。
 
 <table>
 <tr>
@@ -1085,6 +1085,18 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <details><summary>提示词</summary><p>Wire my Codex workspace so GPT-6.3 Astra can call OpenAI Skydive directly as a real Jarvis loop:<br>1. Detect my OS and install the right screen bridge:<br>&gt; On macOS with official Skydive: install Wangnov/skydive-cli (brew install wangnov/tap/skydive-cli) and run its Codex skill installer (https://install-skill.sh codex)<br>&gt; On Windows, Linux, or for cursor-free background mode: wire freefall mcp in ~/.codex/config.toml or run deskdive connect codex<br>2. Add a Brain -&gt; Hands routing policy to AGENTS.md:<br>&gt; Keep research, file parsing, code, and multi-step planning inside GPT-6.3 Astra with a time-based constraint per stage<br>&gt; Dispatch visual and no-API apps (Excel, Figma, Premiere, browsers, mirrored iPhone) to Skydive via skydive frame &lt;bundle_id&gt; &quot;&lt;step&gt;&quot; or MCP<br>&gt; Never send vague goals to Skydive: pass one verified checklist with exact field labels and stop rules first<br>3. Lock three automatic Astra checkpoints:<br>&gt; Verify the numbered plan before the first Skydive call<br>&gt; Escalate back to Astra automatically if the same UI action fails twice<br>&gt; Inspect the returned window screenshot with Astra before marking any task complete<br>4. Enforce a hard human Confirm gate:<br>&gt; Pause immediately before Send, Pay, Post, Submit, or Delete and wait for my explicit yes<br>Show every install command and AGENTS.md / config diff first. Do not run installs or touch any live app until confirmed</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124"></a>
+<a href="https://x.com/seeedstudio/status/2135012427896910042"><img src="assets/previews/x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124.gif" width="240" alt="Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果"></a><br>
+<b><a href="https://x.com/seeedstudio/status/2135012427896910042">Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果</a></b><br>
+Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂，用一句提示把红色水果放进黄色篮子。帖子附有在线演示和 Wiki。<br>
+<sub>Seeed Studio has Skydive drive a real robotic arm through its web-based teleoperation platform to place a red fruit in a yellow basket from one prompt. The post links a live demo…</sub><br>
+<a href="https://x.com/seeedstudio">@seeedstudio</a>
+<br><a href="https://x.com/seeedstudio/status/2135012427896910042">原帖</a> · 2026-12-21
+<details><summary>提示词</summary><p>Put the red fruit in the yellow basket.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="assets/previews/x-custom-instructions-for-a-blind-user-live-speech.gif" width="240" alt="为视障用户设置自定义指令，让 Skydive 通过实时语音回话"></a><br>
 <b><a href="https://x.com/laska2005/status/2132772063903440946">为视障用户设置自定义指令，让 Skydive 通过实时语音回话</a></b><br>
@@ -1094,8 +1106,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <br><a href="https://x.com/laska2005/status/2132772063903440946">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="在屏幕上显示进度、标记点击位置和后台处理多任务的指令"></a><br>
@@ -1116,6 +1126,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">原帖</a> · 2026-12-14
 <details><summary>提示词</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-robot-use"></a>
 <a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="240" alt="Skydive-Robot-Use：方块分拣和开微波炉门的提示词"></a><br>
@@ -1126,8 +1138,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">原帖</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">演示</a> · 2026-12-15
 <details><summary>提示词</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令"></a><br>
@@ -1147,26 +1157,16 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <br><a href="https://x.com/esorhjy/status/2134428112540803440">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>算了，回到最原本的版本。</p></details>
 </td>
-<td width="33%" valign="top">
-<a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
-<a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="assets/previews/x-heyfabrika-fb-marketplace-used-cars-21344560.gif" width="240" alt="让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况"></a><br>
-<b><a href="https://x.com/heyfabrika/status/2134456072261742756">让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况</a></b><br>
-生活与商业场景实测视频：让 Skydive 自主浏览 Facebook Marketplace 二手车信息，播放并聆听发动机视频音频，辅助判断哪些车源值得入手。<br>
-<sub>Video demo asking Skydive to browse used-car listings on Facebook Marketplace, listen to engine videos, and evaluate which vehicles look worth buying.</sub><br>
-<a href="https://x.com/heyfabrika">@heyfabrika</a>
-<br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
-<details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
-</td>
 </tr>
 </table>
 
-[全部 11 条](works/prompts.zh-CN.md)
+[全部 14 条](works/prompts.zh-CN.md)
 
 <a id="failures-limits"></a>
 
 ### 失败案例与限制
 
-失败案例、额度与能力边界。 这里先列 9 条，共 23 条。
+失败案例、额度与能力边界。 这里先列 9 条，共 28 条。
 
 <table>
 <tr>
@@ -1258,13 +1258,13 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 </tr>
 </table>
 
-[全部 23 条](works/failures-limits.zh-CN.md)
+[全部 28 条](works/failures-limits.zh-CN.md)
 
 <a id="reviews-comparisons"></a>
 
 ### 评测与对比
 
-评测与和其他 computer use 的对比。 这里先列 9 条，共 29 条。
+评测与和其他 computer use 的对比。 这里先列 9 条，共 34 条。
 
 <table>
 <tr>
@@ -1307,6 +1307,15 @@ Dan Shipper 分享 Every 提前体验几周后的印象：浏览、表格、邮�
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-business-bloomberg-hands-on-video-21354168"></a>
+<a href="https://x.com/business/status/2135416806676287506"><img src="assets/previews/x-business-bloomberg-hands-on-video-21354168.gif" width="240" alt="彭博社上手体验 Skydive 视频"></a><br>
+<b><a href="https://x.com/business/status/2135416806676287506">彭博社上手体验 Skydive 视频</a></b><br>
+彭博社记者（@natlungfy）在 96 秒的视频里上手体验用语音控制电脑的 Skydive。<br>
+<sub>Bloomberg's @natlungfy tries Skydive in a 96-second video on controlling a computer by voice.</sub><br>
+<a href="https://x.com/business">@business</a>
+<br><a href="https://x.com/business/status/2135416806676287506">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-skydive-sota-on-realtime-bench-21332366"></a>
 <a href="https://x.com/RealtimeAIAgent/status/2133236608606376441"><img src="https://pbs.twimg.com/media/HZrGJqvXcAAuOtt.jpg" width="240" alt="Skydive 在 Realtime-Bench 刷新 SOTA，游戏任务逼近人类水平"></a><br>
 <b><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Skydive 在 Realtime-Bench 刷新 SOTA，游戏任务逼近人类水平</a></b><br>
@@ -1315,6 +1324,8 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 <a href="https://x.com/RealtimeAIAgent">@RealtimeAIAgent</a>
 <br><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="assets/previews/x-correct-the-color-of-a-cat-mid-edit-243ea002.gif" width="240" alt="评测：Skydive 既能代做，也能教你自己做"></a><br>
@@ -1324,8 +1335,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sherechozhe-webrtc-perception-loop-21335903"></a>
 <a href="https://x.com/SherechoZhe/status/2133590310177632678"><img src="assets/previews/x-sherechozhe-webrtc-perception-loop-21335903.gif" width="240" alt="深度解析：Skydive 如何用 ScreenCaptureKit + WebRTC 实时视频流追上变化的屏幕"></a><br>
@@ -1344,25 +1353,16 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/theaaron">@theaaron</a>
 <br><a href="https://x.com/theaaron/status/2132700600861417835">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-andarkfomo-skydive-vs-4-oss-alternatives-21345519"></a>
-<a href="https://x.com/AndarkFomo/status/2134551974901149722"><img src="assets/previews/x-andarkfomo-skydive-vs-4-oss-alternatives-21345519.gif" width="240" alt="OpenAI Skydive 与四大高星开源平替横向对比（含系统与签名坑点）"></a><br>
-<b><a href="https://x.com/AndarkFomo/status/2134551974901149722">OpenAI Skydive 与四大高星开源平替横向对比（含系统与签名坑点）</a></b><br>
-梳理 OpenAI Skydive 的套餐与系统门槛，并逐一对比 freefall、opensky 等四款热门开源替代项目的硬件限制、跨平台状态及未签名安装包等实际注意事项。<br>
-<sub>Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four biggest open-source alternatives (including freefall and opensky), detailing hardware limits, previe…</sub><br>
-<a href="https://x.com/AndarkFomo">@AndarkFomo</a>
-<br><a href="https://x.com/AndarkFomo/status/2134551974901149722">原帖</a> · 2026-12-20
-</td>
 </tr>
 </table>
 
-[全部 29 条](works/reviews-comparisons.zh-CN.md)
+[全部 34 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-alternatives"></a>
 
 ### 开源替代品与工具
 
-开源替代品与周边工具。 这里先列 6 条，共 21 条。
+开源替代品与周边工具。 这里先列 9 条，共 25 条。
 
 <table>
 <tr>
@@ -1405,6 +1405,15 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-singhgagan-llynx-voice-widget-for-skydive-21351041"></a>
+<a href="https://x.com/singhgagan/status/2135104146470797418"><img src="assets/previews/x-singhgagan-llynx-voice-widget-for-skydive-21351041.gif" width="240" alt="用 Llynx 小组件给 Skydive 配上声音"></a><br>
+<b><a href="https://x.com/singhgagan/status/2135104146470797418">用 Llynx 小组件给 Skydive 配上声音</a></b><br>
+作者演示一个把 Skydive 接入自家语音 AI 平台 Llynx 的小组件，让它能开口说话。作者称正在开源，帖子正文没有给出仓库链接。<br>
+<sub>The author demos a widget that connects Skydive to their voice AI platform, Llynx, so it can speak. They say the widget is being open-sourced; the post text gives no repository li…</sub><br>
+<a href="https://x.com/singhgagan">@singhgagan</a>
+<br><a href="https://x.com/singhgagan/status/2135104146470797418">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki：仅约 9 MB 的 Swift + Rust 原生 macOS 开源 Skydive 替代品"></a><br>
 <b><a href="https://github.com/gvbytes/BlueSki">BlueSki：仅约 9 MB 的 Swift + Rust 原生 macOS 开源 Skydive 替代品</a></b><br>
@@ -1412,6 +1421,17 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <sub>Free, open-source macOS voice-and-screen agent built natively in Swift and Rust; hold Option+Space to talk, supporting Codex, Claude Code, Gemini Live, Ollama, and local Apple Int…</sub><br>
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-droidrun-ios-autopilot"></a>
+<a href="https://github.com/droidrun/ios-autopilot"><img src="https://pbs.twimg.com/media/HaFemY9bUAA0WF6.jpg" width="240" alt="Autopilot：在 iPhone 和 iPad 上使用 ChatGPT Skydive 会话"></a><br>
+<b><a href="https://github.com/droidrun/ios-autopilot">Autopilot：在 iPhone 和 iPad 上使用 ChatGPT Skydive 会话</a></b><br>
+一款开源应用：你说话，ChatGPT 查看 iPhone 或 iPad 屏幕并代为点按和输入。需要一次性的开发者配对（iOS 27 之前需借助 Mac），作者称无需越狱。<br>
+<sub>An open-source app that lets ChatGPT see an iPhone or iPad screen, tap and type while you talk. It needs a one-time developer pairing (from a Mac before iOS 27); its author says n…</sub><br>
+<a href="https://github.com/droidrun">@droidrun</a>
+<br><a href="https://github.com/droidrun/ios-autopilot">原帖</a> · <a href="https://x.com/Rasul_/status/2135092336044683705">演示</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="tool-mobile-dive-ios"></a>
@@ -1422,10 +1442,19 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/mobile-dive">原帖</a> · <a href="https://x.com/pallavmac/status/2135160371736670487">演示</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="tool-ripcord-wake-word"></a>
+<a href="https://ripcordlabs.app/"><img src="assets/previews/tool-ripcord-wake-word.gif" width="240" alt="Ripcord：用“Hey Computer”唤醒 Mac 上的 Skydive"></a><br>
+<b><a href="https://ripcordlabs.app/">Ripcord：用“Hey Computer”唤醒 Mac 上的 Skydive</a></b><br>
+适用于 macOS 26 及以上的免费应用，可用唤醒词启动 Skydive。开启“Save tokens”后，闲置约 30 秒会自动挂断。<br>
+<sub>A free app for macOS 26+ that starts Skydive with a wake word. Its “Save tokens” option hangs up after about 30 idle seconds.</sub><br>
+<a href="https://x.com/falling_duke">@falling_duke</a>
+<br><a href="https://ripcordlabs.app/">原帖</a> · <a href="https://x.com/falling_duke/status/2135093232753357003">演示</a> · 2026-12-21
+</td>
 </tr>
 </table>
 
-[全部 21 条](works/tools-alternatives.zh-CN.md)
+[全部 25 条](works/tools-alternatives.zh-CN.md)
 
 <a id="community"></a>
 

@@ -4,7 +4,7 @@
 
 Development, debugging, and testing.
 
-21 works. This page shows 21.
+24 works. This page shows 24.
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ The developer had an agent test UI changes such as text labels on buttons and co
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-arenaphysica-x-band-antenna-tuning-atlas-fields-21354202"></a>
+<a href="https://x.com/arenaphysica/status/2135420218356686980"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135420153026265088/pu/img/XNjwr_loouV_kfOX.jpg" width="240" alt="Tuning an X-band antenna to 9 GHz in under two minutes"></a><br>
+<b><a href="https://x.com/arenaphysica/status/2135420218356686980">Tuning an X-band antenna to 9 GHz in under two minutes</a></b><br>
+Skydive shortens a monopole in Atlas Fields Studio to move its resonance from 7.5 to 9 GHz, then adjusts geometry to lift predicted efficiency from 86% to 91%. Figures are model p…<br>
+<sub>Skydive 在 Atlas Fields Studio 里缩短单极天线，把谐振频率从 7.5 GHz 调到 9 GHz，再调整几何尺寸，让预测效率从 86% 升到 91%。数据为模型预测值，由该工具的开发方 Arena Physica 公布。</sub><br>
+<a href="https://x.com/arenaphysica">@arenaphysica</a>
+<br><a href="https://x.com/arenaphysica/status/2135420218356686980">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-sign-a-mac-app-and-set-up-automatic-releases-bd4dc304"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/matteing/status/2132945678905254033">Signing a personal Mac app and setting up automatic releases in an hour</a></b><br>
@@ -84,6 +93,8 @@ The author asked Skydive to test their internet speed; Chrome hung, so it switch
 <a href="https://x.com/adonis_singh">@adonis_singh</a>
 <br><a href="https://x.com/adonis_singh/status/2132567796592812177">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
 <a href="https://x.com/jkubicki/status/2132604862269378727"><img src="https://pbs.twimg.com/amplify_video_thumb/2132603894505119746/img/ghZMNVUwDs7aJzwo.jpg" width="240" alt="Retrieving a document from chat history and sending it to Gemini for review"></a><br>
@@ -93,8 +104,6 @@ On a first run, Josh Kubicki had Skydive find a Big Law encyclopedia he had post
 <a href="https://x.com/jkubicki">@jkubicki</a>
 <br><a href="https://x.com/jkubicki/status/2132604862269378727">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-verified-file-why-does-export-show-zero-c55f1c56"></a>
 <a href="https://x.com/coopernusbaum/status/2132695508145590569"><img src="https://pbs.twimg.com/amplify_video_thumb/2132693020596162560/img/jfn1vkxY49pqtKL1.jpg" width="240" alt="Finding and recording a possible bug in an app"></a><br>
@@ -113,6 +122,17 @@ The author had Skydive remote into a new Pop!_OS box, where it installed Chrome 
 <a href="https://x.com/Oceanswave">@Oceanswave</a>
 <br><a href="https://x.com/Oceanswave/status/2132628054581432600">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-iwaken71-unity-game-with-claude-opus-21354514"></a>
+<a href="https://x.com/iwaken71/status/2135451489451815325"><img src="https://pbs.twimg.com/amplify_video_thumb/2135451337852895232/img/-4eaip1OoPUqkzvQ.jpg" width="240" alt="Having Claude Opus 5.6 build a Unity game through Skydive (ja)"></a><br>
+<b><a href="https://x.com/iwaken71/status/2135451489451815325">Having Claude Opus 5.6 build a Unity game through Skydive (ja)</a></b><br>
+The author used Skydive to have Claude Opus 5.6 make a Unity game and shares 24 seconds of gameplay from the result, “Upside-down Fireworks” (逆さ花火).<br>
+<sub>作者用 Skydive 让 Claude Opus 5.6 在 Unity 里做了一款游戏，并分享成品《逆さ花火》（倒着的烟花）的 24 秒试玩画面。</sub><br>
+<a href="https://x.com/iwaken71">@iwaken71</a>
+<br><a href="https://x.com/iwaken71/status/2135451489451815325">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-fit-a-model-to-sample-data-in-a-browser-c527a7c2"></a>
 <a href="https://x.com/jonas_eschmann/status/2132588702560117086"><img src="https://pbs.twimg.com/amplify_video_thumb/2132587807759601666/img/2NqQ9M0lB9UsCkQt.jpg" width="240" alt="Running drone system identification in a web app"></a><br>
@@ -122,8 +142,6 @@ The creator of a drone system-identification tool says other computer-use agents
 <a href="https://x.com/jonas_eschmann">@jonas_eschmann</a>
 <br><a href="https://x.com/jonas_eschmann/status/2132588702560117086">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-build-and-use-a-remote-control-b556e4a2"></a>
 <a href="https://x.com/dakdevs/status/2132729796702687366"><img src="https://pbs.twimg.com/media/HZj6NerbMAAWwQb.jpg" width="240" alt="Having a coding tool build a Mac app to control Apple TV"></a><br>
@@ -133,6 +151,8 @@ Because Apple has no Mac app to control Apple TV, the author told Skydive to hav
 <a href="https://x.com/dakdevs">@dakdevs</a>
 <br><a href="https://x.com/dakdevs/status/2132729796702687366">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-recover-from-a-dead-end-while-building-a-shortcut-on-a-mirro-0da2421d"></a>
 <a href="https://x.com/tamenaru_taka/status/2132815888470696324"><img src="https://pbs.twimg.com/media/HZlIvuEagAEd1-n.jpg" width="240" alt="Writing a Shortcut on a mirrored iPhone and recovering after getting stuck"></a><br>
@@ -151,8 +171,6 @@ The author says Skydive asked ChatGPT for advice, then went to GitHub and commit
 <a href="https://x.com/mustafaergisi">@mustafaergisi</a>
 <br><a href="https://x.com/mustafaergisi/status/2132631802858856933">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-use-wrong-turns-as-usability-feedback-78e26522"></a>
 <p><em>No still preview</em></p>
@@ -162,6 +180,8 @@ The developer gives Skydive intentionally vague instructions on their own app an
 <a href="https://x.com/arhansinghal">@arhansinghal</a>
 <br><a href="https://x.com/arhansinghal/status/2132736592934821994">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-inspect-a-mobile-site-through-iphone-mirroring-ac6708d7"></a>
 <a href="https://x.com/vanveluwen/status/2132731455478563033"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731094541971456/img/VDxd22QeXFHP28jS.jpg" width="240" alt="Browsing a mobile site through iPhone Mirroring for mobile QA"></a><br>
@@ -180,8 +200,6 @@ The author says that just asking Skydive to write reports into Dots' text field 
 <a href="https://x.com/soh_______">@soh_______</a>
 <br><a href="https://x.com/soh_______/status/2132655750728327407">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
 <a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="Investigating a test error and producing a diagram"></a><br>
@@ -191,6 +209,8 @@ The author asked Skydive to investigate an error set up for testing, and it prod
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code hands app user testing to Skydive"></a><br>
@@ -208,6 +228,15 @@ Demo pairing Skydive with Claude Opus 5.5 in VS Code: Skydive watches the termin
 <sub>将 Skydive 与 Claude Opus 5.5 协同开发的演示：当 Claude 编写应用时，Skydive 直接在 VS Code 界面观察终端、代码和变更并向 Claude 发送独立审查反馈，多次发现遗漏问题。</sub><br>
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2134780307878355454">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-itsaviralverma-todo-app-local-muse-glimmer-21350059"></a>
+<a href="https://x.com/itsaviralverma/status/2135005921852219881"><img src="https://pbs.twimg.com/media/HaEQkSYaYAAgRmS.jpg" width="240" alt="Building a to-do app with a local Muse Glimmer 1.5 model"></a><br>
+<b><a href="https://x.com/itsaviralverma/status/2135005921852219881">Building a to-do app with a local Muse Glimmer 1.5 model</a></b><br>
+The author asked Skydive to build a to-do app using Meta's Muse Glimmer 1.5 running locally on a Mac Studio, and shares a screenshot of the finished interface.<br>
+<sub>作者让 Skydive 使用在 Mac Studio 本地运行的 Meta Muse Glimmer 1.5 做一个待办应用，并附上成品界面截图。</sub><br>
+<a href="https://x.com/itsaviralverma">@itsaviralverma</a>
+<br><a href="https://x.com/itsaviralverma/status/2135005921852219881">Post</a> · 2026-12-21
 </td>
 </tr>
 </table>

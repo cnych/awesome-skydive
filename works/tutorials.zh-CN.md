@@ -4,10 +4,20 @@
 
 教程与上手指南。
 
-共 11 条。本页 11 条。
+共 15 条。本页 15 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-gregisenberg-20-use-cases-21350193"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/gregisenberg/status/2135019374993940492">20 个 Skydive 用法：从下载供应商发票到检查表格公式</a></b><br>
+Greg Isenberg 列出 20 个用法，包括汇总供应商发票、找出闲置的软件席位、圈出不一致的表格公式，以及把 Skydive 当作屏幕上的老师。内容是思路建议，不是实录演示。<br>
+<sub>Greg Isenberg lists 20 ideas, including collecting vendor invoices, finding unused software seats, circling inconsistent spreadsheet formulas and using Skydive as an on-screen tut…</sub><br>
+<a href="https://x.com/gregisenberg">@gregisenberg</a>
+<br><a href="https://x.com/gregisenberg/status/2135019374993940492">原帖</a> · 2026-12-21
+<details><summary>提示词</summary><p>show me how to do this.</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-talk-to-a-mac-from-an-iphone-b0f246dd"></a>
 <a href="https://x.com/rileybrown/status/2132711970751082558"><img src="https://pbs.twimg.com/amplify_video_thumb/2132710519421149184/img/L6EWd0sFsIFd29vI.jpg" width="240" alt="用 iPhone 远程指挥 Mac 上的 Skydive"></a><br>
@@ -26,6 +36,8 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/dotey">@dotey</a>
 <br><a href="https://x.com/dotey/status/2132572492434682273">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-find-a-meal-under-300-and-check-the-total-50bc4ea4"></a>
 <a href="https://x.com/arsh_goyal/status/2132847106742460514"><img src="https://pbs.twimg.com/amplify_video_thumb/2132846297627660288/img/hwUMz_xqpv282ZiD.jpg" width="240" alt="演示讲解：用语音（包括印地语）完成多项任务，并同时跑四个任务"></a><br>
@@ -35,8 +47,6 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/arsh_goyal">@arsh_goyal</a>
 <br><a href="https://x.com/arsh_goyal/status/2132847106742460514">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-codex-to-redraw-a-drag-gesture-a42624c4"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +65,8 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/Reed_2034">@Reed_2034</a>
 <br><a href="https://x.com/Reed_2034/status/2134285687398773153">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
 <a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="免手操作制作一份六页的 Skydive 指南"></a><br>
@@ -64,8 +76,6 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="指南：如何用 ChatGPT Skydive 操控 Mac"></a><br>
@@ -84,6 +94,17 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tutorial-eddie-ai-skydive-video-editing"></a>
+<a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="用 Skydive 剪视频：设置方法、示例提示词与局限"></a><br>
+<b><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">用 Skydive 剪视频：设置方法、示例提示词与局限</a></b><br>
+剪辑工具厂商 Eddie AI 的教程，包含设置、安全准备，以及适用于 Premiere Pro、DaVinci Resolve 和 Final Cut Pro 的提示词。文中注明多数提示词尚未实测，且内容早于 Windows 版发布。<br>
+<sub>A guide from Eddie AI, an editing-tool maker, with setup, safety steps and prompts for Premiere Pro, DaVinci Resolve and Final Cut Pro. Most prompts are marked as untested, and it…</sub><br>
+<a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
+<br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
@@ -93,8 +114,6 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
 <br><a href="https://www.techrabbit.biz/50922">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-planktonlab-windows-skydive-starter-21343354"></a>
 <a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="ChatGPT Windows 版 Skydive 初体验与零基础上手教程（含 Plus 限时体验）"></a><br>
@@ -104,6 +123,8 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-ainativeoperators-skydive-guide"></a>
 <a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务"></a><br>
@@ -113,6 +134,23 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
+<a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="印地语入门视频：在 Windows 上打开并使用 Skydive"></a><br>
+<b><a href="https://x.com/IMNITISHVERMA/status/2135101322546602125">印地语入门视频：在 Windows 上打开并使用 Skydive</a></b><br>
+作者在 Windows 电脑上测试 Skydive，用印地语演示从哪里打开，以及如何下达语音或文字指令。<br>
+<sub>The author tests Skydive on a Windows PC and shows where to open it and how to give voice or text commands, in Hindi.</sub><br>
+<a href="https://x.com/IMNITISHVERMA">@IMNITISHVERMA</a>
+<br><a href="https://x.com/IMNITISHVERMA/status/2135101322546602125">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-nitaextraai-thai-setup-walkthrough-21352400"></a>
+<a href="https://x.com/Nitaextraai/status/2135240073138639190"><img src="https://pbs.twimg.com/amplify_video_thumb/2135239658128953344/img/_vydOXnlTKVBnkis.jpg" width="240" alt="泰语设置教程：开启 Skydive、整理桌面、检查 CapCut 更新"></a><br>
+<b><a href="https://x.com/Nitaextraai/status/2135240073138639190">泰语设置教程：开启 Skydive、整理桌面、检查 CapCut 更新</a></b><br>
+泰语视频教程：从头到尾演示如何设置 ChatGPT Skydive，并现场用语音整理桌面、检查 CapCut 更新。<br>
+<sub>A Thai-language video that sets up ChatGPT Skydive from start to finish, then tries voice commands to tidy the desktop and check for CapCut updates.</sub><br>
+<a href="https://x.com/Nitaextraai">@Nitaextraai</a>
+<br><a href="https://x.com/Nitaextraai/status/2135240073138639190">原帖</a> · 2026-12-22
+</td>
 </tr>
 </table>

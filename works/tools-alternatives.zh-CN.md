@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 25 条。本页 25 条。
+共 41 条。本页 41 条。
 
 <table>
 <tr>
@@ -105,6 +105,15 @@
 <br><a href="https://github.com/OttoOps/opendyv">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="tool-blinkdive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/byte271/BlinkDive">BlinkDive：支持打字和语音指令的菜单栏智能体</a></b><br>
+GitHub 简介仍写原生 macOS 菜单栏应用，可预览点击、执行连续操作并核验结果。当前 README 还写了 Windows 和 iPhone 版本。@Skyr0n15cn 称自己在 Windows 上实测过。Apache-2.0 许可。不是 OpenAI 官方产品。<br>
+<sub>GitHub's short description still calls it a native macOS menu bar agent that previews clicks, runs sequences and verifies results. The current README also documents Windows and iP…</sub><br>
+<a href="https://github.com/byte271">@byte271</a>
+<br><a href="https://github.com/byte271/BlinkDive">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/walidboulanouar/freefall">Freefall：macOS 上的开源语音加屏幕代理</a></b><br>
@@ -113,6 +122,8 @@
 <a href="https://github.com/walidboulanouar">@walidboulanouar</a>
 <br><a href="https://github.com/walidboulanouar/freefall">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-localdive"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@
 <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
 <br><a href="https://github.com/EschatiaLabs/localdive">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,8 @@
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@
 <a href="https://github.com/lymvista">@lymvista</a>
 <br><a href="https://github.com/lymvista/DeskDive">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-jetstream-local-visual-control"></a>
 <p><em>无静帧预览</em></p>
@@ -161,6 +170,26 @@
 <sub>Open-source local research preview using a two-layer slow/fast architecture (JevOS/Qwen + local Whisper), reporting 61.3 ms mean latency on the blue-squares test versus 276 ms for…</sub><br>
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="tool-joyride-android"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/fundotinc/joyride">Joyride：借助 Skydive 权限运行的安卓实验版</a></b><br>
+实验性的安卓移植。在 Android 13 及以上设备登录 ChatGPT 并开启应用访问即可使用。README 说明需要支持地区的 ChatGPT Pro 账号，并写明与 OpenAI 无隶属关系。MIT 许可。<br>
+<sub>An experimental Android port. Sign in with ChatGPT and enable app access on Android 13 or later. The README says it needs a ChatGPT Pro account in a supported region, and that it…</sub><br>
+<a href="https://github.com/fundotinc">@fundotinc</a>
+<br><a href="https://github.com/fundotinc/joyride">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-mig-nju-miniskydive"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/MiG-NJU/MiniSkydive">MiniSkydive：南京大学开源的全双工桌面智能体</a></b><br>
+话没说完就能开始操作，被打断会立刻停下。macOS 体验最完整，Windows、Linux 和安卓为预览版，并附论文和 Skydive-Arena 基准。Apache-2.0 许可。<br>
+<sub>It starts acting before you finish speaking and stops when interrupted. The best experience is on macOS; Windows, Linux and Android builds are previews. Includes a paper and the S…</sub><br>
+<a href="https://github.com/MiG-NJU">@MiG-NJU</a>
+<br><a href="https://github.com/MiG-NJU/MiniSkydive">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
@@ -241,6 +270,35 @@ Rust 命令行工具，通过 WebRTC 将安卓手机或模拟器画面传给 Cha
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="tool-skyphone-ios-testflight"></a>
+<a href="https://skyphone.anandxyz.chatgpt.site/"><img src="https://pbs.twimg.com/amplify_video_thumb/2134878309049651200/img/LQG9Qcr7CMhPV53I.jpg" width="240" alt="SkyPhone：通过 TestFlight 在 iPhone 上使用 Skydive"></a><br>
+<b><a href="https://skyphone.anandxyz.chatgpt.site/">SkyPhone：通过 TestFlight 在 iPhone 上使用 Skydive</a></b><br>
+第三方 iPhone 应用。网站写明需要 iOS 27 及以上，以及带 Skydive 权限的 ChatGPT 账号，通过 TestFlight 安装。作者 12 月 21 日的更新旨在修复配对和开发者模式问题。它与已收录的安卓 Rust 命令行工具不是同一项目，也不是 OpenAI 官方产品。<br>
+<sub>A third-party iPhone app. The site says it needs iOS 27 or later and a ChatGPT account with Skydive access, and is installed through TestFlight. The author's December 21 update ai…</sub><br>
+<a href="https://x.com/anandx">@anandx</a>
+<br><a href="https://skyphone.anandxyz.chatgpt.site/">原帖</a> · <a href="https://x.com/anandx/status/2134880203662909849">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="tool-alezander9-opendive"></a>
+<a href="https://github.com/Alezander9/OpenDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135514923287695360/img/G23CBo4qeLHtpGw_.jpg" width="240" alt="OpenDive：用 Go 编写的轻量 Skydive 替代品，支持 Windows 和 Mac"></a><br>
+<b><a href="https://github.com/Alezander9/OpenDive">OpenDive：用 Go 编写的轻量 Skydive 替代品，支持 Windows 和 Mac</a></b><br>
+作者称约 6500 行 Go 代码，方便修改。支持 GPT、Claude、Gemini 等模型，可用 API 密钥，也可用 ChatGPT 或 Claude 订阅。MIT 许可。<br>
+<sub>About 6,500 lines of editable Go, per the author. It works with GPT, Claude, Gemini and others through an API key or a ChatGPT or Claude plan. MIT licensed.</sub><br>
+<a href="https://github.com/Alezander9">@Alezander9</a>
+<br><a href="https://github.com/Alezander9/OpenDive">原帖</a> · <a href="https://x.com/Alezander9/status/2135515182650868187">演示</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="tool-flashcua"></a>
+<a href="https://github.com/Pranjal2041/FlashCUA"><img src="https://pbs.twimg.com/amplify_video_thumb/2135423593383124992/img/DocacyeOnjfiYMNl.jpg" width="240" alt="FlashCUA：无需训练，让开源视觉模型实时操作电脑"></a><br>
+<b><a href="https://github.com/Pranjal2041/FlashCUA">FlashCUA：无需训练，让开源视觉模型实时操作电脑</a></b><br>
+卡内基梅隆大学的项目，靠系统工程为现有开源视觉模型提速。作者称反应速度约为 Skydive 的 2 倍。仓库没有许可证文件。<br>
+<sub>A Carnegie Mellon project that speeds up existing open vision models through systems work. The authors report reactions around twice as fast as Skydive. The repository has no lice…</sub><br>
+<a href="https://github.com/Pranjal2041">@Pranjal2041</a>
+<br><a href="https://github.com/Pranjal2041/FlashCUA">原帖</a> · <a href="https://x.com/PranjalAggarw16/status/2135423674891039100">演示</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tool-jd-anydive"></a>
 <a href="https://github.com/jd-opensource/AnyDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135384612662878208/img/2GaInaP5Aj9So5Wq.jpg" width="240" alt="AnyDive：京东开源的电脑、手机与机器人语音操控框架"></a><br>
 <b><a href="https://github.com/jd-opensource/AnyDive">AnyDive：京东开源的电脑、手机与机器人语音操控框架</a></b><br>
@@ -249,7 +307,102 @@ Joy Future Academy 推出的实时语音操控框架，任务执行中可随时�
 <a href="https://github.com/jd-opensource">@jd-opensource</a>
 <br><a href="https://github.com/jd-opensource/AnyDive">原帖</a> · <a href="https://x.com/Chary_Lin/status/2135384822134772038">演示</a> · 2026-12-22
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="tool-terppilot"></a>
+<a href="https://github.com/OnlyTerp/TerpPilot"><img src="https://pbs.twimg.com/amplify_video_thumb/2135500360517029888/img/oJxOt6vIL6jdbR4W.jpg" width="240" alt="TerpPilot：能操作 Windows 应用的开源语音助手"></a><br>
+<b><a href="https://github.com/OnlyTerp/TerpPilot">TerpPilot：能操作 Windows 应用的开源语音助手</a></b><br>
+README 写明这是 Windows 11 上的语音助手，可与 Claude、Codex 互通消息、启动后台智能体，也能运行本地模型。作者另发帖称 Mac 和 Linux 支持即将推出；当前 README 没有列出 Mac 版本。Apache-2.0 许可。不是 OpenAI 官方产品。<br>
+<sub>The README describes a Windows 11 voice assistant that can message Claude and Codex, start background agents and run local models. The author has posted that Mac and Linux support…</sub><br>
+<a href="https://github.com/OnlyTerp">@OnlyTerp</a>
+<br><a href="https://github.com/OnlyTerp/TerpPilot">原帖</a> · <a href="https://x.com/OnlyTerp/status/2135501295192875446">演示</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="tool-wingsuit"></a>
+<a href="https://github.com/dalton-hq/wingsuit"><img src="https://pbs.twimg.com/amplify_video_thumb/2135418468769898497/img/dp3jz9JT_j9Zy4ZL.jpg" width="240" alt="Wingsuit：多个智能体分别操作不同 Mac 应用，你可继续工作"></a><br>
+<b><a href="https://github.com/dalton-hq/wingsuit">Wingsuit：多个智能体分别操作不同 Mac 应用，你可继续工作</a></b><br>
+默认在本地一次执行一个任务；要把请求拆给多个智能体，需要接入云端模型。要求 Apple 芯片和 macOS 26 以上。MIT 许可。<br>
+<sub>Local by default for one task at a time; splitting a request between agents needs a cloud model. Requires Apple silicon and macOS 26 or later. MIT licensed.</sub><br>
+<a href="https://github.com/dalton-hq">@dalton-hq</a>
+<br><a href="https://github.com/dalton-hq/wingsuit">原帖</a> · <a href="https://x.com/itamarknafo/status/2135418955850211493">演示</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-droidance"></a>
+<a href="https://github.com/ybblab/Droidance"><img src="https://pbs.twimg.com/amplify_video_thumb/2135603617063485440/img/r5VZXOECHmMbrr5X.jpg" width="240" alt="Droidance：在安卓手机后台运行的开源智能体"></a><br>
+<b><a href="https://github.com/ybblab/Droidance">Droidance：在安卓手机后台运行的开源智能体</a></b><br>
+基于纯视觉，在后台虚拟屏上操作，无需 Root、电脑或无障碍服务。Apache-2.0 许可。<br>
+<sub>It reads the screen visually on a background virtual display, with no root, PC or accessibility service required. Apache-2.0.</sub><br>
+<a href="https://github.com/ybblab">@ybblab</a>
+<br><a href="https://github.com/ybblab/Droidance">原帖</a> · <a href="https://x.com/ybblab2026/status/2135603931208425681">演示</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-firedive-iphone"></a>
+<a href="https://github.com/kevinbadi/firedive"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135865914239168513/pu/img/Idr1jeibSJ0H57cD.jpg" width="240" alt="FireDive：用 Gemma 4 在本地操控 iPhone 的智能体"></a><br>
+<b><a href="https://github.com/kevinbadi/firedive">FireDive：用 Gemma 4 在本地操控 iPhone 的智能体</a></b><br>
+作者称通过逆向 Skydive，做成用 Gemma 4 操控 iPhone 的智能体，无需越狱。README 写明默认通过 Ollama 密钥调用 Gemma 4，本机运行的 Gemma 目前还不能操控手机。Apache-2.0 许可。不是 OpenAI 官方产品。<br>
+<sub>The author says they reverse-engineered Skydive into an iPhone agent that uses Gemma 4, with no jailbreak. The README says the default brain is Gemma 4 through an Ollama key, and…</sub><br>
+<a href="https://github.com/kevinbadi">@kevinbadi</a>
+<br><a href="https://github.com/kevinbadi/firedive">原帖</a> · <a href="https://x.com/kevbuildsapps/status/2135865987031273879">演示</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-glance-macos"></a>
+<a href="https://github.com/snikkam06/glance"><img src="https://pbs.twimg.com/amplify_video_thumb/2135797356670930944/img/1WZ_9FZZBmHZzWfS.jpg" width="240" alt="Glance：可直接使用 ChatGPT 订阅的 macOS 语音助手"></a><br>
+<b><a href="https://github.com/snikkam06/glance">Glance：可直接使用 ChatGPT 订阅的 macOS 语音助手</a></b><br>
+作者称语音在本机转写，屏幕感知最高 30 FPS；转写后的文字仍可能发送给模型。MIT 许可。<br>
+<sub>Speech is transcribed on the device and the screen is read at up to 30 FPS, according to the author. Transcribed text can still reach the model. MIT licensed.</sub><br>
+<a href="https://github.com/snikkam06">@snikkam06</a>
+<br><a href="https://github.com/snikkam06/glance">原帖</a> · <a href="https://x.com/SaiNikkam/status/2135797810331001063">演示</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-glidepilot"></a>
+<a href="https://github.com/tommygunstudio/GlidePilot"><img src="https://pbs.twimg.com/amplify_video_thumb/2135827021859090432/img/uHjRHIEkge1w5Px2.jpg" width="240" alt="GlidePilot：面向 Apple 芯片 Mac 的语音无障碍应用"></a><br>
+<b><a href="https://github.com/tommygunstudio/GlidePilot">GlidePilot：面向 Apple 芯片 Mac 的语音无障碍应用</a></b><br>
+为难以使用鼠标、键盘或触控板的人设计的实验性工具，并提供本地 MCP 桌面访问。演示内容是归档一封 Gmail 推广邮件。MIT 许可。<br>
+<sub>An experimental tool for people who find a mouse, keyboard or trackpad hard to use, with local MCP desktop access. The demo archives a Gmail promotion. MIT licensed.</sub><br>
+<a href="https://github.com/tommygunstudio">@tommygunstudio</a>
+<br><a href="https://github.com/tommygunstudio/GlidePilot">原帖</a> · <a href="https://x.com/TommyGun420443/status/2135827103064932698">演示</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-mousekeeper"></a>
+<a href="https://github.com/Skobyn/mousekeeper"><img src="https://pbs.twimg.com/media/HaMIYoLXgAAFtVu.jpg" width="240" alt="Mousekeeper：只在需要时才监听的 Mac 菜单栏智能体"></a><br>
+<b><a href="https://github.com/Skobyn/mousekeeper">Mousekeeper：只在需要时才监听的 Mac 菜单栏智能体</a></b><br>
+作者因 Skydive 额度消耗太快而开发。可用 Claude Sonnet 5.6 或 Ollama 本地模型，安全模式会在发送、保存或删除前停下。MIT 许可。<br>
+<sub>Built after the author kept hitting Skydive limits. It uses Claude Sonnet 5.6 or local models through Ollama, and Safe mode stops before sending, saving or deleting. MIT licensed.</sub><br>
+<a href="https://github.com/Skobyn">@Skobyn</a>
+<br><a href="https://github.com/Skobyn/mousekeeper">原帖</a> · <a href="https://x.com/skobyn/status/2135559870904406194">演示</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-omarchy-glide"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://github.com/ozz1ee-dev/omarchy-glide">Omarchy Glide：面向 Arch Linux 与 Hyprland 的语音桌面助手</a></b><br>
+按 Super+G 后直接说话。它通过调试协议控制 Chrome，并自动识别已安装的 Codex 等命令行智能体。MIT 许可。<br>
+<sub>Press Super+G and speak. It controls Chrome through its debugging protocol and detects installed CLI agents such as Codex. MIT licensed.</sub><br>
+<a href="https://github.com/ozz1ee-dev">@ozz1ee-dev</a>
+<br><a href="https://github.com/ozz1ee-dev/omarchy-glide">原帖</a> · <a href="https://x.com/O_Piekielniak/status/2135543583289627039">演示</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-phone-harness-bettermirroring"></a>
+<a href="https://github.com/phone-harness/phone-harness"><img src="https://pbs.twimg.com/amplify_video_thumb/2135788002651885569/img/x42fxJYCUM4h9gx4.jpg" width="240" alt="Phone Harness 与 BetterMirroring：让 Skydive 等智能体控制手机"></a><br>
+<b><a href="https://github.com/phone-harness/phone-harness">Phone Harness 与 BetterMirroring：让 Skydive 等智能体控制手机</a></b><br>
+在 macOS、Windows 和 Linux 上镜像并控制 iPhone 与安卓手机，手机端无需安装应用。Windows 和 Linux 使用的 BetterMirroring 标注为实验性。MIT 许可。<br>
+<sub>Mirrors and controls iPhones and Android phones from macOS, Windows and Linux, with nothing installed on the phone. BetterMirroring on Windows and Linux is marked experimental. MI…</sub><br>
+<a href="https://github.com/phone-harness">@phone-harness</a>
+<br><a href="https://github.com/phone-harness/phone-harness">原帖</a> · <a href="https://x.com/shawn_pana/status/2135788041310748909">演示</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-velodive"></a>
+<a href="https://github.com/furqan4545/VeloDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135749686661435392/img/KhhFo1pPNqx3fZil.jpg" width="240" alt="VeloDive：使用本地模型的原生 Swift 版 Mac 语音智能体"></a><br>
+<b><a href="https://github.com/furqan4545/VeloDive">VeloDive：使用本地模型的原生 Swift 版 Mac 语音智能体</a></b><br>
+原生 Swift 的 Mac 应用。README 写明语音在本机处理，本地 Muse Glimmer 1.5 需要 32GB 及以上内存，还可开启声纹锁忽略其他人的声音。作者介绍帖曾写两个本地模型和同时运行需 48GB，当前 README 已不再这样写。MIT 许可。不是 OpenAI 官方产品。<br>
+<sub>A native Swift Mac app. The README says local speech stays on the Mac, the local Muse Glimmer 1.5 brain needs 32 GB or more, and an optional voice lock can ignore other voices. Th…</sub><br>
+<a href="https://github.com/furqan4545">@furqan4545</a>
+<br><a href="https://github.com/furqan4545/VeloDive">原帖</a> · <a href="https://x.com/iamfurqanalii/status/2135751768617472250">演示</a> · 2026-12-23
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 评测与和其他 computer use 的对比。
 
-共 34 条。本页 34 条。
+共 42 条。本页 42 条。
 
 <table>
 <tr>
@@ -76,6 +76,26 @@ Dan Shipper 分享 Every 提前体验几周后的印象：浏览、表格、邮�
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-skyr0n15cn-windows-alternatives-tested-21357517"></a>
+<a href="https://x.com/Skyr0n15cn/status/2135751711465832700"><img src="https://pbs.twimg.com/amplify_video_thumb/2135751551641849856/img/Z4MUYVLxrKVpT1HY.jpg" width="240" alt="Windows 实测三款 Skydive 替代品：Freefall、StarDive、BlinkDive"></a><br>
+<b><a href="https://x.com/Skyr0n15cn/status/2135751711465832700">Windows 实测三款 Skydive 替代品：Freefall、StarDive、BlinkDive</a></b><br>
+作者最推荐 BlinkDive，理由是有可视化界面且中文体验好；认为 Freefall 的 Windows 版只有终端，对新手不友好；StarDive 则没能在 Windows 上运行。<br>
+<sub>The author prefers BlinkDive for its visual interface and Chinese support, calls Freefall's terminal-only Windows build hard for beginners, and could not get StarDive running.</sub><br>
+<a href="https://x.com/Skyr0n15cn">@Skyr0n15cn</a>
+<br><a href="https://x.com/Skyr0n15cn/status/2135751711465832700">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-jjenglert-five-use-case-report-card-21358207"></a>
+<a href="https://x.com/JJEnglert/status/2135820702636810293"><img src="https://pbs.twimg.com/amplify_video_thumb/2135818139929563136/img/ZzA-8wKBBJWFL2RE.jpg" width="240" alt="给五个日常场景打分：每月 100 美元值不值"></a><br>
+<b><a href="https://x.com/JJEnglert/status/2135820702636810293">给五个日常场景打分：每月 100 美元值不值</a></b><br>
+视频涵盖头脑风暴、预约理发并处理日历和短信、亚马逊选礼物、制作 YouTube 缩略图，也讨论了额度消耗速度。<br>
+<sub>The video covers brainstorming, a haircut booking with calendar and texts, Amazon gifts and YouTube thumbnails, plus how quickly the limit runs down.</sub><br>
+<a href="https://x.com/JJEnglert">@JJEnglert</a>
+<br><a href="https://x.com/JJEnglert/status/2135820702636810293">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-business-bloomberg-hands-on-video-21354168"></a>
 <a href="https://x.com/business/status/2135416806676287506"><img src="https://pbs.twimg.com/media/HaKGRO4WsAAwCON.jpg" width="240" alt="彭博社上手体验 Skydive 视频"></a><br>
 <b><a href="https://x.com/business/status/2135416806676287506">彭博社上手体验 Skydive 视频</a></b><br>
@@ -93,8 +113,6 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 <a href="https://x.com/RealtimeAIAgent">@RealtimeAIAgent</a>
 <br><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132719019354370048/img/fbCzMZyI7XvYo-SC.jpg" width="240" alt="评测：Skydive 既能代做，也能教你自己做"></a><br>
@@ -104,6 +122,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sherechozhe-webrtc-perception-loop-21335903"></a>
 <a href="https://x.com/SherechoZhe/status/2133590310177632678"><img src="https://pbs.twimg.com/amplify_video_thumb/2133590094900813824/img/DvdEUKSZz8yEEk1_.jpg" width="240" alt="深度解析：Skydive 如何用 ScreenCaptureKit + WebRTC 实时视频流追上变化的屏幕"></a><br>
@@ -122,8 +142,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/theaaron">@theaaron</a>
 <br><a href="https://x.com/theaaron/status/2132700600861417835">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-simonsterrific-realtime-systems-story-21335773"></a>
 <p><em>无静帧预览</em></p>
@@ -133,6 +151,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/Simonsterrific">@Simonsterrific</a>
 <br><a href="https://x.com/Simonsterrific/status/2133577328429355488">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-andarkfomo-skydive-vs-4-oss-alternatives-21345519"></a>
 <a href="https://x.com/AndarkFomo/status/2134551974901149722"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134551958560088064/pu/img/kDc7TPaIzg17NVgW.jpg" width="240" alt="OpenAI Skydive 与四大高星开源平替横向对比（含系统与签名坑点）"></a><br>
@@ -141,6 +161,15 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <sub>Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four biggest open-source alternatives (including freefall and opensky), detailing hardware limits, previe…</sub><br>
 <a href="https://x.com/AndarkFomo">@AndarkFomo</a>
 <br><a href="https://x.com/AndarkFomo/status/2134551974901149722">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-danieweber-self-driving-car-feeling-21358641"></a>
+<a href="https://x.com/DanieWeber/status/2135864177419784349"><img src="https://pbs.twimg.com/amplify_video_thumb/2135864157169647617/img/tHkyK6h0I3GWu64Y.jpg" width="240" alt="“像第一次坐自动驾驶”：一个下午从震撼到平常"></a><br>
+<b><a href="https://x.com/DanieWeber/status/2135864177419784349">“像第一次坐自动驾驶”：一个下午从震撼到平常</a></b><br>
+作者描述 Skydive 在 Blender 中操作，并切到 Safari 找素材，期间自己可以一直说话。视频展示了一枚定制的美索不达米亚滚筒印章。<br>
+<sub>The author describes Skydive working in Blender and jumping to Safari for an asset while they kept talking. The video shows a custom Mesopotamian cylinder seal.</sub><br>
+<a href="https://x.com/DanieWeber">@DanieWeber</a>
+<br><a href="https://x.com/DanieWeber/status/2135864177419784349">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="x-latency-test-skydive-writes-a-small-program-to-time-its-own-38df7b04"></a>
@@ -183,6 +212,15 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-xiaojimaifx-helium-vs-astra-3d-studio-21355853"></a>
+<a href="https://x.com/xiaojimaifx/status/2135585378686144931"><img src="https://pbs.twimg.com/amplify_video_thumb/2135585333895213056/img/6rezXQvdjpZCuRvb.jpg" width="240" alt="用 Skydive 语音下令，对比 Gemini Helium 与 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/xiaojimaifx/status/2135585378686144931">用 Skydive 语音下令，对比 Gemini Helium 与 GPT-6.3 Astra</a></b><br>
+在 3D 白模摄影棚中，Helium 两轮用时 42.19 秒和 19.47 秒，Astra 为 51.75 秒和 31.27 秒，费用约 0.24 与 0.78 美元。作者认为 Astra 的准确性略高。<br>
+<sub>In a 3D greybox studio, Helium finished two rounds in 42.19 s and 19.47 s against Astra's 51.75 s and 31.27 s, at about $0.24 versus $0.78. The author found Astra slightly more ac…</sub><br>
+<a href="https://x.com/xiaojimaifx">@xiaojimaifx</a>
+<br><a href="https://x.com/xiaojimaifx/status/2135585378686144931">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-techbithq-gemini-vs-skydive-21335559"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/TechBitHQ/status/2133555966612242716">Google 免费版 Gemini 电脑操控对比 OpenAI Skydive（附信源梳理）</a></b><br>
@@ -200,6 +238,8 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/LinMI7362">@LinMI7362</a>
 <br><a href="https://x.com/LinMI7362/status/2134968276338003983">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-masterdiverhrsh-heyclicky-vs-skydive-vs-hey-ida-21354098"></a>
 <a href="https://x.com/masterdiverhrsh/status/2135409859990524083"><img src="https://pbs.twimg.com/media/HaJ7ea_a8AA18uZ.jpg" width="240" alt="三款屏幕助手实测：HeyClicky、ChatGPT Skydive 与 Hey Ida"></a><br>
@@ -209,8 +249,15 @@ Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档�
 <a href="https://x.com/masterdiverhrsh">@masterdiverhrsh</a>
 <br><a href="https://x.com/masterdiverhrsh/status/2135409859990524083">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-quickgamebench-realtime-browser-games-score-21357961"></a>
+<a href="https://x.com/QuickGameBench/status/2135796193938854074"><img src="https://pbs.twimg.com/amplify_video_thumb/2135796175496445952/img/14DGTwaBLrPYR04N.jpg" width="240" alt="QuickGameBench：20 款实时小游戏，Skydive 得 0.605，人类 0.792"></a><br>
+<b><a href="https://x.com/QuickGameBench/status/2135796193938854074">QuickGameBench：20 款实时小游戏，Skydive 得 0.605，人类 0.792</a></b><br>
+该基准的官方账号公布平均分（满分 1）：Qwen4-35B-A3B 为 0.126，Claude Opus 5.5 为 0.064。<br>
+<sub>The benchmark's own account reports average scores out of 1. Qwen4-35B-A3B scored 0.126 and Claude Opus 5.5 scored 0.064.</sub><br>
+<a href="https://x.com/QuickGameBench">@QuickGameBench</a>
+<br><a href="https://x.com/QuickGameBench/status/2135796193938854074">原帖</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="compare-skydive-vs-claude"></a>
 <p><em>无静帧预览</em></p>
@@ -220,6 +267,8 @@ Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档�
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-fleagle-7-tasks"></a>
 <a href="https://thejasonfleagle.com/chatgpt-skydive-mac-7-tasks"><img src="https://thejasonfleagle.com/wp-content/uploads/2026/12/chatgpt-skydive-mac-7-tasks-cover.jpg" width="240" alt="用语音让 Skydive 完成七项任务：从 2048 到客户调研"></a><br>
@@ -238,8 +287,6 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <a href="https://www.techradar.com/author/lance-ulanoff">@Lance Ulanoff</a>
 <br><a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-david-bitton-skydive-business-100"></a>
 <a href="https://www.davidmbitton.com/videos/chatgpt-skydive"><img src="https://i.ytimg.com/vi/bdOSSOsW50Y/maxresdefault.jpg" width="240" alt="让 ChatGPT Skydive 语音管业务：100 美元 Pro 套餐深度实测评测"></a><br>
@@ -249,6 +296,8 @@ Lance Ulanoff 在触屏 MacBook Pro 上安装了 Skydive，用语音完成了一
 <a href="https://www.davidmbitton.com/">@davidmbitton</a>
 <br><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-rdworld-skydive-17x-osworld-captcha"></a>
 <a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha"><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/skydive.jpg" width="240" alt="R&amp;D World 技术综述：17–26 倍提速、OSWorld 2.1、ARC-AGI 与验证码翻车"></a><br>
@@ -267,8 +316,6 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://www.theverge.com/authors/allison-johnson">@Allison Johnson</a>
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-woshipm-xiaomi-remote-hands-free-skydive"></a>
 <p><em>无静帧预览</em></p>
@@ -278,6 +325,8 @@ Allison Johnson 的上手评测。她平时不喜欢对设备说话，但认为 
 <a href="https://www.woshipm.com/ai/6511102.html">@卡尔的AI沃茨</a>
 <br><a href="https://www.woshipm.com/ai/6511102.html">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-claude-haiku-vs-skydive-on-10-miniwob-tasks-4feb56f5"></a>
 <a href="https://x.com/m13v_/status/2133057922750185843"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056620519370752/img/NCoGT_I2SGs3-vQW.jpg" width="240" alt="Claude Haiku 与 Skydive 在 10 个 MiniWoB++ 任务上的对比"></a><br>
@@ -295,6 +344,15 @@ Gabriel L. Manor 借助 GPT-6.3 Astra 对 Skydive 进行基准评测，深入分
 <sub>Gabriel L. Manor benchmarks Skydive using GPT-6.3 Astra and examines the real-world cost structure and economic implications of continuous live-video computer control.</sub><br>
 <a href="https://thefinancialengineer.substack.com/">@Gabriel L. Manor</a>
 <br><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="review-pcmag-skydive-iphone-duo"></a>
+<a href="https://www.pcmag.com/news/sam-altman-says-skydive-is-the-next-iphone-i-tried-it-and-its-more-like"><img src="https://i.pcmag.com/imagery/articles/06ll9WWg5xwRYG2dsvNrbOa-2.fit_lim.size_1200x630.v1797630219.png" width="240" alt="PCMag 评测：速度极快，但执行指令不够可靠"></a><br>
+<b><a href="https://www.pcmag.com/news/sam-altman-says-skydive-is-the-next-iphone-i-tried-it-and-its-more-like">PCMag 评测：速度极快，但执行指令不够可靠</a></b><br>
+测试中，Skydive 清理文件有遗漏、没关完应用，在 Instacart 买食材时也只选第一个结果。作者认为，每月至少 100 美元的产品不该如此。<br>
+<sub>Skydive missed files in a clean-up, left apps open and picked the first Instacart results without comparing them. The reviewer finds that hard to accept at $100 or more a month.</sub><br>
+<a href="https://www.pcmag.com">@Ruben Circelli</a>
+<br><a href="https://www.pcmag.com/news/sam-altman-says-skydive-is-the-next-iphone-i-tried-it-and-its-more-like">原帖</a> · 2026-12-18
 </td>
 </tr>
 <tr>
@@ -336,7 +394,23 @@ Sanuj Bhatia 介绍设置步骤和日常使用感受。他认为最实用的是�
 <a href="https://www.androidauthority.com">@Sanuj Bhatia</a>
 <br><a href="https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612">原帖</a> · 2026-12-22
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="review-bloomberg-skydive-voice"></a>
+<a href="https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice"><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iAB2.s4gbbhs/v1/1200x800.jpg" width="240" alt="彭博社：Skydive 有潜力，但代价让它难以全天使用"></a><br>
+<b><a href="https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice">彭博社：Skydive 有潜力，但代价让它难以全天使用</a></b><br>
+页面公开摘要称，语音控制有潜力，但高费用和隐私顾虑让它更适合特定任务，而非全天助手。公开段落还写到，约一周测试后，它能在整理文件、填表和起草社交帖子上节省时间。其余正文需要订阅才能阅读。<br>
+<sub>The public summary says the voice control has promise, but high costs and privacy concerns make it better suited to specific tasks than all-day assistance. The page also says a we…</sub><br>
+<a href="https://www.bloomberg.com">@Natalie Lung</a>
+<br><a href="https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="review-lifehacker-skydive-impressive-unsettling"></a>
+<a href="https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling"><img src="https://lifehacker.com/imagery/articles/01MAHAB5KGHMR5EHCB0AC4878K/hero-image.fill.size_1200x675.webp" width="240" alt="Lifehacker 评测：约五分钟整理 35 张发票，却也让人不安"></a><br>
+<b><a href="https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling">Lifehacker 评测：约五分钟整理 35 张发票，却也让人不安</a></b><br>
+作者用 Plus 试用额度，让 Skydive 下载、重命名并归档 35 张以上客户发票。它还在约两分钟内往歌单加了 15 首歌，但选曲不太令人满意。<br>
+<sub>On the Plus trial, Skydive downloaded, renamed and filed more than 35 client invoices. It also added 15 songs to a playlist in about two minutes, though the picks disappointed the…</sub><br>
+<a href="https://lifehacker.com">@Khamosh Pathak</a>
+<br><a href="https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling">原帖</a> · 2026-12-23
+</td>
 </tr>
 </table>

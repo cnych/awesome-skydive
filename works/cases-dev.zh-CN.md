@@ -4,7 +4,7 @@
 
 开发、调试与测试。
 
-共 24 条。本页 24 条。
+共 25 条。本页 25 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@
 <br><a href="https://x.com/nicbstme/status/2132679570008760400">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-pro_2684-types-code-by-hand-21356746"></a>
+<a href="https://x.com/PRO_2684/status/2135674677431599257"><img src="https://pbs.twimg.com/amplify_video_thumb/2135674517414723585/img/Kynj44lj0ThsBVvo.jpg" width="240" alt="什么叫 Skydive 在“古法编程”"></a><br>
+<b><a href="https://x.com/PRO_2684/status/2135674677431599257">什么叫 Skydive 在“古法编程”</a></b><br>
+一段 12 秒的趣味短片：Skydive 不是直接生成文件，而是像人一样操作电脑，手工写代码。<br>
+<sub>A 12-second joke clip of Skydive writing code by operating the computer like a person instead of generating a file.</sub><br>
+<a href="https://x.com/PRO_2684">@PRO_2684</a>
+<br><a href="https://x.com/PRO_2684/status/2135674677431599257">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-send-a-test-prompt-to-a-fresh-session-8f0919c0"></a>
 <a href="https://x.com/shupeiman/status/2132704174001500580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132703847370121216/img/78W5rj66s7fYaShQ.jpg" width="240" alt="用语音打开 Claude Code，约 6 秒发出测试消息"></a><br>
 <b><a href="https://x.com/shupeiman/status/2132704174001500580">用语音打开 Claude Code，约 6 秒发出测试消息</a></b><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/shupeiman">@shupeiman</a>
 <br><a href="https://x.com/shupeiman/status/2132704174001500580">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-marouane53-codex-skill-skydive-delegation-21345558"></a>
 <p><em>无静帧预览</em></p>
@@ -35,8 +46,6 @@
 <a href="https://x.com/marouane53">@marouane53</a>
 <br><a href="https://x.com/marouane53/status/2134555866313736405">原帖</a> · <a href="https://github.com/marouane53/skydive">演示</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-draw-a-nand2-layout-64499a03"></a>
 <a href="https://x.com/Dr_happymouse/status/2132723675443171469"><img src="https://pbs.twimg.com/media/HZj04B6aIAASNUS.jpg" width="240" alt="在 KLayout 中绘制 NAND2 版图"></a><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/kyle_e_walker">@kyle_e_walker</a>
 <br><a href="https://x.com/kyle_e_walker/status/2132592022380745062">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-do-extra-button-labels-help-skydive-use-amp-2a2f4af1"></a>
 <a href="https://x.com/sqs/status/2132768300996165922"><img src="https://pbs.twimg.com/media/HZkbWtnbkAA9R1g.jpg" width="240" alt="测试给按钮加文字标签是否有助于 Skydive 使用 Amp"></a><br>
@@ -64,8 +75,6 @@
 <a href="https://x.com/sqs">@sqs</a>
 <br><a href="https://x.com/sqs/status/2132768300996165922">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-arenaphysica-x-band-antenna-tuning-atlas-fields-21354202"></a>
 <a href="https://x.com/arenaphysica/status/2135420218356686980"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135420153026265088/pu/img/XNjwr_loouV_kfOX.jpg" width="240" alt="两分钟内把 X 波段天线调到 9 GHz"></a><br>
@@ -84,6 +93,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/matteing">@matteing</a>
 <br><a href="https://x.com/matteing/status/2132945678905254033">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-change-browsers-when-a-speed-test-hangs-c4e13784"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/adonis_singh">@adonis_singh</a>
 <br><a href="https://x.com/adonis_singh/status/2132567796592812177">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
 <a href="https://x.com/jkubicki/status/2132604862269378727"><img src="https://pbs.twimg.com/amplify_video_thumb/2132603894505119746/img/ghZMNVUwDs7aJzwo.jpg" width="240" alt="从对话历史取回文档，交给 Gemini 质检"></a><br>
@@ -113,6 +122,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2132695508145590569">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-set-up-a-new-linux-desktop-remotely-91e5a49b"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/Oceanswave">@Oceanswave</a>
 <br><a href="https://x.com/Oceanswave/status/2132628054581432600">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-iwaken71-unity-game-with-claude-opus-21354514"></a>
 <a href="https://x.com/iwaken71/status/2135451489451815325"><img src="https://pbs.twimg.com/amplify_video_thumb/2135451337852895232/img/-4eaip1OoPUqkzvQ.jpg" width="240" alt="通过 Skydive 指挥 Claude Opus 5.6，用 Unity 做游戏（日语）"></a><br>
@@ -142,6 +151,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/jonas_eschmann">@jonas_eschmann</a>
 <br><a href="https://x.com/jonas_eschmann/status/2132588702560117086">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-build-and-use-a-remote-control-b556e4a2"></a>
 <a href="https://x.com/dakdevs/status/2132729796702687366"><img src="https://pbs.twimg.com/media/HZj6NerbMAAWwQb.jpg" width="240" alt="让编程工具做一个 Mac 应用来控制 Apple TV"></a><br>
@@ -151,8 +162,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/dakdevs">@dakdevs</a>
 <br><a href="https://x.com/dakdevs/status/2132729796702687366">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-recover-from-a-dead-end-while-building-a-shortcut-on-a-mirro-0da2421d"></a>
 <a href="https://x.com/tamenaru_taka/status/2132815888470696324"><img src="https://pbs.twimg.com/media/HZlIvuEagAEd1-n.jpg" width="240" alt="在镜像的 iPhone 上编写快捷指令，卡住后自行解决"></a><br>
@@ -171,6 +180,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/mustafaergisi">@mustafaergisi</a>
 <br><a href="https://x.com/mustafaergisi/status/2132631802858856933">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-use-wrong-turns-as-usability-feedback-78e26522"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +191,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/arhansinghal">@arhansinghal</a>
 <br><a href="https://x.com/arhansinghal/status/2132736592934821994">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-inspect-a-mobile-site-through-iphone-mirroring-ac6708d7"></a>
 <a href="https://x.com/vanveluwen/status/2132731455478563033"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731094541971456/img/VDxd22QeXFHP28jS.jpg" width="240" alt="通过 iPhone 镜像浏览移动网站，用于移动端测试"></a><br>
@@ -200,6 +209,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/soh_______">@soh_______</a>
 <br><a href="https://x.com/soh_______/status/2132655750728327407">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
 <a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="调查测试报错并输出图解"></a><br>
@@ -209,8 +220,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code 把应用用户测试交给 Skydive"></a><br>
@@ -229,6 +238,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2134780307878355454">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-itsaviralverma-todo-app-local-muse-glimmer-21350059"></a>
 <a href="https://x.com/itsaviralverma/status/2135005921852219881"><img src="https://pbs.twimg.com/media/HaEQkSYaYAAgRmS.jpg" width="240" alt="让 Skydive 调用本地 Muse Glimmer 1.5 做待办应用"></a><br>
@@ -238,5 +249,7 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/itsaviralverma">@itsaviralverma</a>
 <br><a href="https://x.com/itsaviralverma/status/2135005921852219881">原帖</a> · 2026-12-21
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

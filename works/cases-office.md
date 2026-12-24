@@ -4,7 +4,7 @@
 
 Office and productivity: mail, docs, sheets, travel.
 
-31 works. This page shows 31.
+36 works. This page shows 36.
 
 <table>
 <tr>
@@ -56,6 +56,18 @@ The Portuguese author describes speaking what they want, watching Skydive naviga
 <br><a href="https://x.com/binhara/status/2132635979341328570">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-ai_jasonyu-wechat-contact-tagging-21353928"></a>
+<a href="https://x.com/AI_Jasonyu/status/2135392890293547098"><img src="https://pbs.twimg.com/media/HaJuhRiXkAAzb0P.png" width="240" alt="Bulk-tagging WeChat contacts through iPhone Mirroring (zh)"></a><br>
+<b><a href="https://x.com/AI_Jasonyu/status/2135392890293547098">Bulk-tagging WeChat contacts through iPhone Mirroring (zh)</a></b><br>
+An agent first groups contacts from local chat records, then Skydive applies the tags in the phone app. The author notes that automating WeChat directly can force a logout or risk…<br>
+<sub>先让 Agent 根据本地聊天记录给好友分组，再由 Skydive 在手机微信里批量打标签。作者提醒，直接自动化操作微信可能被强退，甚至有封号风险。</sub><br>
+<a href="https://x.com/AI_Jasonyu">@AI_Jasonyu</a>
+<br><a href="https://x.com/AI_Jasonyu/status/2135392890293547098">Post</a> · 2026-12-22
+<details><summary>Prompt</summary><p>请根据我本地的20261222-微信打标签清单-按标签分组这个来对微信好友进行批量标签</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-mark-key-price-levels-by-voice-e5a67352"></a>
 <a href="https://x.com/manan_0308/status/2132683311378247786"><img src="https://pbs.twimg.com/media/HZjP8RgbsAAIqdg.jpg" width="240" alt="Opening NVIDIA's chart and marking key levels by voice"></a><br>
 <b><a href="https://x.com/manan_0308/status/2132683311378247786">Opening NVIDIA's chart and marking key levels by voice</a></b><br>
@@ -64,8 +76,6 @@ The author says they are tweeting through Skydive, and asked it by voice to open
 <a href="https://x.com/manan_0308">@manan_0308</a>
 <br><a href="https://x.com/manan_0308/status/2132683311378247786">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-arrange-chrome-pages-in-four-corners-c7bb26af"></a>
 <a href="https://x.com/arsh_goyal/status/2132713996927271325"><img src="https://pbs.twimg.com/amplify_video_thumb/2132713932850909184/img/7qS7CHgIqrfh3umK.jpg" width="240" alt="Four Chrome tabs in four corners, plus an email, a frame edit and a photo"></a><br>
@@ -84,6 +94,8 @@ The Chinese author tested Skydive for half an hour, barely touching the mouse. I
 <a href="https://x.com/nicekate8888">@nicekate8888</a>
 <br><a href="https://x.com/nicekate8888/status/2132674477700071797">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-look-through-30-days-of-events-for-a-practice-session-eeb16074"></a>
 <a href="https://x.com/araiyusuke_vb/status/2133012861161234537"><img src="https://pbs.twimg.com/amplify_video_thumb/2133012458122121216/img/G6PgnFQiNb1K9Pyi.jpg" width="240" alt="Finding a practice session in 30 days of schedule, and a login stopped by two-step verification"></a><br>
@@ -93,8 +105,6 @@ The Japanese author shows Skydive searching 30 days of schedule for an iaido pra
 <a href="https://x.com/araiyusuke_vb">@araiyusuke_vb</a>
 <br><a href="https://x.com/araiyusuke_vb/status/2133012861161234537">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-move-a-shenzhen-event-from-luma-to-and-submit-it-for-review-a31aac60"></a>
 <a href="https://x.com/cgnot996/status/2132777887438868788"><img src="https://pbs.twimg.com/amplify_video_thumb/2132777683692232704/img/37yRfxLuWcfr-H1n.jpg" width="240" alt="Copying an event from Luma to another platform and submitting it"></a><br>
@@ -113,6 +123,8 @@ The Japanese author had Skydive read Word minutes, organize decisions, tasks and
 <a href="https://x.com/shota7180">@shota7180</a>
 <br><a href="https://x.com/shota7180/status/2132650935478628674">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fixing-excel-totals-and-building-an-unpaid-invoice-sheet-6dbcfe0e"></a>
 <a href="https://x.com/shota7180/status/2133034442231042303"><img src="https://pbs.twimg.com/amplify_video_thumb/2133029282436059136/img/e9sz939JBAJepzKM.jpg" width="240" alt="Fixing Excel totals and building an unpaid-invoice sheet"></a><br>
@@ -122,8 +134,6 @@ The author had Skydive fix a totaling error in a sales management sheet and then
 <a href="https://x.com/shota7180">@shota7180</a>
 <br><a href="https://x.com/shota7180/status/2133034442231042303">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dictate-a-line-reply-in-japanese-and-get-english-text-5186e682"></a>
 <p><em>No still preview</em></p>
@@ -142,6 +152,8 @@ With one voice instruction, Skydive built an Excel management dashboard in about
 <a href="https://x.com/shotaro_hara">@shotaro_hara</a>
 <br><a href="https://x.com/shotaro_hara/status/2132676220924154015">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-check-a-contributor-s-draft-against-a-series-style-before-pu-8d22c93f"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +163,15 @@ An editor says proofreading and editing a contributor's article, checking consis
 <a href="https://x.com/mazzo">@mazzo</a>
 <br><a href="https://x.com/mazzo/status/2132640484355096682">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-himelstech-vision-pro-four-windows-21358918"></a>
+<a href="https://x.com/himelstech/status/2135891837332418989"><img src="https://pbs.twimg.com/amplify_video_thumb/2135891652648882177/img/C44ymxmADtVRgubR.jpg" width="240" alt="Apple Vision Pro plus Skydive: four windows, analytics and comment analysis"></a><br>
+<b><a href="https://x.com/himelstech/status/2135891837332418989">Apple Vision Pro plus Skydive: four windows, analytics and comment analysis</a></b><br>
+The author controls a Mac by voice on the ultrawide display, pulls website analytics into Google Docs and has YouTube comments read for sentiment.<br>
+<sub>作者在超宽虚拟屏上用语音控制 Mac，把网站数据整理进 Google 文档，并让 AI 阅读 YouTube 评论做情感分析。</sub><br>
+<a href="https://x.com/himelstech">@himelstech</a>
+<br><a href="https://x.com/himelstech/status/2135891837332418989">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="x-transfer-an-image-heavy-manuscript-into-note-191d22f6"></a>
 <p><em>No still preview</em></p>
@@ -162,6 +181,8 @@ The author says that simply asking Skydive to put a manuscript containing many i
 <a href="https://x.com/mnishi41">@mnishi41</a>
 <br><a href="https://x.com/mnishi41/status/2132711533448958138">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-milksandmatcha-prompt-writer-threads-21344441"></a>
 <a href="https://x.com/MilksandMatcha/status/2134444162590408872"><img src="https://pbs.twimg.com/amplify_video_thumb/2134443942993358848/img/DYHcS1YxPActrRI_.jpg" width="240" alt="Quota-saving workflow: having Skydive gather local/Chrome context and spawn ChatGPT threads"></a><br>
@@ -180,8 +201,6 @@ Skydive types the prompt into Copilot in SharePoint as the author talks. Copilot
 <a href="https://x.com/sharepointfocus">@sharepointfocus</a>
 <br><a href="https://x.com/sharepointfocus/status/2135466866160415107">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-solo-founder-dashboard-audit-with-skydive-claude-codex-21331917"></a>
 <a href="https://x.com/RadadiyaSunny/status/2133191798671675727"><img src="https://pbs.twimg.com/media/HZqeoVubQAAKd1K.jpg" width="240" alt="Solo founder dashboard audit chaining Skydive, Claude and Codex"></a><br>
@@ -191,6 +210,8 @@ Walked Skydive through live dashboards by voice to compile an audit, then used C
 <a href="https://x.com/RadadiyaSunny">@RadadiyaSunny</a>
 <br><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="Trying expense reimbursement with Skydive"></a><br>
@@ -209,8 +230,6 @@ The Japanese author says they filled in spreadsheet fields, typed in Discord and
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jacobmolbio-molecular-biology-notebook-obsidian-21350513"></a>
 <a href="https://x.com/JacobMolBio/status/2135051395200065898"><img src="https://pbs.twimg.com/amplify_video_thumb/2135050818219085824/img/KjL6_NSv1ybjqHVS.jpg" width="240" alt="Building a beta-carotene pathway notebook in Chrome and Obsidian"></a><br>
@@ -219,6 +238,17 @@ GPT-6.3 Astra iteratively prompts Skydive, which works across Chrome and Obsidia
 <sub>由 GPT-6.3 Astra 反复给 Skydive 下指令，Skydive 在 Chrome 和装有 MolBio 插件的 Obsidian 之间操作，做出一份关于 β-胡萝卜素通路的分子生物学笔记。</sub><br>
 <a href="https://x.com/JacobMolBio">@JacobMolBio</a>
 <br><a href="https://x.com/JacobMolBio/status/2135051395200065898">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-sat0xshi-compare-recording-devices-21356704"></a>
+<a href="https://x.com/sat0xshi/status/2135670466694267126"><img src="https://pbs.twimg.com/amplify_video_thumb/2135670408984854528/img/AVWXZ-ucQ3DMGDPm.jpg" width="240" alt="Comparing two always-on recorders after an eight-hour test (ja)"></a><br>
+<b><a href="https://x.com/sat0xshi/status/2135670466694267126">Comparing two always-on recorders after an eight-hour test (ja)</a></b><br>
+Skydive runs console checks on device and recording status, helps choose comparison criteria and turns the findings into a one-page document.<br>
+<sub>Skydive 在控制台检查设备和录音状态，协助确定对比维度，并把结果整理成一页资料。</sub><br>
+<a href="https://x.com/sat0xshi">@sat0xshi</a>
+<br><a href="https://x.com/sat0xshi/status/2135670466694267126">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
@@ -250,6 +280,15 @@ A 6.5-minute real-world small-business demo showing ChatGPT Skydive paired with 
 <br><a href="https://x.com/SemmonsMax/status/2134040862262988831">Post</a> · <a href="https://vibequote.maxbetnz.chatgpt.site/">Demo</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-ykekd-live-japanese-to-english-typing-21358905"></a>
+<a href="https://x.com/ykekd/status/2135890533851820336"><img src="https://pbs.twimg.com/amplify_video_thumb/2135890480345018368/img/Omgdh8l4ZXSmVH4k.jpg" width="240" alt="Speak Japanese, get English typed live, then hear it read back (ja)"></a><br>
+<b><a href="https://x.com/ykekd/status/2135890533851820336">Speak Japanese, get English typed live, then hear it read back (ja)</a></b><br>
+The English text is finished about when the author stops talking; ChatGPT's read-aloud is then used to check the meaning.<br>
+<sub>话说完时英文基本已经写好，作者再用 ChatGPT 朗读功能确认意思是否准确。</sub><br>
+<a href="https://x.com/ykekd">@ykekd</a>
+<br><a href="https://x.com/ykekd/status/2135890533851820336">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="Turning 358 audit files into six work papers in audit software"></a><br>
 <b><a href="https://x.com/lindenxma/status/2132727866882466001">Turning 358 audit files into six work papers in audit software</a></b><br>
@@ -258,6 +297,8 @@ The maker of Linden, audit software for CPAs, tried Skydive on it: 358 PDFs and 
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="Mock acquisition analysis: a DCF model and a slide deck"></a><br>
@@ -267,8 +308,15 @@ The author asked Skydive to act as an investment banker and prepare a mock acqui
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-will_luttrell-redact-fake-patient-study-21354060"></a>
+<a href="https://x.com/will_luttrell/status/2135406005941084244"><img src="https://pbs.twimg.com/amplify_video_thumb/2135405945115103232/img/dWZZNpOHnkpd3NNL.jpg" width="240" alt="Redacting a fake patient study from one loose instruction"></a><br>
+<b><a href="https://x.com/will_luttrell/status/2135406005941084244">Redacting a fake patient study from one loose instruction</a></b><br>
+The author says it declined to save an unredacted copy to a shared drive, then opened Honeycake and marked 79 details to hide.<br>
+<sub>作者称它拒绝把未脱敏的副本存到共享盘，随后打开 Honeycake，标出 79 处需要隐藏的信息。</sub><br>
+<a href="https://x.com/will_luttrell">@will_luttrell</a>
+<br><a href="https://x.com/will_luttrell/status/2135406005941084244">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="Finding an AI post on X and drafting an optimistic reply"></a><br>
@@ -278,6 +326,8 @@ The author had Skydive open the browser, go to X, scroll until it found a tweet 
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yt-smart-robots-manage-youtube-channel"></a>
 <a href="https://www.youtube.com/watch?v=IsG_1deRjAU"><img src="https://i.ytimg.com/vi/IsG_1deRjAU/hqdefault.jpg" width="240" alt="Letting ChatGPT Skydive manage a YouTube channel"></a><br>
@@ -297,8 +347,6 @@ Seven-minute Chinese hands-on Windows demo covering Google Sheets pivot-table co
 <br><a href="https://x.com/esorhjy/status/2134428112540803440">Post</a> · 2026-12-19
 <details><summary>Prompt</summary><p>算了，回到最原本的版本。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-wingenieur-audit-test-case-audavis-windows-21353728"></a>
 <a href="https://x.com/WIngenieur/status/2135372883891216790"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135372708871274498/pu/img/nck7GcDdhNJdxzWb.jpg" width="240" alt="Creating an audit test case in AUDAVIS on Windows (de)"></a><br>
@@ -308,7 +356,5 @@ A German-language video of Skydive using the audit tool AUDAVIS on the author's 
 <a href="https://x.com/WIngenieur">@WIngenieur</a>
 <br><a href="https://x.com/WIngenieur/status/2135372883891216790">Post</a> · 2026-12-22
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

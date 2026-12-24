@@ -4,7 +4,7 @@
 
 教程与上手指南。
 
-共 15 条。本页 15 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -48,6 +48,15 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <br><a href="https://x.com/arsh_goyal/status/2132847106742460514">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-rohit4verse-iphone-how-it-works-21357603"></a>
+<a href="https://x.com/rohit4verse/status/2135760370077929628"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757169966608384/img/LYNKFQWnlIyjFCN7.jpg" width="240" alt="在 iPhone 上跑 Skydive：开源方案的原理拆解"></a><br>
+<b><a href="https://x.com/rohit4verse/status/2135760370077929628">在 iPhone 上跑 Skydive：开源方案的原理拆解</a></b><br>
+帖子演示了用语音叫车、查航班和剪视频，并解释本地 VPN 回环、实时会话和直接启动应用的原理。<br>
+<sub>The thread demos a cab search, a flight search and a video edit by voice, then explains the local VPN loopback, the realtime session and direct app launches.</sub><br>
+<a href="https://x.com/rohit4verse">@rohit4verse</a>
+<br><a href="https://x.com/rohit4verse/status/2135760370077929628">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-ask-codex-to-redraw-a-drag-gesture-a42624c4"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/Mileson07/status/2132704898563371235">让 Codex 重画、在屏幕上画天气图，并整理上手案例</a></b><br>
@@ -56,6 +65,8 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/Mileson07">@Mileson07</a>
 <br><a href="https://x.com/Mileson07/status/2132704898563371235">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-reed2034-skydive-9-cases-12-prompts-21342856"></a>
 <p><em>无静帧预览</em></p>
@@ -65,8 +76,6 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/Reed_2034">@Reed_2034</a>
 <br><a href="https://x.com/Reed_2034/status/2134285687398773153">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
 <a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="免手操作制作一份六页的 Skydive 指南"></a><br>
@@ -76,6 +85,17 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">原帖</a> · 2026-12-14
 </td>
+<td width="33%" valign="top">
+<a id="x-yangqing_66-ten-uses-reviewed-21356337"></a>
+<a href="https://x.com/yangqing_66/status/2135633746221219979"><img src="https://pbs.twimg.com/media/HaNKsS7aIAAIxAO.jpg" width="240" alt="从 100 多条帖子里挑出 10 个 Skydive 用法，并逐条提醒边界"></a><br>
+<b><a href="https://x.com/yangqing_66/status/2135633746221219979">从 100 多条帖子里挑出 10 个 Skydive 用法，并逐条提醒边界</a></b><br>
+一篇 X 长文，涵盖调研、视频、Blender 和机械臂等用法。作者说明效果以原帖自述为准，没有独立测量。<br>
+<sub>An X article spanning research, video, Blender and robot arms. The author states that results rely on the original posters' accounts and were not independently measured.</sub><br>
+<a href="https://x.com/yangqing_66">@yangqing_66</a>
+<br><a href="https://x.com/yangqing_66/status/2135633746221219979">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="指南：如何用 ChatGPT Skydive 操控 Mac"></a><br>
@@ -94,8 +114,6 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tutorial-eddie-ai-skydive-video-editing"></a>
 <a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="用 Skydive 剪视频：设置方法、示例提示词与局限"></a><br>
@@ -105,6 +123,8 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
 <br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
@@ -123,8 +143,6 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tutorial-ainativeoperators-skydive-guide"></a>
 <a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务"></a><br>
@@ -134,6 +152,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
 <a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="印地语入门视频：在 Windows 上打开并使用 Skydive"></a><br>
@@ -152,5 +172,27 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/Nitaextraai">@Nitaextraai</a>
 <br><a href="https://x.com/Nitaextraai/status/2135240073138639190">原帖</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="x-gzonq1212-five-recorded-uses-21357107"></a>
+<a href="https://x.com/Gzonq1212/status/2135710763528679541"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032258088042496/img/fBj0LosrDSJmzjXs.jpg" width="240" alt="五个实录用法：让教程停下来等你操作"></a><br>
+<b><a href="https://x.com/Gzonq1212/status/2135710763528679541">五个实录用法：让教程停下来等你操作</a></b><br>
+第一个例子是学剪映：作者让 Skydive 等自己打好关键帧再继续播放教程，它真的停下来等。<br>
+<sub>The first example is a CapCut (Jianying) lesson: the author asks Skydive to hold the tutorial until they have set a keyframe, and it waits.</sub><br>
+<a href="https://x.com/Gzonq1212">@Gzonq1212</a>
+<br><a href="https://x.com/Gzonq1212/status/2135710763528679541">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-karan_luthra_ai-freefall-setup-and-test-21356673"></a>
+<a href="https://x.com/karan_luthra_ai/status/2135667328213766403"><img src="https://pbs.twimg.com/media/HaNihe7WIAA3uoU.jpg" width="240" alt="Freefall 安装与实测：用任意模型运行 Skydive 替代品"></a><br>
+<b><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">Freefall 安装与实测：用任意模型运行 Skydive 替代品</a></b><br>
+一篇 X 长文，介绍这款开源智能体的原理、作者的安装过程、试运行模式、模型密钥，以及供 Claude Code 或 Codex 调用的 MCP 工具。<br>
+<sub>An X article covering how the open-source agent works, the author's setup, dry-run mode, provider keys and MCP tools for Claude Code or Codex.</sub><br>
+<a href="https://x.com/karan_luthra_ai">@karan_luthra_ai</a>
+<br><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

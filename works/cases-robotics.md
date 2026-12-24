@@ -4,10 +4,19 @@
 
 Robotics, simulation, and hardware demos.
 
-23 works. This page shows 23.
+26 works. This page shows 26.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-minoicai-skydive-drives-heavy-machine-21355009"></a>
+<a href="https://x.com/MinoicAI/status/2135500955739177026"><img src="https://pbs.twimg.com/amplify_video_thumb/2135489512222359552/img/qFdzI68R8p8gHJ0B.jpg" width="240" alt="Minoic lets Skydive drive one of its heavy machines"></a><br>
+<b><a href="https://x.com/MinoicAI/status/2135500955739177026">Minoic lets Skydive drive one of its heavy machines</a></b><br>
+Minoic Intelligence posts a 78-second video. The post text says they let Skydive drive and control one of their machines. A caption in the video calls it a 5-ton hydraulic machine…<br>
+<sub>Minoic Intelligence 发布的 78 秒视频。帖文称他们让 Skydive 驾驶并控制自家的一台机械。视频字幕写的是一台 5 吨液压机械。帖子没有说明具体的接入方式。</sub><br>
+<a href="https://x.com/MinoicAI">@MinoicAI</a>
+<br><a href="https://x.com/MinoicAI/status/2135500955739177026">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-voice-guided-pick-and-place-f6efb117"></a>
 <a href="https://x.com/joshgruenstein/status/2132690652102037679"><img src="https://pbs.twimg.com/amplify_video_thumb/2132676558582116352/img/0Tr7mO2FeR2t56J2.jpg" width="240" alt="Zero-shot robot control from a voice instruction"></a><br>
@@ -26,6 +35,8 @@ The author asks whether Skydive can control a robot: it clicked through controls
 <a href="https://x.com/nikhilabm">@nikhilabm</a>
 <br><a href="https://x.com/nikhilabm/status/2132725993974743377">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-arxbot-dual-arm-fruit-manipulation-afd8665d"></a>
 <a href="https://x.com/ARXrobotics/status/2132931639974273124"><img src="https://pbs.twimg.com/media/HZmx0YBbAAAufCE.jpg" width="240" alt="ARXbot simulator controllable through Skydive"></a><br>
@@ -35,8 +46,6 @@ ARX introduces ARXbot, a simulator where anyone can try controlling a robot thro
 <a href="https://x.com/ARXrobotics">@ARXrobotics</a>
 <br><a href="https://x.com/ARXrobotics/status/2132931639974273124">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-switch-from-red-to-yellow-mid-stack-6e98fb28"></a>
 <a href="https://x.com/aravindr93/status/2132662449820336511"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662273659539456/img/kMQVcTLRrQF3yRQo.jpg" width="240" alt="Switching from a red to a yellow block mid-stack in simulation"></a><br>
@@ -55,6 +64,8 @@ The Chinese author discusses Tutor Intelligence's demo, released hours after lau
 <a href="https://x.com/chenreason">@chenreason</a>
 <br><a href="https://x.com/chenreason/status/2132812898175226350">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-draw-an-elephant-s-trunk-on-paper-7fa016ec"></a>
 <a href="https://x.com/runtimesi/status/2132733325467082883"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731319142735872/img/n33RFLjB46QrVC5b.jpg" width="240" alt="A real robot arm draws an elephant's trunk in 106 seconds"></a><br>
@@ -64,8 +75,6 @@ Runtime gave Skydive a real robot arm and asked it to draw an elephant's trunk, 
 <a href="https://x.com/runtimesi">@runtimesi</a>
 <br><a href="https://x.com/runtimesi/status/2132733325467082883">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-pack-the-brick-first-then-the-ball-33ec7f7c"></a>
 <a href="https://x.com/DJiafei/status/2132760093397492181"><img src="https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5.jpg" width="240" alt="Placing a brick and a ball in order in simulation"></a><br>
@@ -84,6 +93,8 @@ The author gave Skydive a robot's control screen, and says it handled simple tas
 <a href="https://x.com/masahirochaen">@masahirochaen</a>
 <br><a href="https://x.com/masahirochaen/status/2133210372194914526">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-walk-and-move-a-bottle-with-g1-b4cd8027"></a>
 <a href="https://x.com/Shi_Soul/status/2132712395860762666"><img src="https://pbs.twimg.com/amplify_video_thumb/2132711630672928768/img/Q7b8-oCSX0dNDasL.jpg" width="240" alt="Steering a simulated G1 humanoid by keyboard"></a><br>
@@ -93,8 +104,6 @@ The author says Skydive controls a simulated G1's walking velocity and arm movem
 <a href="https://x.com/Shi_Soul">@Shi_Soul</a>
 <br><a href="https://x.com/Shi_Soul/status/2132712395860762666">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-operating-a-home-3d-printer-by-voice-with-skydive-f7c9d1fb"></a>
 <a href="https://x.com/GOROman/status/2133364935308820762"><img src="https://pbs.twimg.com/amplify_video_thumb/2133364825418076160/img/2u3_Pt2IWCJkXEfd.jpg" width="240" alt="Operating a home 3D printer by voice with Skydive"></a><br>
@@ -113,6 +122,8 @@ The author connects Skydive to a robot arm through their own harness in Robolab.
 <a href="https://x.com/quantbagel">@quantbagel</a>
 <br><a href="https://x.com/quantbagel/status/2132822787139969236">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-steering-voxel-to-sort-trash-through-an-office-camera-f4906e3c"></a>
 <a href="https://x.com/make_robot_go/status/2133093693548539976"><img src="https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR.jpg" width="240" alt="Driving the Voxel robot for trash sorting via an office security camera"></a><br>
@@ -122,8 +133,6 @@ A team tested whether Skydive could drive their Voxel robot in trash sorting usi
 <a href="https://x.com/make_robot_go">@make_robot_go</a>
 <br><a href="https://x.com/make_robot_go/status/2133093693548539976">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124"></a>
 <a href="https://x.com/seeedstudio/status/2135012427896910042"><img src="https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8.jpg" width="240" alt="Skydive moves fruit with a real robot arm through SenseCraft Robotics"></a><br>
@@ -143,6 +152,8 @@ Demo using OpenAI Skydive to drive a simulated Taku robot through an entire DJ s
 <a href="https://x.com/ryanrahman360">@ryanrahman360</a>
 <br><a href="https://x.com/ryanrahman360/status/2134431346173100149">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
 <a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="Controlling a real robot arm through a browser"></a><br>
@@ -152,8 +163,6 @@ The author asked Skydive to control a real robot through a browser, using a web 
 <a href="https://x.com/coksi_pella">@coksi_pella</a>
 <br><a href="https://x.com/coksi_pella/status/2133070779948700012">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-close-a-drawer-from-three-camera-views-8d486e68"></a>
 <a href="https://x.com/Nag1ovo/status/2133007888306049083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133007781686874112/img/578MAHSe1EpIgedj.jpg" width="240" alt="A simulated humanoid closes a drawer from its own cameras"></a><br>
@@ -172,6 +181,8 @@ The author shows Skydive playing “Country Roads” on a piano with two robot a
 <a href="https://x.com/huxiao93612565">@huxiao93612565</a>
 <br><a href="https://x.com/huxiao93612565/status/2132895861688488004">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
 <a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="Teleoperating a wheeled quadruped outdoors"></a><br>
@@ -181,8 +192,6 @@ Taylor Hou reports using Skydive to teleoperate a wheeled quadruped. The onboard
 <a href="https://x.com/taylorhou">@taylorhou</a>
 <br><a href="https://x.com/taylorhou/status/2132929720824041853">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
 <a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="Driving a simulated RC car to a red ball, then to a bookshelf"></a><br>
@@ -201,6 +210,17 @@ Before buying hardware, the author had GPT-6.3 Astra code a simulator to test Sk
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-_ankurdeka_-robot-dog-manual-and-astra-21356412"></a>
+<a href="https://x.com/_ankurdeka_/status/2135641251110359327"><img src="https://pbs.twimg.com/amplify_video_thumb/2135641217606340608/img/ko3pf9OsmeFQFd6v.jpg" width="240" alt="Working with a robot dog: Astra in one window, the manual in the other"></a><br>
+<b><a href="https://x.com/_ankurdeka_/status/2135641251110359327">Working with a robot dog: Astra in one window, the manual in the other</a></b><br>
+Skydive talks to GPT Astra in the left window while reading the robot's manual on the right.<br>
+<sub>Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说明书，协助作者操作机器狗。</sub><br>
+<a href="https://x.com/_ankurdeka_">@_ankurdeka_</a>
+<br><a href="https://x.com/_ankurdeka_/status/2135641251110359327">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>No still preview</em></p>
@@ -210,8 +230,6 @@ An open-source browser simulator asking whether Skydive can complete simulated r
 <a href="https://github.com/619lyz">@619lyz</a>
 <br><a href="https://github.com/619lyz/skydive-in-robotics">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive2robot"></a>
 <p><em>No still preview</em></p>
@@ -221,6 +239,8 @@ A project where Skydive controls a simulated ARX X5 dual-arm robot in RoboDojo t
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="case-junha-lee-dexjoco-robot-hand"></a>
 <a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive operates a simulated dexterous robot hand through a GUI"></a><br>
@@ -229,6 +249,15 @@ Junha Lee gives Skydive on-screen joysticks and 31 grasp buttons for a simulated
 <sub>Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓取按钮的界面，交给 Skydive 操作。原速视频中，它未经额外训练，不到一分钟就把钉子敲进木板。文章涵盖 6 个单臂任务和界面设计。</sub><br>
 <a href="https://x.com/junha__lee">@junha__lee</a>
 <br><a href="https://junha-l.github.io/post/skydive-dexjoco">Post</a> · <a href="https://x.com/junha__lee/status/2135372321615728694">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="x-tanukichi13783-drone-simulator-21357158"></a>
+<a href="https://x.com/tanukichi13783/status/2135715845787795822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135715808865402881/img/ju8BunlPkr3b1x1V.jpg" width="240" alt="Flying a drone simulator (ja)"></a><br>
+<b><a href="https://x.com/tanukichi13783/status/2135715845787795822">Flying a drone simulator (ja)</a></b><br>
+A 44-second clip. The author's verdict is modest: it can at least stay in the air.<br>
+<sub>一段 44 秒的录屏。作者评价很克制：总之能飞起来。</sub><br>
+<a href="https://x.com/tanukichi13783">@tanukichi13783</a>
+<br><a href="https://x.com/tanukichi13783/status/2135715845787795822">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top"></td>
 </tr>

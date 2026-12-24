@@ -4,7 +4,7 @@
 
 Learning support and accessibility.
 
-12 works. This page shows 12.
+18 works. This page shows 18.
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ The author says that using only a Neuralink brain-computer interface and OpenAI 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-sadalbert10-hands-free-model-research-21354729"></a>
+<a href="https://x.com/SadAlbert10/status/2135472946252845225"><img src="https://pbs.twimg.com/amplify_video_thumb/2135439393725042689/img/6HlAeLon0aKhzkVO.jpg" width="240" alt="Hands-free live research: does Claude Opus 5.6 beat GPT-6.3 Astra?"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2135472946252845225">Hands-free live research: does Claude Opus 5.6 beat GPT-6.3 Astra?</a></b><br>
+By voice alone, the author has Skydive scroll charts, switch tabs, highlight paragraphs and check claims.<br>
+<sub>作者只靠说话，让 Skydive 滚动图表、切换标签页、高亮段落并核对说法。</sub><br>
+<a href="https://x.com/SadAlbert10">@SadAlbert10</a>
+<br><a href="https://x.com/SadAlbert10/status/2135472946252845225">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-learn-how-gradients-work-d26cdc8a"></a>
 <a href="https://x.com/helloitsaustin/status/2132560653336670636"><img src="https://pbs.twimg.com/amplify_video_thumb/2132560515457277952/img/F4nY-5-cndO0gGZK.jpg" width="240" alt="Learning how gradients work in Figma with Skydive as a teacher"></a><br>
 <b><a href="https://x.com/helloitsaustin/status/2132560653336670636">Learning how gradients work in Figma with Skydive as a teacher</a></b><br>
@@ -84,6 +93,8 @@ The author speaks only the Teochew dialect to Skydive, asking it to play songs i
 <a href="https://x.com/msjiaozhu">@msjiaozhu</a>
 <br><a href="https://x.com/msjiaozhu/status/2135313982097600809">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-the_startup_eng-ableton-tutor-and-track-organizer-21351905"></a>
 <a href="https://x.com/the_startup_eng/status/2135190573816721533"><img src="https://pbs.twimg.com/media/HaG3_KaWUAA91At.jpg" width="240" alt="Using Skydive as an Ableton tutor and project organizer"></a><br>
@@ -92,6 +103,24 @@ The author uses Skydive to learn Ableton and to tidy projects, such as grouping 
 <sub>作者用 Skydive 学习 Ableton，也让它整理工程，例如给鼓组、和弦等元素编组，以及批量重命名音轨。截图中可以看到叠加在合成器界面上的文字指引。</sub><br>
 <a href="https://x.com/the_startup_eng">@the_startup_eng</a>
 <br><a href="https://x.com/the_startup_eng/status/2135190573816721533">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-cosmtrek-transformer-diagrams-excalidraw-21354165"></a>
+<a href="https://x.com/cosmtrek/status/2135416507698204880"><img src="https://pbs.twimg.com/amplify_video_thumb/2135415855982989312/img/hr8zAOLb0pxgvdhw.jpg" width="240" alt="Drawing and comparing Transformer and Looped Transformer in Excalidraw (zh)"></a><br>
+<b><a href="https://x.com/cosmtrek/status/2135416507698204880">Drawing and comparing Transformer and Looped Transformer in Excalidraw (zh)</a></b><br>
+Skydive works directly in the interface. The author says the video is not sped up; only unimportant parts were cut.<br>
+<sub>Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不重要的片段。</sub><br>
+<a href="https://x.com/cosmtrek">@cosmtrek</a>
+<br><a href="https://x.com/cosmtrek/status/2135416507698204880">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-anjanps5-burned-hand-evening-21357617"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/anjanps5/status/2135761772510601448">Using a computer all evening with a burned right hand</a></b><br>
+A short first-hand accessibility account after a kitchen accident; no recording is attached.<br>
+<sub>厨房意外烫伤右手后的亲身体验，属于无障碍使用场景。帖子没有附录屏。</sub><br>
+<a href="https://x.com/anjanps5">@anjanps5</a>
+<br><a href="https://x.com/anjanps5/status/2135761772510601448">Post</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -121,6 +150,35 @@ David Dame describes opening apps across monitors, editing PowerPoint comments a
 <sub>David Dame 讲述如何用语音在多个显示器上打开应用、编辑 PowerPoint 批注、在多个 AI 代理间切换。他认为这对无障碍意义重大，也提到与 Whisper 抢占麦克风的问题，以及对成本和隐私的疑问。</sub><br>
 <a href="https://x.com/DDame">@DDame</a>
 <br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">Post</a> · <a href="https://x.com/DDame/status/2135079762649346544">Demo</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-bashtovoj-duolingo-english-lesson-21357038"></a>
+<a href="https://x.com/Bashtovoj/status/2135703801210519853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135703718062329856/img/a4KVnmlNYDZgRFZx.jpg" width="240" alt="An interactive English lesson with Skydive, voice mode and Duolingo (de)"></a><br>
+<b><a href="https://x.com/Bashtovoj/status/2135703801210519853">An interactive English lesson with Skydive, voice mode and Duolingo (de)</a></b><br>
+The author hears each task, answers aloud in English and watches the grammar patterns on screen.<br>
+<sub>作者听题后用英语大声作答，同时在屏幕上观察语法规律。</sub><br>
+<a href="https://x.com/Bashtovoj">@Bashtovoj</a>
+<br><a href="https://x.com/Bashtovoj/status/2135703801210519853">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-cosmtrek-annotates-video-live-21357840"></a>
+<a href="https://x.com/cosmtrek/status/2135784008495845747"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781036596641792/img/j8OsJ1lFbYXmc0fh.jpg" width="240" alt="Watching a Figure video together while Skydive explains and annotates it (zh)"></a><br>
+<b><a href="https://x.com/cosmtrek/status/2135784008495845747">Watching a Figure video together while Skydive explains and annotates it (zh)</a></b><br>
+The author discusses “The Loop” with Skydive in real time while it interprets key points and marks them on screen.<br>
+<sub>作者观看《The Loop》时与 Skydive 实时讨论，它会解读关键内容并标注在屏幕上。</sub><br>
+<a href="https://x.com/cosmtrek">@cosmtrek</a>
+<br><a href="https://x.com/cosmtrek/status/2135784008495845747">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-nickorific_nick-cerebral-palsy-windows-21358480"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">A user with cerebral palsy on Skydive versus traditional voice control</a></b><br>
+The author relies on voice control on Windows and says Skydive let them do things they never could before. They worry about losing access after the Plus trial because Pro costs to…<br>
+<sub>作者平时依赖语音控制 Windows，称 Skydive 让自己做到了以前做不到的事。但 Pro 太贵，作者担心 Plus 试用结束后无法继续使用。</sub><br>
+<a href="https://x.com/Nickorific_Nick">@Nickorific_Nick</a>
+<br><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">Post</a> · 2026-12-23
 </td>
 </tr>
 </table>

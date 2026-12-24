@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-28 works. This page shows 28.
+35 works. This page shows 35.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ The Spanish creator DotCSV tried Skydive on the Renfe rail site. The route and d
 <br><a href="https://x.com/DotCSV/status/2132616647961985437">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-iannzits-epic-warning-fortnite-agents-21354010"></a>
+<a href="https://x.com/iannzits/status/2135401057261851117"><img src="https://pbs.twimg.com/amplify_video_thumb/2135400533003223040/img/hnt5zVuXuz4ph4Fa.jpg" width="240" alt="Epic warns that agents such as Skydive in public Fortnite islands can lead to bans (pt)"></a><br>
+<b><a href="https://x.com/iannzits/status/2135401057261851117">Epic warns that agents such as Skydive in public Fortnite islands can lead to bans (pt)</a></b><br>
+The post quotes Epic's statement: agents can help test your own unpublished islands, but using them against real players on published ones may bring suspension or a ban.<br>
+<sub>帖子引用 Epic 声明：智能体可用于测试自己未发布的岛屿，但在已发布岛屿中对战真人玩家，可能被停用或封号。</sub><br>
+<a href="https://x.com/iannzits">@iannzits</a>
+<br><a href="https://x.com/iannzits/status/2135401057261851117">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-build-a-beat-without-touching-the-piano-roll-13c4412c"></a>
 <a href="https://x.com/jadenarthurgray/status/2132615112842436676"><img src="https://pbs.twimg.com/amplify_video_thumb/2132614663565348864/img/0SzOgj90h6VPKt44.jpg" width="240" alt="Making a beat in FL Studio by voice is slower than by hand"></a><br>
 <b><a href="https://x.com/jadenarthurgray/status/2132615112842436676">Making a beat in FL Studio by voice is slower than by hand</a></b><br>
@@ -26,6 +35,8 @@ The musician made a beat in FL Studio using only voice, but found it quicker to 
 <a href="https://x.com/jadenarthurgray">@jadenarthurgray</a>
 <br><a href="https://x.com/jadenarthurgray/status/2132615112842436676">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-draft-a-message-to-someone-else-s-live-skydive-session-141aa3f5"></a>
 <a href="https://x.com/argofowl/status/2132587383703117961"><img src="https://pbs.twimg.com/amplify_video_thumb/2132586606750289920/img/rtg1LfClsTXWlH4W.jpg" width="240" alt="Fast demo, but 19 minutes used about 7% of weekly quota"></a><br>
@@ -35,8 +46,6 @@ The author shares a short demo of Skydive's speed, moving from X to a YouTube li
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2132587383703117961">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-set-up-a-google-ads-campaign-in-under-a-minute-accc0f6c"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +64,8 @@ Security analysis pointing out that as Skydive rolls out to Windows for Plus and
 <a href="https://x.com/SingulantChain">@SingulantChain</a>
 <br><a href="https://x.com/SingulantChain/status/2134482040162779350">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-try-to-obtain-an-arrival-qr-code-while-muse-runs-on-a-phone-1c6d19c8"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ Traveling from Macao to Shenzhen, the author ran the immigration QR task in Skyd
 <a href="https://x.com/GOROman">@GOROman</a>
 <br><a href="https://x.com/GOROman/status/2133050927569584615">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
 <a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="Skydive asks before continuing once weekly usage hits 50%"></a><br>
@@ -84,6 +93,8 @@ Hands-on test driving CAM software with Skydive: reading large volumes of techni
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2134461031485513744">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
 <a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg" width="240" alt="Marking callouts on a mock drawing: still slower than by hand"></a><br>
@@ -93,8 +104,15 @@ The Japanese author tested marking a mock drawing and says they are still faster
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2132829740931449000">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-jamyies-three-percent-in-ten-minutes-21356390"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Jamyies/status/2135639044839420291">Ten minutes used 3% of a $500 plan's allowance</a></b><br>
+The author praises the feature but asks OpenAI to raise the usage limits.<br>
+<sub>作者称赞这项功能，但希望 OpenAI 放宽用量限制。</sub><br>
+<a href="https://x.com/Jamyies">@Jamyies</a>
+<br><a href="https://x.com/Jamyies/status/2135639044839420291">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
 <a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv.jpg" width="240" alt="Driving a simulator with hotkeys: poor lane keeping"></a><br>
@@ -104,6 +122,8 @@ Michael Francis had Astra build a driving simulator and let Skydive control the 
 <a href="https://x.com/MFrancis107">@MFrancis107</a>
 <br><a href="https://x.com/MFrancis107/status/2132910988781367302">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-keep-up-with-a-moving-snake-3341ec22"></a>
 <a href="https://x.com/a_uselis/status/2132728311348330811"><img src="https://pbs.twimg.com/amplify_video_thumb/2132726667667742720/img/gWE1GGn-XW4tT5Z4.jpg" width="240" alt="Cannot play Snake in real time, and solved Sudoku via a web solver"></a><br>
@@ -122,8 +142,6 @@ The author tried Skydive on RoboTwin and found it impressive controlling two rob
 <a href="https://x.com/PLUS_W8VE">@PLUS_W8VE</a>
 <br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-drahirt-xqc-tts-voice-injection-21344537"></a>
 <a href="https://x.com/drahirt/status/2134453701267923371"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453452432400384/img/BJIE-z5TvsskZacd.jpg" width="240" alt="Voice prompt injection on livestream: $5 TTS donation tells Skydive to restart the PC"></a><br>
@@ -132,6 +150,26 @@ Livestream security failure clip showing a viewer paying $5 for a text-to-speech
 <sub>真实安全隐患案例：xQc 在 Windows 直播测试 Skydive 时，观众花 5 美元发送 TTS 语音弹幕指令要求重启电脑，未做声纹校验的 Skydive 立刻响应准备执行，凸显外放/语音会议场景下的隔空注入风险。</sub><br>
 <a href="https://x.com/drahirt">@drahirt</a>
 <br><a href="https://x.com/drahirt/status/2134453701267923371">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-aly12138-credits-default-vs-fastest-21354158"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Aly12138/status/2135415819907543117">Credit burn for five minutes: 250 on Default, 2,500 on Fastest (zh)</a></b><br>
+The author's comparison of extra-credit use shows a tenfold gap. They note billing is per second and Fastest is limited to Pro 500.<br>
+<sub>作者对比了额外点数的消耗，两档相差 10 倍；并说明实际按秒扣费，最快档目前只有 Pro 500 能开。</sub><br>
+<a href="https://x.com/Aly12138">@Aly12138</a>
+<br><a href="https://x.com/Aly12138/status/2135415819907543117">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-parthjadhav8-forgotten-listening-35-percent-21358303"></a>
+<a href="https://x.com/ParthJadhav8/status/2135830318615769191"><img src="https://pbs.twimg.com/media/HaP94gAbYAAT4uj.png" width="240" alt="Leaving Skydive listening by accident used 35% of the limit"></a><br>
+<b><a href="https://x.com/ParthJadhav8/status/2135830318615769191">Leaving Skydive listening by accident used 35% of the limit</a></b><br>
+The author considers the charge fair because listening needs inference, but reminds others to stop it when idle.<br>
+<sub>作者认为监听需要推理，计费合理，但提醒大家不用时记得停止。</sub><br>
+<a href="https://x.com/ParthJadhav8">@ParthJadhav8</a>
+<br><a href="https://x.com/ParthJadhav8/status/2135830318615769191">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
@@ -142,6 +180,17 @@ The Chinese author walked through checking and replying to email with Skydive an
 <a href="https://x.com/lawery_rolin">@lawery_rolin</a>
 <br><a href="https://x.com/lawery_rolin/status/2132739471351366059">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-injoylin-wechat-forced-exit-21357609"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/injoylin/status/2135760942738886809">Sending one WeChat message on Mac forced the app to close (zh)</a></b><br>
+After logging back in, the author found system screenshots could no longer capture the WeChat window.<br>
+<sub>重新扫码登录后，作者发现系统截图工具也截不到微信窗口了。</sub><br>
+<a href="https://x.com/injoylin">@injoylin</a>
+<br><a href="https://x.com/injoylin/status/2135760942738886809">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
 <a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h"></a><br>
@@ -151,8 +200,6 @@ Chinese breakdown of Skydive's Fastest mode on Pro 500, showing weekly runtime d
 <a href="https://x.com/LXiangchen71169">@LXiangchen71169</a>
 <br><a href="https://x.com/LXiangchen71169/status/2133731471458463905">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cherylmartinez-capcut-edit-changes-agreed-parts-21350141"></a>
 <a href="https://x.com/CherylMartinez/status/2135014186484744328"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135014033904332800/pu/img/itSChjNm4OOvv2Sy.jpg" width="240" alt="Skydive edits fast in CapCut, then changes parts already agreed on"></a><br>
@@ -162,6 +209,8 @@ The author shows Skydive editing her video quickly in CapCut until it starts cha
 <a href="https://x.com/CherylMartinez">@CherylMartinez</a>
 <br><a href="https://x.com/CherylMartinez/status/2135014186484744328">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rodem_ffxiv-windows-unexpected-process-install-drive-21353345"></a>
 <a href="https://x.com/Rodem_FFXIV/status/2135334537559433559"><img src="https://pbs.twimg.com/media/HaI7am6bIAApyji.jpg" width="240" alt="Windows fix: “Unexpected Skydive process” cleared by moving ChatGPT to the C: drive (ja)"></a><br>
@@ -170,6 +219,15 @@ Skydive would not open with the app installed on drive M:. Moving ChatGPT to C: 
 <sub>作者的 ChatGPT 和 Skydive 装在 M 盘时无法启动。在“已安装的应用”里把 ChatGPT 移到 C 盘并重启后恢复正常。作者注明原因尚未确定。</sub><br>
 <a href="https://x.com/Rodem_FFXIV">@Rodem_FFXIV</a>
 <br><a href="https://x.com/Rodem_FFXIV/status/2135334537559433559">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-yang_jian35501-wechat-update-fixes-exit-21357668"></a>
+<a href="https://x.com/yang_jian35501/status/2135766835878621373"><img src="https://pbs.twimg.com/media/HaPDZx6a0AAsJb8.jpg" width="240" alt="Report: WeChat for Mac 4.2.2.12 stops the Skydive forced exits (zh)"></a><br>
+<b><a href="https://x.com/yang_jian35501/status/2135766835878621373">Report: WeChat for Mac 4.2.2.12 stops the Skydive forced exits (zh)</a></b><br>
+The author updated and says screenshots work again and normal Skydive use no longer closes WeChat. This is one user's test.<br>
+<sub>作者更新后实测，截图已恢复，正常使用 Skydive 也不会触发退出。这是单个用户的测试结果。</sub><br>
+<a href="https://x.com/yang_jian35501">@yang_jian35501</a>
+<br><a href="https://x.com/yang_jian35501/status/2135766835878621373">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
@@ -270,6 +328,15 @@ A 46-second first-person explainer on how listening time counts toward usage, an
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-amped-opens-live-stream-instead-21356579"></a>
+<a href="https://x.com/Amped/status/2135657909526671610"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135657876265799680/pu/img/-DnMZwWtf75-qWAU.jpg" width="240" alt="Asked for the latest upload, Skydive opened the author's ongoing livestream"></a><br>
+<b><a href="https://x.com/Amped/status/2135657909526671610">Asked for the latest upload, Skydive opened the author's ongoing livestream</a></b><br>
+A 31-second clip in which the author tries to correct the mistake by voice without taking back control.<br>
+<sub>一段 31 秒的短片，作者尝试只用语音纠正，不收回控制权。</sub><br>
+<a href="https://x.com/Amped">@Amped</a>
+<br><a href="https://x.com/Amped/status/2135657909526671610">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-dboedger-windows-freezes-and-stuck-process-21355402"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/dboedger/status/2135540202697265598">Windows report: Skydive freezes or crashes and its process cannot be killed</a></b><br>
@@ -278,7 +345,6 @@ The author reports recurring Windows sandbox bugs that waste quota, Computer Use
 <a href="https://x.com/dboedger">@dboedger</a>
 <br><a href="https://x.com/dboedger/status/2135540202697265598">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

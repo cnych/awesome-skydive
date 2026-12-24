@@ -4,7 +4,7 @@
 
 学习辅导与无障碍。
 
-共 12 条。本页 12 条。
+共 18 条。本页 18 条。
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-sadalbert10-hands-free-model-research-21354729"></a>
+<a href="https://x.com/SadAlbert10/status/2135472946252845225"><img src="https://pbs.twimg.com/amplify_video_thumb/2135439393725042689/img/6HlAeLon0aKhzkVO.jpg" width="240" alt="免动手实时调研：Claude Opus 5.6 能否胜过 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2135472946252845225">免动手实时调研：Claude Opus 5.6 能否胜过 GPT-6.3 Astra</a></b><br>
+作者只靠说话，让 Skydive 滚动图表、切换标签页、高亮段落并核对说法。<br>
+<sub>By voice alone, the author has Skydive scroll charts, switch tabs, highlight paragraphs and check claims.</sub><br>
+<a href="https://x.com/SadAlbert10">@SadAlbert10</a>
+<br><a href="https://x.com/SadAlbert10/status/2135472946252845225">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-learn-how-gradients-work-d26cdc8a"></a>
 <a href="https://x.com/helloitsaustin/status/2132560653336670636"><img src="https://pbs.twimg.com/amplify_video_thumb/2132560515457277952/img/F4nY-5-cndO0gGZK.jpg" width="240" alt="把 Skydive 当老师，在 Figma 里学渐变"></a><br>
 <b><a href="https://x.com/helloitsaustin/status/2132560653336670636">把 Skydive 当老师，在 Figma 里学渐变</a></b><br>
@@ -84,6 +93,8 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/msjiaozhu">@msjiaozhu</a>
 <br><a href="https://x.com/msjiaozhu/status/2135313982097600809">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-the_startup_eng-ableton-tutor-and-track-organizer-21351905"></a>
 <a href="https://x.com/the_startup_eng/status/2135190573816721533"><img src="https://pbs.twimg.com/media/HaG3_KaWUAA91At.jpg" width="240" alt="把 Skydive 当作 Ableton 老师和工程整理助手"></a><br>
@@ -92,6 +103,24 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <sub>The author uses Skydive to learn Ableton and to tidy projects, such as grouping drums and chords and renaming tracks in bulk. The screenshot shows on-screen guidance over a synth.</sub><br>
 <a href="https://x.com/the_startup_eng">@the_startup_eng</a>
 <br><a href="https://x.com/the_startup_eng/status/2135190573816721533">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-cosmtrek-transformer-diagrams-excalidraw-21354165"></a>
+<a href="https://x.com/cosmtrek/status/2135416507698204880"><img src="https://pbs.twimg.com/amplify_video_thumb/2135415855982989312/img/hr8zAOLb0pxgvdhw.jpg" width="240" alt="在 Excalidraw 里画 Transformer 与 Looped Transformer 并对比"></a><br>
+<b><a href="https://x.com/cosmtrek/status/2135416507698204880">在 Excalidraw 里画 Transformer 与 Looped Transformer 并对比</a></b><br>
+Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不重要的片段。<br>
+<sub>Skydive works directly in the interface. The author says the video is not sped up; only unimportant parts were cut.</sub><br>
+<a href="https://x.com/cosmtrek">@cosmtrek</a>
+<br><a href="https://x.com/cosmtrek/status/2135416507698204880">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-anjanps5-burned-hand-evening-21357617"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/anjanps5/status/2135761772510601448">右手烫伤后，靠 Skydive 用了一整晚电脑</a></b><br>
+厨房意外烫伤右手后的亲身体验，属于无障碍使用场景。帖子没有附录屏。<br>
+<sub>A short first-hand accessibility account after a kitchen accident; no recording is attached.</sub><br>
+<a href="https://x.com/anjanps5">@anjanps5</a>
+<br><a href="https://x.com/anjanps5/status/2135761772510601448">原帖</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -121,6 +150,35 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <sub>David Dame describes opening apps across monitors, editing PowerPoint comments and moving between AI agents by voice. He calls it a huge accessibility change, and notes microphone…</sub><br>
 <a href="https://x.com/DDame">@DDame</a>
 <br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">原帖</a> · <a href="https://x.com/DDame/status/2135079762649346544">演示</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-bashtovoj-duolingo-english-lesson-21357038"></a>
+<a href="https://x.com/Bashtovoj/status/2135703801210519853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135703718062329856/img/a4KVnmlNYDZgRFZx.jpg" width="240" alt="Skydive、语音模式加多邻国，组合成互动英语课"></a><br>
+<b><a href="https://x.com/Bashtovoj/status/2135703801210519853">Skydive、语音模式加多邻国，组合成互动英语课</a></b><br>
+作者听题后用英语大声作答，同时在屏幕上观察语法规律。<br>
+<sub>The author hears each task, answers aloud in English and watches the grammar patterns on screen.</sub><br>
+<a href="https://x.com/Bashtovoj">@Bashtovoj</a>
+<br><a href="https://x.com/Bashtovoj/status/2135703801210519853">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-cosmtrek-annotates-video-live-21357840"></a>
+<a href="https://x.com/cosmtrek/status/2135784008495845747"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781036596641792/img/j8OsJ1lFbYXmc0fh.jpg" width="240" alt="一起看 Figure 的视频，Skydive 边讲解边在屏幕上标注"></a><br>
+<b><a href="https://x.com/cosmtrek/status/2135784008495845747">一起看 Figure 的视频，Skydive 边讲解边在屏幕上标注</a></b><br>
+作者观看《The Loop》时与 Skydive 实时讨论，它会解读关键内容并标注在屏幕上。<br>
+<sub>The author discusses “The Loop” with Skydive in real time while it interprets key points and marks them on screen.</sub><br>
+<a href="https://x.com/cosmtrek">@cosmtrek</a>
+<br><a href="https://x.com/cosmtrek/status/2135784008495845747">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-nickorific_nick-cerebral-palsy-windows-21358480"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">脑瘫用户谈 Skydive 与传统语音控制的差别</a></b><br>
+作者平时依赖语音控制 Windows，称 Skydive 让自己做到了以前做不到的事。但 Pro 太贵，作者担心 Plus 试用结束后无法继续使用。<br>
+<sub>The author relies on voice control on Windows and says Skydive let them do things they never could before. They worry about losing access after the Plus trial because Pro costs to…</sub><br>
+<a href="https://x.com/Nickorific_Nick">@Nickorific_Nick</a>
+<br><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">原帖</a> · 2026-12-23
 </td>
 </tr>
 </table>

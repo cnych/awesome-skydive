@@ -29,4 +29,8 @@ exclude = [
   '^https?://karozieminski\.substack\.com',
   '^https?://(www\.)?axios\.com',
   '^https?://(www\.)?androidauthority\.com',
+  # bloomberg.com returns 403 to automated checkers. The article exists;
+  # a normal fetch shows the public headline, byline and summary.
+  # Cover images on assets.bwbx.io stay in the check.
+  '^https?://(www\.)?bloomberg\.com',
 ]

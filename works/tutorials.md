@@ -4,7 +4,7 @@
 
 Tutorials and how-to guides.
 
-15 works. This page shows 15.
+19 works. This page shows 19.
 
 <table>
 <tr>
@@ -48,6 +48,15 @@ The author gave Skydive tasks such as building websites, designing thumbnails, s
 <br><a href="https://x.com/arsh_goyal/status/2132847106742460514">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-rohit4verse-iphone-how-it-works-21357603"></a>
+<a href="https://x.com/rohit4verse/status/2135760370077929628"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757169966608384/img/LYNKFQWnlIyjFCN7.jpg" width="240" alt="Skydive on an iPhone: how the open-source workaround works"></a><br>
+<b><a href="https://x.com/rohit4verse/status/2135760370077929628">Skydive on an iPhone: how the open-source workaround works</a></b><br>
+The thread demos a cab search, a flight search and a video edit by voice, then explains the local VPN loopback, the realtime session and direct app launches.<br>
+<sub>帖子演示了用语音叫车、查航班和剪视频，并解释本地 VPN 回环、实时会话和直接启动应用的原理。</sub><br>
+<a href="https://x.com/rohit4verse">@rohit4verse</a>
+<br><a href="https://x.com/rohit4verse/status/2135760370077929628">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-ask-codex-to-redraw-a-drag-gesture-a42624c4"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/Mileson07/status/2132704898563371235">Redraw request to Codex, an on-screen weather drawing, and a roundup of use cases</a></b><br>
@@ -56,6 +65,8 @@ The Chinese author says they told Skydive “this image isn't good, have Codex r
 <a href="https://x.com/Mileson07">@Mileson07</a>
 <br><a href="https://x.com/Mileson07/status/2132704898563371235">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-reed2034-skydive-9-cases-12-prompts-21342856"></a>
 <p><em>No still preview</em></p>
@@ -65,8 +76,6 @@ Chinese X Article compiling 9 practical Skydive workflows, 12 ready-to-copy prom
 <a href="https://x.com/Reed_2034">@Reed_2034</a>
 <br><a href="https://x.com/Reed_2034/status/2134285687398773153">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
 <a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="Making a six-page guide to Skydive hands-free"></a><br>
@@ -76,6 +85,17 @@ The author asked Skydive how it works and how to use it, then made a guide and t
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">Post</a> · 2026-12-14
 </td>
+<td width="33%" valign="top">
+<a id="x-yangqing_66-ten-uses-reviewed-21356337"></a>
+<a href="https://x.com/yangqing_66/status/2135633746221219979"><img src="https://pbs.twimg.com/media/HaNKsS7aIAAIxAO.jpg" width="240" alt="Ten Skydive uses picked from over 100 posts, with caveats (zh)"></a><br>
+<b><a href="https://x.com/yangqing_66/status/2135633746221219979">Ten Skydive uses picked from over 100 posts, with caveats (zh)</a></b><br>
+An X article spanning research, video, Blender and robot arms. The author states that results rely on the original posters' accounts and were not independently measured.<br>
+<sub>一篇 X 长文，涵盖调研、视频、Blender 和机械臂等用法。作者说明效果以原帖自述为准，没有独立测量。</sub><br>
+<a href="https://x.com/yangqing_66">@yangqing_66</a>
+<br><a href="https://x.com/yangqing_66/status/2135633746221219979">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="Guide: how to use ChatGPT Skydive to control your Mac"></a><br>
@@ -94,8 +114,6 @@ Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tutorial-eddie-ai-skydive-video-editing"></a>
 <a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="Using Skydive for video editing: setup, sample prompts and limits"></a><br>
@@ -105,6 +123,8 @@ A guide from Eddie AI, an editing-tool maker, with setup, safety steps and promp
 <a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
 <br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac"></a><br>
@@ -123,8 +143,6 @@ Step-by-step Chinese starter guide written after the Windows rollout: updating t
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tutorial-ainativeoperators-skydive-guide"></a>
 <a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="How to use ChatGPT Skydive: setup, costs, shortcuts and 5 starter tasks"></a><br>
@@ -134,6 +152,8 @@ Amir's guide covering what OpenAI Skydive does, plan eligibility including the f
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
 <a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="Hindi starter video: opening and using Skydive on Windows (hi)"></a><br>
@@ -152,5 +172,27 @@ A Thai-language video that sets up ChatGPT Skydive from start to finish, then tr
 <a href="https://x.com/Nitaextraai">@Nitaextraai</a>
 <br><a href="https://x.com/Nitaextraai/status/2135240073138639190">Post</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="x-gzonq1212-five-recorded-uses-21357107"></a>
+<a href="https://x.com/Gzonq1212/status/2135710763528679541"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032258088042496/img/fBj0LosrDSJmzjXs.jpg" width="240" alt="Five recorded uses, starting with a tutor that waits for you (zh)"></a><br>
+<b><a href="https://x.com/Gzonq1212/status/2135710763528679541">Five recorded uses, starting with a tutor that waits for you (zh)</a></b><br>
+The first example is a CapCut (Jianying) lesson: the author asks Skydive to hold the tutorial until they have set a keyframe, and it waits.<br>
+<sub>第一个例子是学剪映：作者让 Skydive 等自己打好关键帧再继续播放教程，它真的停下来等。</sub><br>
+<a href="https://x.com/Gzonq1212">@Gzonq1212</a>
+<br><a href="https://x.com/Gzonq1212/status/2135710763528679541">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-karan_luthra_ai-freefall-setup-and-test-21356673"></a>
+<a href="https://x.com/karan_luthra_ai/status/2135667328213766403"><img src="https://pbs.twimg.com/media/HaNihe7WIAA3uoU.jpg" width="240" alt="Freefall set up and tested: running a Skydive alternative on any model"></a><br>
+<b><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">Freefall set up and tested: running a Skydive alternative on any model</a></b><br>
+An X article covering how the open-source agent works, the author's setup, dry-run mode, provider keys and MCP tools for Claude Code or Codex.<br>
+<sub>一篇 X 长文，介绍这款开源智能体的原理、作者的安装过程、试运行模式、模型密钥，以及供 Claude Code 或 Codex 调用的 MCP 工具。</sub><br>
+<a href="https://x.com/karan_luthra_ai">@karan_luthra_ai</a>
+<br><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 生活与日常事务。
 
-共 21 条。本页 21 条。
+共 26 条。本页 26 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ OpenAI 的 Annie Ma 跟着屏幕上的教程，在 Skydive 帮助下折纸鹤。
 <br><a href="https://x.com/usutaku_channel/status/2132627904240755132">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-okyanusi23-portrait-2048-youtube-post-21357528"></a>
+<a href="https://x.com/okyanusi23/status/2135752884868264134"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135752433888268288/pu/img/bal_y5-Xe8ENMsXp.jpg" width="240" alt="三项免动手测试：画肖像、玩 2048、写 YouTube 社区帖"></a><br>
+<b><a href="https://x.com/okyanusi23/status/2135752884868264134">三项免动手测试：画肖像、玩 2048、写 YouTube 社区帖</a></b><br>
+作者在自己的 Mac 上口头下指令：Skydive 照着照片画肖像、玩 2048，并准备了一条 YouTube 社区帖子。<br>
+<sub>The author gave spoken instructions on their own Mac. Skydive drew their portrait from a photo, played 2048 and prepared a community post.</sub><br>
+<a href="https://x.com/okyanusi23">@okyanusi23</a>
+<br><a href="https://x.com/okyanusi23/status/2135752884868264134">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-choose-a-rallyfm-sound-effect-for-a-mini-golf-shot-ff0de7f6"></a>
 <a href="https://x.com/TheMoustafa_/status/2132682993068016069"><img src="https://pbs.twimg.com/amplify_video_thumb/2132682288282357760/img/YTwfNb6nS8TAw5jA.jpg" width="240" alt="两分钟合集：弹钢琴、解说高尔夫、画素描和浏览 DoorDash"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2132682993068016069">两分钟合集：弹钢琴、解说高尔夫、画素描和浏览 DoorDash</a></b><br>
@@ -55,6 +64,8 @@ OpenAI 的 Moustafa Elhadary 展示 Skydive 在两分钟内弹钢琴、解说迷
 <a href="https://x.com/TheMoustafa_">@TheMoustafa_</a>
 <br><a href="https://x.com/TheMoustafa_/status/2132682993068016069">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-placing-a-hyperliquid-order-with-skydive-then-editing-and-po-a9819328"></a>
 <a href="https://x.com/xingpt/status/2133088173723173025"><img src="https://pbs.twimg.com/amplify_video_thumb/2133086987095887873/img/_qK3gjO8Losb1G08.jpg" width="240" alt="让 Skydive 在 Hyperliquid 下单，再用语音剪辑和发帖"></a><br>
@@ -64,8 +75,6 @@ OpenAI 的 Moustafa Elhadary 展示 Skydive 在两分钟内弹钢琴、解说迷
 <a href="https://x.com/xingpt">@xingpt</a>
 <br><a href="https://x.com/xingpt/status/2133088173723173025">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-navigate-an-opera-house-seating-plan-fb7bc6a1"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2132796529081811197">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-measure-the-great-wall-in-chicken-nuggets-bb0e8538"></a>
 <a href="https://x.com/gabrielchua/status/2132633890502447170"><img src="https://pbs.twimg.com/amplify_video_thumb/2132632750243098624/img/duRvgV6WsheQdPaC.jpg" width="240" alt="维基竞速，最后用鸡块量出长城长度"></a><br>
@@ -93,8 +104,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/gabrielchua">@gabrielchua</a>
 <br><a href="https://x.com/gabrielchua/status/2132633890502447170">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-claim-a-gemini-api-credit-offer-spotted-on-x-46fb4447"></a>
 <a href="https://x.com/shupeiman/status/2133039648956154236"><img src="https://pbs.twimg.com/media/HZoTqdtbYAAYfyo.jpg" width="240" alt="约一分钟领到在 X 上看到的 Gemini API 额度"></a><br>
@@ -113,6 +122,8 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/labelmake">@labelmake</a>
 <br><a href="https://x.com/labelmake/status/2132978616900411566">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-searching-rakuten-travel-for-a-hokkaido-hotel-with-a-budget-407a254e"></a>
 <a href="https://x.com/shupeiman/status/2133132529020657844"><img src="https://pbs.twimg.com/amplify_video_thumb/2133095101538971649/img/TWA4msdvskYTU0Sp.jpg" width="240" alt="在乐天旅遊搜北海道住宿，搜索途中插话改预算"></a><br>
@@ -122,8 +133,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/shupeiman">@shupeiman</a>
 <br><a href="https://x.com/shupeiman/status/2133132529020657844">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-setting-up-a-leveraged-bitcoin-trade-on-okx-by-voice-581c628c"></a>
 <a href="https://x.com/greybtc/status/2133289771095167054"><img src="https://pbs.twimg.com/amplify_video_thumb/2133289314544975872/img/uLt0fZIAu6OSCimX.jpg" width="240" alt="用语音在 OKX 设置比特币杠杆交易"></a><br>
@@ -142,6 +151,8 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/Yuka_23_www">@Yuka_23_www</a>
 <br><a href="https://x.com/Yuka_23_www/status/2132740468375253465">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-genai_is_real-cat-insurance-claim-21353130"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/GenAI_is_real">@GenAI_is_real</a>
 <br><a href="https://x.com/GenAI_is_real/status/2135313003998597458">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-book-a-work-trip-with-a-handoff-for-verification-5209f93a"></a>
 <a href="https://x.com/yusukeohtaki/status/2132853398462681137"><img src="https://pbs.twimg.com/media/HZlpo9YaAAAXf_7.jpg" width="240" alt="安排出差：交通、住宿和租车"></a><br>
@@ -171,6 +180,8 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623111292145728">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kannada-voice-commands-understood-by-skydive-in-a-live-demo-d9f8e1e8"></a>
 <a href="https://x.com/VinodAchar985/status/2133186609940168776"><img src="https://pbs.twimg.com/amplify_video_thumb/2133186555208679424/img/dZ4kFX2b0zkTARFn.jpg" width="240" alt="现场演示中 Skydive 听懂卡纳达语指令"></a><br>
@@ -180,8 +191,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/VinodAchar985">@VinodAchar985</a>
 <br><a href="https://x.com/VinodAchar985/status/2133186609940168776">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="在客厅带孩子时免手使用 Skydive"></a><br>
@@ -201,6 +210,8 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
 <a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="换手机后，只把 Galaxy Fold 的照片搬进 Apple 照片"></a><br>
@@ -210,5 +221,44 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/dgalarza">@dgalarza</a>
 <br><a href="https://x.com/dgalarza/status/2135483073860899213">原帖</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="x-ai_life70-line-message-to-calendar-21358745"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/ai_life70/status/2135874538873172213">71 岁用户让 Skydive 把 LINE 里的改期同步到谷歌日历</a></b><br>
+纯文字的亲身体验。作者感慨，也许以后不必再记住所有电脑操作了。<br>
+<sub>A text-only first-hand account. The author suggests people may no longer need to memorise every computer operation.</sub><br>
+<a href="https://x.com/ai_life70">@ai_life70</a>
+<br><a href="https://x.com/ai_life70/status/2135874538873172213">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-jorgedreyes-camera-to-amazon-search-21358126"></a>
+<a href="https://x.com/Jorgedreyes/status/2135812690555891785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135488680575860736/img/xMJdhBivLzEPz3uU.jpg" width="240" alt="把硬盘举到摄像头前，让 Skydive 去亚马逊找同款"></a><br>
+<b><a href="https://x.com/Jorgedreyes/status/2135812690555891785">把硬盘举到摄像头前，让 Skydive 去亚马逊找同款</a></b><br>
+朋友想买存储设备，作者便把自己的硬盘给摄像头看，让 ChatGPT 去亚马逊搜索，全程没碰鼠标。<br>
+<sub>A friend needed storage, so the author held up their own drive and asked ChatGPT to look for it without using the mouse.</sub><br>
+<a href="https://x.com/Jorgedreyes">@Jorgedreyes</a>
+<br><a href="https://x.com/Jorgedreyes/status/2135812690555891785">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-renkon40-reorder-contact-lenses-21357146"></a>
+<a href="https://x.com/renkon40/status/2135714662704652698"><img src="https://pbs.twimg.com/amplify_video_thumb/2135714607818002432/img/YmjchT9iL04380Yz.jpg" width="240" alt="动口复购隐形眼镜，自动从购买记录里找同款"></a><br>
+<b><a href="https://x.com/renkon40/status/2135714662704652698">动口复购隐形眼镜，自动从购买记录里找同款</a></b><br>
+Skydive 从购买记录中找到同款商品，并填好了度数。<br>
+<sub>Skydive found the same product in the order history and filled in the prescription strength.</sub><br>
+<a href="https://x.com/renkon40">@renkon40</a>
+<br><a href="https://x.com/renkon40/status/2135714662704652698">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-trssttn-google-maps-lists-by-cuisine-21358038"></a>
+<a href="https://x.com/trssttn/status/2135803843841519727"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802322529755137/img/aIQs3T6ywN0K6Gun.jpg" width="240" alt="把 Google 地图收藏按菜系分类成清单"></a><br>
+<b><a href="https://x.com/trssttn/status/2135803843841519727">把 Google 地图收藏按菜系分类成清单</a></b><br>
+Skydive 花了约一小时逐个处理地点，补建缺少的清单，并为每个清单挑选表情符号。<br>
+<sub>Skydive went place by place for about an hour, created missing lists and picked an emoji for each.</sub><br>
+<a href="https://x.com/trssttn">@trssttn</a>
+<br><a href="https://x.com/trssttn/status/2135803843841519727">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

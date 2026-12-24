@@ -4,7 +4,7 @@
 
 Everyday life tasks.
 
-21 works. This page shows 21.
+26 works. This page shows 26.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ The Japanese creator shares an unedited video, saying AI is now faster than doin
 <br><a href="https://x.com/usutaku_channel/status/2132627904240755132">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-okyanusi23-portrait-2048-youtube-post-21357528"></a>
+<a href="https://x.com/okyanusi23/status/2135752884868264134"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135752433888268288/pu/img/bal_y5-Xe8ENMsXp.jpg" width="240" alt="Three hands-free tests: a Paint portrait, 2048 and a YouTube community post (tr)"></a><br>
+<b><a href="https://x.com/okyanusi23/status/2135752884868264134">Three hands-free tests: a Paint portrait, 2048 and a YouTube community post (tr)</a></b><br>
+The author gave spoken instructions on their own Mac. Skydive drew their portrait from a photo, played 2048 and prepared a community post.<br>
+<sub>作者在自己的 Mac 上口头下指令：Skydive 照着照片画肖像、玩 2048，并准备了一条 YouTube 社区帖子。</sub><br>
+<a href="https://x.com/okyanusi23">@okyanusi23</a>
+<br><a href="https://x.com/okyanusi23/status/2135752884868264134">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-choose-a-rallyfm-sound-effect-for-a-mini-golf-shot-ff0de7f6"></a>
 <a href="https://x.com/TheMoustafa_/status/2132682993068016069"><img src="https://pbs.twimg.com/amplify_video_thumb/2132682288282357760/img/YTwfNb6nS8TAw5jA.jpg" width="240" alt="Two-minute montage: piano, golf commentary, a sketch and DoorDash"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2132682993068016069">Two-minute montage: piano, golf commentary, a sketch and DoorDash</a></b><br>
@@ -55,6 +64,8 @@ OpenAI's Moustafa Elhadary shows Skydive playing the piano, commentating on a mi
 <a href="https://x.com/TheMoustafa_">@TheMoustafa_</a>
 <br><a href="https://x.com/TheMoustafa_/status/2132682993068016069">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-placing-a-hyperliquid-order-with-skydive-then-editing-and-po-a9819328"></a>
 <a href="https://x.com/xingpt/status/2133088173723173025"><img src="https://pbs.twimg.com/amplify_video_thumb/2133086987095887873/img/_qK3gjO8Losb1G08.jpg" width="240" alt="Placing a Hyperliquid order with Skydive, then editing and posting by voice"></a><br>
@@ -64,8 +75,6 @@ The author shows Skydive placing an order on Hyperliquid and says everything exc
 <a href="https://x.com/xingpt">@xingpt</a>
 <br><a href="https://x.com/xingpt/status/2133088173723173025">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-navigate-an-opera-house-seating-plan-fb7bc6a1"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ Federico Viticci put his MacBook in the kitchen while cooking and asked Skydive 
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2132796529081811197">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-measure-the-great-wall-in-chicken-nuggets-bb0e8538"></a>
 <a href="https://x.com/gabrielchua/status/2132633890502447170"><img src="https://pbs.twimg.com/amplify_video_thumb/2132632750243098624/img/duRvgV6WsheQdPaC.jpg" width="240" alt="Wiki racing that ends up measuring the Great Wall in chicken nuggets"></a><br>
@@ -93,8 +104,6 @@ The author plays a Wikipedia race with Skydive while thinking out loud. Along th
 <a href="https://x.com/gabrielchua">@gabrielchua</a>
 <br><a href="https://x.com/gabrielchua/status/2132633890502447170">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-claim-a-gemini-api-credit-offer-spotted-on-x-46fb4447"></a>
 <a href="https://x.com/shupeiman/status/2133039648956154236"><img src="https://pbs.twimg.com/media/HZoTqdtbYAAYfyo.jpg" width="240" alt="Claiming a Gemini API credit offer spotted on X in about a minute"></a><br>
@@ -113,6 +122,8 @@ A parent says their five-year-old used Skydive, which recognized the song the ch
 <a href="https://x.com/labelmake">@labelmake</a>
 <br><a href="https://x.com/labelmake/status/2132978616900411566">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-searching-rakuten-travel-for-a-hokkaido-hotel-with-a-budget-407a254e"></a>
 <a href="https://x.com/shupeiman/status/2133132529020657844"><img src="https://pbs.twimg.com/amplify_video_thumb/2133095101538971649/img/TWA4msdvskYTU0Sp.jpg" width="240" alt="Searching Rakuten Travel for a Hokkaido hotel, with a budget correction mid-search"></a><br>
@@ -122,8 +133,6 @@ The author asked ChatGPT to find a place to stay in Hokkaido, and says Skydive s
 <a href="https://x.com/shupeiman">@shupeiman</a>
 <br><a href="https://x.com/shupeiman/status/2133132529020657844">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-setting-up-a-leveraged-bitcoin-trade-on-okx-by-voice-581c628c"></a>
 <a href="https://x.com/greybtc/status/2133289771095167054"><img src="https://pbs.twimg.com/amplify_video_thumb/2133289314544975872/img/uLt0fZIAu6OSCimX.jpg" width="240" alt="Setting up a leveraged Bitcoin trade on OKX by voice"></a><br>
@@ -142,6 +151,8 @@ The Japanese author made a booklet for a February trip to Nagasaki with their da
 <a href="https://x.com/Yuka_23_www">@Yuka_23_www</a>
 <br><a href="https://x.com/Yuka_23_www/status/2132740468375253465">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-genai_is_real-cat-insurance-claim-21353130"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ A long first-person account: Skydive answered questions while reviewing document
 <a href="https://x.com/GenAI_is_real">@GenAI_is_real</a>
 <br><a href="https://x.com/GenAI_is_real/status/2135313003998597458">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-book-a-work-trip-with-a-handoff-for-verification-5209f93a"></a>
 <a href="https://x.com/yusukeohtaki/status/2132853398462681137"><img src="https://pbs.twimg.com/media/HZlpo9YaAAAXf_7.jpg" width="240" alt="Arranging a business trip: transport, hotel and rental car"></a><br>
@@ -171,6 +180,8 @@ In a live test, the host asked Skydive to put “UM” over their head every tim
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623111292145728">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kannada-voice-commands-understood-by-skydive-in-a-live-demo-d9f8e1e8"></a>
 <a href="https://x.com/VinodAchar985/status/2133186609940168776"><img src="https://pbs.twimg.com/amplify_video_thumb/2133186555208679424/img/dZ4kFX2b0zkTARFn.jpg" width="240" alt="Kannada voice commands understood by Skydive in a live demo"></a><br>
@@ -180,8 +191,6 @@ A clip of a live demo by @mvkaran on the @waiting4_asi channel, in which ChatGPT
 <a href="https://x.com/VinodAchar985">@VinodAchar985</a>
 <br><a href="https://x.com/VinodAchar985/status/2133186609940168776">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="Using Skydive hands-free while parenting in the living room"></a><br>
@@ -201,6 +210,8 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
 <a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="Moving only Galaxy Fold photos into Apple Photos"></a><br>
@@ -210,5 +221,44 @@ After switching phones, the author asked Skydive out loud to move just their Gal
 <a href="https://x.com/dgalarza">@dgalarza</a>
 <br><a href="https://x.com/dgalarza/status/2135483073860899213">Post</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="x-ai_life70-line-message-to-calendar-21358745"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/ai_life70/status/2135874538873172213">A 71-year-old moves a LINE schedule change into Google Calendar (ja)</a></b><br>
+A text-only first-hand account. The author suggests people may no longer need to memorise every computer operation.<br>
+<sub>纯文字的亲身体验。作者感慨，也许以后不必再记住所有电脑操作了。</sub><br>
+<a href="https://x.com/ai_life70">@ai_life70</a>
+<br><a href="https://x.com/ai_life70/status/2135874538873172213">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-jorgedreyes-camera-to-amazon-search-21358126"></a>
+<a href="https://x.com/Jorgedreyes/status/2135812690555891785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135488680575860736/img/xMJdhBivLzEPz3uU.jpg" width="240" alt="Showing a hard drive to the camera and finding it on Amazon (es)"></a><br>
+<b><a href="https://x.com/Jorgedreyes/status/2135812690555891785">Showing a hard drive to the camera and finding it on Amazon (es)</a></b><br>
+A friend needed storage, so the author held up their own drive and asked ChatGPT to look for it without using the mouse.<br>
+<sub>朋友想买存储设备，作者便把自己的硬盘给摄像头看，让 ChatGPT 去亚马逊搜索，全程没碰鼠标。</sub><br>
+<a href="https://x.com/Jorgedreyes">@Jorgedreyes</a>
+<br><a href="https://x.com/Jorgedreyes/status/2135812690555891785">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-renkon40-reorder-contact-lenses-21357146"></a>
+<a href="https://x.com/renkon40/status/2135714662704652698"><img src="https://pbs.twimg.com/amplify_video_thumb/2135714607818002432/img/YmjchT9iL04380Yz.jpg" width="240" alt="Reordering contact lenses from purchase history by voice (ja)"></a><br>
+<b><a href="https://x.com/renkon40/status/2135714662704652698">Reordering contact lenses from purchase history by voice (ja)</a></b><br>
+Skydive found the same product in the order history and filled in the prescription strength.<br>
+<sub>Skydive 从购买记录中找到同款商品，并填好了度数。</sub><br>
+<a href="https://x.com/renkon40">@renkon40</a>
+<br><a href="https://x.com/renkon40/status/2135714662704652698">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-trssttn-google-maps-lists-by-cuisine-21358038"></a>
+<a href="https://x.com/trssttn/status/2135803843841519727"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802322529755137/img/aIQs3T6ywN0K6Gun.jpg" width="240" alt="Sorting saved Google Maps places into lists by cuisine"></a><br>
+<b><a href="https://x.com/trssttn/status/2135803843841519727">Sorting saved Google Maps places into lists by cuisine</a></b><br>
+Skydive went place by place for about an hour, created missing lists and picked an emoji for each.<br>
+<sub>Skydive 花了约一小时逐个处理地点，补建缺少的清单，并为每个清单挑选表情符号。</sub><br>
+<a href="https://x.com/trssttn">@trssttn</a>
+<br><a href="https://x.com/trssttn/status/2135803843841519727">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

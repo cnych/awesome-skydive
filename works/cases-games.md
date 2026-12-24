@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-23 works. This page shows 23.
+33 works. This page shows 33.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ The author gave Skydive an app to interact in 3D around their apartment. They pl
 <br><a href="https://x.com/h4nkdog/status/2132846356817485995">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-maneetks-halo-level-hands-free-21354231"></a>
+<a href="https://x.com/maneetks/status/2135423117942280411"><img src="https://pbs.twimg.com/amplify_video_thumb/2135212855096131584/img/Tgyik3JskfMzCjmP.jpg" width="240" alt="Beating a full level of the new Halo game without touching mouse or keyboard"></a><br>
+<b><a href="https://x.com/maneetks/status/2135423117942280411">Beating a full level of the new Halo game without touching mouse or keyboard</a></b><br>
+Recorded with the Windows app. The author says Skydive cleared an entire level and they never touched the mouse or keyboard.<br>
+<sub>使用 Windows 版 Skydive 录制。作者称它打通了一整关，自己全程没碰鼠标和键盘。</sub><br>
+<a href="https://x.com/maneetks">@maneetks</a>
+<br><a href="https://x.com/maneetks/status/2135423117942280411">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-awk20000-xqc-tetris-ban-skydive-21347615"></a>
 <a href="https://x.com/Awk20000/status/2134761506667708662"><img src="https://pbs.twimg.com/amplify_video_thumb/2134761417048027136/img/JDNSrO8EWoUnl_BQ.jpg" width="240" alt="xQc talks with Skydive after getting banned in Tetris for using a bot"></a><br>
 <b><a href="https://x.com/Awk20000/status/2134761506667708662">xQc talks with Skydive after getting banned in Tetris for using a bot</a></b><br>
@@ -35,8 +46,6 @@ Viral livestream clip of xQc having a comedic heart-to-heart conversation with S
 <a href="https://x.com/Awk20000">@Awk20000</a>
 <br><a href="https://x.com/Awk20000/status/2134761506667708662">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-discussinglive-xqc-geoguessr-korea-21344352"></a>
 <a href="https://x.com/DiscussingLive/status/2134435210594771254"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435130416513024/img/R7_zSPob0bgppKdG.jpg" width="240" alt="Playing GeoGuessr live and pinning South Korea within 6.9 miles in under 15 seconds"></a><br>
@@ -55,6 +64,8 @@ The author combines silent speech with Skydive for hands-free chess and asks whe
 <a href="https://x.com/ashayathalye">@ashayathalye</a>
 <br><a href="https://x.com/ashayathalye/status/2132665799538299304">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-survive-a-creeper-blast-and-set-a-respawn-point-76ae5539"></a>
 <a href="https://x.com/MrTacticalX/status/2132605060572230111"><img src="https://pbs.twimg.com/amplify_video_thumb/2132604151351713792/img/-ugns6Zxn_vNxTl9.jpg" width="240" alt="Minecraft episode 1: crafting, a boat and a creeper blast"></a><br>
@@ -64,8 +75,6 @@ The author asks Skydive to beat Minecraft. In episode 1 it crafts quickly, gives
 <a href="https://x.com/MrTacticalX">@MrTacticalX</a>
 <br><a href="https://x.com/MrTacticalX/status/2132605060572230111">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-at-max-speed-plays-pvp-in-old-school-runescape-712d7f96"></a>
 <a href="https://x.com/bijanbowen/status/2133357867231224262"><img src="https://pbs.twimg.com/amplify_video_thumb/2133357261405700097/img/r6L1wxraLAQA1vGE.jpg" width="240" alt="Skydive at max speed plays PvP in Old School RuneScape"></a><br>
@@ -84,6 +93,8 @@ The Japanese author says they were able to operate an Android device with Skydiv
 <a href="https://x.com/riku720720">@riku720720</a>
 <br><a href="https://x.com/riku720720/status/2132655185625563298">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-starcraft-ii-against-the-computer-08b9a1c5"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Peter Yang says Skydive can beat the Easy and maybe Medium computer in StarCraft
 <a href="https://x.com/petergyang">@petergyang</a>
 <br><a href="https://x.com/petergyang/status/2132709803478905193">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-watch-which-tools-the-agent-chooses-fab22b90"></a>
 <a href="https://x.com/altryne/status/2132623104543424826"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622000107765761/pu/img/hfeTKCp6LvkHigP-.jpg" width="240" alt="Live test: asked to win at GeoGuessr, it opened Google"></a><br>
@@ -104,6 +113,17 @@ altryne shares a thread of five things found while live testing Skydive with pet
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623104543424826">Post</a> · 2026-12-14
 </td>
+<td width="33%" valign="top">
+<a id="x-neetrabbit_-learns-tutorial-hard-cpu-21356390"></a>
+<a href="https://x.com/neetrabbit_/status/2135639090427289985"><img src="https://pbs.twimg.com/amplify_video_thumb/2135638865323134976/img/pqbmdHsfh8rjzXWI.jpg" width="240" alt="Learning a game's tutorial, then losing to the hard-mode CPU (ja)"></a><br>
+<b><a href="https://x.com/neetrabbit_/status/2135639090427289985">Learning a game's tutorial, then losing to the hard-mode CPU (ja)</a></b><br>
+The author found it interesting that Skydive worked out an attack it was never taught. It kept processing materials wrongly despite rechecking the recipe, so the author scored it…<br>
+<sub>作者觉得有意思的是，它自己摸索出了没教过的攻击方式。但它反复查看配方仍加工错素材，作者判它输。</sub><br>
+<a href="https://x.com/neetrabbit_">@neetrabbit_</a>
+<br><a href="https://x.com/neetrabbit_/status/2135639090427289985">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-the-agent-through-an-endgame-8a2d0ab1"></a>
 <a href="https://x.com/rhonin/status/2132625655229739243"><img src="https://pbs.twimg.com/amplify_video_thumb/2132625613186084864/img/D_CULEpQEV-g1uAy.jpg" width="240" alt="A full chess game against Skydive, won by the human"></a><br>
@@ -121,6 +141,15 @@ Screen recording of ChatGPT Skydive playing Chess.com bot Wendy, labeled 1500. T
 <sub>ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏。片段结尾出现结果页 “You Beat Wendy! By Checkmate.”</sub><br>
 <a href="https://x.com/himanshulabs">@himanshulabs</a>
 <br><a href="https://x.com/himanshulabs/status/2135088416614441360">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-jev_chat-golden-spatula-android-21356986"></a>
+<a href="https://x.com/jev_chat/status/2135698659581043050"><img src="https://pbs.twimg.com/amplify_video_thumb/2135695902472081408/img/XXMHxCgNd5GN1_2v.jpg" width="240" alt="A full 43-minute Golden Spatula match on an Android phone, finishing second (zh)"></a><br>
+<b><a href="https://x.com/jev_chat/status/2135698659581043050">A full 43-minute Golden Spatula match on an Android phone, finishing second (zh)</a></b><br>
+The author mostly gave spoken directions and stepped in twice. They list weak spots: missing dropped orbs, not knowing units and items, not scouting opponents, and losing the shar…<br>
+<sub>作者基本只动嘴，中途上手两次。帖子列出了不足：不会主动捡掉落的绿球、不熟悉英雄和装备、不分析对手阵容，选秀时也抢不到想要的英雄。</sub><br>
+<a href="https://x.com/jev_chat">@jev_chat</a>
+<br><a href="https://x.com/jev_chat/status/2135698659581043050">Post</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -143,6 +172,26 @@ The author told Skydive to complete the Drawfare tutorial to learn the rules, th
 <br><a href="https://x.com/emberinho/status/2135404181536317822">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="x-gavinraydev-tarkov-stash-sorting-21358605"></a>
+<a href="https://x.com/GavinRayDev/status/2135860507789889671"><img src="https://pbs.twimg.com/amplify_video_thumb/2135860468472557568/img/Z77Uocen-u9Musi7.jpg" width="240" alt="Sorting a messy Escape from Tarkov stash"></a><br>
+<b><a href="https://x.com/GavinRayDev/status/2135860507789889671">Sorting a messy Escape from Tarkov stash</a></b><br>
+The author hands inventory tidying in the game to Skydive and shares a one-minute recording.<br>
+<sub>作者把游戏内的仓库整理交给 Skydive，并附上一分钟录屏。</sub><br>
+<a href="https://x.com/GavinRayDev">@GavinRayDev</a>
+<br><a href="https://x.com/GavinRayDev/status/2135860507789889671">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-mathieuhq-brotato-dodging-and-edit-21357345"></a>
+<a href="https://x.com/mathieuhq/status/2135734581810602127"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135734224111943680/pu/img/OGZYHZuhVVfL2P75.jpg" width="240" alt="Dodging bullets in Brotato, then editing the recap itself (fr)"></a><br>
+<b><a href="https://x.com/mathieuhq/status/2135734581810602127">Dodging bullets in Brotato, then editing the recap itself (fr)</a></b><br>
+The author says they saw no latency through the run, and that Skydive recorded the session and edited it with subtitles explaining its choices.<br>
+<sub>作者称整局看不出延迟，并说录屏、剪辑和解释决策的字幕都由 Skydive 完成。</sub><br>
+<a href="https://x.com/mathieuhq">@mathieuhq</a>
+<br><a href="https://x.com/mathieuhq/status/2135734581810602127">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="Othello against game AI, then cropping and AirDropping the result"></a><br>
 <b><a href="https://x.com/dnk115wtk/status/2132735128762036677">Othello against game AI, then cropping and AirDropping the result</a></b><br>
@@ -151,8 +200,6 @@ The Japanese author had Skydive play Othello against a game AI: it beat the inte
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="Playing Clash Royale by voice via iPhone Mirroring on Mac"></a><br>
@@ -162,6 +209,8 @@ Mirrors an iPhone to a Mac and calls out plays by voice while ChatGPT Skydive dr
 <a href="https://x.com/huddyliuuu">@huddyliuuu</a>
 <br><a href="https://x.com/huddyliuuu/status/2133448695282532840">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yazgan-pes-2013-match-21344371"></a>
 <a href="https://x.com/yazgan_emi83460/status/2134437161369813000"><img src="https://pbs.twimg.com/amplify_video_thumb/2134435791275225088/img/VcwgU2hCqUIOJmvS.jpg" width="240" alt="Playing PES 2013 against the Real Madrid AI bot with ChatGPT Skydive"></a><br>
@@ -179,6 +228,15 @@ Chinese Windows Skydive gameplay clip showing Skydive playing a custom League of
 <sub>中文 Windows 版 Skydive 游戏实测：开启《英雄联盟》自定义人机对局，展示 Skydive 在己方辅助挂机的情况下实时走位与对线操作。</sub><br>
 <a href="https://x.com/L98808Lju">@L98808Lju</a>
 <br><a href="https://x.com/L98808Lju/status/2134456346561118440">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-limio67637193-tft-full-match-21358730"></a>
+<a href="https://x.com/limio67637193/status/2135873093339947016"><img src="https://pbs.twimg.com/amplify_video_thumb/2135841373744238592/img/MF-Lw3qezWBoRpcN.jpg" width="240" alt="Skydive plays a complete Teamfight Tactics match by itself (zh)"></a><br>
+<b><a href="https://x.com/limio67637193/status/2135873093339947016">Skydive plays a complete Teamfight Tactics match by itself (zh)</a></b><br>
+It buys units, rerolls, combines items and adjusts the line-up while the author only records. The author plays down the final placing but was still surprised.<br>
+<sub>买牌、D 牌、合装备、调整阵容都由它操作，作者只负责录屏。作者说最后“混了个老六”。</sub><br>
+<a href="https://x.com/limio67637193">@limio67637193</a>
+<br><a href="https://x.com/limio67637193/status/2135873093339947016">Post</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -229,6 +287,43 @@ A four-and-a-half-minute recording of what happened when the author told ChatGPT
 <a href="https://x.com/v_shal_">@v_shal_</a>
 <br><a href="https://x.com/v_shal_/status/2135299403372253227">Post</a> · 2026-12-22
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-wingenieur-red-alert-remastered-loses-21354032"></a>
+<a href="https://x.com/WIngenieur/status/2135403211271921804"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135402988038443008/pu/img/Vk0uR2JKwSQhjwjs.jpg" width="240" alt="Red Alert Remastered: Skydive loses to the game's built-in hard AI (de)"></a><br>
+<b><a href="https://x.com/WIngenieur/status/2135403211271921804">Red Alert Remastered: Skydive loses to the game's built-in hard AI (de)</a></b><br>
+An eight-minute video of Skydive playing C&amp;C Red Alert Remastered. Even with tips from the author, the original AI won on hard.<br>
+<sub>一段八分钟的视频，记录 Skydive 玩《命令与征服：红色警戒》重制版。即使作者给了提示，困难难度下仍是老 AI 获胜。</sub><br>
+<a href="https://x.com/WIngenieur">@WIngenieur</a>
+<br><a href="https://x.com/WIngenieur/status/2135403211271921804">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-phl971161015772-kerbal-flight-21357861"></a>
+<a href="https://x.com/PHL971161015772/status/2135786102036504807"><img src="https://pbs.twimg.com/amplify_video_thumb/2135784106537398272/img/Vt6WiAn3IZ86RDJT.jpg" width="240" alt="Piloting an aircraft in Kerbal Space Program for 18 minutes (zh)"></a><br>
+<b><a href="https://x.com/PHL971161015772/status/2135786102036504807">Piloting an aircraft in Kerbal Space Program for 18 minutes (zh)</a></b><br>
+A long recording of Skydive flying in Kerbal Space Program. The title says 18 minutes used about 2% of quota; the author also mentions very high VPN latency.<br>
+<sub>Skydive 在《坎巴拉太空计划》中驾驶飞机的长录屏。标题称 18 分钟约消耗 2% 额度，作者还提到 VPN 延迟很高。</sub><br>
+<a href="https://x.com/PHL971161015772">@PHL971161015772</a>
+<br><a href="https://x.com/PHL971161015772/status/2135786102036504807">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-rudraksh_j08-dota2-invoker-refresher-21358692"></a>
+<a href="https://x.com/rudraksh_j08/status/2135869228221628709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135868742902927360/img/3AZPvZJDri9Off0D.jpg" width="240" alt="Trying the Invoker Refresher combo in Dota 2"></a><br>
+<b><a href="https://x.com/rudraksh_j08/status/2135869228221628709">Trying the Invoker Refresher combo in Dota 2</a></b><br>
+A 12-second clip. The author says Skydive landed the combo despite a low frame rate.<br>
+<sub>一段 12 秒的短片。作者称尽管帧率不高，Skydive 还是打出了这套连招。</sub><br>
+<a href="https://x.com/rudraksh_j08">@rudraksh_j08</a>
+<br><a href="https://x.com/rudraksh_j08/status/2135869228221628709">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-xiaohuanhmao-path-of-exile-vs-fps-21355933"></a>
+<a href="https://x.com/xiaohuanhmao/status/2135593393107742786"><img src="https://pbs.twimg.com/amplify_video_thumb/2135592592268255232/img/KzlMjZCt6OTN6tsQ.jpg" width="240" alt="Works in Path of Exile, but cannot turn the camera in most FPS games tested (zh)"></a><br>
+<b><a href="https://x.com/xiaohuanhmao/status/2135593393107742786">Works in Path of Exile, but cannot turn the camera in most FPS games tested (zh)</a></b><br>
+The author suspects Skydive sends absolute mouse positions while FPS games read relative movement, which would explain why loot-driven action RPGs work better.<br>
+<sub>作者推测 Skydive 控制的是鼠标绝对坐标，而 FPS 读取相对位移，所以测试的 FPS 大多无法转动视角，刷宝类游戏则没有这个问题。</sub><br>
+<a href="https://x.com/xiaohuanhmao">@xiaohuanhmao</a>
+<br><a href="https://x.com/xiaohuanhmao/status/2135593393107742786">Post</a> · 2026-12-23
+</td>
 </tr>
 </table>

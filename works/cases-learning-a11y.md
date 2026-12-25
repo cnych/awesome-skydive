@@ -4,7 +4,7 @@
 
 Learning support and accessibility.
 
-18 works. This page shows 18.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ A short first-hand accessibility account after a kitchen accident; no recording 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-cq1035344-learning-midjourney-21357997"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/cq1035344/status/2135799764000383432">Learning Midjourney step by step, then turning it into a guide (zh/en)</a></b><br>
+The author says Skydive taught them the tool and then wrote the beginner's article they link to.<br>
+<sub>作者称 Skydive 一步步教会了自己使用 Midjourney，随后又写出了帖子里附的新手文章。</sub><br>
+<a href="https://x.com/cq1035344">@cq1035344</a>
+<br><a href="https://x.com/cq1035344/status/2135799764000383432">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-adapt-a-school-commute-lesson-for-three-age-groups-51541554"></a>
 <a href="https://x.com/lnest_p/status/2132653494448631857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132653381068189696/img/UkaVs7xkUADJJtDI.jpg" width="240" alt="Making school safety videos for three elementary grade bands"></a><br>
 <b><a href="https://x.com/lnest_p/status/2132653494448631857">Making school safety videos for three elementary grade bands</a></b><br>
@@ -142,6 +151,8 @@ The author had Astra build a photo and video culling app, then asked Skydive for
 <a href="https://x.com/aurelcorp">@aurelcorp</a>
 <br><a href="https://x.com/aurelcorp/status/2132885825163780182">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="case-david-dame-voice-user-windows"></a>
 <a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc"><img src="https://media.licdn.com/dms/image/v2/D5612AQH41IQ6QWtU7w/article-cover_image-shrink_720_1280/B56aKZ0xnbKgAQ-/0/1797877083947?e=2147483647&amp;v=beta&amp;t=LNPwkOo_dD9WHv_AFeBYPHOpRw51xBKdcZoT1woGT40" width="240" alt="A 20-year voice user on Skydive for Windows: from commands to intent"></a><br>
@@ -151,8 +162,6 @@ David Dame describes opening apps across monitors, editing PowerPoint comments a
 <a href="https://x.com/DDame">@DDame</a>
 <br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">Post</a> · <a href="https://x.com/DDame/status/2135079762649346544">Demo</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bashtovoj-duolingo-english-lesson-21357038"></a>
 <a href="https://x.com/Bashtovoj/status/2135703801210519853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135703718062329856/img/a4KVnmlNYDZgRFZx.jpg" width="240" alt="An interactive English lesson with Skydive, voice mode and Duolingo (de)"></a><br>
@@ -171,6 +180,8 @@ The author discusses “The Loop” with Skydive in real time while it interpret
 <a href="https://x.com/cosmtrek">@cosmtrek</a>
 <br><a href="https://x.com/cosmtrek/status/2135784008495845747">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-nickorific_nick-cerebral-palsy-windows-21358480"></a>
 <p><em>No still preview</em></p>
@@ -180,5 +191,36 @@ The author relies on voice control on Windows and says Skydive let them do thing
 <a href="https://x.com/Nickorific_Nick">@Nickorific_Nick</a>
 <br><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">Post</a> · 2026-12-23
 </td>
+<td width="33%" valign="top">
+<a id="x-A_Leishmann-buying-bitcoin-river-21362348"></a>
+<a href="https://x.com/A_Leishmann/status/2136234835392041396"><img src="https://pbs.twimg.com/amplify_video_thumb/2136234174377795584/img/td2Q8h8aXr5DhPHq.jpg" width="240" alt="Buying Bitcoin on River, seen as an accessibility gain"></a><br>
+<b><a href="https://x.com/A_Leishmann/status/2136234835392041396">Buying Bitcoin on River, seen as an accessibility gain</a></b><br>
+The 108-second video shows the purchase. The author calls it a game changer for computer accessibility.<br>
+<sub>这段 108 秒的视频展示了购买过程，作者认为它会大大改善电脑的无障碍使用。</sub><br>
+<a href="https://x.com/A_Leishmann">@A_Leishmann</a>
+<br><a href="https://x.com/A_Leishmann/status/2136234835392041396">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-Salmankarbasi-persian-medical-and-route-21358967"></a>
+<a href="https://x.com/Salmankarbasi/status/2135896759192945034"><img src="https://pbs.twimg.com/amplify_video_thumb/2135895382391746560/img/g4bQyncP9rWGUp7T.jpg" width="240" alt="Speaking Persian to handle medical results, an appointment and a route (fa/en)"></a><br>
+<b><a href="https://x.com/Salmankarbasi/status/2135896759192945034">Speaking Persian to handle medical results, an appointment and a route (fa/en)</a></b><br>
+The author says Skydive explained the results, helped with the doctor's appointment and worked out when to leave, all in Persian.<br>
+<sub>作者称全程只说波斯语，Skydive 就解释了医疗结果、协助预约医生，还查好了路线和出发时间。</sub><br>
+<a href="https://x.com/Salmankarbasi">@Salmankarbasi</a>
+<br><a href="https://x.com/Salmankarbasi/status/2135896759192945034">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-boilingKai-street-fighter-stream-translation-21361112"></a>
+<a href="https://x.com/boilingKai/status/2136111292712898634"><img src="https://pbs.twimg.com/amplify_video_thumb/2136110989829668864/img/Wt5Gm_CXBrUqxZ3x.jpg" width="240" alt="Live translation of a Japanese Street Fighter 6 stream (zh)"></a><br>
+<b><a href="https://x.com/boilingKai/status/2136111292712898634">Live translation of a Japanese Street Fighter 6 stream (zh)</a></b><br>
+Skydive turned the streamer's speech and chat into Chinese. When the author spoke, it translated the message into Japanese and sent it to the chat.<br>
+<sub>Skydive 把主播的话和弹幕实时译成中文。作者想聊天时直接开口，它会翻成日语发到直播间。</sub><br>
+<a href="https://x.com/boilingKai">@boilingKai</a>
+<br><a href="https://x.com/boilingKai/status/2136111292712898634">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

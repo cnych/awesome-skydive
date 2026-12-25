@@ -4,7 +4,7 @@
 
 机器人、仿真与硬件相关演示。
 
-共 26 条。本页 26 条。
+共 27 条。本页 27 条。
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-IJ_Apps-goalie-53-of-62-saves-21361533"></a>
+<a href="https://x.com/IJ_Apps/status/2136153324244135960"><img src="https://pbs.twimg.com/amplify_video_thumb/2136149645977923585/img/Di_v3776XAOqvSsU.jpg" width="240" alt="实时当守门员，62 次射门扑出 53 次"></a><br>
+<b><a href="https://x.com/IJ_Apps/status/2136153324244135960">实时当守门员，62 次射门扑出 53 次</a></b><br>
+作者称在约八分钟内扑救成功率为 85.5%，并把它看作通用模型实时控制机器人的一次尝试。视频为原速播放。<br>
+<sub>The author reports an 85.5% save rate over about eight minutes and frames it as a test of general-purpose models for real-time robot control. The video runs at 1x speed.</sub><br>
+<a href="https://x.com/IJ_Apps">@IJ_Apps</a>
+<br><a href="https://x.com/IJ_Apps/status/2136153324244135960">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-steering-voxel-to-sort-trash-through-an-office-camera-f4906e3c"></a>
 <a href="https://x.com/make_robot_go/status/2133093693548539976"><img src="https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR.jpg" width="240" alt="通过办公室监控画面操控 Voxel 机器人分拣垃圾"></a><br>
 <b><a href="https://x.com/make_robot_go/status/2133093693548539976">通过办公室监控画面操控 Voxel 机器人分拣垃圾</a></b><br>
@@ -143,6 +152,8 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <br><a href="https://x.com/seeedstudio/status/2135012427896910042">原帖</a> · 2026-12-21
 <details><summary>提示词</summary><p>Put the red fruit in the yellow basket.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ryanrahman360-taku-dj-isaac-sim-21344313"></a>
 <a href="https://x.com/ryanrahman360/status/2134431346173100149"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412317504757760/img/QVPMWZexhQlmg1q2.jpg" width="240" alt="单条提示词驱动 Skydive 在 NVIDIA Isaac Sim 中让 Taku 机器人打碟"></a><br>
@@ -152,8 +163,6 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <a href="https://x.com/ryanrahman360">@ryanrahman360</a>
 <br><a href="https://x.com/ryanrahman360/status/2134431346173100149">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-operates-a-physical-arm-through-a-browser-90655bdb"></a>
 <a href="https://x.com/coksi_pella/status/2133070779948700012"><img src="https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6.jpg" width="240" alt="通过浏览器控制真实机械臂"></a><br>
@@ -172,6 +181,8 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="两条仿真机械臂在钢琴上弹《乡村路带我回家》"></a><br>
@@ -181,8 +192,6 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <a href="https://x.com/huxiao93612565">@huxiao93612565</a>
 <br><a href="https://x.com/huxiao93612565/status/2132895861688488004">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-teleoperate-a-wheeled-quadruped-outdoors-2cbb083a"></a>
 <a href="https://x.com/taylorhou/status/2132929720824041853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132929400169504768/img/K9iORIg-v8i66fK5.jpg" width="240" alt="在户外遥操轮式四足机器人"></a><br>
@@ -201,6 +210,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2132888993708818762">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skydive-steers-a-simulated-gripper-to-sort-colored-blocks-db9054c8"></a>
 <a href="https://x.com/shw1nm/status/2133056982315946185"><img src="https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a.jpg" width="240" alt="在自建模拟器中把黄色积木放进收纳箱"></a><br>
@@ -210,8 +221,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-_ankurdeka_-robot-dog-manual-and-astra-21356412"></a>
 <a href="https://x.com/_ankurdeka_/status/2135641251110359327"><img src="https://pbs.twimg.com/amplify_video_thumb/2135641217606340608/img/ko3pf9OsmeFQFd6v.jpg" width="240" alt="一边和 Astra 对话、一边读说明书，帮作者玩机器狗"></a><br>
@@ -230,6 +239,8 @@ Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说�
 <a href="https://github.com/619lyz">@619lyz</a>
 <br><a href="https://github.com/619lyz/skydive-in-robotics">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive2robot"></a>
 <p><em>无静帧预览</em></p>
@@ -239,8 +250,6 @@ Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说�
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="case-junha-lee-dexjoco-robot-hand"></a>
 <a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive 通过图形界面操控仿真灵巧手"></a><br>
@@ -259,6 +268,5 @@ Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓
 <a href="https://x.com/tanukichi13783">@tanukichi13783</a>
 <br><a href="https://x.com/tanukichi13783/status/2135715845787795822">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

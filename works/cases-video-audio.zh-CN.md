@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 40 条。本页 40 条。
+共 52 条。本页 52 条。
 
 <table>
 <tr>
@@ -183,6 +183,15 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-cheneypiano-kayak-expedition-edit-15-hours-21361616"></a>
+<a href="https://x.com/cheneypiano/status/2136161649811664931"><img src="https://pbs.twimg.com/amplify_video_thumb/2136160293583728640/img/S7FtoxKSLRr91hhl.jpg" width="240" alt="Skydive 花约 15 小时剪完一部 30 分钟的皮划艇影片"></a><br>
+<b><a href="https://x.com/cheneypiano/status/2136161649811664931">Skydive 花约 15 小时剪完一部 30 分钟的皮划艇影片</a></b><br>
+作者估计自己只花了约 90 分钟下指令，最后手动微调约五分钟。作者承认全手工剪辑或许更好，但这个结果已经够用。<br>
+<sub>The author estimates 90 minutes of their own time giving directions and about five minutes of manual fixes at the end. They say a fully manual edit might be better, but this was g…</sub><br>
+<a href="https://x.com/cheneypiano">@cheneypiano</a>
+<br><a href="https://x.com/cheneypiano/status/2136161649811664931">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-transcribe-a-song-playing-through-speakers-b16246b4"></a>
 <a href="https://x.com/EnJoyTohsan/status/2132748478942228873"><img src="https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg" width="240" alt="转写扬声器里播放的歌曲歌词"></a><br>
 <b><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">转写扬声器里播放的歌曲歌词</a></b><br>
@@ -200,6 +209,17 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <a href="https://x.com/gheeunit">@gheeunit</a>
 <br><a href="https://x.com/gheeunit/status/2132590886454501603">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-yogo_escentier-daw-app-testing-21361453"></a>
+<a href="https://x.com/yogo_escentier/status/2136145391737606648"><img src="https://pbs.twimg.com/amplify_video_thumb/2136145342685126656/img/_rMg6jFNoDRpJGMS.jpg" width="240" alt="让 Skydive 在真实 DAW 里测试音频工具"></a><br>
+<b><a href="https://x.com/yogo_escentier/status/2136145391737606648">让 Skydive 在真实 DAW 里测试音频工具</a></b><br>
+Skydive 在 DAW 中检查 Suara 的运行情况，作者在旁边看着，只有需要用耳朵判断时才被叫来。<br>
+<sub>Skydive checks how the author's Suara behaves in a DAW. The author watches and is called on only when something needs a human ear.</sub><br>
+<a href="https://x.com/yogo_escentier">@yogo_escentier</a>
+<br><a href="https://x.com/yogo_escentier/status/2136145391737606648">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="x-nihonyanagi_ryo-logic-pro-mix-notes-21356594"></a>
 <a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814"><img src="https://pbs.twimg.com/amplify_video_thumb/2135659359384584192/img/k0hT6tl-DROg7s6b.jpg" width="240" alt="边听边提混音意见，让 AI 在 Logic Pro 里做歌"></a><br>
@@ -209,8 +229,6 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <a href="https://x.com/nihonyanagi_ryo">@nihonyanagi_ryo</a>
 <br><a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="打开 Ableton Live 并开始做一首曲子"></a><br>
@@ -219,6 +237,17 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <sub>The author had Skydive open Ableton Live and start creating a track.</sub><br>
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">原帖</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-_jatinagarwal-dj-set-84-seconds-21361143"></a>
+<a href="https://x.com/_jatinagarwal/status/2136114304810463439"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114253413380096/img/JxK8YfuDw95GcxVE.jpg" width="240" alt="让 Skydive 打碟"></a><br>
+<b><a href="https://x.com/_jatinagarwal/status/2136114304810463439">让 Skydive 打碟</a></b><br>
+一段 84 秒的打碟视频，作者对 Skydive 的表现评价很高。<br>
+<sub>An 84-second clip of Skydive at the decks. The author rates its DJing highly.</sub><br>
+<a href="https://x.com/_jatinagarwal">@_jatinagarwal</a>
+<br><a href="https://x.com/_jatinagarwal/status/2136114304810463439">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-prepare-a-video-upload-a7ac071b"></a>
@@ -241,6 +270,15 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-thelastgrammer-seedance-benchmark-report-21362701"></a>
+<a href="https://x.com/thelastgrammer/status/2136270168158584840"><img src="https://pbs.twimg.com/amplify_video_thumb/2136269726296989696/img/QAO9x2JB6N26O5JG.jpg" width="240" alt="对比 Seedance 2.5 与 2.6，并写出评测报告"></a><br>
+<b><a href="https://x.com/thelastgrammer/status/2136270168158584840">对比 Seedance 2.5 与 2.6，并写出评测报告</a></b><br>
+Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者拿到了测试场景、角色设定图和一份更看好 2.6 的报告。<br>
+<sub>Skydive used GPT-6.3 for research and OpenArt for generation. After 20 minutes the author had test scenes, character sheets and a report favoring 2.6.</sub><br>
+<a href="https://x.com/thelastgrammer">@thelastgrammer</a>
+<br><a href="https://x.com/thelastgrammer/status/2136270168158584840">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="弹虚拟钢琴，被打断后加快速度"></a><br>
 <b><a href="https://x.com/altryne/status/2132623118292443409">弹虚拟钢琴，被打断后加快速度</a></b><br>
@@ -258,6 +296,8 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="在 DaVinci Resolve 中剪辑、调色并导出 iPhone Apple Log 素材"></a><br>
@@ -267,8 +307,6 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <a href="https://x.com/toecheese">@toecheese</a>
 <br><a href="https://x.com/toecheese/status/2132756397737853277">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-installing-apps-recording-joining-and-masking-a-video-by-voi-a3a97cb9"></a>
 <a href="https://x.com/88_habit/status/2133336654140277204"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332868835536896/img/fzlxN_ytSfODEcmu.jpg" width="240" alt="用语音安装应用、录屏、合并视频并打马赛克"></a><br>
@@ -287,6 +325,8 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
 <br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jbdamask-demo-video-three-minutes-21355247"></a>
 <a href="https://x.com/jbdamask/status/2135524744489492501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135524414171095040/img/6dec0SfhFZA3BgF9.jpg" width="240" alt="约三分钟做出一条演示视频"></a><br>
@@ -295,6 +335,24 @@ Skydive 负责主要操作。作者在回复中列出其他工具：Suno、Grok 
 <sub>The author says Skydive did the walkthrough, the edit and the music in Suno, and warns of a coming flood of AI demo videos.</sub><br>
 <a href="https://x.com/jbdamask">@jbdamask</a>
 <br><a href="https://x.com/jbdamask/status/2135524744489492501">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-Sudhanshu_gtm-garageband-kal-ho-naa-ho-21359236"></a>
+<a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941"><img src="https://pbs.twimg.com/amplify_video_thumb/2135923278883758080/img/7Tc5cFNEEAo3gtLe.jpg" width="240" alt="查到音符后，在 GarageBand 里弹《Kal Ho Naa Ho》"></a><br>
+<b><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">查到音符后，在 GarageBand 里弹《Kal Ho Naa Ho》</a></b><br>
+Skydive 先搜索钢琴音符，再开始弹奏。作者觉得它将来也许能当音乐老师。<br>
+<sub>Skydive searched for the piano notes before playing. The author can imagine it as a music teacher.</sub><br>
+<a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
+<br><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-muto404-merry-christmas-mr-lawrence-21360461"></a>
+<a href="https://x.com/muto404/status/2136046180601864486"><img src="https://pbs.twimg.com/amplify_video_thumb/2136046061537951744/img/TNZS4GT4j3Pa8D-c.jpg" width="240" alt="弹《圣诞快乐，劳伦斯先生》，边弹边切屏看谱"></a><br>
+<b><a href="https://x.com/muto404/status/2136046180601864486">弹《圣诞快乐，劳伦斯先生》，边弹边切屏看谱</a></b><br>
+它总是忘谱，弹几句就要切屏看看谱子，再回来接着弹。<br>
+<sub>It plays a few phrases, forgets the notes, switches windows to look at the score and carries on.</sub><br>
+<a href="https://x.com/muto404">@muto404</a>
+<br><a href="https://x.com/muto404/status/2136046180601864486">原帖</a> · 2026-12-24
 </td>
 </tr>
 <tr>
@@ -393,6 +451,64 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <sub>The author credits GPT-6.3 Astra plus Skydive with getting the mixer, multicam and audio working after months of trying.</sub><br>
 <a href="https://x.com/tim_teaches">@tim_teaches</a>
 <br><a href="https://x.com/tim_teaches/status/2135859704307892442">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-HarutaGenAI-thirty-second-commercial-21359344"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/HarutaGenAI/status/2135934489113313567">只靠声音做出一支 30 秒广告</a></b><br>
+从用 Higgsfield 和 Seedance 2.6 生成视频，到在 Premiere 和 After Effects 里剪辑，作者全程没碰键鼠。完整视频在 YouTube。<br>
+<sub>The author went from Higgsfield and Seedance 2.6 generation to Premiere and After Effects editing without mouse or keyboard. The full video is on YouTube.</sub><br>
+<a href="https://x.com/HarutaGenAI">@HarutaGenAI</a>
+<br><a href="https://x.com/HarutaGenAI/status/2135934489113313567">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-StudioDrew317-pro-tools-session-21359644"></a>
+<a href="https://x.com/StudioDrew317/status/2135964493666828715"><img src="https://pbs.twimg.com/amplify_video_thumb/2135964450909749248/img/RDIzWHSyYBtCHdnk.jpg" width="240" alt="第一次尝试就跑通 Pro Tools 工程"></a><br>
+<b><a href="https://x.com/StudioDrew317/status/2135964493666828715">第一次尝试就跑通 Pro Tools 工程</a></b><br>
+作者称它第一次就能操作 Pro Tools 工程，虽然还不完美，但趋势已经很明显。<br>
+<sub>The author, who posts as a studio, says it is not perfect yet but sees where things are heading.</sub><br>
+<a href="https://x.com/StudioDrew317">@StudioDrew317</a>
+<br><a href="https://x.com/StudioDrew317/status/2135964493666828715">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-YikangLuo13640-annotation-tool-and-editing-21359378"></a>
+<a href="https://x.com/YikangLuo13640/status/2135937869126807967"><img src="https://pbs.twimg.com/amplify_video_thumb/2135937505551618048/img/EQo2OijX2b8Ma37_.jpg" width="240" alt="自制视频标注工具，再让 Skydive 标注和剪辑"></a><br>
+<b><a href="https://x.com/YikangLuo13640/status/2135937869126807967">自制视频标注工具，再让 Skydive 标注和剪辑</a></b><br>
+作者先用 vibe coding 做了一个视频标注工作台，再让 Skydive 在里面完成标注和剪辑。<br>
+<sub>The author vibe-coded a video annotation workbench and then used Skydive to do the labeling and editing in it.</sub><br>
+<a href="https://x.com/YikangLuo13640">@YikangLuo13640</a>
+<br><a href="https://x.com/YikangLuo13640/status/2135937869126807967">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-levyviktorr-fl-studio-electronic-track-21362301"></a>
+<a href="https://x.com/levyviktorr/status/2136230194734383329"><img src="https://pbs.twimg.com/amplify_video_thumb/2136230153067851776/img/WqZMjGn9cTHtFSLv.jpg" width="240" alt="只用 Skydive 在 FL Studio 里做出一首电子乐"></a><br>
+<b><a href="https://x.com/levyviktorr/status/2136230194734383329">只用 Skydive 在 FL Studio 里做出一首电子乐</a></b><br>
+一段两分钟的视频，作者称整首曲子只靠 Skydive 完成。<br>
+<sub>A two-minute video of the result. The author says nothing else was used to make the track.</sub><br>
+<a href="https://x.com/levyviktorr">@levyviktorr</a>
+<br><a href="https://x.com/levyviktorr/status/2136230194734383329">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-rocky_hua_here-self-recorded-and-edited-21359032"></a>
+<a href="https://x.com/rocky_hua_here/status/2135903293645693011"><img src="https://pbs.twimg.com/media/HaORUnfakAE2qxo.jpg" width="240" alt="让 Astra 调用 Skydive 跑任务、录屏，再自己剪成片"></a><br>
+<b><a href="https://x.com/rocky_hua_here/status/2135903293645693011">让 Astra 调用 Skydive 跑任务、录屏，再自己剪成片</a></b><br>
+作者介绍了一套流程：跑任务、全程录屏、剪辑成片，再发到各个平台。<br>
+<sub>The author describes a workflow in which the finished videos are also published to several platforms.</sub><br>
+<a href="https://x.com/rocky_hua_here">@rocky_hua_here</a>
+<br><a href="https://x.com/rocky_hua_here/status/2135903293645693011">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-selfprompting-video-made-during-soccer-match-21361897"></a>
+<a href="https://x.com/selfprompting/status/2136189747815227829"><img src="https://pbs.twimg.com/amplify_video_thumb/2136189171836534784/img/aU_ABaLpnND5bHiP.jpg" width="240" alt="作者去看球赛，Skydive 把视频做完了"></a><br>
+<b><a href="https://x.com/selfprompting/status/2136189747815227829">作者去看球赛，Skydive 把视频做完了</a></b><br>
+它在各类订阅服务、网页和本地应用之间切换，生成素材、剪辑、检查，中途也会找作者确认。<br>
+<sub>It worked across subscriptions, the web and installed apps to generate assets, edit and review, checking in with the author along the way.</sub><br>
+<a href="https://x.com/selfprompting">@selfprompting</a>
+<br><a href="https://x.com/selfprompting/status/2136189747815227829">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

@@ -4,7 +4,7 @@
 
 开发、调试与测试。
 
-共 25 条。本页 25 条。
+共 34 条。本页 34 条。
 
 <table>
 <tr>
@@ -38,6 +38,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-ianlapham-fomo-feature-walkthrough-21362218"></a>
+<a href="https://x.com/ianlapham/status/2136221810878447978"><img src="https://pbs.twimg.com/amplify_video_thumb/2136218735258075136/img/xohvKQF2t3HPngEv.jpg" width="240" alt="让 Skydive 演示 fomo 应用的新功能"></a><br>
+<b><a href="https://x.com/ianlapham/status/2136221810878447978">让 Skydive 演示 fomo 应用的新功能</a></b><br>
+演示 fomo 应用的新功能：图表分析、止盈止损表单、部分触发、TWAP 和图表分享。视频里能看到 fomo 的交易界面和 Skydive 控制条。这是发帖者的产品演示，不是交易建议。<br>
+<sub>A walkthrough of new features in the fomo app: chart analysis, stop-loss and take-profit forms, partial triggers, TWAPs and sharing charts. The clip shows the fomo trading screens…</sub><br>
+<a href="https://x.com/ianlapham">@ianlapham</a>
+<br><a href="https://x.com/ianlapham/status/2136221810878447978">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-marouane53-codex-skill-skydive-delegation-21345558"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/marouane53/status/2134555866313736405">为 Codex 打造 Skydive 委托技能：携带完整上下文调用桌面操作并自动退出</a></b><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/Dr_happymouse">@Dr_happymouse</a>
 <br><a href="https://x.com/Dr_happymouse/status/2132723675443171469">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-price-range-and-watch-counties-drop-off-a-map-14ea7640"></a>
 <a href="https://x.com/kyle_e_walker/status/2132592022380745062"><img src="https://pbs.twimg.com/amplify_video_thumb/2132591988385939456/img/qq2Hgk4HYcHIg4lL.jpg" width="240" alt="在 Positron 中用 R 分析人口普查数据并探索县级地图"></a><br>
@@ -64,8 +75,6 @@
 <a href="https://x.com/kyle_e_walker">@kyle_e_walker</a>
 <br><a href="https://x.com/kyle_e_walker/status/2132592022380745062">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-do-extra-button-labels-help-skydive-use-amp-2a2f4af1"></a>
 <a href="https://x.com/sqs/status/2132768300996165922"><img src="https://pbs.twimg.com/media/HZkbWtnbkAA9R1g.jpg" width="240" alt="测试给按钮加文字标签是否有助于 Skydive 使用 Amp"></a><br>
@@ -84,6 +93,8 @@ Skydive 在 Atlas Fields Studio 里缩短单极天线，把谐振频率从 7.5 G
 <a href="https://x.com/arenaphysica">@arenaphysica</a>
 <br><a href="https://x.com/arenaphysica/status/2135420218356686980">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sign-a-mac-app-and-set-up-automatic-releases-bd4dc304"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/matteing">@matteing</a>
 <br><a href="https://x.com/matteing/status/2132945678905254033">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-change-browsers-when-a-speed-test-hangs-c4e13784"></a>
 <p><em>无静帧预览</em></p>
@@ -103,6 +112,26 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <sub>The author asked Skydive to test their internet speed; Chrome hung, so it switched to Safari and got a reading.</sub><br>
 <a href="https://x.com/adonis_singh">@adonis_singh</a>
 <br><a href="https://x.com/adonis_singh/status/2132567796592812177">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-dustinhollywood-directing-astra-and-opus-agents-21358684"></a>
+<a href="https://x.com/dustinhollywood/status/2135868408923148723"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867259335610369/img/ujCExrp27l2qSkzS.jpg" width="240" alt="通过 Skydive 与 Astra、Opus 多个智能体对话"></a><br>
+<b><a href="https://x.com/dustinhollywood/status/2135868408923148723">通过 Skydive 与 Astra、Opus 多个智能体对话</a></b><br>
+GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive 跟它们逐一沟通。发帖时大约做了一小时。<br>
+<sub>GPT-6.3 Astra and Opus 5.6 work together with subagents handling details, while the author uses Skydive to talk to all of them. The author had been at it for about an hour.</sub><br>
+<a href="https://x.com/dustinhollywood">@dustinhollywood</a>
+<br><a href="https://x.com/dustinhollywood/status/2135868408923148723">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-SBj21oSSEqRPLMZ-claude-rebuild-while-eating-21360529"></a>
+<a href="https://x.com/SBj21oSSEqRPLMZ/status/2136052938145702193"><img src="https://pbs.twimg.com/amplify_video_thumb/2136052908034793472/img/YVFNNLXiXFSz19Rw.jpg" width="240" alt="作者称一边吃东西，一边让 Skydive 操作 Claude 重做空调清洗讲解"></a><br>
+<b><a href="https://x.com/SBj21oSSEqRPLMZ/status/2136052938145702193">作者称一边吃东西，一边让 Skydive 操作 Claude 重做空调清洗讲解</a></b><br>
+日文帖称作者一边吃鸡肉，一边让 Skydive 操作 Claude 把作品重做一遍。附带视频是一段空调清洗讲解，画面里没有出现 Claude 会话。<br>
+<sub>The Japanese post says the author was eating chicken while Skydive operated Claude to redo a piece of work. The attached clip is an air-conditioner cleaning explainer; it does not…</sub><br>
+<a href="https://x.com/SBj21oSSEqRPLMZ">@SBj21oSSEqRPLMZ</a>
+<br><a href="https://x.com/SBj21oSSEqRPLMZ/status/2136052938145702193">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
@@ -143,6 +172,17 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <br><a href="https://x.com/iwaken71/status/2135451489451815325">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="x-akira_papa_IT-three-games-during-seminar-21360946"></a>
+<a href="https://x.com/akira_papa_IT/status/2136094672519065751"><img src="https://pbs.twimg.com/amplify_video_thumb/2136094404725329920/img/5HBqZy3MOu20_75p.jpg" width="240" alt="一个半小时的讲座里做出三款游戏"></a><br>
+<b><a href="https://x.com/akira_papa_IT/status/2136094672519065751">一个半小时的讲座里做出三款游戏</a></b><br>
+主讲人称多亏 Skydive，讲座期间做出了开放世界、战国武将对战和守城三款游戏。<br>
+<sub>The host credits Skydive for getting an open-world game, a battle between Sengoku warlords and a castle-defense game done during the session.</sub><br>
+<a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
+<br><a href="https://x.com/akira_papa_IT/status/2136094672519065751">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-fit-a-model-to-sample-data-in-a-browser-c527a7c2"></a>
 <a href="https://x.com/jonas_eschmann/status/2132588702560117086"><img src="https://pbs.twimg.com/amplify_video_thumb/2132587807759601666/img/2NqQ9M0lB9UsCkQt.jpg" width="240" alt="在网页应用中做无人机系统辨识"></a><br>
 <b><a href="https://x.com/jonas_eschmann/status/2132588702560117086">在网页应用中做无人机系统辨识</a></b><br>
@@ -151,8 +191,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/jonas_eschmann">@jonas_eschmann</a>
 <br><a href="https://x.com/jonas_eschmann/status/2132588702560117086">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-build-and-use-a-remote-control-b556e4a2"></a>
 <a href="https://x.com/dakdevs/status/2132729796702687366"><img src="https://pbs.twimg.com/media/HZj6NerbMAAWwQb.jpg" width="240" alt="让编程工具做一个 Mac 应用来控制 Apple TV"></a><br>
@@ -171,6 +209,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/tamenaru_taka">@tamenaru_taka</a>
 <br><a href="https://x.com/tamenaru_taka/status/2132815888470696324">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-carry-suggestions-into-a-github-edit-193b9cc3"></a>
 <a href="https://x.com/mustafaergisi/status/2132631802858856933"><img src="https://pbs.twimg.com/amplify_video_thumb/2132631206894223360/img/Ul8t6PCiRI7u0JZ4.jpg" width="240" alt="先向 ChatGPT 征求意见，再在 GitHub 提交修改"></a><br>
@@ -179,6 +219,25 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <sub>The author says Skydive asked ChatGPT for advice, then went to GitHub and committed the changes. No test results are given.</sub><br>
 <a href="https://x.com/mustafaergisi">@mustafaergisi</a>
 <br><a href="https://x.com/mustafaergisi/status/2132631802858856933">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-libukai-workbuddy-model-comparison-21360600"></a>
+<a href="https://x.com/libukai/status/2136060032181813356"><img src="https://pbs.twimg.com/amplify_video_thumb/2136059040354697216/img/iW-tR9x3jtk6JU_t.jpg" width="240" alt="让 Skydive 在 WorkBuddy 里逐个评测国产模型"></a><br>
+<b><a href="https://x.com/libukai/status/2136060032181813356">让 Skydive 在 WorkBuddy 里逐个评测国产模型</a></b><br>
+Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测试。作者认为 DeepSeek V4.1 Flash 提升最明显，更贵的 Pro 系列反而不理想。<br>
+<sub>Skydive opened a new WorkBuddy task per model with the same prompt. The author liked DeepSeek V4.1 Flash best and found the pricier Pro models disappointing.</sub><br>
+<a href="https://x.com/libukai">@libukai</a>
+<br><a href="https://x.com/libukai/status/2136060032181813356">原帖</a> · 2026-12-24
+<details><summary>提示词</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-yzingher-vision-pro-assembly-line-ar-21362113"></a>
+<a href="https://x.com/yzingher/status/2136211330361442400"><img src="https://pbs.twimg.com/amplify_video_thumb/2136211180272140288/img/2l4yhsjWNUOajX2l.jpg" width="240" alt="戴着 Vision Pro 用语音写代码，在桌面 AR 里看装配线"></a><br>
+<b><a href="https://x.com/yzingher/status/2136211330361442400">戴着 Vision Pro 用语音写代码，在桌面 AR 里看装配线</a></b><br>
+作者通过 Skydive 让 Mac 写代码，结果直接出现在桌面 AR 画面中。这次尝试用 DigiTools 自动生成装配线。<br>
+<sub>Skydive writes code on the author's Mac while the result appears on their desk. The test generates assembly lines with DigiTools.</sub><br>
+<a href="https://x.com/yzingher">@yzingher</a>
+<br><a href="https://x.com/yzingher/status/2136211330361442400">原帖</a> · 2026-12-24
 </td>
 </tr>
 <tr>
@@ -201,6 +260,26 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <br><a href="https://x.com/vanveluwen/status/2132731455478563033">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-MoonDevOnYT-trading-bots-by-voice-21360694"></a>
+<a href="https://x.com/MoonDevOnYT/status/2136069401040298429"><img src="https://pbs.twimg.com/amplify_video_thumb/2133759533193580544/img/xO9U9nzelLiodM56.jpg" width="240" alt="47 分钟实录：用语音管理 32 个交易机器人"></a><br>
+<b><a href="https://x.com/MoonDevOnYT/status/2136069401040298429">47 分钟实录：用语音管理 32 个交易机器人</a></b><br>
+作者称把 Mac 交给 Skydive，用语音管理 32 个实盘机器人，并让它指挥另外两个 AI 在云端 GPU 上测试策略。作者还说自己误删了整个应用，又让 Skydive 尝试恢复。视频里能看到交易终端和 Skydive。帖子没有给出收益数字。<br>
+<sub>The author says they gave Skydive control of a Mac to run 32 live bots by voice, and that it directed two other AIs to test strategies on cloud GPUs. The author also says they acc…</sub><br>
+<a href="https://x.com/MoonDevOnYT">@MoonDevOnYT</a>
+<br><a href="https://x.com/MoonDevOnYT/status/2136069401040298429">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-hakase_market-tradingview-backtest-via-codex-21359332"></a>
+<a href="https://x.com/hakase_market/status/2135933288321790401"><img src="https://pbs.twimg.com/amplify_video_thumb/2135933194461720576/img/Y3Xa5LeL5z7paR-r.jpg" width="240" alt="Skydive 让 Codex 写策略，再到 TradingView 回测"></a><br>
+<b><a href="https://x.com/hakase_market/status/2135933288321790401">Skydive 让 Codex 写策略，再到 TradingView 回测</a></b><br>
+Skydive 把代码放进 TradingView，运行回测并把结果告诉 Codex。作者称只说了一句话，约三分半钟就拿到结果。<br>
+<sub>Skydive pasted the code into TradingView, ran the tester and reported the result back to Codex. The author says it took about three and a half minutes from one spoken request.</sub><br>
+<a href="https://x.com/hakase_market">@hakase_market</a>
+<br><a href="https://x.com/hakase_market/status/2135933288321790401">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-route-progress-reports-through-the-dots-text-field-f4a0c886"></a>
 <a href="https://x.com/soh_______/status/2132655750728327407"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655111310823424/img/iBL1N4gKDh42cX8x.jpg" width="240" alt="Skydive 与 Dots 通过文字进度报告协作"></a><br>
 <b><a href="https://x.com/soh_______/status/2132655750728327407">Skydive 与 Dots 通过文字进度报告协作</a></b><br>
@@ -209,8 +288,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/soh_______">@soh_______</a>
 <br><a href="https://x.com/soh_______/status/2132655750728327407">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
 <a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="调查测试报错并输出图解"></a><br>
@@ -220,6 +297,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code 把应用用户测试交给 Skydive"></a><br>
@@ -238,8 +317,6 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2134780307878355454">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-itsaviralverma-todo-app-local-muse-glimmer-21350059"></a>
 <a href="https://x.com/itsaviralverma/status/2135005921852219881"><img src="https://pbs.twimg.com/media/HaEQkSYaYAAgRmS.jpg" width="240" alt="让 Skydive 调用本地 Muse Glimmer 1.5 做待办应用"></a><br>
@@ -248,6 +325,17 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <sub>The author asked Skydive to build a to-do app using Meta's Muse Glimmer 1.5 running locally on a Mac Studio, and shares a screenshot of the finished interface.</sub><br>
 <a href="https://x.com/itsaviralverma">@itsaviralverma</a>
 <br><a href="https://x.com/itsaviralverma/status/2135005921852219881">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-HowardWang19389-particle-tree-fireworks-button-21360868"></a>
+<a href="https://x.com/HowardWang19389/status/2136086848632160410"><img src="https://pbs.twimg.com/amplify_video_thumb/2136086591097733120/img/jIB-_WlLaPYOu3mQ.jpg" width="240" alt="在 2.6 万粒子的圣诞树页面里选对按钮"></a><br>
+<b><a href="https://x.com/HowardWang19389/status/2136086848632160410">在 2.6 万粒子的圣诞树页面里选对按钮</a></b><br>
+作者让它“让夜空绽放”，Skydive 点了烟花按钮。作者也指出测试有漏洞：第一次录制时已按顺序说过按钮名称。<br>
+<sub>Asked to make the night sky bloom, Skydive clicked Fireworks. The author notes a flaw in the test: the buttons had been named in order on the first take.</sub><br>
+<a href="https://x.com/HowardWang19389">@HowardWang19389</a>
+<br><a href="https://x.com/HowardWang19389/status/2136086848632160410">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

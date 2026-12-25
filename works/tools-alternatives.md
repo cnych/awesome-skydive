@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-41 works. This page shows 41.
+67 works. This page shows 67.
 
 <table>
 <tr>
@@ -56,6 +56,35 @@ Native Swift open-source alternative to OpenAI Skydive for macOS using the Gemin
 <br><a href="https://github.com/abuzar0013/spacedive">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-mchamoudadev-mac-from-ipad-somali-21357717"></a>
+<a href="https://x.com/mchamoudadev/status/2135771736868085878"><img src="https://pbs.twimg.com/amplify_video_thumb/2135770900259561473/img/faPl1bKjJtyx1Pqx.jpg" width="240" alt="An app for controlling a Mac from an iPad through Skydive"></a><br>
+<b><a href="https://x.com/mchamoudadev/status/2135771736868085878">An app for controlling a Mac from an iPad through Skydive</a></b><br>
+The author built a small app that sends spoken requests from another room, and says it works even in Somali. It is still an experiment.<br>
+<sub>作者做了一个小应用，可以在另一个房间用语音指挥 Mac，称连索马里语也能用。目前仍在试验阶段。</sub><br>
+<a href="https://x.com/mchamoudadev">@mchamoudadev</a>
+<br><a href="https://x.com/mchamoudadev/status/2135771736868085878">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-saurlax-a13n-go-phone-voice-21360344"></a>
+<a href="https://x.com/saurlax/status/2136034489549852891"><img src="https://pbs.twimg.com/amplify_video_thumb/2136034182950449152/img/VFvZvo_mslKPaljG.jpg" width="240" alt="a13n Go: a voice agent that controls a phone"></a><br>
+<b><a href="https://x.com/saurlax/status/2136034489549852891">a13n Go: a voice agent that controls a phone</a></b><br>
+The author says they built a13n Go on top of a13n.dev so a phone can be controlled by talking. They say it uses native speech-to-speech models rather than speech recognition plus…<br>
+<sub>作者称在 a13n.dev 之上做了 a13n Go，可以用说话操控手机。作者称它使用原生语音对语音模型，而不是语音识别再接语言模型。帖子没有给出单独的仓库地址。</sub><br>
+<a href="https://x.com/saurlax">@saurlax</a>
+<br><a href="https://x.com/saurlax/status/2136034489549852891">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-fuxa_quentin-hover-first-update-21361598"></a>
+<a href="https://x.com/fuxa_quentin/status/2136159842993914268"><img src="https://pbs.twimg.com/amplify_video_thumb/2136159798231982080/img/TH4tgygcKOiy4YE1.jpg" width="240" alt="Hover: an open-source French alternative gets its first update"></a><br>
+<b><a href="https://x.com/fuxa_quentin/status/2136159842993914268">Hover: an open-source French alternative gets its first update</a></b><br>
+The author says the team open-sourced Hover, which they call a French Skydive, and that an update made it smoother and more willing to say when it is unsure. The post and profile…<br>
+<sub>作者称团队开源了 Hover，并称之为法国版 Skydive；更新后用起来更顺，不确定时会直接说明。帖子和主页没有给出项目地址，因此本条仍链到这条 X 帖。</sub><br>
+<a href="https://x.com/fuxa_quentin">@fuxa_quentin</a>
+<br><a href="https://x.com/fuxa_quentin/status/2136159842993914268">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
 <a href="https://x.com/DeadlyR3309/status/2133563588958880098"><img src="https://pbs.twimg.com/amplify_video_thumb/2133563239971917824/img/Kljf_U8bL9BL9kcJ.jpg" width="240" alt="Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps"></a><br>
 <b><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps</a></b><br>
@@ -76,6 +105,55 @@ Cross-platform CLI and Agent Skill (macOS and Windows x64) that lets Codex, Clau
 <br><a href="https://github.com/Wangnov/skydive-cli">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="x-paudosferro_-versailles-byok-local-voice-21361484"></a>
+<a href="https://x.com/paudosferro_/status/2136148475381199004"><img src="https://pbs.twimg.com/amplify_video_thumb/2136148431651364865/img/n3KkItC5cqnYSfL2.jpg" width="240" alt="Versailles: an open-source alternative with offline voice processing (pt)"></a><br>
+<b><a href="https://x.com/paudosferro_/status/2136148475381199004">Versailles: an open-source alternative with offline voice processing (pt)</a></b><br>
+The author presents Versailles as an open-source fork of another Skydive alternative, with their own model key, local voice processing, and simple commands in about 0.25 seconds.…<br>
+<sub>作者把 Versailles 介绍为另一款 Skydive 替代品的开源分支，可自带模型密钥，语音在本地处理，并称简单指令约 0.25 秒完成。这些耗时是作者自己的说法。帖子和主页上都没有找到仓库地址。</sub><br>
+<a href="https://x.com/paudosferro_">@paudosferro_</a>
+<br><a href="https://x.com/paudosferro_/status/2136148475381199004">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-erusev-dive-fully-local-holo4-21357682"></a>
+<a href="https://x.com/erusev/status/2135768222381101567"><img src="https://pbs.twimg.com/amplify_video_thumb/2135767744343670784/img/ml9LQ555P5d-jJU_.jpg" width="240" alt="Dive: a small open-source proof of concept that runs on a Mac"></a><br>
+<b><a href="https://x.com/erusev/status/2135768222381101567">Dive: a small open-source proof of concept that runs on a Mac</a></b><br>
+The author presents Dive as a small open-source proof of concept that runs on a Mac with an open model, using Holo4. They say the app is under 1 MB, the model is 22 GB, and the de…<br>
+<sub>作者把 Dive 介绍为在 Mac 上用开放模型运行的小型开源概念验证，使用 Holo4。作者称应用不到 1 MB，模型 22 GB，演示在 128 GB 内存的 M5 Max 上录制并加速四倍。帖子和主页上都没有找到仓库地址。</sub><br>
+<a href="https://x.com/erusev">@erusev</a>
+<br><a href="https://x.com/erusev/status/2135768222381101567">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-GeekLuffy-zerodrag-rust-windows-linux-21361986"></a>
+<a href="https://x.com/GeekLuffy/status/2136198686443282808"><img src="https://pbs.twimg.com/amplify_video_thumb/2136198616247312384/img/eCthOX-csb32Uta_.jpg" width="240" alt="ZeroDrag: a 5.6 MB Rust alternative for Windows 11 and Linux"></a><br>
+<b><a href="https://x.com/GeekLuffy/status/2136198686443282808">ZeroDrag: a 5.6 MB Rust alternative for Windows 11 and Linux</a></b><br>
+The author says ZeroDrag is a 5.6 MB Rust alternative for Windows 11 and Linux, with their own key or Ollama, password redaction and 9 MCP tools. The post says &quot;Link below,&quot; but t…<br>
+<sub>作者称 ZeroDrag 是面向 Windows 11 和 Linux 的 5.6 MB Rust 替代品，支持自带密钥或 Ollama、遮盖密码，并提供 9 个 MCP 工具。帖子写了 “Link below”，但附带的只有视频。帖子和主页上都没有找到仓库地址。</sub><br>
+<a href="https://x.com/GeekLuffy">@GeekLuffy</a>
+<br><a href="https://x.com/GeekLuffy/status/2136198686443282808">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-eatrabbi-iphone-two-finger-control-21357869"></a>
+<a href="https://x.com/eatrabbi/status/2135786997478494424"><img src="https://pbs.twimg.com/amplify_video_thumb/2135786858991046657/img/A5s36s3536jtAhJg.jpg" width="240" alt="Controlling an iPhone by voice with two-finger gestures"></a><br>
+<b><a href="https://x.com/eatrabbi/status/2135786997478494424">Controlling an iPhone by voice with two-finger gestures</a></b><br>
+Skydive rotates Apple Maps with two fingers, without Developer Mode or a companion app. The post links an open-source HID project and a prototype guide.<br>
+<sub>Skydive 在苹果地图里用双指旋转画面，不用开启开发者模式，也不装配套应用。帖子附有开源 HID 项目和原型指南。</sub><br>
+<a href="https://x.com/eatrabbi">@eatrabbi</a>
+<br><a href="https://x.com/eatrabbi/status/2135786997478494424">Post</a> · <a href="https://github.com/chenshaorong0118/apple-hid-agent/blob/main/docs/skydive.md">Demo</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-Rasul_-two-phones-open-sourced-21358937"></a>
+<a href="https://x.com/Rasul_/status/2135893774345863437"><img src="https://pbs.twimg.com/amplify_video_thumb/2135893138820767744/img/Soulx94Kjq4tB10k.jpg" width="240" alt="Two phones driven by Skydive, with both apps open-sourced"></a><br>
+<b><a href="https://x.com/Rasul_/status/2135893774345863437">Two phones driven by Skydive, with both apps open-sourced</a></b><br>
+A Christmas clip: the author says both phones run on Skydive and that both apps are open source. An earlier post by the same author links the Android app to github.com/droidrun/mo…<br>
+<sub>一条圣诞短片：作者称两部手机都由 Skydive 驱动，两款应用都已开源。同一作者更早的帖子把安卓应用链到 github.com/droidrun/mobilerun-portal，把 iPhone 应用链到 github.com/droidrun/ios-autopilot。iPhone 应用已另条收录。</sub><br>
+<a href="https://x.com/Rasul_">@Rasul_</a>
+<br><a href="https://x.com/Rasul_/status/2135893774345863437">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8"></a>
 <a href="https://x.com/hpx1107/status/2133195661785137527"><img src="https://pbs.twimg.com/amplify_video_thumb/2133195309501349888/img/7-90jggoD7XIMcyr.jpg" width="240" alt="Pixelzen: an open-source Skydive alternative built with Skydive"></a><br>
 <b><a href="https://x.com/hpx1107/status/2133195661785137527">Pixelzen: an open-source Skydive alternative built with Skydive</a></b><br>
@@ -93,8 +171,26 @@ The author demos a widget that connects Skydive to their voice AI platform, Llyn
 <a href="https://x.com/singhgagan">@singhgagan</a>
 <br><a href="https://x.com/singhgagan/status/2135104146470797418">Post</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="x-Rehan_Ahmed_0_0-ruya-genie-android-21357578"></a>
+<a href="https://x.com/Rehan_Ahmed_0_0/status/2135757837318148413"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757779386421248/img/Oucj_Dx2TiMtQVhk.jpg" width="240" alt="Ruya Genie: an Android voice agent for people without a PC"></a><br>
+<b><a href="https://x.com/Rehan_Ahmed_0_0/status/2135757837318148413">Ruya Genie: an Android voice agent for people without a PC</a></b><br>
+The author says they built Ruya Genie, an Android voice agent, because they do not own a PC. They say it runs on a Snapdragon 680 phone through the Gemini Live API, and that it is…<br>
+<sub>作者称自己没有电脑，因此做了安卓语音智能体 Ruya Genie。作者称它通过 Gemini Live API 在骁龙 680 手机上运行，目前仍比较粗糙，也比 Skydive 慢。帖子和主页上都没有找到仓库地址。</sub><br>
+<a href="https://x.com/Rehan_Ahmed_0_0">@Rehan_Ahmed_0_0</a>
+<br><a href="https://x.com/Rehan_Ahmed_0_0/status/2135757837318148413">Post</a> · 2026-12-23
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="x-made2332-feather-windows-update-21361747"></a>
+<a href="https://github.com/eclipsev1/feather"><img src="https://pbs.twimg.com/amplify_video_thumb/2136174646730874880/img/e_sPx9qdpW0asBsD.jpg" width="240" alt="Feather: a local-first Windows desktop agent"></a><br>
+<b><a href="https://github.com/eclipsev1/feather">Feather: a local-first Windows desktop agent</a></b><br>
+The README describes an early-beta Windows 10/11 agent with local voice, UI Automation and optional local vision. It requires .NET 9 and is tuned for an NVIDIA GPU. MIT licensed.…<br>
+<sub>README 写明这是 Windows 10/11 上的早期测试版智能体，语音在本地处理，使用 UI Automation，也可选用本地视觉模型。需要 .NET 9，并按 NVIDIA GPU 调校。MIT 许可。不是 OpenAI 官方产品。@made2332 发布了更新视频，该 X 主页链接到这个仓库。</sub><br>
+<a href="https://github.com/eclipsev1">@eclipsev1</a>
+<br><a href="https://github.com/eclipsev1/feather">Post</a> · <a href="https://x.com/made2332/status/2136174739861479704">Demo</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="tool-opendyv"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +209,8 @@ GitHub's short description still calls it a native macOS menu bar agent that pre
 <a href="https://github.com/byte271">@byte271</a>
 <br><a href="https://github.com/byte271/BlinkDive">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +220,15 @@ An open-source macOS voice and screen agent that describes itself as an alternat
 <a href="https://github.com/walidboulanouar">@walidboulanouar</a>
 <br><a href="https://github.com/walidboulanouar/freefall">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="tool-icode-dive"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/icodehq/icode-dive">iCode Dive: voice control for the desktop and coding agents</a></b><br>
+The README describes a voice-first desktop harness for Windows, macOS and Linux, with approvals, an audit journal and replay, and handoff to coding agents. The default planner use…<br>
+<sub>README 写明这是面向 Windows、macOS 和 Linux 的语音优先桌面操作框架，带有审批、审计日志和回放，并可把任务交给编程智能体。默认规划模型使用 MiniMax 密钥。Apache-2.0 许可。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/icodehq">@icodehq</a>
+<br><a href="https://github.com/icodehq/icode-dive">Post</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="tool-localdive"></a>
 <p><em>No still preview</em></p>
@@ -133,6 +238,8 @@ The #1 fully local, free and open source alternative to OpenAI Skydive. Voice as
 <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
 <br><a href="https://github.com/EschatiaLabs/localdive">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-bridge"></a>
 <p><em>No still preview</em></p>
@@ -150,6 +257,15 @@ An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a 
 <sub>一个 MCP 服务器，让 Claude、Claude Code、Cursor 等 MCP 客户端把文字任务发给 Mac 版 ChatGPT 应用中的 Skydive，并取回 Skydive 报告的结果。README 展示了一段实录：Claude Code 让 Skydive 在计算器里计算 123 × 456。</sub><br>
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="tool-wingsuit-loperdev"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/loperdev/wingsuit">Wingsuit (loperdev): open-source voice control for Mac</a></b><br>
+A separate project from dalton-hq/wingsuit. The README describes an open-source Mac voice agent by Fyltre that works with Claude, OpenAI, OpenRouter or a local model. It needs App…<br>
+<sub>与 dalton-hq/wingsuit 不是同一个项目。README 写明这是 Fyltre 做的开源 Mac 语音智能体，可接入 Claude、OpenAI、OpenRouter 或本地模型。需要 Apple 芯片和 macOS 26 或更高版本。MIT 许可。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/loperdev">@loperdev</a>
+<br><a href="https://github.com/loperdev/wingsuit">Post</a> · 2026-12-15
 </td>
 </tr>
 <tr>
@@ -212,6 +328,15 @@ A native macOS CLI that gives ChatGPT Skydive a task from a shell-capable agent 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="tool-stardive"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/DanielOu1208/stardive">Stardive: a voice agent that runs on the iPhone itself</a></b><br>
+The README describes an experimental iPhone voice agent that taps, types and swipes across apps, with the Dynamic Island showing what it heard. It needs iOS 27, a Mac with Xcode t…<br>
+<sub>README 写明这是实验性的 iPhone 语音智能体，会在各个应用里点击、打字和滑动，灵动岛显示它听到的内容。需要 iOS 27、用带 Xcode 的 Mac 安装，并使用自己的模型密钥。Apache-2.0 许可。README 写明与 OpenAI 无隶属关系。</sub><br>
+<a href="https://github.com/DanielOu1208">@DanielOu1208</a>
+<br><a href="https://github.com/DanielOu1208/stardive">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS"></a><br>
 <b><a href="https://github.com/gvbytes/BlueSki">BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS</a></b><br>
@@ -219,6 +344,26 @@ Free, open-source macOS voice-and-screen agent built natively in Swift and Rust;
 <sub>基于 Swift 与 Rust 原生构建的免费开源 macOS 替代品，按住 Option+Space 即可语音操控，支持 Codex、Claude Code、Gemini Live、Ollama 及本地 Apple Intelligence。</sub><br>
 <a href="https://github.com/gvbytes">@gvbytes</a>
 <br><a href="https://github.com/gvbytes/BlueSki">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="tool-skyfall"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/PycKamil/skyfall">Skyfall: a local-first Mac agent built on Gemma</a></b><br>
+The README describes a local-first macOS agent that reads the screen, plans on the Mac and asks before it acts. The alpha needs Apple silicon and macOS 27 or later, and setup down…<br>
+<sub>README 写明这是本地优先的 macOS 智能体，在本机读取屏幕、规划步骤，并在操作前询问。目前是 Alpha 版，需要 Apple 芯片和 macOS 27 或更高版本，安装时会下载 3.2 GB 的 Gemma 模型。README 徽章写 MIT 或 Apache-2.0。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/PycKamil">@PycKamil</a>
+<br><a href="https://github.com/PycKamil/skyfall">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-wingmode"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://github.com/fursonek/wingmode">Wingmode: a native Rust agent for the Windows desktop</a></b><br>
+The README describes a native Rust agent for 64-bit Windows 10 or 11. It works with the user's own key or a local model, has no account and no telemetry, and asks before permanent…<br>
+<sub>README 写明这是面向 64 位 Windows 10 或 11 的原生 Rust 智能体。可用自己的密钥或本地模型，无需账号，也没有遥测，执行不可逆操作前会先询问。README 写明 macOS 和 Linux 仍在计划中。MIT 或 Apache-2.0。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/fursonek">@fursonek</a>
+<br><a href="https://github.com/fursonek/wingmode">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
 <a id="tool-divemakeup-go"></a>
@@ -230,6 +375,26 @@ Source-available ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows 
 <br><a href="https://github.com/web-casa/divemakeup">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
+<a id="tool-dsdivex"></a>
+<a href="https://github.com/FangKuaiAAA/DSDiveX"><img src="https://pbs.twimg.com/amplify_video_thumb/2136069989908279297/img/TurO1OxejbPU8UFE.jpg" width="240" alt="DSDiveX: a voice agent that skips model thinking for speed"></a><br>
+<b><a href="https://github.com/FangKuaiAAA/DSDiveX">DSDiveX: a voice agent that skips model thinking for speed</a></b><br>
+The README describes a macOS Apple silicon voice agent that compares screenshots instead of streaming video, with model thinking turned off. The project reports a fastest gap of 0…<br>
+<sub>README 写明这是 macOS Apple 芯片上的语音智能体，用对比截图代替视频流，并关闭模型思考。项目称两次操作之间最快间隔 0.889 秒。GPL-3.0 许可。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/FangKuaiAAA">@FangKuaiAAA</a>
+<br><a href="https://github.com/FangKuaiAAA/DSDiveX">Post</a> · <a href="https://x.com/FangKuaiaaa/status/2136070023412384137">Demo</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-aircue"></a>
+<a href="https://github.com/YuyanYYt/AirCue"><img src="https://pbs.twimg.com/amplify_video_thumb/2135923005792694272/img/Mjj4yMvsmEjgpSJX.jpg" width="240" alt="AirCue: a native macOS menu-bar voice and vision agent"></a><br>
+<b><a href="https://github.com/YuyanYYt/AirCue">AirCue: a native macOS menu-bar voice and vision agent</a></b><br>
+The README describes a native macOS 14+ menu-bar agent for Apple silicon, built with Swift, Rust and WebRTC. Users bring their own model keys. The README claims about 85% of Skydi…<br>
+<sub>README 写明这是面向 Apple 芯片、macOS 14 及以上的原生菜单栏智能体，用 Swift、Rust 和 WebRTC 开发，模型密钥由用户自己配置。README 自称功能完成度约为 Skydive 的 85%，这是项目自己的说法。MIT 或 Apache-2.0。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/YuyanYYt">@YuyanYYt</a>
+<br><a href="https://github.com/YuyanYYt/AirCue">Post</a> · <a href="https://x.com/XIHUANSSE/status/2135923771785842859">Demo</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="tool-droidrun-ios-autopilot"></a>
 <a href="https://github.com/droidrun/ios-autopilot"><img src="https://pbs.twimg.com/media/HaFemY9bUAA0WF6.jpg" width="240" alt="Autopilot: ChatGPT Skydive sessions on iPhone and iPad"></a><br>
 <b><a href="https://github.com/droidrun/ios-autopilot">Autopilot: ChatGPT Skydive sessions on iPhone and iPad</a></b><br>
@@ -238,8 +403,6 @@ An open-source app that lets ChatGPT see an iPhone or iPad screen, tap and type 
 <a href="https://github.com/droidrun">@droidrun</a>
 <br><a href="https://github.com/droidrun/ios-autopilot">Post</a> · <a href="https://x.com/Rasul_/status/2135092336044683705">Demo</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-mobile-dive-ios"></a>
 <a href="https://github.com/PallavAg/mobile-dive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135160264534454272/img/sS062M46e6ipn7vn.jpg" width="240" alt="mobile-dive: standalone on-device Skydive voice control for iPhone"></a><br>
@@ -249,6 +412,8 @@ Independent iOS app that connects to ChatGPT Skydive on the iPhone itself, with 
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/mobile-dive">Post</a> · <a href="https://x.com/pallavmac/status/2135160371736670487">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-ripcord-wake-word"></a>
 <a href="https://ripcordlabs.app/"><img src="https://pbs.twimg.com/amplify_video_thumb/2135092455435649024/img/L2NkOlQxpdIF5C-2.jpg" width="240" alt="Ripcord: a “Hey Computer” wake word for Skydive on Mac"></a><br>
@@ -267,8 +432,6 @@ Rust CLI that streams an Android phone or emulator screen to ChatGPT Skydive ove
 <a href="https://github.com/qybaihe">@qybaihe</a>
 <br><a href="https://github.com/qybaihe/skyphone">Post</a> · <a href="https://skyphone.dev/">Demo</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skyphone-ios-testflight"></a>
 <a href="https://skyphone.anandxyz.chatgpt.site/"><img src="https://pbs.twimg.com/amplify_video_thumb/2134878309049651200/img/LQG9Qcr7CMhPV53I.jpg" width="240" alt="SkyPhone: Skydive on iPhone through TestFlight"></a><br>
@@ -278,6 +441,8 @@ A third-party iPhone app. The site says it needs iOS 27 or later and a ChatGPT a
 <a href="https://x.com/anandx">@anandx</a>
 <br><a href="https://skyphone.anandxyz.chatgpt.site/">Post</a> · <a href="https://x.com/anandx/status/2134880203662909849">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-alezander9-opendive"></a>
 <a href="https://github.com/Alezander9/OpenDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135514923287695360/img/G23CBo4qeLHtpGw_.jpg" width="240" alt="OpenDive: a small Go implementation of a Skydive-style agent for Windows and Mac"></a><br>
@@ -295,6 +460,15 @@ A Carnegie Mellon project that speeds up existing open vision models through sys
 <sub>卡内基梅隆大学的项目，靠系统工程为现有开源视觉模型提速。作者称反应速度约为 Skydive 的 2 倍。仓库没有许可证文件。</sub><br>
 <a href="https://github.com/Pranjal2041">@Pranjal2041</a>
 <br><a href="https://github.com/Pranjal2041/FlashCUA">Post</a> · <a href="https://x.com/PranjalAggarw16/status/2135423674891039100">Demo</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="tool-hey-skydive"></a>
+<a href="https://github.com/anaypandit/hey-skydive"><img src="https://pbs.twimg.com/media/HaR5ifzW0AA74Zl.png" width="240" alt="Hey Skydive: start Skydive with a custom wake phrase"></a><br>
+<b><a href="https://github.com/anaypandit/hey-skydive">Hey Skydive: start Skydive with a custom wake phrase</a></b><br>
+The README describes a Mac menu-bar app that starts Skydive from a wake phrase, with local voice training. It needs Apple silicon, macOS 26 or later and ChatGPT with Skydive. The…<br>
+<sub>README 写明这是 Mac 菜单栏应用，用唤醒词启动 Skydive，并可在本地训练语音。需要 Apple 芯片、macOS 26 或更高版本，以及带 Skydive 的 ChatGPT。应用本身是 MIT 许可；捆绑的唤醒词模型另有非商业条款。README 写明与 OpenAI 无关。</sub><br>
+<a href="https://github.com/anaypandit">@anaypandit</a>
+<br><a href="https://github.com/anaypandit/hey-skydive">Post</a> · <a href="https://x.com/anay_pandit/status/2136106873845698592">Demo</a> · 2026-12-22
 </td>
 </tr>
 <tr>
@@ -324,6 +498,35 @@ Local by default for one task at a time; splitting a request between agents need
 <sub>默认在本地一次执行一个任务；要把请求拆给多个智能体，需要接入云端模型。要求 Apple 芯片和 macOS 26 以上。MIT 许可。</sub><br>
 <a href="https://github.com/dalton-hq">@dalton-hq</a>
 <br><a href="https://github.com/dalton-hq/wingsuit">Post</a> · <a href="https://x.com/itamarknafo/status/2135418955850211493">Demo</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-baton"></a>
+<a href="https://github.com/CJohnsonOwns/baton"><img src="https://pbs.twimg.com/amplify_video_thumb/2135771382545788928/img/pC13yYkVTKqgD-LC.jpg" width="240" alt="Baton: voice control for Windows with an on-screen checklist"></a><br>
+<b><a href="https://github.com/CJohnsonOwns/baton">Baton: voice control for Windows with an on-screen checklist</a></b><br>
+The README describes a Windows 11 voice tool that draws planned steps on screen and plays them one at a time. Touching the mouse pauses it, and saying stop ends it. GPL-3.0. The R…<br>
+<sub>README 写明这是 Windows 11 上的语音工具，把计划步骤画在屏幕上并逐步执行。碰一下鼠标会暂停，说 stop 会停止。GPL-3.0 许可。README 写明并非 OpenAI 制作或认可。</sub><br>
+<a href="https://github.com/CJohnsonOwns">@CJohnsonOwns</a>
+<br><a href="https://github.com/CJohnsonOwns/baton">Post</a> · <a href="https://x.com/BTCBuilds/status/2135771779608228238">Demo</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-codex-skydive-controller"></a>
+<a href="https://github.com/pf67/codex-skydive-controller"><img src="https://pbs.twimg.com/amplify_video_thumb/2136000454169600000/img/sLS6g6s6EnTMR2mT.jpg" width="240" alt="Codex Skydive Controller: let coding agents use official Skydive on Windows"></a><br>
+<b><a href="https://github.com/pf67/codex-skydive-controller">Codex Skydive Controller: let coding agents use official Skydive on Windows</a></b><br>
+The README describes a Windows MCP server, CLI and skill that drive the official Windows Skydive app for coding agents. MIT licensed. The README says it is an independent communit…<br>
+<sub>README 写明这是 Windows 上的 MCP 服务器、命令行和技能，让编程智能体调用官方 Windows 版 Skydive。MIT 许可。README 写明这是独立社区项目，与 OpenAI 无隶属关系。</sub><br>
+<a href="https://github.com/pf67">@pf67</a>
+<br><a href="https://github.com/pf67/codex-skydive-controller">Post</a> · <a href="https://x.com/pfmj67/status/2136001028382417390">Demo</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-cue"></a>
+<a href="https://github.com/anshull-saxena/cue"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114470632251392/img/JVTOM_iocUvsHNaj.jpg" width="240" alt="Cue: a Mac menu-bar app that acts while you are still talking"></a><br>
+<b><a href="https://github.com/anshull-saxena/cue">Cue: a Mac menu-bar app that acts while you are still talking</a></b><br>
+The README describes a native Swift menu-bar app for Apple silicon and macOS 14 or later. Speech is recognized on the Mac. It can use a ChatGPT plan, OpenAI, Claude or a local mod…<br>
+<sub>README 写明这是面向 Apple 芯片、macOS 14 及以上的原生 Swift 菜单栏应用，语音在 Mac 本地识别，可接入 ChatGPT 套餐、OpenAI、Claude 或本地模型。目前还没有安装包。MIT 许可。README 写明与 OpenAI 无隶属关系。</sub><br>
+<a href="https://github.com/anshull-saxena">@anshull-saxena</a>
+<br><a href="https://github.com/anshull-saxena/cue">Post</a> · <a href="https://x.com/cleansealhq/status/2136168282034196659">Demo</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -395,6 +598,26 @@ Mirrors and controls iPhones and Android phones from macOS, Windows and Linux, w
 <br><a href="https://github.com/phone-harness/phone-harness">Post</a> · <a href="https://x.com/shawn_pana/status/2135788041310748909">Demo</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="tool-spacelaunch"></a>
+<a href="https://github.com/RitvikDayal/spacelaunch"><img src="https://pbs.twimg.com/amplify_video_thumb/2136185646159216640/img/Jej7Zo9JPpC-32Ga.jpg" width="240" alt="SpaceLaunch: the AI sees one approved app, not the whole screen"></a><br>
+<b><a href="https://github.com/RitvikDayal/spacelaunch">SpaceLaunch: the AI sees one approved app, not the whole screen</a></b><br>
+The README describes a Rust program for Windows and Linux. The user approves each app, and it asks again before risky steps. Linux X11 works through controls only; macOS is not wr…<br>
+<sub>README 写明这是面向 Windows 和 Linux 的 Rust 程序。每个应用都需用户批准，遇到有风险的步骤会再次询问。Linux X11 目前只能通过控件操作；macOS 版本尚未编写。MIT 许可。不是 OpenAI 官方产品。</sub><br>
+<a href="https://github.com/RitvikDayal">@RitvikDayal</a>
+<br><a href="https://github.com/RitvikDayal/spacelaunch">Post</a> · <a href="https://x.com/ritvikr98/status/2136186324311003599">Demo</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-tandem-ai"></a>
+<a href="https://github.com/max-win/tandem-ai"><img src="https://pbs.twimg.com/amplify_video_thumb/2135957631705690112/img/QwagihKMqE79Bd_t.jpg" width="240" alt="Tandem: a Mac assistant that can draw its explanation on screen"></a><br>
+<b><a href="https://github.com/max-win/tandem-ai">Tandem: a Mac assistant that can draw its explanation on screen</a></b><br>
+The README describes an early preview Mac assistant that runs on the user's own models, answers in a small bubble and can draw on a whiteboard. Computer use is off by default. The…<br>
+<sub>README 写明这是早期预览版 Mac 助手，使用用户自己的模型，在小气泡里回答，也可以在白板上画图。电脑操控默认关闭。目前没有安装包，需要从源码构建。MIT 许可。README 写明与 OpenAI 无隶属关系。</sub><br>
+<a href="https://github.com/max-win">@max-win</a>
+<br><a href="https://github.com/max-win/tandem-ai">Post</a> · <a href="https://x.com/dehu_wang/status/2136107129044144376">Demo</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tool-velodive"></a>
 <a href="https://github.com/furqan4545/VeloDive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135749686661435392/img/KhhFo1pPNqx3fZil.jpg" width="240" alt="VeloDive: a native Swift voice agent for Mac with local models"></a><br>
 <b><a href="https://github.com/furqan4545/VeloDive">VeloDive: a native Swift voice agent for Mac with local models</a></b><br>
@@ -403,6 +626,36 @@ A native Swift Mac app. The README says local speech stays on the Mac, the local
 <a href="https://github.com/furqan4545">@furqan4545</a>
 <br><a href="https://github.com/furqan4545/VeloDive">Post</a> · <a href="https://x.com/iamfurqanalii/status/2135751768617472250">Demo</a> · 2026-12-23
 </td>
+<td width="33%" valign="top">
+<a id="tool-viola-glide"></a>
+<a href="https://github.com/AS-JANARTHANAN/viola-glide"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114725251629056/img/er925KKbYlGQ56PF.jpg" width="240" alt="Viola Glide: voice or text control for Windows and Android apps"></a><br>
+<b><a href="https://github.com/AS-JANARTHANAN/viola-glide">Viola Glide: voice or text control for Windows and Android apps</a></b><br>
+The README describes a beta agent for Windows 10/11 and Android 8+, using the user's own AI key. It says a free Gemini or Groq key can run it. MIT licensed. The README says it is…<br>
+<sub>README 写明这是面向 Windows 10/11 和 Android 8 及以上的测试版智能体，使用用户自己的 AI 密钥，并称免费的 Gemini 或 Groq 密钥即可运行。MIT 许可。README 写明与 OpenAI 无隶属关系。</sub><br>
+<a href="https://github.com/AS-JANARTHANAN">@AS-JANARTHANAN</a>
+<br><a href="https://github.com/AS-JANARTHANAN/viola-glide">Post</a> · <a href="https://x.com/janarth22672497/status/2136115098674696531">Demo</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="tool-headset-voice"></a>
+<a href="https://github.com/coolmazi/headset-voice"><img src="https://pbs.twimg.com/amplify_video_thumb/2135944124046143488/img/nqd1RUgqoTBRHwSi.jpg" width="240" alt="Headset Voice: start Skydive with the play button on wired earbuds"></a><br>
+<b><a href="https://github.com/coolmazi/headset-voice">Headset Voice: start Skydive with the play button on wired earbuds</a></b><br>
+The README says one press of a wired 3.5 mm headset play button starts Skydive listening and another stops listening while keeping the session. It needs macOS 26 or later and a he…<br>
+<sub>README 写明按一下 3.5 毫米有线耳机的播放键开始让 Skydive 聆听，再按一下停止聆听并保留会话。需要 macOS 26 或更高版本，且线控播放键要能被 Mac 识别。MIT 许可。README 写明与 OpenAI 无关。</sub><br>
+<a href="https://github.com/coolmazi">@coolmazi</a>
+<br><a href="https://github.com/coolmazi/headset-voice">Post</a> · <a href="https://x.com/F1ght4dream/status/2135944168581239002">Demo</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tool-skyline"></a>
+<a href="https://github.com/Ashcarnage/Skyline"><img src="https://pbs.twimg.com/amplify_video_thumb/2136205910414430210/img/uFNyDE4OR0aURsFr.jpg" width="240" alt="Skyline: a background voice agent for Mac that watches one window"></a><br>
+<b><a href="https://github.com/Ashcarnage/Skyline">Skyline: a background voice agent for Mac that watches one window</a></b><br>
+The README describes a Swift Mac agent that clicks and types in the background while watching one window. It needs Apple silicon and macOS 15 or later, and uses the user's Claude…<br>
+<sub>README 写明这是 Swift 编写的 Mac 智能体，在后台点击和打字，并且只看当前窗口。需要 Apple 芯片和 macOS 15 或更高版本，可使用用户自己的 Claude Code 或 OpenRouter 密钥。MIT 许可。README 写明与 OpenAI 无隶属关系。</sub><br>
+<a href="https://github.com/Ashcarnage">@Ashcarnage</a>
+<br><a href="https://github.com/Ashcarnage/Skyline">Post</a> · <a href="https://x.com/AyushBhakat3/status/2136206910852665412">Demo</a> · 2026-12-24
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 36 条。本页 36 条。
+共 47 条。本页 47 条。
 
 <table>
 <tr>
@@ -260,6 +260,17 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <br><a href="https://x.com/dhruvprad/status/2132737772356243653">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-liamdarmodyonX-year-end-tax-preparation-21358065"></a>
+<a href="https://x.com/liamdarmodyonX/status/2135806509863096735"><img src="https://pbs.twimg.com/amplify_video_thumb/2135805441225392128/img/gJmsXt0y2K_jh-VG.jpg" width="240" alt="用 Skydive 做年底报税准备"></a><br>
+<b><a href="https://x.com/liamdarmodyonX/status/2135806509863096735">用 Skydive 做年底报税准备</a></b><br>
+一段 53 秒的演示，展示 Skydive 处理年底报税的准备工作。<br>
+<sub>A 53-second demonstration of Skydive working on end-of-year tax preparation.</sub><br>
+<a href="https://x.com/liamdarmodyonX">@liamdarmodyonX</a>
+<br><a href="https://x.com/liamdarmodyonX/status/2135806509863096735">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="浏览新闻网站，按主题汇总 G20 报道"></a><br>
 <b><a href="https://x.com/fdaudens/status/2132574771564929112">浏览新闻网站，按主题汇总 G20 报道</a></b><br>
@@ -268,8 +279,6 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/fdaudens">@fdaudens</a>
 <br><a href="https://x.com/fdaudens/status/2132574771564929112">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-semmonsmax-plumbing-job-quotes-21340408"></a>
 <a href="https://x.com/SemmonsMax/status/2134040862262988831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134040496460955648/img/yRRLeuTQ3EePZbpD.jpg" width="240" alt="结合 ChatGPT Skydive、Claude 与 VibeQuote 为管道维修公司自动制作报价单"></a><br>
@@ -280,6 +289,35 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <br><a href="https://x.com/SemmonsMax/status/2134040862262988831">原帖</a> · <a href="https://vibequote.maxbetnz.chatgpt.site/">演示</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-heyumarkhan-socialbu-operated-by-voice-21360921"></a>
+<a href="https://x.com/heyumarkhan/status/2136092139167563947"><img src="https://pbs.twimg.com/amplify_video_thumb/2136092065385558016/img/VtMYPA_kXC5S7kKv.jpg" width="240" alt="创始人看着 Skydive 操作自家 SaaS"></a><br>
+<b><a href="https://x.com/heyumarkhan/status/2136092139167563947">创始人看着 Skydive 操作自家 SaaS</a></b><br>
+SocialBu 的两位联合创始人只下指令，由 Skydive 操作自家产品。视频为两倍速播放。<br>
+<sub>The SocialBu co-founders gave commands while Skydive ran their product. The video plays at 2x speed.</sub><br>
+<a href="https://x.com/heyumarkhan">@heyumarkhan</a>
+<br><a href="https://x.com/heyumarkhan/status/2136092139167563947">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-rutinelabo-five-exercises-38-seconds-21359410"></a>
+<a href="https://x.com/rutinelabo/status/2135941057984798815"><img src="https://pbs.twimg.com/amplify_video_thumb/2135941040557404160/img/Ol3sDCjj6JDWpjLC.jpg" width="240" alt="38 秒做完五道办公练习题，全部正确"></a><br>
+<b><a href="https://x.com/rutinelabo/status/2135941057984798815">38 秒做完五道办公练习题，全部正确</a></b><br>
+作者在 Mac 上用语音交代任务，结果全对。作者也坦言 3D 方面还比较粗糙。<br>
+<sub>The author ran them by voice on a Mac. They found Skydive's 3D work still rough.</sub><br>
+<a href="https://x.com/rutinelabo">@rutinelabo</a>
+<br><a href="https://x.com/rutinelabo/status/2135941057984798815">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-sattoga-six-excel-and-office-tasks-21360557"></a>
+<a href="https://x.com/sattoga/status/2136055777324400897"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136055592502312960/pu/img/H7Djb8EAbsyggLAF.jpg" width="240" alt="用语音完成六项办公任务，包括整理发票"></a><br>
+<b><a href="https://x.com/sattoga/status/2136055777324400897">用语音完成六项办公任务，包括整理发票</a></b><br>
+作者称 6 张 PDF 发票按月份整理全部正确，用时不到一分钟。但它也改动了一些没让它改的金额。<br>
+<sub>Six invoice PDFs were sorted by month correctly in under a minute, by the author's account. It also changed some amounts nobody had asked it to touch.</sub><br>
+<a href="https://x.com/sattoga">@sattoga</a>
+<br><a href="https://x.com/sattoga/status/2136055777324400897">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-ykekd-live-japanese-to-english-typing-21358905"></a>
 <a href="https://x.com/ykekd/status/2135890533851820336"><img src="https://pbs.twimg.com/amplify_video_thumb/2135890480345018368/img/Omgdh8l4ZXSmVH4k.jpg" width="240" alt="说日语，实时译成英文输入，再朗读核对"></a><br>
 <b><a href="https://x.com/ykekd/status/2135890533851820336">说日语，实时译成英文输入，再朗读核对</a></b><br>
@@ -288,6 +326,8 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/ykekd">@ykekd</a>
 <br><a href="https://x.com/ykekd/status/2135890533851820336">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="在审计软件中把 358 份文件整理成六份审计底稿"></a><br>
@@ -297,8 +337,6 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/lindenxma">@lindenxma</a>
 <br><a href="https://x.com/lindenxma/status/2132727866882466001">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-prepare-a-mock-acquisition-analysis-95a7814f"></a>
 <a href="https://x.com/murphy_rj/status/2132701306456285299"><img src="https://pbs.twimg.com/amplify_video_thumb/2132695916322623488/img/5qG3kxXfnQN_t-eq.jpg" width="240" alt="模拟并购分析：DCF 模型和幻灯片"></a><br>
@@ -317,6 +355,46 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/will_luttrell">@will_luttrell</a>
 <br><a href="https://x.com/will_luttrell/status/2135406005941084244">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-hajime_books-patent-search-and-analysis-21358534"></a>
+<a href="https://x.com/hajime_books/status/2135853453507187197"><img src="https://pbs.twimg.com/amplify_video_thumb/2135746290852270081/img/rOPjbAPfxXsPi4Ya.jpg" width="240" alt="一口气完成专利检索、下载清单和分析"></a><br>
+<b><a href="https://x.com/hajime_books/status/2135853453507187197">一口气完成专利检索、下载清单和分析</a></b><br>
+Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取课题和用途。视频剪掉了部分等待时间，但没有加速。<br>
+<sub>Skydive searched lens.org, downloaded the list, uploaded it to ChatGPT and asked for problems and uses to be extracted. Some waiting time was cut, but the video is not sped up.</sub><br>
+<a href="https://x.com/hajime_books">@hajime_books</a>
+<br><a href="https://x.com/hajime_books/status/2135853453507187197">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-iammas0n1-mrna-investment-thesis-21358076"></a>
+<a href="https://x.com/iammas0n1/status/2135807660880798058"><img src="https://pbs.twimg.com/amplify_video_thumb/2135807610490105856/img/vuymqgf0OY24VNQ4.jpg" width="240" alt="研究一只股票并起草投资论点"></a><br>
+<b><a href="https://x.com/iammas0n1/status/2135807660880798058">研究一只股票并起草投资论点</a></b><br>
+作者没有自己读论文，而是让 Skydive 研究 $MRNA 并起草投资论点，发帖时还没评估质量。视频里屏幕上是一份估值笔记。这不是投资建议。<br>
+<sub>The author asked Skydive to research $MRNA and draft an investment thesis instead of reading the papers themselves, and said they had not yet judged the quality. The clip shows a…</sub><br>
+<a href="https://x.com/iammas0n1">@iammas0n1</a>
+<br><a href="https://x.com/iammas0n1/status/2135807660880798058">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-oktaydemir-same-form-forty-times-21357649"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/oktaydemir/status/2135764999050310031">21 分钟把 40 篇长文逐条填进同一个网页表单</a></b><br>
+作者先让 Skydive 看过来源网站和目标网站，演示一条并说明必填项，再让它对全部 40 篇重复操作。<br>
+<sub>The author showed Skydive the source and target sites, demonstrated one entry and explained the required fields, then asked it to repeat the process.</sub><br>
+<a href="https://x.com/oktaydemir">@oktaydemir</a>
+<br><a href="https://x.com/oktaydemir/status/2135764999050310031">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-khemaridh-receipts-for-the-accountant-21362643"></a>
+<a href="https://x.com/khemaridh/status/2136264391012344044"><img src="https://pbs.twimg.com/media/HaWJAmzagAA_4QH.jpg" width="240" alt="《Skydive 让我的笔记本变得无关紧要》：把琐事交出去"></a><br>
+<b><a href="https://x.com/khemaridh/status/2136264391012344044">《Skydive 让我的笔记本变得无关紧要》：把琐事交出去</a></b><br>
+一篇 X 长文，从一件琐事讲起：收集亚马逊收据、存成 PDF，再列成表格交给会计。文中也谈到什么时候适合用电脑操作。<br>
+<sub>An X article built around one chore: collecting Amazon receipts, saving them as PDFs and itemizing them for an accountant. It also covers when computer use makes sense.</sub><br>
+<a href="https://x.com/khemaridh">@khemaridh</a>
+<br><a href="https://x.com/khemaridh/status/2136264391012344044">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="在 X 上找到 AI 相关帖子并起草乐观的回复"></a><br>
@@ -326,8 +404,6 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yt-smart-robots-manage-youtube-channel"></a>
 <a href="https://www.youtube.com/watch?v=IsG_1deRjAU"><img src="https://i.ytimg.com/vi/IsG_1deRjAU/hqdefault.jpg" width="240" alt="让 ChatGPT Skydive 直接帮忙管理 YouTube 频道"></a><br>
@@ -337,6 +413,8 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
@@ -356,5 +434,35 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/WIngenieur">@WIngenieur</a>
 <br><a href="https://x.com/WIngenieur/status/2135372883891216790">原帖</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="x-ai_italytrip-drone-application-form-21357526"></a>
+<a href="https://x.com/ai_italytrip/status/2135752602226958759"><img src="https://pbs.twimg.com/media/HaMMA0daIAAu7bq.jpg" width="240" alt="用语音填写无人机飞行申请"></a><br>
+<b><a href="https://x.com/ai_italytrip/status/2135752602226958759">用语音填写无人机飞行申请</a></b><br>
+作者感觉比自己操作快好几倍，但最后的核对和提交仍由本人完成。<br>
+<sub>The author found it several times faster than doing it by hand, and still does the final check and submission personally.</sub><br>
+<a href="https://x.com/ai_italytrip">@ai_italytrip</a>
+<br><a href="https://x.com/ai_italytrip/status/2135752602226958759">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-getsmartbono-competitor-price-table-21358356"></a>
+<a href="https://x.com/getsmartbono/status/2135835658258178535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135835642944749569/pu/img/LbinvMZkGshgI9JJ.jpg" width="240" alt="1 分 53 秒查好竞品价格，做成表格和图表"></a><br>
+<b><a href="https://x.com/getsmartbono/status/2135835658258178535">1 分 53 秒查好竞品价格，做成表格和图表</a></b><br>
+作者称只说了一句话，Skydive 就在 1 分 53 秒里查好竞品价格、做成表格并画出图表，事后核对 9 个价格对了 8 个。X 上的短片是作者对镜头讲述；帖子另附了更长的 YouTube 操作录像。<br>
+<sub>The author says one sentence led Skydive to look up competitor prices, build a table and draw a chart in 1 minute 53 seconds, and that 8 of 9 prices were right. The X clip is the…</sub><br>
+<a href="https://x.com/getsmartbono">@getsmartbono</a>
+<br><a href="https://x.com/getsmartbono/status/2135835658258178535">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-venkatchm-organizing-chrome-tabs-21360031"></a>
+<a href="https://x.com/venkatchm/status/2136003148125028468"><img src="https://pbs.twimg.com/amplify_video_thumb/2136002833774440448/img/twZAcuaIUkB6PJmG.jpg" width="240" alt="把 Chrome 标签页整理成分组"></a><br>
+<b><a href="https://x.com/venkatchm/status/2136003148125028468">把 Chrome 标签页整理成分组</a></b><br>
+帖子只写用 Skydive 整理 Chrome 标签页。视频里 Mac 上开着许多 Chrome 标签，并出现 Skydive 控制条；后面的画面里标签被收进命名分组。<br>
+<sub>The post says only &quot;Organizing chrome tabs using SkyDive.&quot; The clip shows a Mac with many Chrome tabs and Skydive's control bar; later frames show tabs gathered into named groups.</sub><br>
+<a href="https://x.com/venkatchm">@venkatchm</a>
+<br><a href="https://x.com/venkatchm/status/2136003148125028468">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 学习辅导与无障碍。
 
-共 18 条。本页 18 条。
+共 22 条。本页 22 条。
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-cq1035344-learning-midjourney-21357997"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/cq1035344/status/2135799764000383432">让 Skydive 手把手教 Midjourney，再写成新手教程</a></b><br>
+作者称 Skydive 一步步教会了自己使用 Midjourney，随后又写出了帖子里附的新手文章。<br>
+<sub>The author says Skydive taught them the tool and then wrote the beginner's article they link to.</sub><br>
+<a href="https://x.com/cq1035344">@cq1035344</a>
+<br><a href="https://x.com/cq1035344/status/2135799764000383432">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-adapt-a-school-commute-lesson-for-three-age-groups-51541554"></a>
 <a href="https://x.com/lnest_p/status/2132653494448631857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132653381068189696/img/UkaVs7xkUADJJtDI.jpg" width="240" alt="为小学三个年级段制作安全教育视频"></a><br>
 <b><a href="https://x.com/lnest_p/status/2132653494448631857">为小学三个年级段制作安全教育视频</a></b><br>
@@ -142,6 +151,8 @@ Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不
 <a href="https://x.com/aurelcorp">@aurelcorp</a>
 <br><a href="https://x.com/aurelcorp/status/2132885825163780182">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="case-david-dame-voice-user-windows"></a>
 <a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc"><img src="https://media.licdn.com/dms/image/v2/D5612AQH41IQ6QWtU7w/article-cover_image-shrink_720_1280/B56aKZ0xnbKgAQ-/0/1797877083947?e=2147483647&amp;v=beta&amp;t=LNPwkOo_dD9WHv_AFeBYPHOpRw51xBKdcZoT1woGT40" width="240" alt="20 年语音用户谈 Windows 版 Skydive：从下命令到说意图"></a><br>
@@ -151,8 +162,6 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/DDame">@DDame</a>
 <br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">原帖</a> · <a href="https://x.com/DDame/status/2135079762649346544">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bashtovoj-duolingo-english-lesson-21357038"></a>
 <a href="https://x.com/Bashtovoj/status/2135703801210519853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135703718062329856/img/a4KVnmlNYDZgRFZx.jpg" width="240" alt="Skydive、语音模式加多邻国，组合成互动英语课"></a><br>
@@ -171,6 +180,8 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/cosmtrek">@cosmtrek</a>
 <br><a href="https://x.com/cosmtrek/status/2135784008495845747">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-nickorific_nick-cerebral-palsy-windows-21358480"></a>
 <p><em>无静帧预览</em></p>
@@ -180,5 +191,36 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/Nickorific_Nick">@Nickorific_Nick</a>
 <br><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">原帖</a> · 2026-12-23
 </td>
+<td width="33%" valign="top">
+<a id="x-A_Leishmann-buying-bitcoin-river-21362348"></a>
+<a href="https://x.com/A_Leishmann/status/2136234835392041396"><img src="https://pbs.twimg.com/amplify_video_thumb/2136234174377795584/img/td2Q8h8aXr5DhPHq.jpg" width="240" alt="用 Skydive 在 River 上买比特币，作者看好其无障碍价值"></a><br>
+<b><a href="https://x.com/A_Leishmann/status/2136234835392041396">用 Skydive 在 River 上买比特币，作者看好其无障碍价值</a></b><br>
+这段 108 秒的视频展示了购买过程，作者认为它会大大改善电脑的无障碍使用。<br>
+<sub>The 108-second video shows the purchase. The author calls it a game changer for computer accessibility.</sub><br>
+<a href="https://x.com/A_Leishmann">@A_Leishmann</a>
+<br><a href="https://x.com/A_Leishmann/status/2136234835392041396">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-Salmankarbasi-persian-medical-and-route-21358967"></a>
+<a href="https://x.com/Salmankarbasi/status/2135896759192945034"><img src="https://pbs.twimg.com/amplify_video_thumb/2135895382391746560/img/g4bQyncP9rWGUp7T.jpg" width="240" alt="用波斯语沟通，解读化验结果、预约医生并查路线"></a><br>
+<b><a href="https://x.com/Salmankarbasi/status/2135896759192945034">用波斯语沟通，解读化验结果、预约医生并查路线</a></b><br>
+作者称全程只说波斯语，Skydive 就解释了医疗结果、协助预约医生，还查好了路线和出发时间。<br>
+<sub>The author says Skydive explained the results, helped with the doctor's appointment and worked out when to leave, all in Persian.</sub><br>
+<a href="https://x.com/Salmankarbasi">@Salmankarbasi</a>
+<br><a href="https://x.com/Salmankarbasi/status/2135896759192945034">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-boilingKai-street-fighter-stream-translation-21361112"></a>
+<a href="https://x.com/boilingKai/status/2136111292712898634"><img src="https://pbs.twimg.com/amplify_video_thumb/2136110989829668864/img/Wt5Gm_CXBrUqxZ3x.jpg" width="240" alt="看日语《街霸 6》直播，实时翻译主播和弹幕"></a><br>
+<b><a href="https://x.com/boilingKai/status/2136111292712898634">看日语《街霸 6》直播，实时翻译主播和弹幕</a></b><br>
+Skydive 把主播的话和弹幕实时译成中文。作者想聊天时直接开口，它会翻成日语发到直播间。<br>
+<sub>Skydive turned the streamer's speech and chat into Chinese. When the author spoke, it translated the message into Japanese and sent it to the chat.</sub><br>
+<a href="https://x.com/boilingKai">@boilingKai</a>
+<br><a href="https://x.com/boilingKai/status/2136111292712898634">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

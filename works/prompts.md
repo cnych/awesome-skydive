@@ -4,7 +4,7 @@
 
 Public prompts or voice commands.
 
-18 works. This page shows 18.
+19 works. This page shows 19.
 
 <table>
 <tr>
@@ -93,6 +93,18 @@ The author says Skydive kept opening WeChat during tasks and got it force-closed
 <details><summary>Prompt</summary><p>不要操控电脑版微信，否则会有封号风险。在 iPhone 镜像中操纵微信是可以的。</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-libukai-workbuddy-model-comparison-21360600"></a>
+<a href="https://x.com/libukai/status/2136060032181813356"><img src="https://pbs.twimg.com/amplify_video_thumb/2136059040354697216/img/iW-tR9x3jtk6JU_t.jpg" width="240" alt="Running a set of Chinese models through the same SVG test (zh)"></a><br>
+<b><a href="https://x.com/libukai/status/2136060032181813356">Running a set of Chinese models through the same SVG test (zh)</a></b><br>
+Skydive opened a new WorkBuddy task per model with the same prompt. The author liked DeepSeek V4.1 Flash best and found the pricier Pro models disappointing.<br>
+<sub>Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测试。作者认为 DeepSeek V4.1 Flash 提升最明显，更贵的 Pro 系列反而不理想。</sub><br>
+<a href="https://x.com/libukai">@libukai</a>
+<br><a href="https://x.com/libukai/status/2136060032181813356">Post</a> · 2026-12-24
+<details><summary>Prompt</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/Stanleysobest/status/2133574056045904267">Chinese interactive Premiere Pro tutor prompt with live mistake correction</a></b><br>
@@ -102,8 +114,6 @@ Chinese prompt and case study using Skydive as a live Premiere Pro coach that po
 <br><a href="https://x.com/Stanleysobest/status/2133574056045904267">Post</a> · 2026-12-17
 <details><summary>Prompt</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
@@ -124,6 +134,8 @@ The author had Skydive add their Hyper key shortcuts to its custom instructions,
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">Post</a> · 2026-12-14
 <details><summary>Prompt</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ikkou-festive-easter-egg-21357787"></a>
 <a href="https://x.com/ikkou/status/2135778788189552702"><img src="https://pbs.twimg.com/amplify_video_thumb/2135777265749573632/img/d-CLHs18xBKdwoLh.jpg" width="240" alt="Type /festive for Christmas lights around the Skydive input field (ja)"></a><br>
@@ -134,8 +146,6 @@ A holiday Easter egg in the ChatGPT app for Mac, shown in a 10-second clip.<br>
 <br><a href="https://x.com/ikkou/status/2135778788189552702">Post</a> · 2026-12-23
 <details><summary>Prompt</summary><p>/festive</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prompts-promptsjourney-skydive-mac"></a>
 <a href="https://promptsjourney.com/guides/skydive-voice-computer-use-prompts"><img src="https://promptsjourney.com/wp-content/uploads/2024/02/rachel_rossi_photography_to_show_how_wonderful__beautiful_and_a_24ac4abe-d7a2-4777-a2a9-bcfe508f4b40.jpg" width="240" alt="Voice and text prompts for Skydive: ground rules, tutoring and longer tasks"></a><br>
@@ -156,6 +166,8 @@ A MuJoCo Panda simulation with control panels for humans and desktop agents such
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
 <details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub Prompt Library: 25+ safe voice, Show Mode &amp; silent commands"></a><br>
@@ -165,8 +177,6 @@ Curated prompt library of 25+ voice, Show Mode, and silent commands structured w
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
@@ -187,6 +197,8 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
 <a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="Toggling a Photoshop logo by position, in Moroccan Darija (ar)"></a><br>
@@ -197,5 +209,7 @@ With two logos open in Photoshop, the author asks in Darija to hide the one at t
 <br><a href="https://x.com/saadlamaizi/status/2135480879556243509">Post</a> · 2026-12-22
 <details><summary>Prompt</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

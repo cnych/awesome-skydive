@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-40 works. This page shows 40.
+52 works. This page shows 52.
 
 <table>
 <tr>
@@ -183,6 +183,15 @@ Hands-free video editing demo where Skydive reads raw dive footage from an SD ca
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-cheneypiano-kayak-expedition-edit-15-hours-21361616"></a>
+<a href="https://x.com/cheneypiano/status/2136161649811664931"><img src="https://pbs.twimg.com/amplify_video_thumb/2136160293583728640/img/S7FtoxKSLRr91hhl.jpg" width="240" alt="A 30-minute kayaking film edited over about 15 hours of Skydive work"></a><br>
+<b><a href="https://x.com/cheneypiano/status/2136161649811664931">A 30-minute kayaking film edited over about 15 hours of Skydive work</a></b><br>
+The author estimates 90 minutes of their own time giving directions and about five minutes of manual fixes at the end. They say a fully manual edit might be better, but this was g…<br>
+<sub>作者估计自己只花了约 90 分钟下指令，最后手动微调约五分钟。作者承认全手工剪辑或许更好，但这个结果已经够用。</sub><br>
+<a href="https://x.com/cheneypiano">@cheneypiano</a>
+<br><a href="https://x.com/cheneypiano/status/2136161649811664931">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-transcribe-a-song-playing-through-speakers-b16246b4"></a>
 <a href="https://x.com/EnJoyTohsan/status/2132748478942228873"><img src="https://pbs.twimg.com/amplify_video_thumb/2132748437343117312/img/OTQOa8NBMu-_G1uF.jpg" width="240" alt="Transcribing lyrics of a song played through speakers"></a><br>
 <b><a href="https://x.com/EnJoyTohsan/status/2132748478942228873">Transcribing lyrics of a song played through speakers</a></b><br>
@@ -200,6 +209,17 @@ The author's first minute with Skydive shows Spotlight opening, a deep house sea
 <a href="https://x.com/gheeunit">@gheeunit</a>
 <br><a href="https://x.com/gheeunit/status/2132590886454501603">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-yogo_escentier-daw-app-testing-21361453"></a>
+<a href="https://x.com/yogo_escentier/status/2136145391737606648"><img src="https://pbs.twimg.com/amplify_video_thumb/2136145342685126656/img/_rMg6jFNoDRpJGMS.jpg" width="240" alt="Testing an audio tool inside a real DAW (ja)"></a><br>
+<b><a href="https://x.com/yogo_escentier/status/2136145391737606648">Testing an audio tool inside a real DAW (ja)</a></b><br>
+Skydive checks how the author's Suara behaves in a DAW. The author watches and is called on only when something needs a human ear.<br>
+<sub>Skydive 在 DAW 中检查 Suara 的运行情况，作者在旁边看着，只有需要用耳朵判断时才被叫来。</sub><br>
+<a href="https://x.com/yogo_escentier">@yogo_escentier</a>
+<br><a href="https://x.com/yogo_escentier/status/2136145391737606648">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="x-nihonyanagi_ryo-logic-pro-mix-notes-21356594"></a>
 <a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814"><img src="https://pbs.twimg.com/amplify_video_thumb/2135659359384584192/img/k0hT6tl-DROg7s6b.jpg" width="240" alt="Producing a song in Logic Pro with spoken mix notes (ja)"></a><br>
@@ -209,8 +229,6 @@ GPT-6.3 Astra handled lyrics, composition, arrangement and Logic Pro. With Skydi
 <a href="https://x.com/nihonyanagi_ryo">@nihonyanagi_ryo</a>
 <br><a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="Opening Ableton Live and starting a track"></a><br>
@@ -219,6 +237,17 @@ The author had Skydive open Ableton Live and start creating a track.<br>
 <sub>作者让 Skydive 打开 Ableton Live，并开始创作一首曲子。</sub><br>
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">Post</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-_jatinagarwal-dj-set-84-seconds-21361143"></a>
+<a href="https://x.com/_jatinagarwal/status/2136114304810463439"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114253413380096/img/JxK8YfuDw95GcxVE.jpg" width="240" alt="Letting Skydive DJ"></a><br>
+<b><a href="https://x.com/_jatinagarwal/status/2136114304810463439">Letting Skydive DJ</a></b><br>
+An 84-second clip of Skydive at the decks. The author rates its DJing highly.<br>
+<sub>一段 84 秒的打碟视频，作者对 Skydive 的表现评价很高。</sub><br>
+<a href="https://x.com/_jatinagarwal">@_jatinagarwal</a>
+<br><a href="https://x.com/_jatinagarwal/status/2136114304810463439">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-prepare-a-video-upload-a7ac071b"></a>
@@ -241,6 +270,15 @@ The author explains with hand gestures how a song recorded with real instruments
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-thelastgrammer-seedance-benchmark-report-21362701"></a>
+<a href="https://x.com/thelastgrammer/status/2136270168158584840"><img src="https://pbs.twimg.com/amplify_video_thumb/2136269726296989696/img/QAO9x2JB6N26O5JG.jpg" width="240" alt="Benchmarking Seedance 2.5 against 2.6 and writing the report"></a><br>
+<b><a href="https://x.com/thelastgrammer/status/2136270168158584840">Benchmarking Seedance 2.5 against 2.6 and writing the report</a></b><br>
+Skydive used GPT-6.3 for research and OpenArt for generation. After 20 minutes the author had test scenes, character sheets and a report favoring 2.6.<br>
+<sub>Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者拿到了测试场景、角色设定图和一份更看好 2.6 的报告。</sub><br>
+<a href="https://x.com/thelastgrammer">@thelastgrammer</a>
+<br><a href="https://x.com/thelastgrammer/status/2136270168158584840">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="Playing a virtual piano and speeding up when interrupted"></a><br>
 <b><a href="https://x.com/altryne/status/2132623118292443409">Playing a virtual piano and speeding up when interrupted</a></b><br>
@@ -258,6 +296,8 @@ During a live stream, the hosts asked Skydive to read comments and answer people
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="Cutting, grading and exporting iPhone Apple Log footage in DaVinci Resolve"></a><br>
@@ -267,8 +307,6 @@ The Japanese author had Skydive edit iPhone Apple Log footage in DaVinci Resolve
 <a href="https://x.com/toecheese">@toecheese</a>
 <br><a href="https://x.com/toecheese/status/2132756397737853277">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-installing-apps-recording-joining-and-masking-a-video-by-voi-a3a97cb9"></a>
 <a href="https://x.com/88_habit/status/2133336654140277204"><img src="https://pbs.twimg.com/amplify_video_thumb/2133332868835536896/img/fzlxN_ytSfODEcmu.jpg" width="240" alt="Installing apps, recording, joining and masking a video by voice"></a><br>
@@ -287,6 +325,8 @@ The author directs GPT-6.3 Astra by voice through Skydive to make a Christmas tr
 <a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
 <br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jbdamask-demo-video-three-minutes-21355247"></a>
 <a href="https://x.com/jbdamask/status/2135524744489492501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135524414171095040/img/6dec0SfhFZA3BgF9.jpg" width="240" alt="A product-style demo video made in about three minutes"></a><br>
@@ -295,6 +335,24 @@ The author says Skydive did the walkthrough, the edit and the music in Suno, and
 <sub>作者称演示操作、剪辑和 Suno 配乐都由 Skydive 完成，并预言这类 AI 演示视频会泛滥。</sub><br>
 <a href="https://x.com/jbdamask">@jbdamask</a>
 <br><a href="https://x.com/jbdamask/status/2135524744489492501">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-Sudhanshu_gtm-garageband-kal-ho-naa-ho-21359236"></a>
+<a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941"><img src="https://pbs.twimg.com/amplify_video_thumb/2135923278883758080/img/7Tc5cFNEEAo3gtLe.jpg" width="240" alt="Looking up the notes and playing Kal Ho Naa Ho in GarageBand"></a><br>
+<b><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">Looking up the notes and playing Kal Ho Naa Ho in GarageBand</a></b><br>
+Skydive searched for the piano notes before playing. The author can imagine it as a music teacher.<br>
+<sub>Skydive 先搜索钢琴音符，再开始弹奏。作者觉得它将来也许能当音乐老师。</sub><br>
+<a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
+<br><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-muto404-merry-christmas-mr-lawrence-21360461"></a>
+<a href="https://x.com/muto404/status/2136046180601864486"><img src="https://pbs.twimg.com/amplify_video_thumb/2136046061537951744/img/TNZS4GT4j3Pa8D-c.jpg" width="240" alt="Playing Merry Christmas Mr. Lawrence while checking the score (zh)"></a><br>
+<b><a href="https://x.com/muto404/status/2136046180601864486">Playing Merry Christmas Mr. Lawrence while checking the score (zh)</a></b><br>
+It plays a few phrases, forgets the notes, switches windows to look at the score and carries on.<br>
+<sub>它总是忘谱，弹几句就要切屏看看谱子，再回来接着弹。</sub><br>
+<a href="https://x.com/muto404">@muto404</a>
+<br><a href="https://x.com/muto404/status/2136046180601864486">Post</a> · 2026-12-24
 </td>
 </tr>
 <tr>
@@ -393,6 +451,64 @@ The author credits GPT-6.3 Astra plus Skydive with getting the mixer, multicam a
 <sub>作者称，折腾数月没弄好的调音台、多机位和音频，靠 GPT-6.3 Astra 加 Skydive 配置成功。</sub><br>
 <a href="https://x.com/tim_teaches">@tim_teaches</a>
 <br><a href="https://x.com/tim_teaches/status/2135859704307892442">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-HarutaGenAI-thirty-second-commercial-21359344"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/HarutaGenAI/status/2135934489113313567">A 30-second commercial made by voice alone (ja)</a></b><br>
+The author went from Higgsfield and Seedance 2.6 generation to Premiere and After Effects editing without mouse or keyboard. The full video is on YouTube.<br>
+<sub>从用 Higgsfield 和 Seedance 2.6 生成视频，到在 Premiere 和 After Effects 里剪辑，作者全程没碰键鼠。完整视频在 YouTube。</sub><br>
+<a href="https://x.com/HarutaGenAI">@HarutaGenAI</a>
+<br><a href="https://x.com/HarutaGenAI/status/2135934489113313567">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-StudioDrew317-pro-tools-session-21359644"></a>
+<a href="https://x.com/StudioDrew317/status/2135964493666828715"><img src="https://pbs.twimg.com/amplify_video_thumb/2135964450909749248/img/RDIzWHSyYBtCHdnk.jpg" width="240" alt="Running a Pro Tools session on the first try"></a><br>
+<b><a href="https://x.com/StudioDrew317/status/2135964493666828715">Running a Pro Tools session on the first try</a></b><br>
+The author, who posts as a studio, says it is not perfect yet but sees where things are heading.<br>
+<sub>作者称它第一次就能操作 Pro Tools 工程，虽然还不完美，但趋势已经很明显。</sub><br>
+<a href="https://x.com/StudioDrew317">@StudioDrew317</a>
+<br><a href="https://x.com/StudioDrew317/status/2135964493666828715">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-YikangLuo13640-annotation-tool-and-editing-21359378"></a>
+<a href="https://x.com/YikangLuo13640/status/2135937869126807967"><img src="https://pbs.twimg.com/amplify_video_thumb/2135937505551618048/img/EQo2OijX2b8Ma37_.jpg" width="240" alt="Labeling and cutting video in a homemade annotation tool (zh)"></a><br>
+<b><a href="https://x.com/YikangLuo13640/status/2135937869126807967">Labeling and cutting video in a homemade annotation tool (zh)</a></b><br>
+The author vibe-coded a video annotation workbench and then used Skydive to do the labeling and editing in it.<br>
+<sub>作者先用 vibe coding 做了一个视频标注工作台，再让 Skydive 在里面完成标注和剪辑。</sub><br>
+<a href="https://x.com/YikangLuo13640">@YikangLuo13640</a>
+<br><a href="https://x.com/YikangLuo13640/status/2135937869126807967">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-levyviktorr-fl-studio-electronic-track-21362301"></a>
+<a href="https://x.com/levyviktorr/status/2136230194734383329"><img src="https://pbs.twimg.com/amplify_video_thumb/2136230153067851776/img/WqZMjGn9cTHtFSLv.jpg" width="240" alt="An electronic track made in FL Studio using only Skydive (pt)"></a><br>
+<b><a href="https://x.com/levyviktorr/status/2136230194734383329">An electronic track made in FL Studio using only Skydive (pt)</a></b><br>
+A two-minute video of the result. The author says nothing else was used to make the track.<br>
+<sub>一段两分钟的视频，作者称整首曲子只靠 Skydive 完成。</sub><br>
+<a href="https://x.com/levyviktorr">@levyviktorr</a>
+<br><a href="https://x.com/levyviktorr/status/2136230194734383329">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-rocky_hua_here-self-recorded-and-edited-21359032"></a>
+<a href="https://x.com/rocky_hua_here/status/2135903293645693011"><img src="https://pbs.twimg.com/media/HaORUnfakAE2qxo.jpg" width="240" alt="Astra calls Skydive to run tasks, record the screen and cut the video (zh)"></a><br>
+<b><a href="https://x.com/rocky_hua_here/status/2135903293645693011">Astra calls Skydive to run tasks, record the screen and cut the video (zh)</a></b><br>
+The author describes a workflow in which the finished videos are also published to several platforms.<br>
+<sub>作者介绍了一套流程：跑任务、全程录屏、剪辑成片，再发到各个平台。</sub><br>
+<a href="https://x.com/rocky_hua_here">@rocky_hua_here</a>
+<br><a href="https://x.com/rocky_hua_here/status/2135903293645693011">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-selfprompting-video-made-during-soccer-match-21361897"></a>
+<a href="https://x.com/selfprompting/status/2136189747815227829"><img src="https://pbs.twimg.com/amplify_video_thumb/2136189171836534784/img/aU_ABaLpnND5bHiP.jpg" width="240" alt="Finishing a video while the author watched a soccer match"></a><br>
+<b><a href="https://x.com/selfprompting/status/2136189747815227829">Finishing a video while the author watched a soccer match</a></b><br>
+It worked across subscriptions, the web and installed apps to generate assets, edit and review, checking in with the author along the way.<br>
+<sub>它在各类订阅服务、网页和本地应用之间切换，生成素材、剪辑、检查，中途也会找作者确认。</sub><br>
+<a href="https://x.com/selfprompting">@selfprompting</a>
+<br><a href="https://x.com/selfprompting/status/2136189747815227829">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

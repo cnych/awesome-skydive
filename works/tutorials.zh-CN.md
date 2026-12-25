@@ -4,7 +4,7 @@
 
 教程与上手指南。
 
-共 19 条。本页 19 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-0xsachi-video-editing-for-beginners-21361095"></a>
+<a href="https://x.com/0xsachi/status/2136109519600312721"><img src="https://pbs.twimg.com/amplify_video_thumb/2136109329250238464/img/TBXVz2M8vPc93Psq.jpg" width="240" alt="零剪辑经验，用 Skydive 剪视频"></a><br>
+<b><a href="https://x.com/0xsachi/status/2136109519600312721">零剪辑经验，用 Skydive 剪视频</a></b><br>
+一段不到五分钟的讲解，面向完全没有剪辑经验的人。<br>
+<sub>A walkthrough of just under five minutes aimed at people with no editing experience.</sub><br>
+<a href="https://x.com/0xsachi">@0xsachi</a>
+<br><a href="https://x.com/0xsachi/status/2136109519600312721">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-reed2034-skydive-9-cases-12-prompts-21342856"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/Reed_2034/status/2134285687398773153">Skydive 中文实用指南：9 个实战案例、12 条可复制提示词与额度技巧</a></b><br>
@@ -85,6 +94,8 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yangqing_66-ten-uses-reviewed-21356337"></a>
 <a href="https://x.com/yangqing_66/status/2135633746221219979"><img src="https://pbs.twimg.com/media/HaNKsS7aIAAIxAO.jpg" width="240" alt="从 100 多条帖子里挑出 10 个 Skydive 用法，并逐条提醒边界"></a><br>
@@ -94,8 +105,6 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/yangqing_66">@yangqing_66</a>
 <br><a href="https://x.com/yangqing_66/status/2135633746221219979">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="指南：如何用 ChatGPT Skydive 操控 Mac"></a><br>
@@ -114,6 +123,8 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-eddie-ai-skydive-video-editing"></a>
 <a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="用 Skydive 剪视频：设置方法、示例提示词与局限"></a><br>
@@ -123,8 +134,6 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
 <br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
@@ -143,6 +152,8 @@ Windows 版 Skydive 推送后的中文零基础上手长文：详述桌面客户
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-ainativeoperators-skydive-guide"></a>
 <a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="ChatGPT Skydive 上手指南：Mac/Windows 配置、成本、快捷键与 5 个入门任务"></a><br>
@@ -152,8 +163,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
 <a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="印地语入门视频：在 Windows 上打开并使用 Skydive"></a><br>
@@ -172,6 +181,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/Nitaextraai">@Nitaextraai</a>
 <br><a href="https://x.com/Nitaextraai/status/2135240073138639190">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-gzonq1212-five-recorded-uses-21357107"></a>
 <a href="https://x.com/Gzonq1212/status/2135710763528679541"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032258088042496/img/fBj0LosrDSJmzjXs.jpg" width="240" alt="五个实录用法：让教程停下来等你操作"></a><br>
@@ -181,8 +192,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/Gzonq1212">@Gzonq1212</a>
 <br><a href="https://x.com/Gzonq1212/status/2135710763528679541">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-karan_luthra_ai-freefall-setup-and-test-21356673"></a>
 <a href="https://x.com/karan_luthra_ai/status/2135667328213766403"><img src="https://pbs.twimg.com/media/HaNihe7WIAA3uoU.jpg" width="240" alt="Freefall 安装与实测：用任意模型运行 Skydive 替代品"></a><br>
@@ -192,7 +201,14 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/karan_luthra_ai">@karan_luthra_ai</a>
 <br><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-enspire_co_jp-canva-capcut-live-review-21362384"></a>
+<a href="https://x.com/enspire_co_jp/status/2136238404937654776"><img src="https://pbs.twimg.com/media/HaVwYLga8AA57MS.jpg" width="240" alt="安装设置，以及用 Canva 和 CapCut 的首次直播实测"></a><br>
+<b><a href="https://x.com/enspire_co_jp/status/2136238404937654776">安装设置，以及用 Canva 和 CapCut 的首次直播实测</a></b><br>
+一篇根据 15 分钟直播整理的 X 长文，讲解权限和快捷键设置、用语音修图和剪视频，也记录了不顺利的地方。<br>
+<sub>An X article based on a 15-minute live stream. It covers permissions and shortcuts, image and video editing by voice, and the places where the author struggled.</sub><br>
+<a href="https://x.com/enspire_co_jp">@enspire_co_jp</a>
+<br><a href="https://x.com/enspire_co_jp/status/2136238404937654776">原帖</a> · 2026-12-24
+</td>
 </tr>
 </table>

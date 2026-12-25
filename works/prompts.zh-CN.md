@@ -4,7 +4,7 @@
 
 公开的提示词或语音指令。
 
-共 18 条。本页 18 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -93,6 +93,18 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <details><summary>提示词</summary><p>不要操控电脑版微信，否则会有封号风险。在 iPhone 镜像中操纵微信是可以的。</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-libukai-workbuddy-model-comparison-21360600"></a>
+<a href="https://x.com/libukai/status/2136060032181813356"><img src="https://pbs.twimg.com/amplify_video_thumb/2136059040354697216/img/iW-tR9x3jtk6JU_t.jpg" width="240" alt="让 Skydive 在 WorkBuddy 里逐个评测国产模型"></a><br>
+<b><a href="https://x.com/libukai/status/2136060032181813356">让 Skydive 在 WorkBuddy 里逐个评测国产模型</a></b><br>
+Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测试。作者认为 DeepSeek V4.1 Flash 提升最明显，更贵的 Pro 系列反而不理想。<br>
+<sub>Skydive opened a new WorkBuddy task per model with the same prompt. The author liked DeepSeek V4.1 Flash best and found the pricier Pro models disappointing.</sub><br>
+<a href="https://x.com/libukai">@libukai</a>
+<br><a href="https://x.com/libukai/status/2136060032181813356">原帖</a> · 2026-12-24
+<details><summary>提示词</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/Stanleysobest/status/2133574056045904267">Premiere Pro 中文互动私教提示词：边指按钮边纠错剪出卡点视频</a></b><br>
@@ -102,8 +114,6 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <br><a href="https://x.com/Stanleysobest/status/2133574056045904267">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="在屏幕上显示进度、标记点击位置和后台处理多任务的指令"></a><br>
@@ -124,6 +134,8 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">原帖</a> · 2026-12-14
 <details><summary>提示词</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ikkou-festive-easter-egg-21357787"></a>
 <a href="https://x.com/ikkou/status/2135778788189552702"><img src="https://pbs.twimg.com/amplify_video_thumb/2135777265749573632/img/d-CLHs18xBKdwoLh.jpg" width="240" alt="输入 /festive，给 Skydive 输入框挂上圣诞彩灯"></a><br>
@@ -134,8 +146,6 @@ Mac 版 ChatGPT 里的节日彩蛋，附 10 秒演示。<br>
 <br><a href="https://x.com/ikkou/status/2135778788189552702">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>/festive</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prompts-promptsjourney-skydive-mac"></a>
 <a href="https://promptsjourney.com/guides/skydive-voice-computer-use-prompts"><img src="https://promptsjourney.com/wp-content/uploads/2024/02/rachel_rossi_photography_to_show_how_wonderful__beautiful_and_a_24ac4abe-d7a2-4777-a2a9-bcfe508f4b40.jpg" width="240" alt="Skydive 语音与文字提示词：开场规则、教学引导和长任务模板"></a><br>
@@ -156,6 +166,8 @@ Mac 版 ChatGPT 里的节日彩蛋，附 10 秒演示。<br>
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">原帖</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">演示</a> · 2026-12-15
 <details><summary>提示词</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub 提示词库：25+ 条带安全边界的语音、教学标注与静默指令"></a><br>
@@ -165,8 +177,6 @@ Mac 版 ChatGPT 里的节日彩蛋，附 10 秒演示。<br>
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
@@ -187,6 +197,8 @@ Mac 版 ChatGPT 里的节日彩蛋，附 10 秒演示。<br>
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
 <a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="用摩洛哥方言按位置指挥 Photoshop：不用说图层名"></a><br>
@@ -197,5 +209,7 @@ Photoshop 里有两个 Logo，作者用摩洛哥方言让 Skydive 把右上方�
 <br><a href="https://x.com/saadlamaizi/status/2135480879556243509">原帖</a> · 2026-12-22
 <details><summary>提示词</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Tutorials and how-to guides.
 
-19 works. This page shows 19.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ The Chinese author says they told Skydive “this image isn't good, have Codex r
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-0xsachi-video-editing-for-beginners-21361095"></a>
+<a href="https://x.com/0xsachi/status/2136109519600312721"><img src="https://pbs.twimg.com/amplify_video_thumb/2136109329250238464/img/TBXVz2M8vPc93Psq.jpg" width="240" alt="Editing videos with Skydive when you have never edited before"></a><br>
+<b><a href="https://x.com/0xsachi/status/2136109519600312721">Editing videos with Skydive when you have never edited before</a></b><br>
+A walkthrough of just under five minutes aimed at people with no editing experience.<br>
+<sub>一段不到五分钟的讲解，面向完全没有剪辑经验的人。</sub><br>
+<a href="https://x.com/0xsachi">@0xsachi</a>
+<br><a href="https://x.com/0xsachi/status/2136109519600312721">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-reed2034-skydive-9-cases-12-prompts-21342856"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/Reed_2034/status/2134285687398773153">Chinese practical handbook: 9 Skydive use cases, 12 copy-paste prompts, and quota tips (zh)</a></b><br>
@@ -85,6 +94,8 @@ The author asked Skydive how it works and how to use it, then made a guide and t
 <a href="https://x.com/ario">@ario</a>
 <br><a href="https://x.com/ario/status/2132622350202122562">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yangqing_66-ten-uses-reviewed-21356337"></a>
 <a href="https://x.com/yangqing_66/status/2135633746221219979"><img src="https://pbs.twimg.com/media/HaNKsS7aIAAIxAO.jpg" width="240" alt="Ten Skydive uses picked from over 100 posts, with caveats (zh)"></a><br>
@@ -94,8 +105,6 @@ An X article spanning research, video, Blender and robot arms. The author states
 <a href="https://x.com/yangqing_66">@yangqing_66</a>
 <br><a href="https://x.com/yangqing_66/status/2135633746221219979">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="Guide: how to use ChatGPT Skydive to control your Mac"></a><br>
@@ -114,6 +123,8 @@ Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-eddie-ai-skydive-video-editing"></a>
 <a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="Using Skydive for video editing: setup, sample prompts and limits"></a><br>
@@ -123,8 +134,6 @@ A guide from Eddie AI, an editing-tool maker, with setup, safety steps and promp
 <a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
 <br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="Traditional Chinese hands-on guide: “do it for me” vs. “teach me” modes on Mac"></a><br>
@@ -143,6 +152,8 @@ Step-by-step Chinese starter guide written after the Windows rollout: updating t
 <a href="https://x.com/plankton_lab">@plankton_lab</a>
 <br><a href="https://x.com/plankton_lab/status/2134335442569052237">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-ainativeoperators-skydive-guide"></a>
 <a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide"><img src="https://ainativeoperators.ai/blog/share/chatgpt-skydive-guide.png" width="240" alt="How to use ChatGPT Skydive: setup, costs, shortcuts and 5 starter tasks"></a><br>
@@ -152,8 +163,6 @@ Amir's guide covering what OpenAI Skydive does, plan eligibility including the f
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
 <a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="Hindi starter video: opening and using Skydive on Windows (hi)"></a><br>
@@ -172,6 +181,8 @@ A Thai-language video that sets up ChatGPT Skydive from start to finish, then tr
 <a href="https://x.com/Nitaextraai">@Nitaextraai</a>
 <br><a href="https://x.com/Nitaextraai/status/2135240073138639190">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-gzonq1212-five-recorded-uses-21357107"></a>
 <a href="https://x.com/Gzonq1212/status/2135710763528679541"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032258088042496/img/fBj0LosrDSJmzjXs.jpg" width="240" alt="Five recorded uses, starting with a tutor that waits for you (zh)"></a><br>
@@ -181,8 +192,6 @@ The first example is a CapCut (Jianying) lesson: the author asks Skydive to hold
 <a href="https://x.com/Gzonq1212">@Gzonq1212</a>
 <br><a href="https://x.com/Gzonq1212/status/2135710763528679541">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-karan_luthra_ai-freefall-setup-and-test-21356673"></a>
 <a href="https://x.com/karan_luthra_ai/status/2135667328213766403"><img src="https://pbs.twimg.com/media/HaNihe7WIAA3uoU.jpg" width="240" alt="Freefall set up and tested: running a Skydive alternative on any model"></a><br>
@@ -192,7 +201,14 @@ An X article covering how the open-source agent works, the author's setup, dry-r
 <a href="https://x.com/karan_luthra_ai">@karan_luthra_ai</a>
 <br><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-enspire_co_jp-canva-capcut-live-review-21362384"></a>
+<a href="https://x.com/enspire_co_jp/status/2136238404937654776"><img src="https://pbs.twimg.com/media/HaVwYLga8AA57MS.jpg" width="240" alt="Setup and a live first try with Canva and CapCut (ja)"></a><br>
+<b><a href="https://x.com/enspire_co_jp/status/2136238404937654776">Setup and a live first try with Canva and CapCut (ja)</a></b><br>
+An X article based on a 15-minute live stream. It covers permissions and shortcuts, image and video editing by voice, and the places where the author struggled.<br>
+<sub>一篇根据 15 分钟直播整理的 X 长文，讲解权限和快捷键设置、用语音修图和剪视频，也记录了不顺利的地方。</sub><br>
+<a href="https://x.com/enspire_co_jp">@enspire_co_jp</a>
+<br><a href="https://x.com/enspire_co_jp/status/2136238404937654776">Post</a> · 2026-12-24
+</td>
 </tr>
 </table>

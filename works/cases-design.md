@@ -4,7 +4,7 @@
 
 Design and retouching: Figma, Photoshop, Lightroom, and similar.
 
-47 works. This page shows 47.
+51 works. This page shows 51.
 
 <table>
 <tr>
@@ -97,6 +97,15 @@ The Japanese author says they got as far as modeling by voice with Skydive, open
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-ken_tbdz-figma-by-voice-21363530"></a>
+<a href="https://x.com/ken_tbdz/status/2136353048989778418"><img src="https://pbs.twimg.com/amplify_video_thumb/2136352886326190080/img/7qAgvzgoOH6To6iD.jpg" width="240" alt="Operating Figma by voice alone (ja)"></a><br>
+<b><a href="https://x.com/ken_tbdz/status/2136353048989778418">Operating Figma by voice alone (ja)</a></b><br>
+A designer's test of Figma without using either hand. They say it does not complete design work on its own, but lets work continue while, for example, soothing a child.<br>
+<sub>作者试着完全不动手，只用声音操作 Figma。他认为光靠它还不能完成整个设计，但哄孩子时也能继续推进工作。</sub><br>
+<a href="https://x.com/ken_tbdz">@ken_tbdz</a>
+<br><a href="https://x.com/ken_tbdz/status/2136353048989778418">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-onihachi-blender-voice-only-desk-chair-21353178"></a>
 <a href="https://x.com/onihachi/status/2135317839053738310"><img src="https://pbs.twimg.com/amplify_video_thumb/2135317655754342400/img/IKJZC-tjJvmhAjnx.jpg" width="240" alt="Operating Blender entirely by voice (ja)"></a><br>
 <b><a href="https://x.com/onihachi/status/2135317839053738310">Operating Blender entirely by voice (ja)</a></b><br>
@@ -114,6 +123,8 @@ A 35-second recording of a blank Paint canvas that the author has ChatGPT Skydiv
 <a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a>
 <br><a href="https://x.com/Elizaveta_ai/status/2135026921885123036">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-no-blender-on-the-demo-machine-so-draw-a-face-in-spreadsheet-9f2264d7"></a>
 <a href="https://x.com/takakka_mk3/status/2132823733408784389"><img src="https://pbs.twimg.com/media/HZlP4LYbgAE28Mm.jpg" width="240" alt="Drawing a cat-eared character in Numbers when Blender was missing"></a><br>
@@ -123,8 +134,6 @@ At a meetup, a presenter asked Skydive to draw a cat-eared girl in Numbers becau
 <a href="https://x.com/takakka_mk3">@takakka_mk3</a>
 <br><a href="https://x.com/takakka_mk3/status/2132823733408784389">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-at-a-clear-desktop-and-finish-with-a-published-desk-ph-ecc5497b"></a>
 <a href="https://x.com/fatherlog/status/2132636925966323763"><img src="https://pbs.twimg.com/media/HZilGsWasAAzBqH.jpg" width="240" alt="Voice-only: developing a photo in Lightroom and posting it on X"></a><br>
@@ -143,6 +152,8 @@ The author says they did not touch the keyboard from the idea to the finished vi
 <a href="https://x.com/PawRze">@PawRze</a>
 <br><a href="https://x.com/PawRze/status/2135925794677391546">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-build-a-miniature-city-from-gray-blocks-978a493d"></a>
 <a href="https://x.com/Ricburton/status/2132614854410428482"><img src="https://pbs.twimg.com/amplify_video_thumb/2132614688181764096/img/GkCDgsuS_zu8uqZ6.jpg" width="240" alt="Building a solarpunk city in Blender"></a><br>
@@ -152,8 +163,6 @@ The author shares Skydive creating a solarpunk city in Blender, progressing from
 <a href="https://x.com/Ricburton">@Ricburton</a>
 <br><a href="https://x.com/Ricburton/status/2132614854410428482">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lorenics_ceo-hmi-screen-drawing-21357999"></a>
 <a href="https://x.com/lorenics_ceo/status/2135799937971720430"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799371719696384/img/IAvF11m3GxhScPsj.jpg" width="240" alt="Drawing a factory touch-panel (HMI) screen (ja)"></a><br>
@@ -172,6 +181,8 @@ The developer says Skydive quickly tidied a messy home screen, then, when asked 
 <a href="https://x.com/tokiwa_app_jp">@tokiwa_app_jp</a>
 <br><a href="https://x.com/tokiwa_app_jp/status/2132772316195201065">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-suikavo_v-redraws-old-artwork-21356621"></a>
 <a href="https://x.com/Suikavo_V/status/2135662194369163269"><img src="https://pbs.twimg.com/amplify_video_thumb/2135644565315174400/img/1cTSgjY2CZUgs3dL.jpg" width="240" alt="Asking Skydive to redraw the author's old artwork (ja)"></a><br>
@@ -181,8 +192,6 @@ The post includes a video and two images. The author calls it art you can probab
 <a href="https://x.com/Suikavo_V">@Suikavo_V</a>
 <br><a href="https://x.com/Suikavo_V/status/2135662194369163269">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-redesigning-a-tv-show-throne-in-blender-by-voice-as-a-blende-08e70334"></a>
 <a href="https://x.com/peesamac/status/2133180027298885770"><img src="https://pbs.twimg.com/amplify_video_thumb/2133177664228012033/img/SIgvJFNUpthgjkuZ.jpg" width="240" alt="Redesigning a TV-show throne in Blender by voice, as a Blender beginner"></a><br>
@@ -201,6 +210,8 @@ The Japanese author compares Skydive to the voice-controlled photo scene in Blad
 <a href="https://x.com/shunchi_uu">@shunchi_uu</a>
 <br><a href="https://x.com/shunchi_uu/status/2132685267614204087">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-xswooxh-paint-christmas-tree-21357308"></a>
 <a href="https://x.com/Xswooxh/status/2135730895743250704"><img src="https://pbs.twimg.com/amplify_video_thumb/2135729461106806784/img/LoffTygYXwzyAg_-.jpg" width="240" alt="Drawing a Christmas tree in a paint app (zh)"></a><br>
@@ -210,8 +221,6 @@ Partway through, it typed a question asking whether to switch apps to add a twin
 <a href="https://x.com/Xswooxh">@Xswooxh</a>
 <br><a href="https://x.com/Xswooxh/status/2135730895743250704">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-move-a-diagonal-accent-around-a-logistics-landing-page-63732454"></a>
 <a href="https://x.com/Tomoki_sbt/status/2132835767689056653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132835673279471617/img/O0jEV4lzZDZyGa1Q.jpg" width="240" alt="Editing a landing page design in Studio by voice"></a><br>
@@ -230,6 +239,8 @@ The author asked Skydive to draw the Mona Lisa and says it was very fast, noting
 <a href="https://x.com/pathikghugare">@pathikghugare</a>
 <br><a href="https://x.com/pathikghugare/status/2132732674460815730">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kemocg-maya-hand-animation-21357642"></a>
 <a href="https://x.com/kemocg/status/2135764268901704145"><img src="https://pbs.twimg.com/amplify_video_thumb/2135763830106173440/img/wIOJRb5MZHnMpD-Y.jpg" width="240" alt="Posing fingers and polishing animation in Maya by voice (ja)"></a><br>
@@ -239,8 +250,6 @@ A 3D animator asks for changes such as bending the fingers a little more and pol
 <a href="https://x.com/kemocg">@kemocg</a>
 <br><a href="https://x.com/kemocg/status/2135764268901704145">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-catch-a-clipped-letter-after-enlarging-only-part-of-a-headli-db663eea"></a>
 <a href="https://x.com/shinoko0000/status/2132775461696811310"><img src="https://pbs.twimg.com/amplify_video_thumb/2132773833455337472/img/Nz0pF-_3BYi9imyX.jpg" width="240" alt="Making a banner, and fixing a letter clipped after enlarging"></a><br>
@@ -259,6 +268,8 @@ Skydive read the existing project, designed a UI in Figma, then opened Codex to 
 <a href="https://x.com/wanshichuang">@wanshichuang</a>
 <br><a href="https://x.com/wanshichuang/status/2135778595113140411">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-willbepan-draws-itself-a-body-21357817"></a>
 <a href="https://x.com/willbepan/status/2135781790837313936"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781763490127872/img/_nXh9tLiUVVmKNzO.jpg" width="240" alt="Skydive designs a body for itself and has Claude animate it"></a><br>
@@ -268,8 +279,16 @@ It picked a jacket, drew itself wearing it and sent the drawing to Claude for th
 <a href="https://x.com/willbepan">@willbepan</a>
 <br><a href="https://x.com/willbepan/status/2135781790837313936">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-mipskr45-ms-paint-portrait-21363602"></a>
+<a href="https://x.com/mipskr45/status/2136360231945073046"><img src="https://pbs.twimg.com/amplify_video_thumb/2136357635700236288/img/B7mYdbHWl2Wk9e9-.jpg" width="240" alt="Drawing a portrait in MS Paint from a reference photo (ja)"></a><br>
+<b><a href="https://x.com/mipskr45/status/2136360231945073046">Drawing a portrait in MS Paint from a reference photo (ja)</a></b><br>
+The author shares the full Japanese prompt: use Paint only, no image generation, scripts or tracing, compare with the photo and revise once, then send a side-by-side screenshot to…<br>
+<sub>作者公开了完整的日文提示词：只能用画图操作，禁止图像生成、脚本和描摹，画完对照照片修改一次，再把并排截图发回 ChatGPT。</sub><br>
+<a href="https://x.com/mipskr45">@mipskr45</a>
+<br><a href="https://x.com/mipskr45/status/2136360231945073046">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>現在Windowsのフォトで開いている人物写真を参考に、<br>Windowsのペイントで白黒の似顔絵を描いてください。<br><br>【作業環境】<br>・画面左側に元写真、右側にペイントを並べる<br>・新規キャンバスを使用する<br>・作業中は元写真を随時確認する<br><br>【描画スタイル】<br>・白い背景に黒い線のみの線画<br>・漫画家が描くようなシンプルな似顔絵<br>・バストアップ<br>・着色、塗りつぶし、陰影、背景描写は不要<br>・少ない線で本人の特徴を表現する<br><br>【特に重視するポイント】<br>・顔の輪郭と縦横の比率<br>・髪型と前髪の形状<br>・目の形、大きさ、角度、間隔<br>・眉毛、鼻、口の位置関係<br>・写真と同じ表情<br>・本人らしさを感じられる特徴<br><br>【描画方法】<br>・鉛筆、ブラシ、曲線ツールを中心に使用する<br>・機械的な図形の組み合わせに頼りすぎず、<br>  自然で滑らかな曲線を使用する<br>・画像生成AIの使用禁止<br>・プログラムやスクリプトの使用禁止<br>・元写真のコピー、貼り付け、トレースは禁止<br>・ペイントのGUI操作のみで描く<br><br>完成後、元写真と見比べて一度修正してください。<br><br>最後に元写真と似顔絵を左右に並べた状態で<br>スクリーンショットを撮影し、現在開いている<br>ChatGPTのこの会話に貼り付けて送信してください。</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-prepare-a-customer-s-image-for-a-round-crystal-ornament-49e8299e"></a>
 <a href="https://x.com/cybrgalaxy/status/2132882874785251557"><img src="https://pbs.twimg.com/amplify_video_thumb/2132882574460473344/img/ieq9W9BrOcma9cOp.jpg" width="240" alt="Preparing a client's AI image for printing on a crystal ornament"></a><br>
@@ -279,6 +298,8 @@ A small shop owner says Skydive used Photoshop and Topaz Gigapixel to turn a cli
 <a href="https://x.com/cybrgalaxy">@cybrgalaxy</a>
 <br><a href="https://x.com/cybrgalaxy/status/2132882874785251557">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-riveanimator-santa-rigging-rive-21344122"></a>
 <a href="https://x.com/RiveAnimator/status/2134412235208577050"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412097819975680/img/1F66LR5i2mtRNrEd.jpg" width="240" alt="Building an interactive rigged Santa with physics and state machines in Rive"></a><br>
@@ -287,6 +308,15 @@ Sped-up demo pairing ChatGPT Skydive with Rive to build an interactive Santa cha
 <sub>将 ChatGPT Skydive 与动效工具 Rive 结合的实测视频：通过 AI 协助完成可交互圣诞老人角色的骨骼绑定、行走循环、胡须物理效果与状态机配置。</sub><br>
 <a href="https://x.com/RiveAnimator">@RiveAnimator</a>
 <br><a href="https://x.com/RiveAnimator/status/2134412235208577050">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-friday_taev-blender-drivable-world-21363755"></a>
+<a href="https://x.com/friday_taev/status/2136375586201485699"><img src="https://pbs.twimg.com/amplify_video_thumb/2136374913166639104/img/QeskOLRiEDGMoqBp.jpg" width="240" alt="Asking by voice for a drivable 3D world in Blender"></a><br>
+<b><a href="https://x.com/friday_taev/status/2136375586201485699">Asking by voice for a drivable 3D world in Blender</a></b><br>
+The author asked for a world to drive and play in without external assets. Skydive started using Blender on the computer, and the author calls the result almost one-shot.<br>
+<sub>作者要求做一个能开车游玩的世界，且不使用外部素材。Skydive 便在电脑上用起 Blender，作者称几乎一次成型。</sub><br>
+<a href="https://x.com/friday_taev">@friday_taev</a>
+<br><a href="https://x.com/friday_taev/status/2136375586201485699">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-edit-an-existing-video-93b1acae"></a>
@@ -347,6 +377,17 @@ The author tests whether Skydive can model them from a voice command. The full t
 <br><a href="https://x.com/thejas_an/status/2135944529106923749">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-camera1115-photoshop-photo-look-21366034"></a>
+<a href="https://x.com/camera1115/status/2136603498498449914"><img src="https://pbs.twimg.com/media/Haa9jsnaIAAQY5-.jpg" width="240" alt="Adjusting a photo in Photoshop with plain-language requests (ja)"></a><br>
+<b><a href="https://x.com/camera1115/status/2136603498498449914">Adjusting a photo in Photoshop with plain-language requests (ja)</a></b><br>
+The author turned off Photoshop's AI features and has Skydive operate the app, asking for a Velvia look, translucent leaves, visible snow grains and clearer leaf veins.<br>
+<sub>作者关闭 Photoshop 的 AI 功能，让 Skydive 直接操作软件，要求包括维尔维亚胶片色调、叶片透光、雪粒清晰和叶脉更明显。</sub><br>
+<a href="https://x.com/camera1115">@camera1115</a>
+<br><a href="https://x.com/camera1115/status/2136603498498449914">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="yt-khajochi-photoshop-graphic-design"></a>
 <a href="https://www.youtube.com/watch?v=I162zkcyxB0"><img src="https://i.ytimg.com/vi/I162zkcyxB0/hqdefault.jpg" width="240" alt="Speeding up Photoshop graphic design from hours to minutes with Skydive"></a><br>
 <b><a href="https://www.youtube.com/watch?v=I162zkcyxB0">Speeding up Photoshop graphic design from hours to minutes with Skydive</a></b><br>
@@ -355,8 +396,6 @@ Thai creator Khajorn Chiaranaipanich demos using ChatGPT Skydive for graphic des
 <a href="https://www.youtube.com/@khajochi">@khajochi</a>
 <br><a href="https://www.youtube.com/watch?v=I162zkcyxB0">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ai_samerhaddad-arabic-chatgpt-drawing-to-excalidraw-21349988"></a>
 <a href="https://x.com/ai_samerhaddad/status/2134998881704231178"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134998772069412865/pu/img/xoP0T3ZNMyFvOwkM.jpg" width="240" alt="Moving a ChatGPT drawing into Excalidraw with Arabic voice commands (ar)"></a><br>
@@ -375,6 +414,8 @@ Asked for a self-portrait on a machine without Paint, Skydive opened JS Paint in
 <a href="https://x.com/yasiten">@yasiten</a>
 <br><a href="https://x.com/yasiten/status/2135057568154407119">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
 <a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="Toggling a Photoshop logo by position, in Moroccan Darija (ar)"></a><br>
@@ -385,8 +426,6 @@ With two logos open in Photoshop, the author asks in Darija to hide the one at t
 <br><a href="https://x.com/saadlamaizi/status/2135480879556243509">Post</a> · 2026-12-22
 <details><summary>Prompt</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-JasubiP-racing-intro-claude-code-21358816"></a>
 <p><em>No still preview</em></p>
@@ -405,6 +444,8 @@ It took about 20 minutes of spoken instructions. The result appears at the end o
 <a href="https://x.com/fernansrd">@fernansrd</a>
 <br><a href="https://x.com/fernansrd/status/2135742006890795356">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-mikeonprod-tldraw-puppy-and-bunny-21358515"></a>
 <a href="https://x.com/mikeonprod/status/2135851556012704180"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135851360226779136/pu/img/OIqnlUfnvTt-CYaG.jpg" width="240" alt="Drawing a puppy and a bunny in sunglasses in tldraw"></a><br>
@@ -414,8 +455,6 @@ Skydive drew the puppy first, then a bunny with sunglasses, a top hat and a Floc
 <a href="https://x.com/mikeonprod">@mikeonprod</a>
 <br><a href="https://x.com/mikeonprod/status/2135851556012704180">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rutinelabo-blender-tree-21357296"></a>
 <a href="https://x.com/rutinelabo/status/2135729660785012991"><img src="https://pbs.twimg.com/amplify_video_thumb/2135729647258411008/img/mqp2OHG64OkJiboo.jpg" width="240" alt="Turning a plain 3D tree into a finished look in Blender by talking"></a><br>
@@ -434,6 +473,8 @@ Skydive drives the mouse and keyboard while the author only says where the resul
 <a href="https://x.com/Taozi55667788">@Taozi55667788</a>
 <br><a href="https://x.com/Taozi55667788/status/2136104908239826974">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-blackeyedtaster-zero-api-agent-bridge-21359489"></a>
 <a href="https://x.com/blackeyedtaster/status/2135948930596704672"><img src="https://pbs.twimg.com/media/HaRqO9KWsAA3CpC.jpg" width="240" alt="Using Skydive to steer another AI agent through a Blender scene"></a><br>
@@ -443,8 +484,6 @@ It typed into the other agent's chat to refine a 154-object scene, cutting RGB e
 <a href="https://x.com/blackeyedtaster">@blackeyedtaster</a>
 <br><a href="https://x.com/blackeyedtaster/status/2135948930596704672">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ferhonorio_arch-low-poly-island-house-21361465"></a>
 <a href="https://x.com/ferhonorio_arch/status/2136146506180640795"><img src="https://pbs.twimg.com/amplify_video_thumb/2136145941178519552/img/FTxigw7zqI8m-JJR.jpg" width="240" alt="From the default cube to a low-poly island house in Blender"></a><br>
@@ -463,6 +502,5 @@ Skydive opened the software and started drawing, then placed sofas and beds from
 <a href="https://x.com/masterkeaton19">@masterkeaton19</a>
 <br><a href="https://x.com/masterkeaton19/status/2136110047944225056">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

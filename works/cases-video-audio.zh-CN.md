@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 52 条。本页 52 条。
+共 54 条。本页 54 条。
 
 <table>
 <tr>
@@ -230,6 +230,17 @@ Skydive 在 DAW 中检查 Suara 的运行情况，作者在旁边看着，只有
 <br><a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="x-B___X12i-seedance-benchmark-21363648"></a>
+<a href="https://x.com/B___X12i/status/2136364819083129215"><img src="https://pbs.twimg.com/amplify_video_thumb/2136364532851408896/img/OdpytWCjUAM1ljq-.jpg" width="240" alt="用语音完成 Seedance 2.5 与 2.6 的对比评测"></a><br>
+<b><a href="https://x.com/B___X12i/status/2136364819083129215">用语音完成 Seedance 2.5 与 2.6 的对比评测</a></b><br>
+Skydive 用 GPT-6.3 做研究，用 OpenArt 生成素材。作者称约 20 分钟后得到了测试场景、角色设定图和对比报告。<br>
+<sub>Skydive used GPT-6.3 for research and OpenArt for generation. After about 20 minutes the author had test scenes, character sheets and a comparison report.</sub><br>
+<a href="https://x.com/B___X12i">@B___X12i</a>
+<br><a href="https://x.com/B___X12i/status/2136364819083129215">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="打开 Ableton Live 并开始做一首曲子"></a><br>
 <b><a href="https://x.com/davenotik/status/2132613836007981367">打开 Ableton Live 并开始做一首曲子</a></b><br>
@@ -238,8 +249,6 @@ Skydive 在 DAW 中检查 Suara 的运行情况，作者在旁边看着，只有
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-_jatinagarwal-dj-set-84-seconds-21361143"></a>
 <a href="https://x.com/_jatinagarwal/status/2136114304810463439"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114253413380096/img/JxK8YfuDw95GcxVE.jpg" width="240" alt="让 Skydive 打碟"></a><br>
@@ -258,6 +267,8 @@ Skydive 在 DAW 中检查 Suara 的运行情况，作者在旁边看着，只有
 <a href="https://x.com/danielvoTech">@danielvoTech</a>
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-iambenslater-skydive-logic-pro-webcam-music-21351350"></a>
 <a href="https://x.com/iambenslater/status/2135135002887373216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135134790336823296/img/2vQx-RGbAMKBAdls.jpg" width="240" alt="用摄像头手势配合 Skydive 在 Mac 上操控 Logic Pro 做音乐制作"></a><br>
@@ -267,8 +278,6 @@ Skydive 在 DAW 中检查 Suara 的运行情况，作者在旁边看着，只有
 <a href="https://x.com/iambenslater">@iambenslater</a>
 <br><a href="https://x.com/iambenslater/status/2135135002887373216">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-thelastgrammer-seedance-benchmark-report-21362701"></a>
 <a href="https://x.com/thelastgrammer/status/2136270168158584840"><img src="https://pbs.twimg.com/amplify_video_thumb/2136269726296989696/img/QAO9x2JB6N26O5JG.jpg" width="240" alt="对比 Seedance 2.5 与 2.6，并写出评测报告"></a><br>
@@ -287,6 +296,8 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="读到质疑的直播评论，并通过 ElevenLabs 语音回答"></a><br>
@@ -296,8 +307,6 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="在 DaVinci Resolve 中剪辑、调色并导出 iPhone Apple Log 素材"></a><br>
@@ -316,6 +325,8 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-zhendouai-voice-astra-christmas-tree-and-edit-21350262"></a>
 <a href="https://x.com/ZhenDouAI/status/2135026243385102668"><img src="https://pbs.twimg.com/media/HaEi6FZa8AAzm6a.jpg" width="240" alt="用 Skydive 语音指挥 Astra：做圣诞树，再剪近 18 分钟实拍素材"></a><br>
@@ -325,8 +336,6 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
 <br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jbdamask-demo-video-three-minutes-21355247"></a>
 <a href="https://x.com/jbdamask/status/2135524744489492501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135524414171095040/img/6dec0SfhFZA3BgF9.jpg" width="240" alt="约三分钟做出一条演示视频"></a><br>
@@ -345,6 +354,8 @@ Skydive 先搜索钢琴音符，再开始弹奏。作者觉得它将来也许能
 <a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
 <br><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-muto404-merry-christmas-mr-lawrence-21360461"></a>
 <a href="https://x.com/muto404/status/2136046180601864486"><img src="https://pbs.twimg.com/amplify_video_thumb/2136046061537951744/img/TNZS4GT4j3Pa8D-c.jpg" width="240" alt="弹《圣诞快乐，劳伦斯先生》，边弹边切屏看谱"></a><br>
@@ -354,8 +365,6 @@ Skydive 先搜索钢琴音符，再开始弹奏。作者觉得它将来也许能
 <a href="https://x.com/muto404">@muto404</a>
 <br><a href="https://x.com/muto404/status/2136046180601864486">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
 <a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="25 分钟内用 Skydive 在 Premiere Pro 完成视频剪辑与调色"></a><br>
@@ -374,6 +383,8 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
 <br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rogeremmer-fenceos-video-claude-blender-21347942"></a>
 <a href="https://x.com/rogeremmer/status/2134794221492277379"><img src="https://pbs.twimg.com/media/HaBPElLa8AAsqpR.jpg" width="240" alt="纯语音制作 FenceOS 宣传片：Skydive 操控 Claude 联动 Blender、Python 与 FFmpeg"></a><br>
@@ -383,8 +394,6 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/rogeremmer">@rogeremmer</a>
 <br><a href="https://x.com/rogeremmer/status/2134794221492277379">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dr_puri-skydive-djs-in-djay-pro-21351709"></a>
 <a href="https://x.com/Dr_Puri/status/2135170958780719292"><img src="https://pbs.twimg.com/amplify_video_thumb/2135066975957307392/img/jsCBECsfiirfgXVp.jpg" width="240" alt="只给几条简单要求，让 Skydive 在 djay Pro 里打碟"></a><br>
@@ -403,6 +412,8 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/Kate_K5699">@Kate_K5699</a>
 <br><a href="https://x.com/Kate_K5699/status/2135262451549773890">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sudhanshu_gtm-openai-2026-releases-research-video-21352917"></a>
 <a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065343613906945/img/TGYPdL9mFYnhThKE.jpg" width="240" alt="Skydive 调研 OpenAI 2026 年发布内容，Astra 做成视频"></a><br>
@@ -412,8 +423,6 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
 <br><a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-eleanor42032721-records-site-feature-demo-21357550"></a>
 <a href="https://x.com/Eleanor42032721/status/2135755055374672239"><img src="https://pbs.twimg.com/amplify_video_thumb/2135312854991679488/img/CRyQyL7M4Xp_9SP0.jpg" width="240" alt="让 Skydive 录制网站新功能演示"></a><br>
@@ -432,6 +441,8 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/limio67637193">@limio67637193</a>
 <br><a href="https://x.com/limio67637193/status/2135880635818590610">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-makki_ai_life-canva-video-by-voice-21358868"></a>
 <a href="https://x.com/makki_ai_life/status/2135886811121758370"><img src="https://pbs.twimg.com/amplify_video_thumb/2135886786849390592/img/8071CytMaGKByNfz.jpg" width="240" alt="不碰键盘，用 Skydive 在 Canva 做视频"></a><br>
@@ -441,8 +452,6 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/makki_ai_life">@makki_ai_life</a>
 <br><a href="https://x.com/makki_ai_life/status/2135886811121758370">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tim_teaches-podcast-studio-setup-21358597"></a>
 <a href="https://x.com/tim_teaches/status/2135859704307892442"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135859675572711424/pu/img/xGGiid_cyuxBqqWt.jpg" width="240" alt="不到 20 分钟，配好折腾数月的播客录音室"></a><br>
@@ -461,6 +470,8 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/HarutaGenAI">@HarutaGenAI</a>
 <br><a href="https://x.com/HarutaGenAI/status/2135934489113313567">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-StudioDrew317-pro-tools-session-21359644"></a>
 <a href="https://x.com/StudioDrew317/status/2135964493666828715"><img src="https://pbs.twimg.com/amplify_video_thumb/2135964450909749248/img/RDIzWHSyYBtCHdnk.jpg" width="240" alt="第一次尝试就跑通 Pro Tools 工程"></a><br>
@@ -470,8 +481,6 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/StudioDrew317">@StudioDrew317</a>
 <br><a href="https://x.com/StudioDrew317/status/2135964493666828715">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-YikangLuo13640-annotation-tool-and-editing-21359378"></a>
 <a href="https://x.com/YikangLuo13640/status/2135937869126807967"><img src="https://pbs.twimg.com/amplify_video_thumb/2135937505551618048/img/EQo2OijX2b8Ma37_.jpg" width="240" alt="自制视频标注工具，再让 Skydive 标注和剪辑"></a><br>
@@ -490,6 +499,8 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/levyviktorr">@levyviktorr</a>
 <br><a href="https://x.com/levyviktorr/status/2136230194734383329">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rocky_hua_here-self-recorded-and-edited-21359032"></a>
 <a href="https://x.com/rocky_hua_here/status/2135903293645693011"><img src="https://pbs.twimg.com/media/HaORUnfakAE2qxo.jpg" width="240" alt="让 Astra 调用 Skydive 跑任务、录屏，再自己剪成片"></a><br>
@@ -499,8 +510,6 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/rocky_hua_here">@rocky_hua_here</a>
 <br><a href="https://x.com/rocky_hua_here/status/2135903293645693011">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-selfprompting-video-made-during-soccer-match-21361897"></a>
 <a href="https://x.com/selfprompting/status/2136189747815227829"><img src="https://pbs.twimg.com/amplify_video_thumb/2136189171836534784/img/aU_ABaLpnND5bHiP.jpg" width="240" alt="作者去看球赛，Skydive 把视频做完了"></a><br>
@@ -510,7 +519,14 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/selfprompting">@selfprompting</a>
 <br><a href="https://x.com/selfprompting/status/2136189747815227829">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-loverty-input-method-demo-video-21364203"></a>
+<a href="https://x.com/loverty/status/2136420326498328688"><img src="https://pbs.twimg.com/amplify_video_thumb/2136419266484441088/img/fWy9qIHJUmHTygQe.jpg" width="240" alt="让 Skydive 录制并剪辑 Durn 输入法演示视频"></a><br>
+<b><a href="https://x.com/loverty/status/2136420326498328688">让 Skydive 录制并剪辑 Durn 输入法演示视频</a></b><br>
+作者把规划、录制、剪辑、配音、合成和字幕都交给 Skydive，称只给了少量反馈，它就能自己纠正。<br>
+<sub>The author handed over planning, recording, editing, voice, compositing and subtitles, and says only a little feedback was needed.</sub><br>
+<a href="https://x.com/loverty">@loverty</a>
+<br><a href="https://x.com/loverty/status/2136420326498328688">原帖</a> · 2026-12-25
+</td>
 </tr>
 </table>

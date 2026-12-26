@@ -4,7 +4,7 @@
 
 Pages and posts from OpenAI.
 
-5 works. This page shows 5.
+6 works. This page shows 6.
 
 <table>
 <tr>
@@ -55,6 +55,14 @@ OpenAI's launch post from 14 December 2026: control your Mac by speaking or typi
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://openai.com/index/meet-skydive">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="official-skydive-holiday-promo"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">Skydive holiday promo rules (OpenAI Help Center)</a></b><br>
+Eligible ChatGPT Plus users outside the EEA, UK and Switzerland, and Business Standard seats, can try Skydive free for up to one hour a week at Default speed until 2 January 2027,…<br>
+<sub>欧洲经济区、英国和瑞士以外的合资格 ChatGPT Plus 用户，以及 Business Standard 席位，可在太平洋时间 2027 年 1 月 2 日上午 10 点前，每周按默认速度免费试用最多一小时。符合条件即自动获得，无需报名。</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">Post</a> · 2026-12-20
+</td>
 </tr>
 </table>

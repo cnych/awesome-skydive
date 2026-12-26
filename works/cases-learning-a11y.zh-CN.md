@@ -4,7 +4,7 @@
 
 学习辅导与无障碍。
 
-共 22 条。本页 22 条。
+共 25 条。本页 25 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <br><a href="https://x.com/OnlyTerp/status/2132650535106789568">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-khaled_cli-t3code-visual-guide-21361223"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/khaled_cli/status/2136122380674044196">把 T3code 功能讲解做成带目录的 PDF</a></b><br>
+作者让 Skydive 逐个打开 T3code 的功能，并在屏幕上写字讲解，最后得到一份带目录的 PDF，方便在手机上看。<br>
+<sub>The author asked Skydive to open each T3code feature and explain it with writing on the screen, ending up with an indexed PDF to read on the phone.</sub><br>
+<a href="https://x.com/khaled_cli">@khaled_cli</a>
+<br><a href="https://x.com/khaled_cli/status/2136122380674044196">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-navigate-a-page-in-another-language-3fc62db7"></a>
 <a href="https://x.com/miyayu_jp/status/2132724754104955261"><img src="https://pbs.twimg.com/media/HZjwlAMbUAAlXQQ.jpg" width="240" alt="在英文网站上获得带箭头的操作指引"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2132724754104955261">在英文网站上获得带箭头的操作指引</a></b><br>
@@ -55,6 +64,8 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/miyayu_jp">@miyayu_jp</a>
 <br><a href="https://x.com/miyayu_jp/status/2132724754104955261">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-making-a-presentation-in-under-2-minutes-with-a-neuralink-bc-9bb0c875"></a>
 <a href="https://x.com/Cyborg21/status/2133341903542521966"><img src="https://pbs.twimg.com/amplify_video_thumb/2133340791305302016/img/t_OHaxuRCUIKk8Ep.jpg" width="240" alt="用 Neuralink 脑机接口和 Skydive 在 2 分钟内做演示文稿"></a><br>
@@ -64,8 +75,6 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <a href="https://x.com/Cyborg21">@Cyborg21</a>
 <br><a href="https://x.com/Cyborg21/status/2133341903542521966">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sadalbert10-hands-free-model-research-21354729"></a>
 <a href="https://x.com/SadAlbert10/status/2135472946252845225"><img src="https://pbs.twimg.com/amplify_video_thumb/2135439393725042689/img/6HlAeLon0aKhzkVO.jpg" width="240" alt="免动手实时调研：Claude Opus 5.6 能否胜过 GPT-6.3 Astra"></a><br>
@@ -83,6 +92,26 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 <sub>The author, who is not a Figma pro, asks Skydive to walk them through how gradients work, describing it like having a personal teacher.</sub><br>
 <a href="https://x.com/helloitsaustin">@helloitsaustin</a>
 <br><a href="https://x.com/helloitsaustin/status/2132560653336670636">原帖</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-Qiuxuwnwc-blender-tutor-21364020"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Qiuxuwnwc/status/2136402071138042359">把每周免费一小时当作 Blender 一对一私教</a></b><br>
+Skydive 一边操作 Blender 一边讲解，哪一步不懂可以马上问。作者觉得比自己啃教程舒服得多。<br>
+<sub>Skydive operates Blender while explaining each step, and the author can ask as soon as something is unclear. They prefer it to working through tutorials alone.</sub><br>
+<a href="https://x.com/Qiuxuwnwc">@Qiuxuwnwc</a>
+<br><a href="https://x.com/Qiuxuwnwc/status/2136402071138042359">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-kodai1_jp-aws-console-tutor-21360895"></a>
+<a href="https://x.com/kodai1_jp/status/2136089578151039180"><img src="https://pbs.twimg.com/media/HaTpqvzaYAA5Srd.jpg" width="240" alt="在 AWS 控制台里边操作边学新功能"></a><br>
+<b><a href="https://x.com/kodai1_jp/status/2136089578151039180">在 AWS 控制台里边操作边学新功能</a></b><br>
+ChatGPT 每天早上推送 AWS 新闻，作者再向 Skydive 提问，由它操作 AWS 控制台，并在画面上加注释讲解新功能。<br>
+<sub>ChatGPT delivers AWS news each morning. The author then asks Skydive about an item, and it operates the AWS console while explaining the feature with annotations.</sub><br>
+<a href="https://x.com/kodai1_jp">@kodai1_jp</a>
+<br><a href="https://x.com/kodai1_jp/status/2136089578151039180">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139"></a>

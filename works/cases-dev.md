@@ -4,7 +4,7 @@
 
 Development, debugging, and testing.
 
-34 works. This page shows 34.
+36 works. This page shows 36.
 
 <table>
 <tr>
@@ -280,6 +280,26 @@ Skydive pasted the code into TradingView, ran the tester and reported the result
 <br><a href="https://x.com/hakase_market/status/2135933288321790401">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-chafsnaceri-perfume-tycoon-game-21365846"></a>
+<a href="https://x.com/chafsnaceri/status/2136584620850262345"><img src="https://pbs.twimg.com/amplify_video_thumb/2136583643820670976/img/hT0zSkUQXjGkDYNL.jpg" width="240" alt="Coordinating Claude and ChatGPT to build a perfume factory game"></a><br>
+<b><a href="https://x.com/chafsnaceri/status/2136584620850262345">Coordinating Claude and ChatGPT to build a perfume factory game</a></b><br>
+The author used Skydive to orchestrate Opus 5.6 and Astra 6.3 and built a playable tycoon loop in a few hours. Balancing and polish are still to come.<br>
+<sub>作者用 Skydive 协调 Opus 5.6 和 Astra 6.3，几小时做出一个可玩的经营循环，数值平衡和打磨还没做。</sub><br>
+<a href="https://x.com/chafsnaceri">@chafsnaceri</a>
+<br><a href="https://x.com/chafsnaceri/status/2136584620850262345">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-planetoftheweb-native-mac-typing-app-21362696"></a>
+<a href="https://x.com/planetoftheweb/status/2136269690657804452"><img src="https://pbs.twimg.com/media/HaWNZfQXcAEWsIX.jpg" width="240" alt="Building a native Mac typing helper for tutorial recordings"></a><br>
+<b><a href="https://x.com/planetoftheweb/status/2136269690657804452">Building a native Mac typing helper for tutorial recordings</a></b><br>
+Skydive handled reloading the app and resetting its permissions. The author moved the actual programming to Opus 5.6 and says Skydive uses tokens quickly.<br>
+<sub>Skydive 负责卸载旧版本、重新设置权限等步骤。作者最后把编程本身交给 Opus 5.6，并提到 Skydive 消耗 token 很快。</sub><br>
+<a href="https://x.com/planetoftheweb">@planetoftheweb</a>
+<br><a href="https://x.com/planetoftheweb/status/2136269690657804452">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-route-progress-reports-through-the-dots-text-field-f4a0c886"></a>
 <a href="https://x.com/soh_______/status/2132655750728327407"><img src="https://pbs.twimg.com/amplify_video_thumb/2132655111310823424/img/iBL1N4gKDh42cX8x.jpg" width="240" alt="Skydive and Dots coordinating through written progress reports"></a><br>
 <b><a href="https://x.com/soh_______/status/2132655750728327407">Skydive and Dots coordinating through written progress reports</a></b><br>
@@ -297,8 +317,6 @@ The author asked Skydive to investigate an error set up for testing, and it prod
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code hands app user testing to Skydive"></a><br>
@@ -308,6 +326,8 @@ The author set things up so Claude Code types a testing task, Skydive clicks thr
 <a href="https://x.com/EnviousLabs">@EnviousLabs</a>
 <br><a href="https://x.com/EnviousLabs/status/2132688899231437136">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-coopernusbaum-vscode-live-review-claude-21347803"></a>
 <a href="https://x.com/coopernusbaum/status/2134780307878355454"><img src="https://pbs.twimg.com/amplify_video_thumb/2134777541256761344/img/50DhBrFmvkVavoX5.jpg" width="240" alt="Using Skydive to live-review Claude Opus 5.5's work inside VS Code"></a><br>
@@ -326,8 +346,6 @@ The author asked Skydive to build a to-do app using Meta's Muse Glimmer 1.5 runn
 <a href="https://x.com/itsaviralverma">@itsaviralverma</a>
 <br><a href="https://x.com/itsaviralverma/status/2135005921852219881">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-HowardWang19389-particle-tree-fireworks-button-21360868"></a>
 <a href="https://x.com/HowardWang19389/status/2136086848632160410"><img src="https://pbs.twimg.com/amplify_video_thumb/2136086591097733120/img/jIB-_WlLaPYOu3mQ.jpg" width="240" alt="Choosing the right button on a 26,000-particle Christmas tree"></a><br>
@@ -337,7 +355,5 @@ Asked to make the night sky bloom, Skydive clicked Fireworks. The author notes a
 <a href="https://x.com/HowardWang19389">@HowardWang19389</a>
 <br><a href="https://x.com/HowardWang19389/status/2136086848632160410">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

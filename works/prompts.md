@@ -4,7 +4,7 @@
 
 Public prompts or voice commands.
 
-19 works. This page shows 19.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -115,6 +115,16 @@ Chinese prompt and case study using Skydive as a live Premiere Pro coach that po
 <details><summary>Prompt</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-mipskr45-ms-paint-portrait-21363602"></a>
+<a href="https://x.com/mipskr45/status/2136360231945073046"><img src="https://pbs.twimg.com/amplify_video_thumb/2136357635700236288/img/B7mYdbHWl2Wk9e9-.jpg" width="240" alt="Drawing a portrait in MS Paint from a reference photo (ja)"></a><br>
+<b><a href="https://x.com/mipskr45/status/2136360231945073046">Drawing a portrait in MS Paint from a reference photo (ja)</a></b><br>
+The author shares the full Japanese prompt: use Paint only, no image generation, scripts or tracing, compare with the photo and revise once, then send a side-by-side screenshot to…<br>
+<sub>作者公开了完整的日文提示词：只能用画图操作，禁止图像生成、脚本和描摹，画完对照照片修改一次，再把并排截图发回 ChatGPT。</sub><br>
+<a href="https://x.com/mipskr45">@mipskr45</a>
+<br><a href="https://x.com/mipskr45/status/2136360231945073046">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>現在Windowsのフォトで開いている人物写真を参考に、<br>Windowsのペイントで白黒の似顔絵を描いてください。<br><br>【作業環境】<br>・画面左側に元写真、右側にペイントを並べる<br>・新規キャンバスを使用する<br>・作業中は元写真を随時確認する<br><br>【描画スタイル】<br>・白い背景に黒い線のみの線画<br>・漫画家が描くようなシンプルな似顔絵<br>・バストアップ<br>・着色、塗りつぶし、陰影、背景描写は不要<br>・少ない線で本人の特徴を表現する<br><br>【特に重視するポイント】<br>・顔の輪郭と縦横の比率<br>・髪型と前髪の形状<br>・目の形、大きさ、角度、間隔<br>・眉毛、鼻、口の位置関係<br>・写真と同じ表情<br>・本人らしさを感じられる特徴<br><br>【描画方法】<br>・鉛筆、ブラシ、曲線ツールを中心に使用する<br>・機械的な図形の組み合わせに頼りすぎず、<br>  自然で滑らかな曲線を使用する<br>・画像生成AIの使用禁止<br>・プログラムやスクリプトの使用禁止<br>・元写真のコピー、貼り付け、トレースは禁止<br>・ペイントのGUI操作のみで描く<br><br>完成後、元写真と見比べて一度修正してください。<br><br>最後に元写真と似顔絵を左右に並べた状態で<br>スクリーンショットを撮影し、現在開いている<br>ChatGPTのこの会話に貼り付けて送信してください。</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
 <b><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Instructions for on-screen progress, click markers and background tasks</a></b><br>
@@ -124,6 +134,8 @@ The Japanese author lists instructions that worked well: show the request as on-
 <br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
 <a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="Hyper key app shortcuts stored in Skydive custom instructions"></a><br>
@@ -134,8 +146,6 @@ The author had Skydive add their Hyper key shortcuts to its custom instructions,
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">Post</a> · 2026-12-14
 <details><summary>Prompt</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ikkou-festive-easter-egg-21357787"></a>
 <a href="https://x.com/ikkou/status/2135778788189552702"><img src="https://pbs.twimg.com/amplify_video_thumb/2135777265749573632/img/d-CLHs18xBKdwoLh.jpg" width="240" alt="Type /festive for Christmas lights around the Skydive input field (ja)"></a><br>
@@ -146,6 +156,18 @@ A holiday Easter egg in the ChatGPT app for Mac, shown in a 10-second clip.<br>
 <br><a href="https://x.com/ikkou/status/2135778788189552702">Post</a> · 2026-12-23
 <details><summary>Prompt</summary><p>/festive</p></details>
 </td>
+<td width="33%" valign="top">
+<a id="x-goodvbcode-three-kingdoms-orders-21364695"></a>
+<a href="https://x.com/goodvbcode/status/2136469523054379211"><img src="https://pbs.twimg.com/media/HaY_sVna8AAB-DJ.jpg" width="240" alt="Commanding Liu Bei, Guan Yu and Zhang Fei with short voice orders (zh)"></a><br>
+<b><a href="https://x.com/goodvbcode/status/2136469523054379211">Commanding Liu Bei, Guan Yu and Zhang Fei with short voice orders (zh)</a></b><br>
+The maker of the browser game Liu Guan Zhang vs the Yellow Turbans describes commanding the battle by voice through Skydive, with sample orders. The article says the footage is a…<br>
+<sub>网页游戏《刘关张大破黄巾》作者介绍如何用 Skydive 靠语音指挥作战，并附示范口令。文中说明画面是重新演示，配音为模拟。封面使用了原创角色形象。</sub><br>
+<a href="https://x.com/goodvbcode">@goodvbcode</a>
+<br><a href="https://x.com/goodvbcode/status/2136469523054379211">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>只操作当前游戏窗口。每次只执行我刚说的军令，做完等我。看不清就停下问我。不要切窗口，也不要自己开下一局。</p></details>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prompts-promptsjourney-skydive-mac"></a>
 <a href="https://promptsjourney.com/guides/skydive-voice-computer-use-prompts"><img src="https://promptsjourney.com/wp-content/uploads/2024/02/rachel_rossi_photography_to_show_how_wonderful__beautiful_and_a_24ac4abe-d7a2-4777-a2a9-bcfe508f4b40.jpg" width="240" alt="Voice and text prompts for Skydive: ground rules, tutoring and longer tasks"></a><br>
@@ -166,8 +188,6 @@ A MuJoCo Panda simulation with control panels for humans and desktop agents such
 <br><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Post</a> · <a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Demo</a> · 2026-12-15
 <details><summary>Prompt</summary><p>作者 MuQY1818 在仓库 prompts/blocks.txt 中给出的提示词（中文原文）：<br>请在 Panda 变步长控制窗口里，把橙色方块放进绿色方框，把蓝色方块放进黄色方框。两个方块都完全落在各自的方框内、夹爪松开并抬起后停止，保留现场。<br><br>只看全景和腕部相机及界面反馈，只操作控制面板或对应快捷键。不要打开文件、终端、日志或其他工具。相机画面只读。每次指令执行完再观察，根据实际结果调整动作。遇到边界时换方向或减小步长。不要重置。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prompts-openskydivehub-library"></a>
 <a href="https://openskydivehub.com/prompts"><img src="https://img.openskydivehub.com/s_4f0x2w6p594u4s/share.893468c4d0.png" width="240" alt="OpenSkydiveHub Prompt Library: 25+ safe voice, Show Mode &amp; silent commands"></a><br>
@@ -177,6 +197,8 @@ Curated prompt library of 25+ voice, Show Mode, and silent commands structured w
 <a href="https://openskydivehub.com">@OpenSkydiveHub</a>
 <br><a href="https://openskydivehub.com/prompts">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
@@ -197,8 +219,6 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
 <a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="Toggling a Photoshop logo by position, in Moroccan Darija (ar)"></a><br>
@@ -209,7 +229,5 @@ With two logos open in Photoshop, the author asks in Darija to hide the one at t
 <br><a href="https://x.com/saadlamaizi/status/2135480879556243509">Post</a> · 2026-12-22
 <details><summary>Prompt</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

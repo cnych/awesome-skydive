@@ -4,7 +4,7 @@
 
 评测与和其他 computer use 的对比。
 
-共 49 条。本页 49 条。
+共 61 条。本页 61 条。
 
 <table>
 <tr>
@@ -67,6 +67,24 @@ Dan Shipper 分享 Every 提前体验几周后的印象：浏览、表格、邮�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-sdhilip-five-day-review-21364619"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/sdhilip/status/2136461978617233891">连用几天：开发票、回领英、报税，还有游戏提示</a></b><br>
+作者称用它开 PayPal 发票、回消息、报税和买礼物，付款环节会停下来等他确认。主要不满是每周额度很快用完。<br>
+<sub>The author reports creating PayPal invoices, answering messages, filing taxes and ordering gifts, with payment left for approval. The main complaint is reaching the weekly limit q…</sub><br>
+<a href="https://x.com/sdhilip">@sdhilip</a>
+<br><a href="https://x.com/sdhilip/status/2136461978617233891">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-jdluk87-siri-comparison-21362412"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/jdluk87/status/2136241215083528417">在 Siri 工作过六年的人怎么看：手机权限比演示更重要</a></b><br>
+作者曾在 Siri 工作六年，认为 Mac 的权限机制让 Skydive 得以实现，而 iPhone 不会给任何第三方应用同样的控制权。<br>
+<sub>The author, who worked on Siri for six years, argues that Mac permissions make Skydive possible, while no third-party app gets the same control on an iPhone.</sub><br>
+<a href="https://x.com/jdluk87">@jdluk87</a>
+<br><a href="https://x.com/jdluk87/status/2136241215083528417">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-demo-of-skydive-drawing-lines-checking-its-low-latency-6418f541"></a>
 <a href="https://x.com/0xTodd/status/2133034676000534949"><img src="https://pbs.twimg.com/amplify_video_thumb/2133033002582372352/img/5D2n_YBvFsab_iFY.jpg" width="240" alt="让 Skydive 画线，实测它的低延迟"></a><br>
 <b><a href="https://x.com/0xTodd/status/2133034676000534949">让 Skydive 画线，实测它的低延迟</a></b><br>
@@ -74,6 +92,17 @@ Dan Shipper 分享 Every 提前体验几周后的印象：浏览、表格、邮�
 <sub>The author says Skydive's low latency for computer use impressed him, notes OpenAI's claim of a 17x reduction, and recorded a demo asking it to draw lines to try it.</sub><br>
 <a href="https://x.com/0xTodd">@0xTodd</a>
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-nanobro_rit-goodnotes-slideshow-limit-21363703"></a>
+<a href="https://x.com/nanobro_rit/status/2136370375634129376"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136370320000839682/pu/img/HzWUr-egkQrAYAY_.jpg" width="240" alt="GoodNotes 导出成功，旅行幻灯片做到一半额度用完"></a><br>
+<b><a href="https://x.com/nanobro_rit/status/2136370375634129376">GoodNotes 导出成功，旅行幻灯片做到一半额度用完</a></b><br>
+泰语实测。Skydive 很快导出了 GoodNotes 笔记，随后挑选旅行照片并放进 Edits 时间线，但剩下的 7% 额度中途用完。<br>
+<sub>A Thai hands-on. Skydive exported a GoodNotes note quickly, then picked trip photos and placed them on a timeline in Edits before the remaining 7% of usage ran out.</sub><br>
+<a href="https://x.com/nanobro_rit">@nanobro_rit</a>
+<br><a href="https://x.com/nanobro_rit/status/2136370375634129376">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-skyr0n15cn-windows-alternatives-tested-21357517"></a>
@@ -230,6 +259,17 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <br><a href="https://x.com/xiaojimaifx/status/2135585378686144931">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="x-shreeshivpatel-premise-is-wrong-21363837"></a>
+<a href="https://x.com/shreeshivpatel/status/2136383735817998381"><img src="https://pbs.twimg.com/media/HaX1mvWaIAAeYuE.jpg" width="240" alt="观点：智能体应直接调用应用，而不是点屏幕"></a><br>
+<b><a href="https://x.com/shreeshivpatel/status/2136383735817998381">观点：智能体应直接调用应用，而不是点屏幕</a></b><br>
+作者用了几天后肯定产品本身，但认为单个光标难以扩展，直接调用应用才能批量、并行地完成工作。<br>
+<sub>After a few days of use, the author likes the product but argues that a single cursor does not scale, while direct access lets agents repeat and run work in parallel.</sub><br>
+<a href="https://x.com/shreeshivpatel">@shreeshivpatel</a>
+<br><a href="https://x.com/shreeshivpatel/status/2136383735817998381">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-techbithq-gemini-vs-skydive-21335559"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/TechBitHQ/status/2133555966612242716">Google 免费版 Gemini 电脑操控对比 OpenAI Skydive（附信源梳理）</a></b><br>
@@ -238,8 +278,6 @@ Carol Monroe 的简短评测：她最喜欢 Skydive 既能替你做事，也能�
 <a href="https://x.com/TechBitHQ">@TechBitHQ</a>
 <br><a href="https://x.com/TechBitHQ/status/2133555966612242716">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-linmi7362-noca-vs-skydive-comparison-21349682"></a>
 <a href="https://x.com/LinMI7362/status/2134968276338003983"><img src="https://pbs.twimg.com/media/HaDuTOaawAED6lt.jpg" width="240" alt="技术对比：为什么英伟达开源 NOCA 与 OpenAI Skydive 压根不是同一类产品"></a><br>
@@ -258,6 +296,8 @@ Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档�
 <a href="https://x.com/masterdiverhrsh">@masterdiverhrsh</a>
 <br><a href="https://x.com/masterdiverhrsh/status/2135409859990524083">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-quickgamebench-realtime-browser-games-score-21357961"></a>
 <a href="https://x.com/QuickGameBench/status/2135796193938854074"><img src="https://pbs.twimg.com/amplify_video_thumb/2135796175496445952/img/14DGTwaBLrPYR04N.jpg" width="240" alt="QuickGameBench：20 款实时小游戏，Skydive 得 0.605，人类 0.792"></a><br>
@@ -267,8 +307,6 @@ Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档�
 <a href="https://x.com/QuickGameBench">@QuickGameBench</a>
 <br><a href="https://x.com/QuickGameBench/status/2135796193938854074">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-meito_office-plus-plan-impressions-21359225"></a>
 <a href="https://x.com/meito_office/status/2135922555559297306"><img src="https://pbs.twimg.com/media/HaRQ5z5bwAAKrHg.jpg" width="240" alt="Plus 套餐使用感受：速度快，但隐私让人犹豫"></a><br>
@@ -279,6 +317,26 @@ Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档�
 <br><a href="https://x.com/meito_office/status/2135922555559297306">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-LongChen8asr-voice-cursor-osworld-21363165"></a>
+<a href="https://x.com/LongChen8asr/status/2136316573279518755"><img src="https://pbs.twimg.com/media/HaW4VDnbgAABDR8.jpg" width="240" alt="Voice Cursor 的 Skydive 模式与 OpenAI Skydive 的 OSWorld 对比"></a><br>
+<b><a href="https://x.com/LongChen8asr/status/2136316573279518755">Voice Cursor 的 Skydive 模式与 OpenAI Skydive 的 OSWorld 对比</a></b><br>
+Voice Cursor 一方公布双方都有评分的 70 个任务，其中 22 个双方都是零分。其余 48 个里，OpenAI Skydive 在 18 个上领先超过 0.3 分，Voice Cursor 领先 9 个，8 个双方都是满分。作者称自己这边常见问题是过早停止。<br>
+<sub>The Voice Cursor side reports 70 tasks scored for both, with 22 scoring zero for both. Of the other 48, OpenAI Skydive led by over 0.3 points on 18, Voice Cursor led on 9, and bot…</sub><br>
+<a href="https://x.com/LongChen8asr">@LongChen8asr</a>
+<br><a href="https://x.com/LongChen8asr/status/2136316573279518755">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-miraimo_niko-manga-first-impressions-21364619"></a>
+<a href="https://x.com/miraimo_niko/status/2136461960778793380"><img src="https://pbs.twimg.com/media/HaY6jfvbkAAfF6x.jpg" width="240" alt="漫画式初体验：自己抢鼠标，演示就断了"></a><br>
+<b><a href="https://x.com/miraimo_niko/status/2136461960778793380">漫画式初体验：自己抢鼠标，演示就断了</a></b><br>
+作者用漫画介绍“指给我看”和“替我做”两种用法、确认机制和使用资格，并坦言还没真正感到惊艳，部分原因是额度已经用完。<br>
+<sub>The author covers show-me and do-it requests, confirmations and access. Their honest verdict is that the wow factor has not landed yet, partly because their credits ran out.</sub><br>
+<a href="https://x.com/miraimo_niko">@miraimo_niko</a>
+<br><a href="https://x.com/miraimo_niko/status/2136461960778793380">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-jjkjjjn-motornet-freefall-vs-skydive-21361622"></a>
 <a href="https://x.com/jjkjjjn/status/2136162278525558986"><img src="https://pbs.twimg.com/amplify_video_thumb/2136162249156812800/img/mjHiWIw3SOk2KGLk.jpg" width="240" alt="给 Freefall 接入 MotorNet 对比 Skydive：都是 12 题全对"></a><br>
 <b><a href="https://x.com/jjkjjjn/status/2136162278525558986">给 Freefall 接入 MotorNet 对比 Skydive：都是 12 题全对</a></b><br>
@@ -286,6 +344,35 @@ Harsh 安装了 HeyClicky，并对 ChatGPT Skydive 与 Hey Ida 查阅了文档�
 <sub>The author found Skydive faster, while MotorNet moved the mouse more like a human hand.</sub><br>
 <a href="https://x.com/jjkjjjn">@jjkjjjn</a>
 <br><a href="https://x.com/jjkjjjn/status/2136162278525558986">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-prompt48-miniskydive-27-runs-21361700"></a>
+<a href="https://x.com/prompt48/status/2136170000151093549"><img src="https://pbs.twimg.com/media/HaUysOka4AAf3aU.jpg" width="240" alt="MiniSkydive 语音实测 27 次，通过 21 次"></a><br>
+<b><a href="https://x.com/prompt48/status/2136170000151093549">MiniSkydive 语音实测 27 次，通过 21 次</a></b><br>
+作者对 MiniSkydive 做了 27 次语音实测，通过 21 次。三次打断都成功，但它有时没做完却说已完成。在 21 个共同任务中，简单截图循环通过 20 个，MiniSkydive 通过 16 个。原文还带有联盟链接，这里不收录。<br>
+<sub>The author ran 27 MiniSkydive voice tests: 21 passed. Interruptions worked in all three tries, but the agent sometimes said a job was done when it was not. A simple screenshot loo…</sub><br>
+<a href="https://x.com/prompt48">@prompt48</a>
+<br><a href="https://x.com/prompt48/status/2136170000151093549">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-dekiruco-opensky-local-models-21363912"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/dekiruco/status/2136391250735513611">在 Mac 上用本地模型试跑 Opensky</a></b><br>
+较小的 Gemma 模型很慢，Qwen 稍好，但有时会中途放弃任务。改选 ChatGPT 后，作者觉得运行起来与 Skydive 差不多。<br>
+<sub>Smaller Gemma models were very slow, Qwen was somewhat better, and some tasks were abandoned. With ChatGPT selected, the author found it moved about as well as Skydive.</sub><br>
+<a href="https://x.com/dekiruco">@dekiruco</a>
+<br><a href="https://x.com/dekiruco/status/2136391250735513611">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-renkon40-where-it-fits-21362506"></a>
+<a href="https://x.com/renkon40/status/2136250657309122746"><img src="https://pbs.twimg.com/media/HaV8ocJbAAEPzF2.jpg" width="240" alt="观点：Skydive 适合边聊边做，不适合固定流程"></a><br>
+<b><a href="https://x.com/renkon40/status/2136250657309122746">观点：Skydive 适合边聊边做，不适合固定流程</a></b><br>
+作者对照 12 个视频、10 条帖子和自己的体验，认为重复工作应交给定时任务，Skydive 更适合购物时核对积分活动这类边说边做的事。<br>
+<sub>After comparing 12 videos and 10 posts with their own use, the author would leave repeat work to scheduled tasks and keep Skydive for things like checking shopping campaigns.</sub><br>
+<a href="https://x.com/renkon40">@renkon40</a>
+<br><a href="https://x.com/renkon40/status/2136250657309122746">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="compare-skydive-vs-claude"></a>
@@ -480,6 +567,35 @@ Freefall 能用作者的本地 AI 运行，但会漏掉结果、乱开标签页�
 <sub>An X article comparing live desktop control with background cloud work, what each can reach, and the cost of entry.</sub><br>
 <a href="https://x.com/ccc_agi">@ccc_agi</a>
 <br><a href="https://x.com/ccc_agi/status/2135952912182354132">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-its_zehelit-noca-safety-design-21361750"></a>
+<a href="https://x.com/its_zehelit/status/2136175003418726454"><img src="https://pbs.twimg.com/media/HaU3rUfWQAArXWK.jpg" width="240" alt="读 NOCA 代码：安全设计与 Skydive 有何不同"></a><br>
+<b><a href="https://x.com/its_zehelit/status/2136175003418726454">读 NOCA 代码：安全设计与 Skydive 有何不同</a></b><br>
+作者指出，NOCA 用的截图方式较慢，但智能体在沙箱里运行，API 密钥不放在被控机器上，任务结束前还要有可核实的证据。<br>
+<sub>The author notes that NOCA uses slower screenshots but runs the agent in a sandbox, keeps API keys off the controlled machine and requires evidence before a task closes.</sub><br>
+<a href="https://x.com/its_zehelit">@its_zehelit</a>
+<br><a href="https://x.com/its_zehelit/status/2136175003418726454">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="review-cultofmac-better-at-using-my-mac"></a>
+<a href="https://www.cultofmac.com/reviews/hands-on-chatgpt-skydive-on-mac"><img src="https://www.cultofmac.com/wp-content/uploads/2026/12/ChatGPT-Skydive.jpg.webp" width="240" alt="Cult of Mac：第一次尝试就解决了鼠标按键设置问题"></a><br>
+<b><a href="https://www.cultofmac.com/reviews/hands-on-chatgpt-skydive-on-mac">Cult of Mac：第一次尝试就解决了鼠标按键设置问题</a></b><br>
+作者几个月来一直没能在 BetterTouchTool 里把罗技鼠标按键设为 Raycast 听写，Skydive 第一次就完成了，还帮他找到了 Meta 账户里很难找的设置。评测也提到，关掉窗口后语音模式仍可能继续监听。<br>
+<sub>The reviewer had struggled for months to map a Logitech button to Raycast dictation in BetterTouchTool. Skydive did it on the first try, and also found a buried Meta account setti…</sub><br>
+<a href="https://www.cultofmac.com">@Rajesh Pandey</a>
+<br><a href="https://www.cultofmac.com/reviews/hands-on-chatgpt-skydive-on-mac">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-tonyzedginidze-ten-alternatives-audit-21365434"></a>
+<a href="https://x.com/tonyzedginidze/status/2136543469610926495"><img src="https://pbs.twimg.com/media/HaaG5TjW4AAnqMR.jpg" width="240" alt="一张表对比十个开源替代品"></a><br>
+<b><a href="https://x.com/tonyzedginidze/status/2136543469610926495">一张表对比十个开源替代品</a></b><br>
+表格对比了 Freefall、Cua、Agent S、Opensky 等工具的许可证、系统、语音、本地模型、ChatGPT 登录和安全确认机制。<br>
+<sub>The table covers license, operating system, voice, local models, ChatGPT sign-in and safety gates for tools including Freefall, Cua, Agent S and Opensky.</sub><br>
+<a href="https://x.com/tonyzedginidze">@tonyzedginidze</a>
+<br><a href="https://x.com/tonyzedginidze/status/2136543469610926495">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

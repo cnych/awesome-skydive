@@ -4,7 +4,7 @@
 
 生活与日常事务。
 
-共 34 条。本页 34 条。
+共 36 条。本页 36 条。
 
 <table>
 <tr>
@@ -143,6 +143,17 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <br><a href="https://x.com/shupeiman/status/2133132529020657844">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-WheelieInvestor-christmas-music-21362750"></a>
+<a href="https://x.com/WheelieInvestor/status/2136275041205768301"><img src="https://pbs.twimg.com/amplify_video_thumb/2136275007101870080/img/rfJlpxWbm_NkymsL.jpg" width="240" alt="圣诞夜让 Skydive 负责放音乐"></a><br>
+<b><a href="https://x.com/WheelieInvestor/status/2136275041205768301">圣诞夜让 Skydive 负责放音乐</a></b><br>
+作者有 2 万 OpenAI 积分将在 12 月 31 日到期，于是让 Skydive 负责当晚的音乐。<br>
+<sub>The author had 20,000 OpenAI credits expiring on December 31 and used some to let Skydive run the evening's music.</sub><br>
+<a href="https://x.com/WheelieInvestor">@WheelieInvestor</a>
+<br><a href="https://x.com/WheelieInvestor/status/2136275041205768301">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-setting-up-a-leveraged-bitcoin-trade-on-okx-by-voice-581c628c"></a>
 <a href="https://x.com/greybtc/status/2133289771095167054"><img src="https://pbs.twimg.com/amplify_video_thumb/2133289314544975872/img/uLt0fZIAu6OSCimX.jpg" width="240" alt="用语音在 OKX 设置比特币杠杆交易"></a><br>
 <b><a href="https://x.com/greybtc/status/2133289771095167054">用语音在 OKX 设置比特币杠杆交易</a></b><br>
@@ -151,8 +162,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/greybtc">@greybtc</a>
 <br><a href="https://x.com/greybtc/status/2133289771095167054">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-willtaylorx-vision-pro-fireplace-video-21361750"></a>
 <a href="https://x.com/willtaylorx/status/2136175073304150288"><img src="https://pbs.twimg.com/amplify_video_thumb/2136157743421534209/img/sl7sqxOA3Gc-ujWV.jpg" width="240" alt="在 Vision Pro 超宽屏上用语音找壁炉视频"></a><br>
@@ -171,6 +180,8 @@ Skydive 打开 Safari，在 YouTube 搜索带爵士乐的 4K 圣诞壁炉视频�
 <a href="https://x.com/Yuka_23_www">@Yuka_23_www</a>
 <br><a href="https://x.com/Yuka_23_www/status/2132740468375253465">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-messipedia_app-messi-goals-collection-21360281"></a>
 <a href="https://x.com/messipedia_app/status/2136028115436544087"><img src="https://pbs.twimg.com/amplify_video_thumb/2136028074911080448/img/cSqpyJ-VFRWkNKgs.jpg" width="240" alt="挑出 12 个梅西进球，存进公开合集"></a><br>
@@ -180,8 +191,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/messipedia_app">@messipedia_app</a>
 <br><a href="https://x.com/messipedia_app/status/2136028115436544087">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-genai_is_real-cat-insurance-claim-21353130"></a>
 <p><em>无静帧预览</em></p>
@@ -200,6 +209,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/yusukeohtaki">@yusukeohtaki</a>
 <br><a href="https://x.com/yusukeohtaki/status/2132853398462681137">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-QubitO1-conversation-with-claude-21357863"></a>
 <a href="https://x.com/QubitO1/status/2135786332417126517"><img src="https://pbs.twimg.com/amplify_video_thumb/2135785582731431937/img/-VpNI4Pew8xEvqmZ.jpg" width="240" alt="Skydive 和 Claude 聊了起来"></a><br>
@@ -209,8 +220,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/QubitO1">@QubitO1</a>
 <br><a href="https://x.com/QubitO1/status/2135786332417126517">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-catch-um-again-after-a-game-12e69d63"></a>
 <a href="https://x.com/altryne/status/2132623111292145728"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622022396231680/pu/img/sNatjCVPG8YwKDwS.jpg" width="240" alt="在屏幕上标出“嗯”，13 分钟后仍记得"></a><br>
@@ -229,6 +238,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/VinodAchar985">@VinodAchar985</a>
 <br><a href="https://x.com/VinodAchar985/status/2133186609940168776">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-corbinHfanning-computer-through-computer-21361922"></a>
 <a href="https://x.com/corbinHfanning/status/2136192216552882476"><img src="https://pbs.twimg.com/amplify_video_thumb/2136192118569795584/img/-1ybvKZe2lUIlS7t.jpg" width="240" alt="从一台电脑登录另一台游戏电脑"></a><br>
@@ -238,8 +249,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/corbinHfanning">@corbinHfanning</a>
 <br><a href="https://x.com/corbinHfanning/status/2136192216552882476">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="在客厅带孩子时免手使用 Skydive"></a><br>
@@ -258,6 +267,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/freddxcode">@freddxcode</a>
 <br><a href="https://x.com/freddxcode/status/2135762766967513193">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lovish888-europe-trip-planning-21362196"></a>
 <a href="https://x.com/lovish888/status/2136219695187718438"><img src="https://pbs.twimg.com/amplify_video_thumb/2136219634005344256/img/80hLk86QImtImTii.jpg" width="240" alt="在欧洲旅行地图上标注去过的国家"></a><br>
@@ -267,8 +278,15 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/lovish888">@lovish888</a>
 <br><a href="https://x.com/lovish888/status/2136219695187718438">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-TyoshiXSI-windows-cleanup-21362709"></a>
+<a href="https://x.com/TyoshiXSI/status/2136270910583607798"><img src="https://pbs.twimg.com/media/HaWPELMXkAAFPdt.jpg" width="240" alt="用免费试用额度清理 Windows 电脑"></a><br>
+<b><a href="https://x.com/TyoshiXSI/status/2136270910583607798">用免费试用额度清理 Windows 电脑</a></b><br>
+作者让 Skydive 查找恶意软件、清理垃圾文件、删除不玩的旧游戏，并调整电脑设置。<br>
+<sub>The author let Skydive look for malware, clear junk files, delete old games and adjust PC settings.</sub><br>
+<a href="https://x.com/TyoshiXSI">@TyoshiXSI</a>
+<br><a href="https://x.com/TyoshiXSI/status/2136270910583607798">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
 <a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况"></a><br>
@@ -279,6 +297,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
 <a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="换手机后，只把 Galaxy Fold 的照片搬进 Apple 照片"></a><br>
@@ -297,8 +317,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/ai_life70">@ai_life70</a>
 <br><a href="https://x.com/ai_life70/status/2135874538873172213">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bao1573-iphone-price-comparison-order-21357473"></a>
 <a href="https://x.com/bao1573/status/2135747346290139461"><img src="https://pbs.twimg.com/amplify_video_thumb/2135747003258908672/img/iCrxc2kflydpzNQc.jpg" width="240" alt="在 iPhone 上比较美团和淘宝的汉堡价格并下单"></a><br>
@@ -308,6 +326,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/bao1573">@bao1573</a>
 <br><a href="https://x.com/bao1573/status/2135747346290139461">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jorgedreyes-camera-to-amazon-search-21358126"></a>
 <a href="https://x.com/Jorgedreyes/status/2135812690555891785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135488680575860736/img/xMJdhBivLzEPz3uU.jpg" width="240" alt="把硬盘举到摄像头前，让 Skydive 去亚马逊找同款"></a><br>
@@ -326,8 +346,6 @@ Skydive 从购买记录中找到同款商品，并填好了度数。<br>
 <a href="https://x.com/renkon40">@renkon40</a>
 <br><a href="https://x.com/renkon40/status/2135714662704652698">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-trssttn-google-maps-lists-by-cuisine-21358038"></a>
 <a href="https://x.com/trssttn/status/2135803843841519727"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802322529755137/img/aIQs3T6ywN0K6Gun.jpg" width="240" alt="把 Google 地图收藏按菜系分类成清单"></a><br>
@@ -337,7 +355,5 @@ Skydive 花了约一小时逐个处理地点，补建缺少的清单，并为每
 <a href="https://x.com/trssttn">@trssttn</a>
 <br><a href="https://x.com/trssttn/status/2135803843841519727">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

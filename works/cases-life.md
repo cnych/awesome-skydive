@@ -4,7 +4,7 @@
 
 Everyday life tasks.
 
-34 works. This page shows 34.
+36 works. This page shows 36.
 
 <table>
 <tr>
@@ -143,6 +143,17 @@ The author asked ChatGPT to find a place to stay in Hokkaido, and says Skydive s
 <br><a href="https://x.com/shupeiman/status/2133132529020657844">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-WheelieInvestor-christmas-music-21362750"></a>
+<a href="https://x.com/WheelieInvestor/status/2136275041205768301"><img src="https://pbs.twimg.com/amplify_video_thumb/2136275007101870080/img/rfJlpxWbm_NkymsL.jpg" width="240" alt="Putting Skydive in charge of the Christmas music"></a><br>
+<b><a href="https://x.com/WheelieInvestor/status/2136275041205768301">Putting Skydive in charge of the Christmas music</a></b><br>
+The author had 20,000 OpenAI credits expiring on December 31 and used some to let Skydive run the evening's music.<br>
+<sub>作者有 2 万 OpenAI 积分将在 12 月 31 日到期，于是让 Skydive 负责当晚的音乐。</sub><br>
+<a href="https://x.com/WheelieInvestor">@WheelieInvestor</a>
+<br><a href="https://x.com/WheelieInvestor/status/2136275041205768301">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-setting-up-a-leveraged-bitcoin-trade-on-okx-by-voice-581c628c"></a>
 <a href="https://x.com/greybtc/status/2133289771095167054"><img src="https://pbs.twimg.com/amplify_video_thumb/2133289314544975872/img/uLt0fZIAu6OSCimX.jpg" width="240" alt="Setting up a leveraged Bitcoin trade on OKX by voice"></a><br>
 <b><a href="https://x.com/greybtc/status/2133289771095167054">Setting up a leveraged Bitcoin trade on OKX by voice</a></b><br>
@@ -151,8 +162,6 @@ The author gave ChatGPT access to an OKX trading terminal and instructed it only
 <a href="https://x.com/greybtc">@greybtc</a>
 <br><a href="https://x.com/greybtc/status/2133289771095167054">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-willtaylorx-vision-pro-fireplace-video-21361750"></a>
 <a href="https://x.com/willtaylorx/status/2136175073304150288"><img src="https://pbs.twimg.com/amplify_video_thumb/2136157743421534209/img/sl7sqxOA3Gc-ujWV.jpg" width="240" alt="Finding a fireplace video by voice on Vision Pro's ultrawide Mac display"></a><br>
@@ -171,6 +180,8 @@ The Japanese author made a booklet for a February trip to Nagasaki with their da
 <a href="https://x.com/Yuka_23_www">@Yuka_23_www</a>
 <br><a href="https://x.com/Yuka_23_www/status/2132740468375253465">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-messipedia_app-messi-goals-collection-21360281"></a>
 <a href="https://x.com/messipedia_app/status/2136028115436544087"><img src="https://pbs.twimg.com/amplify_video_thumb/2136028074911080448/img/cSqpyJ-VFRWkNKgs.jpg" width="240" alt="Picking twelve Messi goals and saving them to a public collection"></a><br>
@@ -180,8 +191,6 @@ The Messipedia account asked Skydive to pick Messi goals from memory, save them 
 <a href="https://x.com/messipedia_app">@messipedia_app</a>
 <br><a href="https://x.com/messipedia_app/status/2136028115436544087">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-genai_is_real-cat-insurance-claim-21353130"></a>
 <p><em>No still preview</em></p>
@@ -200,6 +209,8 @@ The Japanese author asked Skydive to arrange transport, lodging and a rental car
 <a href="https://x.com/yusukeohtaki">@yusukeohtaki</a>
 <br><a href="https://x.com/yusukeohtaki/status/2132853398462681137">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-QubitO1-conversation-with-claude-21357863"></a>
 <a href="https://x.com/QubitO1/status/2135786332417126517"><img src="https://pbs.twimg.com/amplify_video_thumb/2135785582731431937/img/-VpNI4Pew8xEvqmZ.jpg" width="240" alt="Skydive strikes up a conversation with Claude"></a><br>
@@ -209,8 +220,6 @@ A two-and-a-half-minute video of the exchange. The author says the background mu
 <a href="https://x.com/QubitO1">@QubitO1</a>
 <br><a href="https://x.com/QubitO1/status/2135786332417126517">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-catch-um-again-after-a-game-12e69d63"></a>
 <a href="https://x.com/altryne/status/2132623111292145728"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622022396231680/pu/img/sNatjCVPG8YwKDwS.jpg" width="240" alt="Labeling “um” on screen, and remembering it 13 minutes later"></a><br>
@@ -229,6 +238,8 @@ A clip of a live demo by @mvkaran on the @waiting4_asi channel, in which ChatGPT
 <a href="https://x.com/VinodAchar985">@VinodAchar985</a>
 <br><a href="https://x.com/VinodAchar985/status/2133186609940168776">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-corbinHfanning-computer-through-computer-21361922"></a>
 <a href="https://x.com/corbinHfanning/status/2136192216552882476"><img src="https://pbs.twimg.com/amplify_video_thumb/2136192118569795584/img/-1ybvKZe2lUIlS7t.jpg" width="240" alt="Logging into a gaming PC from another computer"></a><br>
@@ -238,8 +249,6 @@ The post says only that Skydive controlled a computer through another computer. 
 <a href="https://x.com/corbinHfanning">@corbinHfanning</a>
 <br><a href="https://x.com/corbinHfanning/status/2136192216552882476">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="Using Skydive hands-free while parenting in the living room"></a><br>
@@ -258,6 +267,8 @@ The author greets the Mac and Skydive sets the scene in motion.<br>
 <a href="https://x.com/freddxcode">@freddxcode</a>
 <br><a href="https://x.com/freddxcode/status/2135762766967513193">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lovish888-europe-trip-planning-21362196"></a>
 <a href="https://x.com/lovish888/status/2136219695187718438"><img src="https://pbs.twimg.com/amplify_video_thumb/2136219634005344256/img/80hLk86QImtImTii.jpg" width="240" alt="Marking countries on a Europe travel map"></a><br>
@@ -267,8 +278,15 @@ The post says only that Skydive is doing Europe trip planning. The clip shows Sk
 <a href="https://x.com/lovish888">@lovish888</a>
 <br><a href="https://x.com/lovish888/status/2136219695187718438">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-TyoshiXSI-windows-cleanup-21362709"></a>
+<a href="https://x.com/TyoshiXSI/status/2136270910583607798"><img src="https://pbs.twimg.com/media/HaWPELMXkAAFPdt.jpg" width="240" alt="Cleaning up a Windows PC during the free trial"></a><br>
+<b><a href="https://x.com/TyoshiXSI/status/2136270910583607798">Cleaning up a Windows PC during the free trial</a></b><br>
+The author let Skydive look for malware, clear junk files, delete old games and adjust PC settings.<br>
+<sub>作者让 Skydive 查找恶意软件、清理垃圾文件、删除不玩的旧游戏，并调整电脑设置。</sub><br>
+<a href="https://x.com/TyoshiXSI">@TyoshiXSI</a>
+<br><a href="https://x.com/TyoshiXSI/status/2136270910583607798">Post</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
 <a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="Screening used cars on Facebook Marketplace and listening to engine audio"></a><br>
@@ -279,6 +297,8 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
 <a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="Moving only Galaxy Fold photos into Apple Photos"></a><br>
@@ -297,8 +317,6 @@ A text-only first-hand account. The author suggests people may no longer need to
 <a href="https://x.com/ai_life70">@ai_life70</a>
 <br><a href="https://x.com/ai_life70/status/2135874538873172213">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bao1573-iphone-price-comparison-order-21357473"></a>
 <a href="https://x.com/bao1573/status/2135747346290139461"><img src="https://pbs.twimg.com/amplify_video_thumb/2135747003258908672/img/iCrxc2kflydpzNQc.jpg" width="240" alt="Comparing burger prices on two apps and ordering from an iPhone (zh)"></a><br>
@@ -308,6 +326,8 @@ Using Mobile Dive, the author had it compare a McDonald's set meal and place the
 <a href="https://x.com/bao1573">@bao1573</a>
 <br><a href="https://x.com/bao1573/status/2135747346290139461">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jorgedreyes-camera-to-amazon-search-21358126"></a>
 <a href="https://x.com/Jorgedreyes/status/2135812690555891785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135488680575860736/img/xMJdhBivLzEPz3uU.jpg" width="240" alt="Showing a hard drive to the camera and finding it on Amazon (es)"></a><br>
@@ -326,8 +346,6 @@ Skydive found the same product in the order history and filled in the prescripti
 <a href="https://x.com/renkon40">@renkon40</a>
 <br><a href="https://x.com/renkon40/status/2135714662704652698">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-trssttn-google-maps-lists-by-cuisine-21358038"></a>
 <a href="https://x.com/trssttn/status/2135803843841519727"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802322529755137/img/aIQs3T6ywN0K6Gun.jpg" width="240" alt="Sorting saved Google Maps places into lists by cuisine"></a><br>
@@ -337,7 +355,5 @@ Skydive went place by place for about an hour, created missing lists and picked 
 <a href="https://x.com/trssttn">@trssttn</a>
 <br><a href="https://x.com/trssttn/status/2135803843841519727">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

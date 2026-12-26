@@ -4,7 +4,7 @@
 
 设计与修图：Figma、Photoshop、Lightroom 等。
 
-共 47 条。本页 47 条。
+共 51 条。本页 51 条。
 
 <table>
 <tr>
@@ -97,6 +97,15 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-ken_tbdz-figma-by-voice-21363530"></a>
+<a href="https://x.com/ken_tbdz/status/2136353048989778418"><img src="https://pbs.twimg.com/amplify_video_thumb/2136352886326190080/img/7qAgvzgoOH6To6iD.jpg" width="240" alt="只用声音操作 Figma"></a><br>
+<b><a href="https://x.com/ken_tbdz/status/2136353048989778418">只用声音操作 Figma</a></b><br>
+作者试着完全不动手，只用声音操作 Figma。他认为光靠它还不能完成整个设计，但哄孩子时也能继续推进工作。<br>
+<sub>A designer's test of Figma without using either hand. They say it does not complete design work on its own, but lets work continue while, for example, soothing a child.</sub><br>
+<a href="https://x.com/ken_tbdz">@ken_tbdz</a>
+<br><a href="https://x.com/ken_tbdz/status/2136353048989778418">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-onihachi-blender-voice-only-desk-chair-21353178"></a>
 <a href="https://x.com/onihachi/status/2135317839053738310"><img src="https://pbs.twimg.com/amplify_video_thumb/2135317655754342400/img/IKJZC-tjJvmhAjnx.jpg" width="240" alt="只动口不动手，用 Skydive 操作 Blender（日语）"></a><br>
 <b><a href="https://x.com/onihachi/status/2135317839053738310">只动口不动手，用 Skydive 操作 Blender（日语）</a></b><br>
@@ -114,6 +123,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a>
 <br><a href="https://x.com/Elizaveta_ai/status/2135026921885123036">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-no-blender-on-the-demo-machine-so-draw-a-face-in-spreadsheet-9f2264d7"></a>
 <a href="https://x.com/takakka_mk3/status/2132823733408784389"><img src="https://pbs.twimg.com/media/HZlP4LYbgAE28Mm.jpg" width="240" alt="演示机没装 Blender，改在 Numbers 里画猫耳人物"></a><br>
@@ -123,8 +134,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/takakka_mk3">@takakka_mk3</a>
 <br><a href="https://x.com/takakka_mk3/status/2132823733408784389">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-start-at-a-clear-desktop-and-finish-with-a-published-desk-ph-ecc5497b"></a>
 <a href="https://x.com/fatherlog/status/2132636925966323763"><img src="https://pbs.twimg.com/media/HZilGsWasAAzBqH.jpg" width="240" alt="全程语音：在 Lightroom 修图并发布到 X"></a><br>
@@ -143,6 +152,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/PawRze">@PawRze</a>
 <br><a href="https://x.com/PawRze/status/2135925794677391546">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-build-a-miniature-city-from-gray-blocks-978a493d"></a>
 <a href="https://x.com/Ricburton/status/2132614854410428482"><img src="https://pbs.twimg.com/amplify_video_thumb/2132614688181764096/img/GkCDgsuS_zu8uqZ6.jpg" width="240" alt="在 Blender 中搭建太阳朋克城市"></a><br>
@@ -152,8 +163,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/Ricburton">@Ricburton</a>
 <br><a href="https://x.com/Ricburton/status/2132614854410428482">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lorenics_ceo-hmi-screen-drawing-21357999"></a>
 <a href="https://x.com/lorenics_ceo/status/2135799937971720430"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799371719696384/img/IAvF11m3GxhScPsj.jpg" width="240" alt="用 Skydive 绘制工业触摸屏画面"></a><br>
@@ -172,6 +181,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/tokiwa_app_jp">@tokiwa_app_jp</a>
 <br><a href="https://x.com/tokiwa_app_jp/status/2132772316195201065">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-suikavo_v-redraws-old-artwork-21356621"></a>
 <a href="https://x.com/Suikavo_V/status/2135662194369163269"><img src="https://pbs.twimg.com/amplify_video_thumb/2135644565315174400/img/1cTSgjY2CZUgs3dL.jpg" width="240" alt="让 Skydive 重画作者以前的画"></a><br>
@@ -181,8 +192,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/Suikavo_V">@Suikavo_V</a>
 <br><a href="https://x.com/Suikavo_V/status/2135662194369163269">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-redesigning-a-tv-show-throne-in-blender-by-voice-as-a-blende-08e70334"></a>
 <a href="https://x.com/peesamac/status/2133180027298885770"><img src="https://pbs.twimg.com/amplify_video_thumb/2133177664228012033/img/SIgvJFNUpthgjkuZ.jpg" width="240" alt="Blender 新手用语音把电视节目里的王座重新设计成 3D"></a><br>
@@ -201,6 +210,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/shunchi_uu">@shunchi_uu</a>
 <br><a href="https://x.com/shunchi_uu/status/2132685267614204087">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-xswooxh-paint-christmas-tree-21357308"></a>
 <a href="https://x.com/Xswooxh/status/2135730895743250704"><img src="https://pbs.twimg.com/amplify_video_thumb/2135729461106806784/img/LoffTygYXwzyAg_-.jpg" width="240" alt="让 Skydive 用画图软件画一棵圣诞树"></a><br>
@@ -210,8 +221,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/Xswooxh">@Xswooxh</a>
 <br><a href="https://x.com/Xswooxh/status/2135730895743250704">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-move-a-diagonal-accent-around-a-logistics-landing-page-63732454"></a>
 <a href="https://x.com/Tomoki_sbt/status/2132835767689056653"><img src="https://pbs.twimg.com/amplify_video_thumb/2132835673279471617/img/O0jEV4lzZDZyGa1Q.jpg" width="240" alt="用语音在 Studio 中修改落地页设计"></a><br>
@@ -230,6 +239,8 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/pathikghugare">@pathikghugare</a>
 <br><a href="https://x.com/pathikghugare/status/2132732674460815730">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kemocg-maya-hand-animation-21357642"></a>
 <a href="https://x.com/kemocg/status/2135764268901704145"><img src="https://pbs.twimg.com/amplify_video_thumb/2135763830106173440/img/wIOJRb5MZHnMpD-Y.jpg" width="240" alt="动口调整手指姿势，让 Skydive 在 Maya 里做动画"></a><br>
@@ -239,8 +250,6 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 <a href="https://x.com/kemocg">@kemocg</a>
 <br><a href="https://x.com/kemocg/status/2135764268901704145">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-catch-a-clipped-letter-after-enlarging-only-part-of-a-headli-db663eea"></a>
 <a href="https://x.com/shinoko0000/status/2132775461696811310"><img src="https://pbs.twimg.com/amplify_video_thumb/2132773833455337472/img/Nz0pF-_3BYi9imyX.jpg" width="240" alt="制作横幅，并修正放大后被裁掉的字母"></a><br>
@@ -259,6 +268,8 @@ Skydive 先读懂现有项目，在 Figma 里设计 UI，再打开 Codex 通过 
 <a href="https://x.com/wanshichuang">@wanshichuang</a>
 <br><a href="https://x.com/wanshichuang/status/2135778595113140411">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-willbepan-draws-itself-a-body-21357817"></a>
 <a href="https://x.com/willbepan/status/2135781790837313936"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781763490127872/img/_nXh9tLiUVVmKNzO.jpg" width="240" alt="Skydive 给自己设计形象，再交给 Claude 做成视频"></a><br>
@@ -268,8 +279,16 @@ Skydive 先读懂现有项目，在 Figma 里设计 UI，再打开 Codex 通过 
 <a href="https://x.com/willbepan">@willbepan</a>
 <br><a href="https://x.com/willbepan/status/2135781790837313936">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-mipskr45-ms-paint-portrait-21363602"></a>
+<a href="https://x.com/mipskr45/status/2136360231945073046"><img src="https://pbs.twimg.com/amplify_video_thumb/2136357635700236288/img/B7mYdbHWl2Wk9e9-.jpg" width="240" alt="对照照片在 Windows 画图里画肖像"></a><br>
+<b><a href="https://x.com/mipskr45/status/2136360231945073046">对照照片在 Windows 画图里画肖像</a></b><br>
+作者公开了完整的日文提示词：只能用画图操作，禁止图像生成、脚本和描摹，画完对照照片修改一次，再把并排截图发回 ChatGPT。<br>
+<sub>The author shares the full Japanese prompt: use Paint only, no image generation, scripts or tracing, compare with the photo and revise once, then send a side-by-side screenshot to…</sub><br>
+<a href="https://x.com/mipskr45">@mipskr45</a>
+<br><a href="https://x.com/mipskr45/status/2136360231945073046">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>現在Windowsのフォトで開いている人物写真を参考に、<br>Windowsのペイントで白黒の似顔絵を描いてください。<br><br>【作業環境】<br>・画面左側に元写真、右側にペイントを並べる<br>・新規キャンバスを使用する<br>・作業中は元写真を随時確認する<br><br>【描画スタイル】<br>・白い背景に黒い線のみの線画<br>・漫画家が描くようなシンプルな似顔絵<br>・バストアップ<br>・着色、塗りつぶし、陰影、背景描写は不要<br>・少ない線で本人の特徴を表現する<br><br>【特に重視するポイント】<br>・顔の輪郭と縦横の比率<br>・髪型と前髪の形状<br>・目の形、大きさ、角度、間隔<br>・眉毛、鼻、口の位置関係<br>・写真と同じ表情<br>・本人らしさを感じられる特徴<br><br>【描画方法】<br>・鉛筆、ブラシ、曲線ツールを中心に使用する<br>・機械的な図形の組み合わせに頼りすぎず、<br>  自然で滑らかな曲線を使用する<br>・画像生成AIの使用禁止<br>・プログラムやスクリプトの使用禁止<br>・元写真のコピー、貼り付け、トレースは禁止<br>・ペイントのGUI操作のみで描く<br><br>完成後、元写真と見比べて一度修正してください。<br><br>最後に元写真と似顔絵を左右に並べた状態で<br>スクリーンショットを撮影し、現在開いている<br>ChatGPTのこの会話に貼り付けて送信してください。</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-prepare-a-customer-s-image-for-a-round-crystal-ornament-49e8299e"></a>
 <a href="https://x.com/cybrgalaxy/status/2132882874785251557"><img src="https://pbs.twimg.com/amplify_video_thumb/2132882574460473344/img/ieq9W9BrOcma9cOp.jpg" width="240" alt="把客户的 AI 图片处理成可印在水晶饰品上的文件"></a><br>
@@ -279,6 +298,8 @@ Skydive 先读懂现有项目，在 Figma 里设计 UI，再打开 Codex 通过 
 <a href="https://x.com/cybrgalaxy">@cybrgalaxy</a>
 <br><a href="https://x.com/cybrgalaxy/status/2132882874785251557">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-riveanimator-santa-rigging-rive-21344122"></a>
 <a href="https://x.com/RiveAnimator/status/2134412235208577050"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412097819975680/img/1F66LR5i2mtRNrEd.jpg" width="240" alt="用 Skydive 配合 Rive 制作可交互圣诞老人动画：骨骼绑定、步态与胡须物理"></a><br>
@@ -287,6 +308,15 @@ Skydive 先读懂现有项目，在 Figma 里设计 UI，再打开 Codex 通过 
 <sub>Sped-up demo pairing ChatGPT Skydive with Rive to build an interactive Santa character featuring AI-assisted rigging, walk cycles, beard physics, and state machines.</sub><br>
 <a href="https://x.com/RiveAnimator">@RiveAnimator</a>
 <br><a href="https://x.com/RiveAnimator/status/2134412235208577050">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-friday_taev-blender-drivable-world-21363755"></a>
+<a href="https://x.com/friday_taev/status/2136375586201485699"><img src="https://pbs.twimg.com/amplify_video_thumb/2136374913166639104/img/QeskOLRiEDGMoqBp.jpg" width="240" alt="用语音让它在 Blender 里做一个能开车的 3D 世界"></a><br>
+<b><a href="https://x.com/friday_taev/status/2136375586201485699">用语音让它在 Blender 里做一个能开车的 3D 世界</a></b><br>
+作者要求做一个能开车游玩的世界，且不使用外部素材。Skydive 便在电脑上用起 Blender，作者称几乎一次成型。<br>
+<sub>The author asked for a world to drive and play in without external assets. Skydive started using Blender on the computer, and the author calls the result almost one-shot.</sub><br>
+<a href="https://x.com/friday_taev">@friday_taev</a>
+<br><a href="https://x.com/friday_taev/status/2136375586201485699">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-edit-an-existing-video-93b1acae"></a>
@@ -347,6 +377,17 @@ Skydive 在 SOLIDWORKS 中从零建出一个 12 齿齿轮，没有使用 Toolbox
 <br><a href="https://x.com/thejas_an/status/2135944529106923749">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-camera1115-photoshop-photo-look-21366034"></a>
+<a href="https://x.com/camera1115/status/2136603498498449914"><img src="https://pbs.twimg.com/media/Haa9jsnaIAAQY5-.jpg" width="240" alt="用日常语言指挥 Photoshop 调整照片"></a><br>
+<b><a href="https://x.com/camera1115/status/2136603498498449914">用日常语言指挥 Photoshop 调整照片</a></b><br>
+作者关闭 Photoshop 的 AI 功能，让 Skydive 直接操作软件，要求包括维尔维亚胶片色调、叶片透光、雪粒清晰和叶脉更明显。<br>
+<sub>The author turned off Photoshop's AI features and has Skydive operate the app, asking for a Velvia look, translucent leaves, visible snow grains and clearer leaf veins.</sub><br>
+<a href="https://x.com/camera1115">@camera1115</a>
+<br><a href="https://x.com/camera1115/status/2136603498498449914">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="yt-khajochi-photoshop-graphic-design"></a>
 <a href="https://www.youtube.com/watch?v=I162zkcyxB0"><img src="https://i.ytimg.com/vi/I162zkcyxB0/hqdefault.jpg" width="240" alt="用 ChatGPT Skydive 在 Photoshop 中做平面设计，把数小时工作压缩到几分钟"></a><br>
 <b><a href="https://www.youtube.com/watch?v=I162zkcyxB0">用 ChatGPT Skydive 在 Photoshop 中做平面设计，把数小时工作压缩到几分钟</a></b><br>
@@ -355,8 +396,6 @@ Skydive 在 SOLIDWORKS 中从零建出一个 12 齿齿轮，没有使用 Toolbox
 <a href="https://www.youtube.com/@khajochi">@khajochi</a>
 <br><a href="https://www.youtube.com/watch?v=I162zkcyxB0">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ai_samerhaddad-arabic-chatgpt-drawing-to-excalidraw-21349988"></a>
 <a href="https://x.com/ai_samerhaddad/status/2134998881704231178"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134998772069412865/pu/img/xoP0T3ZNMyFvOwkM.jpg" width="240" alt="用阿拉伯语指挥 Skydive，把 ChatGPT 里的图搬到 Excalidraw"></a><br>
@@ -375,6 +414,8 @@ Skydive 在 SOLIDWORKS 中从零建出一个 12 齿齿轮，没有使用 Toolbox
 <a href="https://x.com/yasiten">@yasiten</a>
 <br><a href="https://x.com/yasiten/status/2135057568154407119">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-saadlamaizi-photoshop-layers-moroccan-darija-21354808"></a>
 <a href="https://x.com/saadlamaizi/status/2135480879556243509"><img src="https://pbs.twimg.com/amplify_video_thumb/2135477854779404288/img/dvNEnpXE6vL2bicp.jpg" width="240" alt="用摩洛哥方言按位置指挥 Photoshop：不用说图层名"></a><br>
@@ -385,8 +426,6 @@ Photoshop 里有两个 Logo，作者用摩洛哥方言让 Skydive 把右上方�
 <br><a href="https://x.com/saadlamaizi/status/2135480879556243509">原帖</a> · 2026-12-22
 <details><summary>提示词</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-JasubiP-racing-intro-claude-code-21358816"></a>
 <p><em>无静帧预览</em></p>
@@ -405,6 +444,8 @@ Skydive 把工作分给几个终端，一小时后得到首个预览版。测试
 <a href="https://x.com/fernansrd">@fernansrd</a>
 <br><a href="https://x.com/fernansrd/status/2135742006890795356">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-mikeonprod-tldraw-puppy-and-bunny-21358515"></a>
 <a href="https://x.com/mikeonprod/status/2135851556012704180"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135851360226779136/pu/img/OIqnlUfnvTt-CYaG.jpg" width="240" alt="在 tldraw 里画小狗和戴墨镜的兔子"></a><br>
@@ -414,8 +455,6 @@ Skydive 先画了一只小狗，又画了一只戴墨镜和礼帽的兔子，还
 <a href="https://x.com/mikeonprod">@mikeonprod</a>
 <br><a href="https://x.com/mikeonprod/status/2135851556012704180">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rutinelabo-blender-tree-21357296"></a>
 <a href="https://x.com/rutinelabo/status/2135729660785012991"><img src="https://pbs.twimg.com/amplify_video_thumb/2135729647258411008/img/mqp2OHG64OkJiboo.jpg" width="240" alt="只靠说话，在 Blender 里改造一棵普通的 3D 树"></a><br>
@@ -434,6 +473,8 @@ Skydive 负责操作键鼠，作者只说哪里看着不对。作者称视频没
 <a href="https://x.com/Taozi55667788">@Taozi55667788</a>
 <br><a href="https://x.com/Taozi55667788/status/2136104908239826974">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-blackeyedtaster-zero-api-agent-bridge-21359489"></a>
 <a href="https://x.com/blackeyedtaster/status/2135948930596704672"><img src="https://pbs.twimg.com/media/HaRqO9KWsAA3CpC.jpg" width="240" alt="让 Skydive 给另一个 AI 智能体打字，迭代 Blender 场景"></a><br>
@@ -443,8 +484,6 @@ Skydive 负责操作键鼠，作者只说哪里看着不对。作者称视频没
 <a href="https://x.com/blackeyedtaster">@blackeyedtaster</a>
 <br><a href="https://x.com/blackeyedtaster/status/2135948930596704672">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ferhonorio_arch-low-poly-island-house-21361465"></a>
 <a href="https://x.com/ferhonorio_arch/status/2136146506180640795"><img src="https://pbs.twimg.com/amplify_video_thumb/2136145941178519552/img/FTxigw7zqI8m-JJR.jpg" width="240" alt="从默认方块到低多边形海岛小屋"></a><br>
@@ -463,6 +502,5 @@ Skydive 自己打开软件开始绘图，输入尺寸后还会画出沙发和床
 <a href="https://x.com/masterkeaton19">@masterkeaton19</a>
 <br><a href="https://x.com/masterkeaton19/status/2136110047944225056">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

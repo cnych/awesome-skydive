@@ -4,7 +4,7 @@
 
 OpenAI 自己的页面与官方帖。
 
-共 5 条。本页 5 条。
+共 6 条。本页 6 条。
 
 <table>
 <tr>
@@ -55,6 +55,14 @@ OpenAI 于 2026 年 12 月 14 日发布的文章：用说话或打字操控 Mac�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://openai.com/index/meet-skydive">原帖</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="official-skydive-holiday-promo"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">Skydive 假日免费活动说明（OpenAI 帮助中心）</a></b><br>
+欧洲经济区、英国和瑞士以外的合资格 ChatGPT Plus 用户，以及 Business Standard 席位，可在太平洋时间 2027 年 1 月 2 日上午 10 点前，每周按默认速度免费试用最多一小时。符合条件即自动获得，无需报名。<br>
+<sub>Eligible ChatGPT Plus users outside the EEA, UK and Switzerland, and Business Standard seats, can try Skydive free for up to one hour a week at Default speed until 2 January 2027,…</sub><br>
+<a href="https://openai.com">@OpenAI</a>
+<br><a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">原帖</a> · 2026-12-20
+</td>
 </tr>
 </table>

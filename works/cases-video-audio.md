@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-52 works. This page shows 52.
+54 works. This page shows 54.
 
 <table>
 <tr>
@@ -230,6 +230,17 @@ GPT-6.3 Astra handled lyrics, composition, arrangement and Logic Pro. With Skydi
 <br><a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="x-B___X12i-seedance-benchmark-21363648"></a>
+<a href="https://x.com/B___X12i/status/2136364819083129215"><img src="https://pbs.twimg.com/amplify_video_thumb/2136364532851408896/img/OdpytWCjUAM1ljq-.jpg" width="240" alt="Running a Seedance 2.5 vs 2.6 comparison by voice"></a><br>
+<b><a href="https://x.com/B___X12i/status/2136364819083129215">Running a Seedance 2.5 vs 2.6 comparison by voice</a></b><br>
+Skydive used GPT-6.3 for research and OpenArt for generation. After about 20 minutes the author had test scenes, character sheets and a comparison report.<br>
+<sub>Skydive 用 GPT-6.3 做研究，用 OpenArt 生成素材。作者称约 20 分钟后得到了测试场景、角色设定图和对比报告。</sub><br>
+<a href="https://x.com/B___X12i">@B___X12i</a>
+<br><a href="https://x.com/B___X12i/status/2136364819083129215">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-start-a-music-track-d8ee248b"></a>
 <a href="https://x.com/davenotik/status/2132613836007981367"><img src="https://pbs.twimg.com/amplify_video_thumb/2132613741933998080/img/Yn6QzvhLaZl7sWVl.jpg" width="240" alt="Opening Ableton Live and starting a track"></a><br>
 <b><a href="https://x.com/davenotik/status/2132613836007981367">Opening Ableton Live and starting a track</a></b><br>
@@ -238,8 +249,6 @@ The author had Skydive open Ableton Live and start creating a track.<br>
 <a href="https://x.com/davenotik">@davenotik</a>
 <br><a href="https://x.com/davenotik/status/2132613836007981367">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-_jatinagarwal-dj-set-84-seconds-21361143"></a>
 <a href="https://x.com/_jatinagarwal/status/2136114304810463439"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114253413380096/img/JxK8YfuDw95GcxVE.jpg" width="240" alt="Letting Skydive DJ"></a><br>
@@ -258,6 +267,8 @@ The Japanese author prepared a YouTube upload together with Skydive, from upload
 <a href="https://x.com/danielvoTech">@danielvoTech</a>
 <br><a href="https://x.com/danielvoTech/status/2132723418479067563">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-iambenslater-skydive-logic-pro-webcam-music-21351350"></a>
 <a href="https://x.com/iambenslater/status/2135135002887373216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135134790336823296/img/2vQx-RGbAMKBAdls.jpg" width="240" alt="Directing Logic Pro music production with webcam hand gestures via Skydive"></a><br>
@@ -267,8 +278,6 @@ The author explains with hand gestures how a song recorded with real instruments
 <a href="https://x.com/iambenslater">@iambenslater</a>
 <br><a href="https://x.com/iambenslater/status/2135135002887373216">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-thelastgrammer-seedance-benchmark-report-21362701"></a>
 <a href="https://x.com/thelastgrammer/status/2136270168158584840"><img src="https://pbs.twimg.com/amplify_video_thumb/2136269726296989696/img/QAO9x2JB6N26O5JG.jpg" width="240" alt="Benchmarking Seedance 2.5 against 2.6 and writing the report"></a><br>
@@ -287,6 +296,8 @@ In a live test, Skydive plays a virtual piano, and Peter interrupts mid-song wit
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="Reading a skeptical live comment and answering aloud via ElevenLabs"></a><br>
@@ -296,8 +307,6 @@ During a live stream, the hosts asked Skydive to read comments and answer people
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="Cutting, grading and exporting iPhone Apple Log footage in DaVinci Resolve"></a><br>
@@ -316,6 +325,8 @@ The author asked Skydive by voice only to install Aqua Voice, record the screen,
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-zhendouai-voice-astra-christmas-tree-and-edit-21350262"></a>
 <a href="https://x.com/ZhenDouAI/status/2135026243385102668"><img src="https://pbs.twimg.com/media/HaEi6FZa8AAzm6a.jpg" width="240" alt="Voicing Astra through Skydive: a Christmas tree and an edit of 18 minutes of footage (zh)"></a><br>
@@ -325,8 +336,6 @@ The author directs GPT-6.3 Astra by voice through Skydive to make a Christmas tr
 <a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
 <br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jbdamask-demo-video-three-minutes-21355247"></a>
 <a href="https://x.com/jbdamask/status/2135524744489492501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135524414171095040/img/6dec0SfhFZA3BgF9.jpg" width="240" alt="A product-style demo video made in about three minutes"></a><br>
@@ -345,6 +354,8 @@ Skydive searched for the piano notes before playing. The author can imagine it a
 <a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
 <br><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-muto404-merry-christmas-mr-lawrence-21360461"></a>
 <a href="https://x.com/muto404/status/2136046180601864486"><img src="https://pbs.twimg.com/amplify_video_thumb/2136046061537951744/img/TNZS4GT4j3Pa8D-c.jpg" width="240" alt="Playing Merry Christmas Mr. Lawrence while checking the score (zh)"></a><br>
@@ -354,8 +365,6 @@ It plays a few phrases, forgets the notes, switches windows to look at the score
 <a href="https://x.com/muto404">@muto404</a>
 <br><a href="https://x.com/muto404/status/2136046180601864486">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
 <a href="https://x.com/osidenko_/status/2133260305547296835"><img src="https://pbs.twimg.com/media/HZrQrw2XAAACuyJ.jpg" width="240" alt="Editing and color-correcting a video in Premiere Pro in 25 minutes"></a><br>
@@ -374,6 +383,8 @@ Mark Spencer (Ripple Training) demonstrates editing inside Final Cut Pro hands-f
 <a href="https://www.youtube.com/@rippleguys">@rippleguys</a>
 <br><a href="https://www.youtube.com/watch?v=OnA--r2QJ7Q">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rogeremmer-fenceos-video-claude-blender-21347942"></a>
 <a href="https://x.com/rogeremmer/status/2134794221492277379"><img src="https://pbs.twimg.com/media/HaBPElLa8AAsqpR.jpg" width="240" alt="Producing a FenceOS promo video by voice via Skydive + Claude + Blender"></a><br>
@@ -383,8 +394,6 @@ Voice-driven video production workflow where Skydive controls Claude on macOS to
 <a href="https://x.com/rogeremmer">@rogeremmer</a>
 <br><a href="https://x.com/rogeremmer/status/2134794221492277379">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dr_puri-skydive-djs-in-djay-pro-21351709"></a>
 <a href="https://x.com/Dr_Puri/status/2135170958780719292"><img src="https://pbs.twimg.com/amplify_video_thumb/2135066975957307392/img/jsCBECsfiirfgXVp.jpg" width="240" alt="Skydive DJs a set in djay Pro from minimal instructions"></a><br>
@@ -403,6 +412,8 @@ The author talks Skydive through script, storyboard, characters and scenes, vide
 <a href="https://x.com/Kate_K5699">@Kate_K5699</a>
 <br><a href="https://x.com/Kate_K5699/status/2135262451549773890">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sudhanshu_gtm-openai-2026-releases-research-video-21352917"></a>
 <a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065343613906945/img/TGYPdL9mFYnhThKE.jpg" width="240" alt="Skydive researches OpenAI's 2026 releases, Astra turns them into a video"></a><br>
@@ -412,8 +423,6 @@ The author asked Skydive to research everything OpenAI released in 2026, then ha
 <a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
 <br><a href="https://x.com/Sudhanshu_gtm/status/2135291752261058756">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-eleanor42032721-records-site-feature-demo-21357550"></a>
 <a href="https://x.com/Eleanor42032721/status/2135755055374672239"><img src="https://pbs.twimg.com/amplify_video_thumb/2135312854991679488/img/CRyQyL7M4Xp_9SP0.jpg" width="240" alt="Asking Skydive to record a demo of a new website feature"></a><br>
@@ -432,6 +441,8 @@ After a Teamfight Tactics match, the author had Skydive cut the recording in Cap
 <a href="https://x.com/limio67637193">@limio67637193</a>
 <br><a href="https://x.com/limio67637193/status/2135880635818590610">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-makki_ai_life-canva-video-by-voice-21358868"></a>
 <a href="https://x.com/makki_ai_life/status/2135886811121758370"><img src="https://pbs.twimg.com/amplify_video_thumb/2135886786849390592/img/8071CytMaGKByNfz.jpg" width="240" alt="Making a Canva video without touching the keyboard (ja)"></a><br>
@@ -441,8 +452,6 @@ Finding assets on the Mac, placing images and making corrections were all done b
 <a href="https://x.com/makki_ai_life">@makki_ai_life</a>
 <br><a href="https://x.com/makki_ai_life/status/2135886811121758370">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tim_teaches-podcast-studio-setup-21358597"></a>
 <a href="https://x.com/tim_teaches/status/2135859704307892442"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135859675572711424/pu/img/xGGiid_cyuxBqqWt.jpg" width="240" alt="Setting up a podcast studio in under 20 minutes"></a><br>
@@ -461,6 +470,8 @@ The author went from Higgsfield and Seedance 2.6 generation to Premiere and Afte
 <a href="https://x.com/HarutaGenAI">@HarutaGenAI</a>
 <br><a href="https://x.com/HarutaGenAI/status/2135934489113313567">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-StudioDrew317-pro-tools-session-21359644"></a>
 <a href="https://x.com/StudioDrew317/status/2135964493666828715"><img src="https://pbs.twimg.com/amplify_video_thumb/2135964450909749248/img/RDIzWHSyYBtCHdnk.jpg" width="240" alt="Running a Pro Tools session on the first try"></a><br>
@@ -470,8 +481,6 @@ The author, who posts as a studio, says it is not perfect yet but sees where thi
 <a href="https://x.com/StudioDrew317">@StudioDrew317</a>
 <br><a href="https://x.com/StudioDrew317/status/2135964493666828715">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-YikangLuo13640-annotation-tool-and-editing-21359378"></a>
 <a href="https://x.com/YikangLuo13640/status/2135937869126807967"><img src="https://pbs.twimg.com/amplify_video_thumb/2135937505551618048/img/EQo2OijX2b8Ma37_.jpg" width="240" alt="Labeling and cutting video in a homemade annotation tool (zh)"></a><br>
@@ -490,6 +499,8 @@ A two-minute video of the result. The author says nothing else was used to make 
 <a href="https://x.com/levyviktorr">@levyviktorr</a>
 <br><a href="https://x.com/levyviktorr/status/2136230194734383329">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rocky_hua_here-self-recorded-and-edited-21359032"></a>
 <a href="https://x.com/rocky_hua_here/status/2135903293645693011"><img src="https://pbs.twimg.com/media/HaORUnfakAE2qxo.jpg" width="240" alt="Astra calls Skydive to run tasks, record the screen and cut the video (zh)"></a><br>
@@ -499,8 +510,6 @@ The author describes a workflow in which the finished videos are also published 
 <a href="https://x.com/rocky_hua_here">@rocky_hua_here</a>
 <br><a href="https://x.com/rocky_hua_here/status/2135903293645693011">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-selfprompting-video-made-during-soccer-match-21361897"></a>
 <a href="https://x.com/selfprompting/status/2136189747815227829"><img src="https://pbs.twimg.com/amplify_video_thumb/2136189171836534784/img/aU_ABaLpnND5bHiP.jpg" width="240" alt="Finishing a video while the author watched a soccer match"></a><br>
@@ -510,7 +519,14 @@ It worked across subscriptions, the web and installed apps to generate assets, e
 <a href="https://x.com/selfprompting">@selfprompting</a>
 <br><a href="https://x.com/selfprompting/status/2136189747815227829">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-loverty-input-method-demo-video-21364203"></a>
+<a href="https://x.com/loverty/status/2136420326498328688"><img src="https://pbs.twimg.com/amplify_video_thumb/2136419266484441088/img/fWy9qIHJUmHTygQe.jpg" width="240" alt="Recording and editing a demo video for the Durn input method (zh)"></a><br>
+<b><a href="https://x.com/loverty/status/2136420326498328688">Recording and editing a demo video for the Durn input method (zh)</a></b><br>
+The author handed over planning, recording, editing, voice, compositing and subtitles, and says only a little feedback was needed.<br>
+<sub>作者把规划、录制、剪辑、配音、合成和字幕都交给 Skydive，称只给了少量反馈，它就能自己纠正。</sub><br>
+<a href="https://x.com/loverty">@loverty</a>
+<br><a href="https://x.com/loverty/status/2136420326498328688">Post</a> · 2026-12-25
+</td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 47 条。本页 47 条。
+共 54 条。本页 54 条。
 
 <table>
 <tr>
@@ -202,6 +202,17 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <br><a href="https://x.com/sharepointfocus/status/2135466866160415107">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="x-Timboo-hsa-receipts-fidelity-21362203"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Timboo/status/2136220329726914594">把多年的医疗收据逐张录入 Fidelity</a></b><br>
+作者称 Skydive 正在读取多年医疗收据，填写 Fidelity 健康储蓄账户字段并逐张上传。帖子附带的是 OpenAI 发布视频，不是这段录收据的操作录像。<br>
+<sub>The author says Skydive reads years of medical receipts, fills in Fidelity's HSA fields and uploads each one. The attached clip is OpenAI's launch video, not a recording of that r…</sub><br>
+<a href="https://x.com/Timboo">@Timboo</a>
+<br><a href="https://x.com/Timboo/status/2136220329726914594">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-solo-founder-dashboard-audit-with-skydive-claude-codex-21331917"></a>
 <a href="https://x.com/RadadiyaSunny/status/2133191798671675727"><img src="https://pbs.twimg.com/media/HZqeoVubQAAKd1K.jpg" width="240" alt="独立创始人用 Skydive 语音巡检看板，串联 Claude 与 Codex 修复问题"></a><br>
 <b><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">独立创始人用 Skydive 语音巡检看板，串联 Claude 与 Codex 修复问题</a></b><br>
@@ -210,8 +221,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/RadadiyaSunny">@RadadiyaSunny</a>
 <br><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="试用 Skydive 做经费报销"></a><br>
@@ -230,6 +239,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jacobmolbio-molecular-biology-notebook-obsidian-21350513"></a>
 <a href="https://x.com/JacobMolBio/status/2135051395200065898"><img src="https://pbs.twimg.com/amplify_video_thumb/2135050818219085824/img/KjL6_NSv1ybjqHVS.jpg" width="240" alt="用 Chrome 和 Obsidian 搭建 β-胡萝卜素通路的分子生物学笔记"></a><br>
@@ -239,8 +250,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/JacobMolBio">@JacobMolBio</a>
 <br><a href="https://x.com/JacobMolBio/status/2135051395200065898">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sat0xshi-compare-recording-devices-21356704"></a>
 <a href="https://x.com/sat0xshi/status/2135670466694267126"><img src="https://pbs.twimg.com/amplify_video_thumb/2135670408984854528/img/AVWXZ-ucQ3DMGDPm.jpg" width="240" alt="实测 8 小时后，让 Skydive 整理两款随身录音设备的对比"></a><br>
@@ -249,6 +258,26 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <sub>Skydive runs console checks on device and recording status, helps choose comparison criteria and turns the findings into a one-page document.</sub><br>
 <a href="https://x.com/sat0xshi">@sat0xshi</a>
 <br><a href="https://x.com/sat0xshi/status/2135670466694267126">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-scottlock-six-hours-multitasking-21362186"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/scottlock/status/2136218622464860630">六小时免手操作，串联 Claude Code、Gemini 和 Zoom</a></b><br>
+作者让 Skydive 把一个点子推进到开发、上市规划和宣传视频，自己同时做年度规划。它还通过 Zoom 字幕了解同事发言，并更新 Strety。<br>
+<sub>The author had Skydive move an idea through building, launch planning and a video while he did other planning. It read Zoom captions to follow a coworker and updated Strety.</sub><br>
+<a href="https://x.com/scottlock">@scottlock</a>
+<br><a href="https://x.com/scottlock/status/2136218622464860630">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-gautambak-live-meeting-model-21364330"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/gautambak/status/2136433013571330211">开会时现场更新 Excel 财务模型</a></b><br>
+团队没有把活带回去做，而是在会上直接提出各种情景问题，由 Skydive 拉取数据并更新表格。<br>
+<sub>Instead of taking the work away, the team asked scenario questions and Skydive pulled the data and updated the spreadsheet as they talked.</sub><br>
+<a href="https://x.com/gautambak">@gautambak</a>
+<br><a href="https://x.com/gautambak/status/2136433013571330211">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
@@ -387,6 +416,24 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-johann_sath-stock-research-by-voice-21364826"></a>
+<a href="https://x.com/johann_sath/status/2136482634721067399"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136482527950839808/pu/img/7_19eWQD0fspzgSU.jpg" width="240" alt="用语音并排打开股票页面和 ChatGPT 并开始研究"></a><br>
+<b><a href="https://x.com/johann_sath/status/2136482634721067399">用语音并排打开股票页面和 ChatGPT 并开始研究</a></b><br>
+作者只靠说话，让 Skydive 把 Anthropic 股票页面和 ChatGPT 左右并排，然后开始研究。<br>
+<sub>The author asked Skydive to put Anthropic stock on one side and ChatGPT on the other, then begin the research, all by talking.</sub><br>
+<a href="https://x.com/johann_sath">@johann_sath</a>
+<br><a href="https://x.com/johann_sath/status/2136482634721067399">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-kamal_dham-six-windows-tasks-21363223"></a>
+<a href="https://x.com/kamal_dham/status/2136322339080122712"><img src="https://pbs.twimg.com/amplify_video_thumb/2136321278168674304/img/_1GWOKv5l9ONb-wW.jpg" width="240" alt="在 Windows 电脑上用语音完成六个现场任务"></a><br>
+<b><a href="https://x.com/kamal_dham/status/2136322339080122712">在 Windows 电脑上用语音完成六个现场任务</a></b><br>
+作者称全程没有按键，现场跑了六个任务。帖子附 91 秒剪辑，并链接到 YouTube 完整演示。<br>
+<sub>The author reports running six live tasks with no key presses. The post has a 91-second cut and links to the full YouTube demo.</sub><br>
+<a href="https://x.com/kamal_dham">@kamal_dham</a>
+<br><a href="https://x.com/kamal_dham/status/2136322339080122712">原帖</a> · <a href="https://www.youtube.com/watch?v=Wbf8fs6hyU0">演示</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-khemaridh-receipts-for-the-accountant-21362643"></a>
 <a href="https://x.com/khemaridh/status/2136264391012344044"><img src="https://pbs.twimg.com/media/HaWJAmzagAA_4QH.jpg" width="240" alt="《Skydive 让我的笔记本变得无关紧要》：把琐事交出去"></a><br>
 <b><a href="https://x.com/khemaridh/status/2136264391012344044">《Skydive 让我的笔记本变得无关紧要》：把琐事交出去</a></b><br>
@@ -395,6 +442,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/khemaridh">@khemaridh</a>
 <br><a href="https://x.com/khemaridh/status/2136264391012344044">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="在 X 上找到 AI 相关帖子并起草乐观的回复"></a><br>
@@ -413,8 +462,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
@@ -425,6 +472,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <br><a href="https://x.com/esorhjy/status/2134428112540803440">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>算了，回到最原本的版本。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-wingenieur-audit-test-case-audavis-windows-21353728"></a>
 <a href="https://x.com/WIngenieur/status/2135372883891216790"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135372708871274498/pu/img/nck7GcDdhNJdxzWb.jpg" width="240" alt="在 Windows 上用 Skydive 操作 AUDAVIS 新建审计测试用例（德语）"></a><br>
@@ -443,8 +492,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/ai_italytrip">@ai_italytrip</a>
 <br><a href="https://x.com/ai_italytrip/status/2135752602226958759">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-getsmartbono-competitor-price-table-21358356"></a>
 <a href="https://x.com/getsmartbono/status/2135835658258178535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135835642944749569/pu/img/LbinvMZkGshgI9JJ.jpg" width="240" alt="1 分 53 秒查好竞品价格，做成表格和图表"></a><br>
@@ -454,6 +501,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/getsmartbono">@getsmartbono</a>
 <br><a href="https://x.com/getsmartbono/status/2135835658258178535">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-venkatchm-organizing-chrome-tabs-21360031"></a>
 <a href="https://x.com/venkatchm/status/2136003148125028468"><img src="https://pbs.twimg.com/amplify_video_thumb/2136002833774440448/img/twZAcuaIUkB6PJmG.jpg" width="240" alt="把 Chrome 标签页整理成分组"></a><br>
@@ -463,6 +512,23 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/venkatchm">@venkatchm</a>
 <br><a href="https://x.com/venkatchm/status/2136003148125028468">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-jon_langlois4-tesla-2050-valuation-21363111"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/jon_langlois4/status/2136311199281074561">边讲假设边搭建特斯拉 2050 年估值模型</a></b><br>
+作者让 Skydive 按 20 倍自由现金流，对五条业务线现场建立特斯拉 2050 年估值，并边做边讲假设。完整过程在 YouTube 上。这不是投资建议。<br>
+<sub>The author had Skydive build a 2050 Tesla valuation across five business lines at 20x free cash flow while he talked through the assumptions. The full session is on YouTube. This…</sub><br>
+<a href="https://x.com/jon_langlois4">@jon_langlois4</a>
+<br><a href="https://x.com/jon_langlois4/status/2136311199281074561">原帖</a> · <a href="https://www.youtube.com/watch?v=631qVWVnRRo">演示</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-milafajita-twenty-page-form-21365713"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/milafajita/status/2136571320213414160">填写 20 页表格，并找齐五年出境记录</a></b><br>
+Skydive 从作者的邮件和云盘里找出过往行程，包括日期和中转地。作者估计手动填写要花五倍时间。<br>
+<sub>Skydive searched the author's email and Drive for past trips, including dates and transit points. The author estimates the form would have taken five times longer by hand.</sub><br>
+<a href="https://x.com/milafajita">@milafajita</a>
+<br><a href="https://x.com/milafajita/status/2136571320213414160">原帖</a> · 2026-12-25
+</td>
 </tr>
 </table>

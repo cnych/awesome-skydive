@@ -4,7 +4,7 @@
 
 Games and tabletop play.
 
-47 works. This page shows 47.
+50 works. This page shows 50.
 
 <table>
 <tr>
@@ -143,6 +143,17 @@ The author found it interesting that Skydive worked out an attack it was never t
 <br><a href="https://x.com/neetrabbit_/status/2135639090427289985">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="x-BLCNYY-cyberpunk-help-21365502"></a>
+<a href="https://x.com/BLCNYY/status/2136550251809079549"><img src="https://pbs.twimg.com/media/HaaNILUWoAAejdP.jpg" width="240" alt="Getting help in Cyberpunk 2077, with a Google search when stuck"></a><br>
+<b><a href="https://x.com/BLCNYY/status/2136550251809079549">Getting help in Cyberpunk 2077, with a Google search when stuck</a></b><br>
+The author asked Skydive to help play the game and shared screenshots of it turning to Google when it got stuck.<br>
+<sub>作者让 Skydive 帮忙玩游戏，并贴出截图：它卡住时会自己去 Google 搜索。</sub><br>
+<a href="https://x.com/BLCNYY">@BLCNYY</a>
+<br><a href="https://x.com/BLCNYY/status/2136550251809079549">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-oldmanobserver-star-citizen-play-21357754"></a>
 <a href="https://x.com/oldmanobserver/status/2135775423128895709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135775338391060480/img/Xe6b48e99YAw_6Jg.jpg" width="240" alt="Playing Star Citizen with Skydive"></a><br>
 <b><a href="https://x.com/oldmanobserver/status/2135775423128895709">Playing Star Citizen with Skydive</a></b><br>
@@ -151,8 +162,6 @@ The post says the author used Skydive to play Star Citizen. The clip shows the a
 <a href="https://x.com/oldmanobserver">@oldmanobserver</a>
 <br><a href="https://x.com/oldmanobserver/status/2135775423128895709">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-zadescoxp-shuffled-card-tracking-21361876"></a>
 <a href="https://x.com/zadescoxp/status/2136187662700847543"><img src="https://pbs.twimg.com/amplify_video_thumb/2136184700163268608/img/ouGiIVKcTe7Ct-qg.jpg" width="240" alt="Following one card through a shuffle"></a><br>
@@ -171,6 +180,8 @@ The player, rated about 1750 Elo, says they played a full game against Skydive a
 <a href="https://x.com/rhonin">@rhonin</a>
 <br><a href="https://x.com/rhonin/status/2132625655229739243">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-himanshulabs-skydive-plays-chess-1500-elo-21350884"></a>
 <a href="https://x.com/himanshulabs/status/2135088416614441360"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081767237554177/img/K6T0BKFG0b5Fbzmb.jpg" width="240" alt="ChatGPT Skydive plays Chess.com bot Wendy (1500) and wins by checkmate"></a><br>
@@ -180,8 +191,6 @@ Screen recording of ChatGPT Skydive playing Chess.com bot Wendy, labeled 1500. T
 <a href="https://x.com/himanshulabs">@himanshulabs</a>
 <br><a href="https://x.com/himanshulabs/status/2135088416614441360">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jev_chat-golden-spatula-android-21356986"></a>
 <a href="https://x.com/jev_chat/status/2135698659581043050"><img src="https://pbs.twimg.com/amplify_video_thumb/2135695902472081408/img/XXMHxCgNd5GN1_2v.jpg" width="240" alt="A full 43-minute Golden Spatula match on an Android phone, finishing second (zh)"></a><br>
@@ -200,6 +209,8 @@ The author picked what they call the world's hardest map, with a ten-second limi
 <a href="https://x.com/patricksullivan">@patricksullivan</a>
 <br><a href="https://x.com/patricksullivan/status/2135866449352945908">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-Nishit_369-skribbl-play-edit-post-21361898"></a>
 <a href="https://x.com/Nishit_369/status/2136189867633840348"><img src="https://pbs.twimg.com/amplify_video_thumb/2136189224869306369/img/9tKoD7oBilcbOPpS.jpg" width="240" alt="Playing Skribbl, then recording, editing and posting the clip"></a><br>
@@ -209,8 +220,6 @@ The author says Skydive played the drawing game, recorded the screen, edited the
 <a href="https://x.com/Nishit_369">@Nishit_369</a>
 <br><a href="https://x.com/Nishit_369/status/2136189867633840348">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="Guessing drawings in a live game of Drawize"></a><br>
@@ -229,6 +238,8 @@ The author told Skydive to complete the Drawfare tutorial to learn the rules, th
 <a href="https://x.com/emberinho">@emberinho</a>
 <br><a href="https://x.com/emberinho/status/2135404181536317822">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-gavinraydev-tarkov-stash-sorting-21358605"></a>
 <a href="https://x.com/GavinRayDev/status/2135860507789889671"><img src="https://pbs.twimg.com/amplify_video_thumb/2135860468472557568/img/Z77Uocen-u9Musi7.jpg" width="240" alt="Sorting a messy Escape from Tarkov stash"></a><br>
@@ -238,8 +249,6 @@ The author hands inventory tidying in the game to Skydive and shares a one-minut
 <a href="https://x.com/GavinRayDev">@GavinRayDev</a>
 <br><a href="https://x.com/GavinRayDev/status/2135860507789889671">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-mathieuhq-brotato-dodging-and-edit-21357345"></a>
 <a href="https://x.com/mathieuhq/status/2135734581810602127"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135734224111943680/pu/img/OGZYHZuhVVfL2P75.jpg" width="240" alt="Dodging bullets in Brotato, then editing the recap itself (fr)"></a><br>
@@ -258,6 +267,8 @@ The author says they failed several times to build a spaceship in Starwild, then
 <a href="https://x.com/Lookexing">@Lookexing</a>
 <br><a href="https://x.com/Lookexing/status/2136141915452284985">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="Othello against game AI, then cropping and AirDropping the result"></a><br>
@@ -267,8 +278,6 @@ The Japanese author had Skydive play Othello against a game AI: it beat the inte
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="Playing Clash Royale by voice via iPhone Mirroring on Mac"></a><br>
@@ -287,6 +296,8 @@ Gameplay recording of ChatGPT Skydive controlling Man Blue against the Real Madr
 <a href="https://x.com/yazgan_emi83460">@yazgan_emi83460</a>
 <br><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-l98808lju-windows-lol-bot-match-21344563"></a>
 <a href="https://x.com/L98808Lju/status/2134456346561118440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455800932519936/img/zjkIxRxC_QMVBjno.jpg" width="240" alt="Playing a custom League of Legends bot match with Skydive on Windows (zh)"></a><br>
@@ -296,8 +307,6 @@ Chinese Windows Skydive gameplay clip showing Skydive playing a custom League of
 <a href="https://x.com/L98808Lju">@L98808Lju</a>
 <br><a href="https://x.com/L98808Lju/status/2134456346561118440">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Vishnu33107610-gta-v-driving-limits-21357824"></a>
 <a href="https://x.com/Vishnu33107610/status/2135782489461600615"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468464177655808/img/6FyttWq5zDvB8jZR.jpg" width="240" alt="GTA V: switching characters and calling a cab, but struggling to drive"></a><br>
@@ -316,6 +325,8 @@ It buys units, rerolls, combines items and adjusts the line-up while the author 
 <a href="https://x.com/limio67637193">@limio67637193</a>
 <br><a href="https://x.com/limio67637193/status/2135873093339947016">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-plaincleverai-christmas-stealth-game-playtest-21357604"></a>
 <a href="https://x.com/plaincleverai/status/2135760413681676725"><img src="https://pbs.twimg.com/amplify_video_thumb/2135759458202447872/img/wG4MZGVVNsjMrZpG.jpg" width="240" alt="Playing through a Christmas stealth game made with Astra"></a><br>
@@ -325,8 +336,6 @@ Skydive reached the snowy forest in under four minutes and took well over ten to
 <a href="https://x.com/plaincleverai">@plaincleverai</a>
 <br><a href="https://x.com/plaincleverai/status/2135760413681676725">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xiaxiaoyubing-stardew-valley-on-screen-help-21357435"></a>
 <a href="https://x.com/xiaxiaoyubing/status/2135743591339450699"><img src="https://pbs.twimg.com/media/HaOuaiaagAIkkC7.png" width="240" alt="Playing Stardew Valley and asking for on-screen hints (zh)"></a><br>
@@ -345,6 +354,18 @@ It did not fully garrison the Twin Towers or repair the destroyed one, and was e
 <a href="https://x.com/LazuliteLol">@LazuliteLol</a>
 <br><a href="https://x.com/LazuliteLol/status/2136157831351214128">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-goodvbcode-three-kingdoms-orders-21364695"></a>
+<a href="https://x.com/goodvbcode/status/2136469523054379211"><img src="https://pbs.twimg.com/media/HaY_sVna8AAB-DJ.jpg" width="240" alt="Commanding Liu Bei, Guan Yu and Zhang Fei with short voice orders (zh)"></a><br>
+<b><a href="https://x.com/goodvbcode/status/2136469523054379211">Commanding Liu Bei, Guan Yu and Zhang Fei with short voice orders (zh)</a></b><br>
+The maker of the browser game Liu Guan Zhang vs the Yellow Turbans describes commanding the battle by voice through Skydive, with sample orders. The article says the footage is a…<br>
+<sub>网页游戏《刘关张大破黄巾》作者介绍如何用 Skydive 靠语音指挥作战，并附示范口令。文中说明画面是重新演示，配音为模拟。封面使用了原创角色形象。</sub><br>
+<a href="https://x.com/goodvbcode">@goodvbcode</a>
+<br><a href="https://x.com/goodvbcode/status/2136469523054379211">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>只操作当前游戏窗口。每次只执行我刚说的军令，做完等我。看不清就停下问我。不要切窗口，也不要自己开下一局。</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="Building a strategy game, then having Skydive playtest it"></a><br>
@@ -354,8 +375,6 @@ The creator built a sci-fi strategy game called Marchwire using Skydive, then as
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="Solving “find Pekora” puzzles and marking ruled-out cells"></a><br>
@@ -365,6 +384,8 @@ The Japanese author had Skydive play a “find Pekora” puzzle. It solved puzzl
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="Playing a picture-based Japanese word chain game"></a><br>
@@ -383,8 +404,6 @@ Two short clips of Skydive playing NBA 2K27. The author says it remapped its own
 <a href="https://x.com/CheckingNews10">@CheckingNews10</a>
 <br><a href="https://x.com/CheckingNews10/status/2135201088878022780">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-v_shal_-battlefield-1-gameplay-21352994"></a>
 <a href="https://x.com/v_shal_/status/2135299403372253227"><img src="https://pbs.twimg.com/amplify_video_thumb/2135298208809259008/img/51f_31Rf0kVEeyiM.jpg" width="240" alt="Telling Skydive to play Battlefield 1"></a><br>
@@ -394,6 +413,8 @@ A four-and-a-half-minute recording of what happened when the author told ChatGPT
 <a href="https://x.com/v_shal_">@v_shal_</a>
 <br><a href="https://x.com/v_shal_/status/2135299403372253227">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-wingenieur-red-alert-remastered-loses-21354032"></a>
 <a href="https://x.com/WIngenieur/status/2135403211271921804"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135402988038443008/pu/img/Vk0uR2JKwSQhjwjs.jpg" width="240" alt="Red Alert Remastered: Skydive loses to the game's built-in hard AI (de)"></a><br>
@@ -412,8 +433,6 @@ The author says Skydive answered Bilibili's hardcore member quiz through iPhone 
 <a href="https://x.com/named_Das">@named_Das</a>
 <br><a href="https://x.com/named_Das/status/2135752486690738403">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-phl971161015772-kerbal-flight-21357861"></a>
 <a href="https://x.com/PHL971161015772/status/2135786102036504807"><img src="https://pbs.twimg.com/amplify_video_thumb/2135784106537398272/img/Vt6WiAn3IZ86RDJT.jpg" width="240" alt="Piloting an aircraft in Kerbal Space Program for 18 minutes (zh)"></a><br>
@@ -423,6 +442,8 @@ A long recording of Skydive flying in Kerbal Space Program. The title says 18 mi
 <a href="https://x.com/PHL971161015772">@PHL971161015772</a>
 <br><a href="https://x.com/PHL971161015772/status/2135786102036504807">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rudraksh_j08-dota2-invoker-refresher-21358692"></a>
 <a href="https://x.com/rudraksh_j08/status/2135869228221628709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135868742902927360/img/3AZPvZJDri9Off0D.jpg" width="240" alt="Trying the Invoker Refresher combo in Dota 2"></a><br>
@@ -441,8 +462,6 @@ The author suspects Skydive sends absolute mouse positions while FPS games read 
 <a href="https://x.com/xiaohuanhmao">@xiaohuanhmao</a>
 <br><a href="https://x.com/xiaohuanhmao/status/2135593393107742786">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-1MoNo2Prod-five-challenges-box-pushing-21360566"></a>
 <a href="https://x.com/1MoNo2Prod/status/2136056684422336575"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136056655997550592/pu/img/BHng0GHhrW2YV-pv.jpg" width="240" alt="Five challenges, starting with a box-pushing puzzle (ja)"></a><br>
@@ -452,6 +471,8 @@ A six-minute video. Skydive clears the box-pushing game normally, and the author
 <a href="https://x.com/1MoNo2Prod">@1MoNo2Prod</a>
 <br><a href="https://x.com/1MoNo2Prod/status/2136056684422336575">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ElomMusk71886-hollow-knight-teaching-21361847"></a>
 <a href="https://x.com/ElomMusk71886/status/2136184783566930268"><img src="https://pbs.twimg.com/media/HaVAr_5bUAAXwyI.jpg" width="240" alt="Teaching Skydive hard platforming in Hollow Knight and Silksong (zh)"></a><br>
@@ -460,6 +481,15 @@ The author coached it in real time as it tried, failed and improved, then had it
 <sub>作者实时指导，看着它尝试、犯错、改进，最后还让它画出了小骑士和大黄蜂。</sub><br>
 <a href="https://x.com/ElomMusk71886">@ElomMusk71886</a>
 <br><a href="https://x.com/ElomMusk71886/status/2136184783566930268">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-Sakairenjiro-path-of-exile-coach-21363632"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Sakairenjiro/status/2136363235461017766">Capturing a Path of Exile 2 build by voice for Astra to analyse</a></b><br>
+While playing, the author has Skydive capture skills, the passive tree and equipment so GPT-6.3 Astra can review each change.<br>
+<sub>作者边玩边让 Skydive 采集技能、天赋树和装备信息，每次改动后交给 GPT-6.3 Astra 分析。</sub><br>
+<a href="https://x.com/Sakairenjiro">@Sakairenjiro</a>
+<br><a href="https://x.com/Sakairenjiro/status/2136363235461017766">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top"></td>
 </tr>

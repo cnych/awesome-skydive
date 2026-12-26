@@ -4,7 +4,7 @@
 
 失败案例、额度与能力边界。
 
-共 46 条。本页 46 条。
+共 49 条。本页 49 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@
 <br><a href="https://x.com/argofowl/status/2132587383703117961">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-umesh_ai-weekly-limit-three-hours-21363601"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/umesh_ai/status/2136360102596952308">连续用三小时，消耗每周额度的 33%</a></b><br>
+作者连续使用约三小时后报告了这一数字，并询问是否正常。帖子没有说明所用套餐。<br>
+<sub>The author reports the figure after about three hours of continuous use and asks whether it is normal. The plan is not stated.</sub><br>
+<a href="https://x.com/umesh_ai">@umesh_ai</a>
+<br><a href="https://x.com/umesh_ai/status/2136360102596952308">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-set-up-a-google-ads-campaign-in-under-a-minute-accc0f6c"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/nasdaily/status/2132874530548826196">设置 Google Ads 广告系列快到看不清</a></b><br>
@@ -55,6 +64,8 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/nasdaily">@nasdaily</a>
 <br><a href="https://x.com/nasdaily/status/2132874530548826196">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-singulantchain-stop-not-permission-boundary-21344820"></a>
 <a href="https://x.com/SingulantChain/status/2134482040162779350"><img src="https://pbs.twimg.com/media/HZ8z9trXsAABCk9.jpg" width="240" alt="安全边界反思：“随时可停止”并不等于桌面 Agent 的权限隔离"></a><br>
@@ -64,8 +75,6 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/SingulantChain">@SingulantChain</a>
 <br><a href="https://x.com/SingulantChain/status/2134482040162779350">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-try-to-obtain-an-arrival-qr-code-while-muse-runs-on-a-phone-1c6d19c8"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/taromatsumura">@taromatsumura</a>
 <br><a href="https://x.com/taromatsumura/status/2132769714489434292">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-shin1-0308-cam-software-knowledge-bottleneck-21344610"></a>
 <a href="https://x.com/shin1_0308/status/2134461031485513744"><img src="https://pbs.twimg.com/media/HZ8g_d4asAIvW-e.jpg" width="240" alt="CAM 专业软件实测：Skydive 逐页读取大量知识数据不如 CLI Agent 高效"></a><br>
@@ -93,8 +104,6 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2134461031485513744">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
 <a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg" width="240" alt="在模拟图纸上做标记：仍比手动慢"></a><br>
@@ -113,6 +122,8 @@ Nuseir Yassin 说 Skydive 快到他看不清点了哪里，不到一分钟就为
 <a href="https://x.com/Jamyies">@Jamyies</a>
 <br><a href="https://x.com/Jamyies/status/2135639044839420291">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
 <a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv.jpg" width="240" alt="用快捷键驾驶模拟器：很难保持在车道内"></a><br>
@@ -122,8 +133,15 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/MFrancis107">@MFrancis107</a>
 <br><a href="https://x.com/MFrancis107/status/2132910988781367302">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-the_startup_eng-ableton-midi-refusal-21362541"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/the_startup_eng/status/2136254145275293760">会操作 Ableton，但音乐判断偏弱</a></b><br>
+作者认为 Skydive 所用模型的音乐理解较差，GPT-6.3 更好，但两者都需要大量人工创意，而且 ChatGPT 拒绝编写 MIDI。<br>
+<sub>The author found Skydive's model poor at understanding music and GPT-6.3 better. Both needed a lot of creative input, and ChatGPT refused to compose MIDI.</sub><br>
+<a href="https://x.com/the_startup_eng">@the_startup_eng</a>
+<br><a href="https://x.com/the_startup_eng/status/2136254145275293760">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-nodahayato-token-use-complaint-21358671"></a>
 <a href="https://x.com/nodahayato/status/2135867141169742287"><img src="https://pbs.twimg.com/media/HaQf1QGbYAABPiA.png" width="240" alt="好用，但 token 消耗太快"></a><br>
@@ -133,6 +151,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/nodahayato">@nodahayato</a>
 <br><a href="https://x.com/nodahayato/status/2135867141169742287">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-keep-up-with-a-moving-snake-3341ec22"></a>
 <a href="https://x.com/a_uselis/status/2132728311348330811"><img src="https://pbs.twimg.com/amplify_video_thumb/2132726667667742720/img/gWE1GGn-XW4tT5Z4.jpg" width="240" alt="还不能实时玩贪吃蛇，解数独时去找了在线求解器"></a><br>
@@ -151,8 +171,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/PLUS_W8VE">@PLUS_W8VE</a>
 <br><a href="https://x.com/PLUS_W8VE/status/2132810554477867477">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-drahirt-xqc-tts-voice-injection-21344537"></a>
 <a href="https://x.com/drahirt/status/2134453701267923371"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453452432400384/img/BJIE-z5TvsskZacd.jpg" width="240" alt="语音提示词注入翻车现场：直播观众花 5 美元发语音弹幕险些让 Skydive 重启电脑"></a><br>
@@ -162,6 +180,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/drahirt">@drahirt</a>
 <br><a href="https://x.com/drahirt/status/2134453701267923371">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-aly12138-credits-default-vs-fastest-21354158"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +200,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/ParthJadhav8">@ParthJadhav8</a>
 <br><a href="https://x.com/ParthJadhav8/status/2135830318615769191">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cnyzgkc-wechat-quits-on-hover-21360145"></a>
 <p><em>无静帧预览</em></p>
@@ -191,6 +209,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/cnyzgkc">@cnyzgkc</a>
 <br><a href="https://x.com/cnyzgkc/status/2136014544564842931">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
 <p><em>无静帧预览</em></p>
@@ -209,8 +229,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/injoylin">@injoylin</a>
 <br><a href="https://x.com/injoylin/status/2135760942738886809">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bearice-no-codex-memory-or-mcp-21359012"></a>
 <p><em>无静帧预览</em></p>
@@ -220,6 +238,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/bearice">@bearice</a>
 <br><a href="https://x.com/bearice/status/2135901246758555666">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
 <a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest 模式额度拆解：每周可用时长从 25 小时骤降至 2.7 小时"></a><br>
@@ -238,8 +258,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/CherylMartinez">@CherylMartinez</a>
 <br><a href="https://x.com/CherylMartinez/status/2135014186484744328">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rongxuanmu-allowance-gone-then-claude-code-21357395"></a>
 <a href="https://x.com/rongxuanmu/status/2135739588970991701"><img src="https://pbs.twimg.com/amplify_video_thumb/2135737479496179712/img/u7mW3bYOSYUxutOQ.jpg" width="240" alt="一天用完 Pro 额度，转而改用 Claude Code"></a><br>
@@ -249,6 +267,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/rongxuanmu">@rongxuanmu</a>
 <br><a href="https://x.com/rongxuanmu/status/2135739588970991701">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rodem_ffxiv-windows-unexpected-process-install-drive-21353345"></a>
 <a href="https://x.com/Rodem_FFXIV/status/2135334537559433559"><img src="https://pbs.twimg.com/media/HaI7am6bIAApyji.jpg" width="240" alt="Windows 报错“Unexpected Skydive process”：把 ChatGPT 移到 C 盘后恢复（日语）"></a><br>
@@ -267,8 +287,6 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://x.com/yang_jian35501">@yang_jian35501</a>
 <br><a href="https://x.com/yang_jian35501/status/2135766835878621373">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>无静帧预览</em></p>
@@ -278,6 +296,8 @@ Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控
 <a href="https://newruntime.com">@New Runtime</a>
 <br><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-zdnet-skydive-eager-expensive"></a>
 <a href="https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on"><img src="https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-899786410.jpg" width="240" alt="ZDNET 实测：Skydive 很快，但过于主动，而且昂贵"></a><br>
@@ -296,8 +316,6 @@ David Gewirtz 让 Skydive 按邮件更正一篇已发布的文章，结果它没
 <a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
 <br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-silksong-stress-test-skydive-never-reached-the-first-boss-469b9e50"></a>
 <a href="https://x.com/ycaophysics/status/2133253907912720854"><img src="https://pbs.twimg.com/amplify_video_thumb/2133253604697886720/img/b3SRSbg2YxuVXGUK.jpg" width="240" alt="空洞骑士：丝之歌压力测试：Skydive 没能到达第一个 Boss"></a><br>
@@ -307,6 +325,8 @@ David Gewirtz 让 Skydive 按邮件更正一篇已发布的文章，结果它没
 <a href="https://x.com/ycaophysics">@ycaophysics</a>
 <br><a href="https://x.com/ycaophysics/status/2133253907912720854">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="failure-cybernews-zoom-audio-command"></a>
 <a href="https://cybernews.com/ai-news/skydive-zoom-attack"><img src="https://media.cybernews.com/images/featured-big/2026/12/openai-skydive-vulnerability.jpg" width="240" alt="Cybernews：通话里的一段录音，就让 Mac 打开了网页"></a><br>
@@ -325,8 +345,6 @@ Cybernews 报道了 Zoom 研究员 Yuhang Yao 的双电脑测试：通话中播�
 <a href="https://x.com/nathanclement">@nathanclement</a>
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="failure-axios-skydive-security-nightmare"></a>
 <a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"><img src="https://images.axios.com/YgcVI-u-pSHj2EzpPHKHMuoySek=/0x0:1920x1080/1366x768/2026/10/21/1792610587634.jpeg" width="240" alt="Axios 深度报道：OpenAI Skydive 背后隐藏的安全噩梦"></a><br>
@@ -336,6 +354,8 @@ Ina Fried 报道 Skydive 会在用户已登录的会话中操作，包括网银�
 <a href="https://www.axios.com/authors/inafried">@Ina Fried</a>
 <br><a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skashiwakura-plus-quota-listening-tip-21344197"></a>
 <a href="https://x.com/s_kashiwakura/status/2134419799069597886"><img src="https://pbs.twimg.com/amplify_video_thumb/2134419735936933888/img/VtZmQ_b8RQ1LZtiE.jpg" width="240" alt="Plus 限时体验避坑提醒：即使保持沉默，只要开着监听仍会消耗每周 1 小时额度"></a><br>
@@ -354,8 +374,6 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/Virus12601">@Virus12601</a>
 <br><a href="https://x.com/Virus12601/status/2134446987760296016">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kinzhixun-wechat-read-vs-wechat-crash-21348161"></a>
 <p><em>无静帧预览</em></p>
@@ -365,6 +383,8 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/Kinzhixun">@Kinzhixun</a>
 <br><a href="https://x.com/Kinzhixun/status/2134816123657019769">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-shortsbydaryl-silent-listening-uses-allowance-21350261"></a>
 <a href="https://x.com/shortsbydaryl/status/2135026123318735348"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135026077126799361/pu/img/qA37LKk2BkPELCEU.jpg" width="240" alt="不说话也在计时：Skydive 监听时同样消耗额度"></a><br>
@@ -383,8 +403,6 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/Amped">@Amped</a>
 <br><a href="https://x.com/Amped/status/2135657909526671610">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dboedger-windows-freezes-and-stuck-process-21355402"></a>
 <p><em>无静帧预览</em></p>
@@ -394,6 +412,8 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/dboedger">@dboedger</a>
 <br><a href="https://x.com/dboedger/status/2135540202697265598">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yohe1981-told-to-contact-support-21357551"></a>
 <a href="https://x.com/yohe1981/status/2135755137859928191"><img src="https://pbs.twimg.com/media/HaO5JgobcAE5aEu.jpg" width="240" alt="Skydive 自己排查故障，最后建议联系客服"></a><br>
@@ -412,8 +432,6 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/Baihua_bai">@Baihua_bai</a>
 <br><a href="https://x.com/Baihua_bai/status/2135990404344426932">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-TonyZhang12025-plus-trial-needs-macos-26-21358990"></a>
 <a href="https://x.com/TonyZhang12025/status/2135899038390292703"><img src="https://pbs.twimg.com/media/HaQ82JWa8AAPnkq.jpg" width="240" alt="Plus 试用被 macOS 26 的系统要求拦住"></a><br>
@@ -423,6 +441,8 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/TonyZhang12025">@TonyZhang12025</a>
 <br><a href="https://x.com/TonyZhang12025/status/2135899038390292703">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-firmit_feng-pcb-design-quota-ran-short-21361016"></a>
 <p><em>无静帧预览</em></p>
@@ -441,8 +461,6 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <a href="https://x.com/huadao88">@huadao88</a>
 <br><a href="https://x.com/huadao88/status/2135943973567123671">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vz8nv6-weekly-pro-quota-few-pages-21359959"></a>
 <a href="https://x.com/vz8nv6/status/2135995911323140507"><img src="https://pbs.twimg.com/media/HaSUp0WaIAAvCC0.jpg" width="240" alt="查几个网页、下几个短视频，Pro 一周额度就用完了"></a><br>
@@ -451,6 +469,17 @@ Windows 笔记本排障经验：网络正常却反复提示「Couldn't connect t
 <sub>The author shares a screenshot and asks whether this level of consumption is normal.</sub><br>
 <a href="https://x.com/vz8nv6">@vz8nv6</a>
 <br><a href="https://x.com/vz8nv6/status/2135995911323140507">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-MikeTalonNYC-update-icon-replaced-21365228"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/MikeTalonNYC/status/2136522856351576156">Skydive 入口占了原来更新图标的位置</a></b><br>
+对 ChatGPT 桌面端的吐槽：原来提示有更新的图标位置，现在变成了 Skydive 入口，作者认为这是误导性设计。<br>
+<sub>A complaint about the ChatGPT desktop app: the spot that used to signal an available update now opens Skydive, which the author calls a dark pattern.</sub><br>
+<a href="https://x.com/MikeTalonNYC">@MikeTalonNYC</a>
+<br><a href="https://x.com/MikeTalonNYC/status/2136522856351576156">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

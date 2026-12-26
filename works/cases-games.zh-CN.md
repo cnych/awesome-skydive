@@ -4,7 +4,7 @@
 
 游戏与桌面娱乐。
 
-共 47 条。本页 47 条。
+共 50 条。本页 50 条。
 
 <table>
 <tr>
@@ -143,6 +143,17 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <br><a href="https://x.com/neetrabbit_/status/2135639090427289985">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="x-BLCNYY-cyberpunk-help-21365502"></a>
+<a href="https://x.com/BLCNYY/status/2136550251809079549"><img src="https://pbs.twimg.com/media/HaaNILUWoAAejdP.jpg" width="240" alt="玩《赛博朋克 2077》时求助，卡住就去搜 Google"></a><br>
+<b><a href="https://x.com/BLCNYY/status/2136550251809079549">玩《赛博朋克 2077》时求助，卡住就去搜 Google</a></b><br>
+作者让 Skydive 帮忙玩游戏，并贴出截图：它卡住时会自己去 Google 搜索。<br>
+<sub>The author asked Skydive to help play the game and shared screenshots of it turning to Google when it got stuck.</sub><br>
+<a href="https://x.com/BLCNYY">@BLCNYY</a>
+<br><a href="https://x.com/BLCNYY/status/2136550251809079549">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-oldmanobserver-star-citizen-play-21357754"></a>
 <a href="https://x.com/oldmanobserver/status/2135775423128895709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135775338391060480/img/Xe6b48e99YAw_6Jg.jpg" width="240" alt="用 Skydive 玩《星际公民》"></a><br>
 <b><a href="https://x.com/oldmanobserver/status/2135775423128895709">用 Skydive 玩《星际公民》</a></b><br>
@@ -151,8 +162,6 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/oldmanobserver">@oldmanobserver</a>
 <br><a href="https://x.com/oldmanobserver/status/2135775423128895709">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-zadescoxp-shuffled-card-tracking-21361876"></a>
 <a href="https://x.com/zadescoxp/status/2136187662700847543"><img src="https://pbs.twimg.com/amplify_video_thumb/2136184700163268608/img/ouGiIVKcTe7Ct-qg.jpg" width="240" alt="洗牌后仍能盯住指定的那张牌"></a><br>
@@ -171,6 +180,8 @@ altryne 用一个串分享和 petergostev 直播测试 Skydive 时发现的五�
 <a href="https://x.com/rhonin">@rhonin</a>
 <br><a href="https://x.com/rhonin/status/2132625655229739243">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-himanshulabs-skydive-plays-chess-1500-elo-21350884"></a>
 <a href="https://x.com/himanshulabs/status/2135088416614441360"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081767237554177/img/K6T0BKFG0b5Fbzmb.jpg" width="240" alt="ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（1500）并以将杀获胜"></a><br>
@@ -180,8 +191,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/himanshulabs">@himanshulabs</a>
 <br><a href="https://x.com/himanshulabs/status/2135088416614441360">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jev_chat-golden-spatula-android-21356986"></a>
 <a href="https://x.com/jev_chat/status/2135698659581043050"><img src="https://pbs.twimg.com/amplify_video_thumb/2135695902472081408/img/XXMHxCgNd5GN1_2v.jpg" width="240" alt="让 Skydive 连安卓手机打完一整局金铲铲，拿下第二名"></a><br>
@@ -200,6 +209,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/patricksullivan">@patricksullivan</a>
 <br><a href="https://x.com/patricksullivan/status/2135866449352945908">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-Nishit_369-skribbl-play-edit-post-21361898"></a>
 <a href="https://x.com/Nishit_369/status/2136189867633840348"><img src="https://pbs.twimg.com/amplify_video_thumb/2136189224869306369/img/9tKoD7oBilcbOPpS.jpg" width="240" alt="玩 Skribbl，再自己录屏、剪辑、发帖"></a><br>
@@ -209,8 +220,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/Nishit_369">@Nishit_369</a>
 <br><a href="https://x.com/Nishit_369/status/2136189867633840348">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-guess-as-a-sketch-develops-49c05535"></a>
 <a href="https://x.com/altryne/status/2132623125582164135"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132621950778552320/pu/img/BdZDPMI_LzQV0ubU.jpg" width="240" alt="在 Drawize 直播对局中猜画"></a><br>
@@ -229,6 +238,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/emberinho">@emberinho</a>
 <br><a href="https://x.com/emberinho/status/2135404181536317822">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-gavinraydev-tarkov-stash-sorting-21358605"></a>
 <a href="https://x.com/GavinRayDev/status/2135860507789889671"><img src="https://pbs.twimg.com/amplify_video_thumb/2135860468472557568/img/Z77Uocen-u9Musi7.jpg" width="240" alt="让 Skydive 整理《逃离塔科夫》的杂乱仓库"></a><br>
@@ -238,8 +249,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/GavinRayDev">@GavinRayDev</a>
 <br><a href="https://x.com/GavinRayDev/status/2135860507789889671">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-mathieuhq-brotato-dodging-and-edit-21357345"></a>
 <a href="https://x.com/mathieuhq/status/2135734581810602127"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135734224111943680/pu/img/OGZYHZuhVVfL2P75.jpg" width="240" alt="在《Brotato》里实时躲子弹，还自己剪出解说视频"></a><br>
@@ -258,6 +267,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/Lookexing">@Lookexing</a>
 <br><a href="https://x.com/Lookexing/status/2136141915452284985">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-share-a-cropped-scoreboard-c6ec46c2"></a>
 <a href="https://x.com/dnk115wtk/status/2132735128762036677"><img src="https://pbs.twimg.com/media/HZj_S7YbgAAfHbR.jpg" width="240" alt="和游戏 AI 下黑白棋，再裁剪战绩截图并隔空投送"></a><br>
@@ -267,8 +278,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/dnk115wtk">@dnk115wtk</a>
 <br><a href="https://x.com/dnk115wtk/status/2132735128762036677">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-playing-clash-royale-by-voice-via-iphone-mirroring-21334486"></a>
 <a href="https://x.com/huddyliuuu/status/2133448695282532840"><img src="https://pbs.twimg.com/amplify_video_thumb/2133447757708890112/img/WVQWt5iiKUZxWXBM.jpg" width="240" alt="通过 Mac iPhone 镜像用语音指挥 Skydive 玩《皇室战争》"></a><br>
@@ -287,6 +296,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/yazgan_emi83460">@yazgan_emi83460</a>
 <br><a href="https://x.com/yazgan_emi83460/status/2134437161369813000">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-l98808lju-windows-lol-bot-match-21344563"></a>
 <a href="https://x.com/L98808Lju/status/2134456346561118440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455800932519936/img/zjkIxRxC_QMVBjno.jpg" width="240" alt="Windows 版 Skydive 实测打《英雄联盟》自定义人机对局"></a><br>
@@ -296,8 +307,6 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/L98808Lju">@L98808Lju</a>
 <br><a href="https://x.com/L98808Lju/status/2134456346561118440">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Vishnu33107610-gta-v-driving-limits-21357824"></a>
 <a href="https://x.com/Vishnu33107610/status/2135782489461600615"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468464177655808/img/6FyttWq5zDvB8jZR.jpg" width="240" alt="玩《GTA V》：能换角色、叫出租车，开车却吃力"></a><br>
@@ -316,6 +325,8 @@ ChatGPT Skydive 对弈 Chess.com 机器人 Wendy（页面标注 1500）的录屏
 <a href="https://x.com/limio67637193">@limio67637193</a>
 <br><a href="https://x.com/limio67637193/status/2135873093339947016">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-plaincleverai-christmas-stealth-game-playtest-21357604"></a>
 <a href="https://x.com/plaincleverai/status/2135760413681676725"><img src="https://pbs.twimg.com/amplify_video_thumb/2135759458202447872/img/wG4MZGVVNsjMrZpG.jpg" width="240" alt="试玩用 Astra 制作的圣诞潜行游戏"></a><br>
@@ -325,8 +336,6 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/plaincleverai">@plaincleverai</a>
 <br><a href="https://x.com/plaincleverai/status/2135760413681676725">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xiaxiaoyubing-stardew-valley-on-screen-help-21357435"></a>
 <a href="https://x.com/xiaxiaoyubing/status/2135743591339450699"><img src="https://pbs.twimg.com/media/HaOuaiaagAIkkC7.png" width="240" alt="玩《星露谷物语》，卡住时让 Skydive 在屏幕上提示"></a><br>
@@ -345,6 +354,18 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/LazuliteLol">@LazuliteLol</a>
 <br><a href="https://x.com/LazuliteLol/status/2136157831351214128">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-goodvbcode-three-kingdoms-orders-21364695"></a>
+<a href="https://x.com/goodvbcode/status/2136469523054379211"><img src="https://pbs.twimg.com/media/HaY_sVna8AAB-DJ.jpg" width="240" alt="用简短口令指挥刘备、关羽和张飞打仗"></a><br>
+<b><a href="https://x.com/goodvbcode/status/2136469523054379211">用简短口令指挥刘备、关羽和张飞打仗</a></b><br>
+网页游戏《刘关张大破黄巾》作者介绍如何用 Skydive 靠语音指挥作战，并附示范口令。文中说明画面是重新演示，配音为模拟。封面使用了原创角色形象。<br>
+<sub>The maker of the browser game Liu Guan Zhang vs the Yellow Turbans describes commanding the battle by voice through Skydive, with sample orders. The article says the footage is a…</sub><br>
+<a href="https://x.com/goodvbcode">@goodvbcode</a>
+<br><a href="https://x.com/goodvbcode/status/2136469523054379211">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>只操作当前游戏窗口。每次只执行我刚说的军令，做完等我。看不清就停下问我。不要切窗口，也不要自己开下一局。</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-playtest-both-sides-of-a-strategy-game-8d599901"></a>
 <a href="https://x.com/turtleand_world/status/2132714985482530882"><img src="https://pbs.twimg.com/amplify_video_thumb/2132714865185681408/img/Bwes2r_7KlTpCAei.jpg" width="240" alt="做好策略游戏后，让 Skydive 试玩"></a><br>
@@ -354,8 +375,6 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/turtleand_world">@turtleand_world</a>
 <br><a href="https://x.com/turtleand_world/status/2132714985482530882">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-restart-a-puzzle-and-mark-ruled-out-cells-a1bcbfb3"></a>
 <a href="https://x.com/watakushi_ame/status/2132628930507280860"><img src="https://pbs.twimg.com/amplify_video_thumb/2132627914701348864/img/hKUEI-SmiyfH1wPK.jpg" width="240" alt="玩“寻找佩克拉”并给排除的格子打叉"></a><br>
@@ -365,6 +384,8 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/watakushi_ame">@watakushi_ame</a>
 <br><a href="https://x.com/watakushi_ame/status/2132628930507280860">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-take-turns-in-a-japanese-word-game-played-entirely-in-pictur-d5aadb75"></a>
 <a href="https://x.com/mihilopps/status/2132843167657664845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843122447294464/img/oByRJnJf220ikA7h.jpg" width="240" alt="和 Skydive 玩用图画接龙的日语词语接龙"></a><br>
@@ -383,8 +404,6 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/CheckingNews10">@CheckingNews10</a>
 <br><a href="https://x.com/CheckingNews10/status/2135201088878022780">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-v_shal_-battlefield-1-gameplay-21352994"></a>
 <a href="https://x.com/v_shal_/status/2135299403372253227"><img src="https://pbs.twimg.com/amplify_video_thumb/2135298208809259008/img/51f_31Rf0kVEeyiM.jpg" width="240" alt="让 Skydive 玩《战地 1》"></a><br>
@@ -394,6 +413,8 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/v_shal_">@v_shal_</a>
 <br><a href="https://x.com/v_shal_/status/2135299403372253227">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-wingenieur-red-alert-remastered-loses-21354032"></a>
 <a href="https://x.com/WIngenieur/status/2135403211271921804"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135402988038443008/pu/img/Vk0uR2JKwSQhjwjs.jpg" width="240" alt="《红色警戒》重制版：Skydive 输给游戏自带的困难 AI"></a><br>
@@ -412,8 +433,6 @@ Skydive 不到四分钟就走到雪林，通关则用了十多分钟。<br>
 <a href="https://x.com/named_Das">@named_Das</a>
 <br><a href="https://x.com/named_Das/status/2135752486690738403">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-phl971161015772-kerbal-flight-21357861"></a>
 <a href="https://x.com/PHL971161015772/status/2135786102036504807"><img src="https://pbs.twimg.com/amplify_video_thumb/2135784106537398272/img/Vt6WiAn3IZ86RDJT.jpg" width="240" alt="让 Skydive 在《坎巴拉太空计划》里开飞机"></a><br>
@@ -423,6 +442,8 @@ Skydive 在《坎巴拉太空计划》中驾驶飞机的长录屏。标题称 18
 <a href="https://x.com/PHL971161015772">@PHL971161015772</a>
 <br><a href="https://x.com/PHL971161015772/status/2135786102036504807">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rudraksh_j08-dota2-invoker-refresher-21358692"></a>
 <a href="https://x.com/rudraksh_j08/status/2135869228221628709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135868742902927360/img/3AZPvZJDri9Off0D.jpg" width="240" alt="在 Dota 2 里尝试祈求者刷新球连招"></a><br>
@@ -441,8 +462,6 @@ Skydive 在《坎巴拉太空计划》中驾驶飞机的长录屏。标题称 18
 <a href="https://x.com/xiaohuanhmao">@xiaohuanhmao</a>
 <br><a href="https://x.com/xiaohuanhmao/status/2135593393107742786">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-1MoNo2Prod-five-challenges-box-pushing-21360566"></a>
 <a href="https://x.com/1MoNo2Prod/status/2136056684422336575"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136056655997550592/pu/img/BHng0GHhrW2YV-pv.jpg" width="240" alt="让 Skydive 挑战五道题，从推箱子开始"></a><br>
@@ -452,6 +471,8 @@ Skydive 在《坎巴拉太空计划》中驾驶飞机的长录屏。标题称 18
 <a href="https://x.com/1MoNo2Prod">@1MoNo2Prod</a>
 <br><a href="https://x.com/1MoNo2Prod/status/2136056684422336575">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ElomMusk71886-hollow-knight-teaching-21361847"></a>
 <a href="https://x.com/ElomMusk71886/status/2136184783566930268"><img src="https://pbs.twimg.com/media/HaVAr_5bUAAXwyI.jpg" width="240" alt="教 Skydive 跑《空洞骑士》苦痛之路和《丝之歌》跳跳乐"></a><br>
@@ -460,6 +481,15 @@ Skydive 在《坎巴拉太空计划》中驾驶飞机的长录屏。标题称 18
 <sub>The author coached it in real time as it tried, failed and improved, then had it draw the Knight and Hornet.</sub><br>
 <a href="https://x.com/ElomMusk71886">@ElomMusk71886</a>
 <br><a href="https://x.com/ElomMusk71886/status/2136184783566930268">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-Sakairenjiro-path-of-exile-coach-21363632"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Sakairenjiro/status/2136363235461017766">用语音采集《流放之路 2》配装，交给 Astra 分析</a></b><br>
+作者边玩边让 Skydive 采集技能、天赋树和装备信息，每次改动后交给 GPT-6.3 Astra 分析。<br>
+<sub>While playing, the author has Skydive capture skills, the passive tree and equipment so GPT-6.3 Astra can review each change.</sub><br>
+<a href="https://x.com/Sakairenjiro">@Sakairenjiro</a>
+<br><a href="https://x.com/Sakairenjiro/status/2136363235461017766">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top"></td>
 </tr>

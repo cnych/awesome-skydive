@@ -4,7 +4,7 @@
 
 Learning support and accessibility.
 
-22 works. This page shows 22.
+25 works. This page shows 25.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ In the author's clip, Skydive points into NASA's Seagull Nebula photo with a lin
 <br><a href="https://x.com/OnlyTerp/status/2132650535106789568">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-khaled_cli-t3code-visual-guide-21361223"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/khaled_cli/status/2136122380674044196">Turning a tour of T3code into an indexed PDF (ar)</a></b><br>
+The author asked Skydive to open each T3code feature and explain it with writing on the screen, ending up with an indexed PDF to read on the phone.<br>
+<sub>作者让 Skydive 逐个打开 T3code 的功能，并在屏幕上写字讲解，最后得到一份带目录的 PDF，方便在手机上看。</sub><br>
+<a href="https://x.com/khaled_cli">@khaled_cli</a>
+<br><a href="https://x.com/khaled_cli/status/2136122380674044196">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-navigate-a-page-in-another-language-3fc62db7"></a>
 <a href="https://x.com/miyayu_jp/status/2132724754104955261"><img src="https://pbs.twimg.com/media/HZjwlAMbUAAlXQQ.jpg" width="240" alt="Getting arrow-guided help on English-language sites"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2132724754104955261">Getting arrow-guided help on English-language sites</a></b><br>
@@ -55,6 +64,8 @@ The Japanese author found it useful to ask Skydive on English sites what to do n
 <a href="https://x.com/miyayu_jp">@miyayu_jp</a>
 <br><a href="https://x.com/miyayu_jp/status/2132724754104955261">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-making-a-presentation-in-under-2-minutes-with-a-neuralink-bc-9bb0c875"></a>
 <a href="https://x.com/Cyborg21/status/2133341903542521966"><img src="https://pbs.twimg.com/amplify_video_thumb/2133340791305302016/img/t_OHaxuRCUIKk8Ep.jpg" width="240" alt="Making a presentation in under 2 minutes with a Neuralink BCI and Skydive"></a><br>
@@ -64,8 +75,6 @@ The author says that using only a Neuralink brain-computer interface and OpenAI 
 <a href="https://x.com/Cyborg21">@Cyborg21</a>
 <br><a href="https://x.com/Cyborg21/status/2133341903542521966">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sadalbert10-hands-free-model-research-21354729"></a>
 <a href="https://x.com/SadAlbert10/status/2135472946252845225"><img src="https://pbs.twimg.com/amplify_video_thumb/2135439393725042689/img/6HlAeLon0aKhzkVO.jpg" width="240" alt="Hands-free live research: does Claude Opus 5.6 beat GPT-6.3 Astra?"></a><br>
@@ -83,6 +92,26 @@ The author, who is not a Figma pro, asks Skydive to walk them through how gradie
 <sub>作者自称不是 Figma 高手，让 Skydive 一步步讲解渐变的用法，形容像有了一位私人老师。</sub><br>
 <a href="https://x.com/helloitsaustin">@helloitsaustin</a>
 <br><a href="https://x.com/helloitsaustin/status/2132560653336670636">Post</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-Qiuxuwnwc-blender-tutor-21364020"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Qiuxuwnwc/status/2136402071138042359">Using the free weekly hour as a one-to-one Blender tutor (zh)</a></b><br>
+Skydive operates Blender while explaining each step, and the author can ask as soon as something is unclear. They prefer it to working through tutorials alone.<br>
+<sub>Skydive 一边操作 Blender 一边讲解，哪一步不懂可以马上问。作者觉得比自己啃教程舒服得多。</sub><br>
+<a href="https://x.com/Qiuxuwnwc">@Qiuxuwnwc</a>
+<br><a href="https://x.com/Qiuxuwnwc/status/2136402071138042359">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-kodai1_jp-aws-console-tutor-21360895"></a>
+<a href="https://x.com/kodai1_jp/status/2136089578151039180"><img src="https://pbs.twimg.com/media/HaTpqvzaYAA5Srd.jpg" width="240" alt="Learning new AWS features inside the console, with on-screen notes (ja)"></a><br>
+<b><a href="https://x.com/kodai1_jp/status/2136089578151039180">Learning new AWS features inside the console, with on-screen notes (ja)</a></b><br>
+ChatGPT delivers AWS news each morning. The author then asks Skydive about an item, and it operates the AWS console while explaining the feature with annotations.<br>
+<sub>ChatGPT 每天早上推送 AWS 新闻，作者再向 Skydive 提问，由它操作 AWS 控制台，并在画面上加注释讲解新功能。</sub><br>
+<a href="https://x.com/kodai1_jp">@kodai1_jp</a>
+<br><a href="https://x.com/kodai1_jp/status/2136089578151039180">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139"></a>

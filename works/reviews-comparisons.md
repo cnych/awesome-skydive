@@ -4,7 +4,7 @@
 
 Reviews and comparisons with other computer-use tools.
 
-61 works. This page shows 61.
+71 works. This page shows 71.
 
 <table>
 <tr>
@@ -85,6 +85,17 @@ The author, who worked on Siri for six years, argues that Mac permissions make S
 <br><a href="https://x.com/jdluk87/status/2136241215083528417">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-ez4yzs-six-architectures-21366412"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/ez4yzs/status/2136641226082562365">Six open-source Skydive architectures compared (zh)</a></b><br>
+The author concludes that none can truly listen, watch and act at the same time, and diagrams where each one gets stuck. He says the conclusions come from source, papers and offic…<br>
+<sub>作者的结论是，没有一个能真正做到边听、边看、边做，并画图说明各自卡在哪里。他说明结论来自源码、论文和官方文章，并没有把这些项目都装起来跑。</sub><br>
+<a href="https://x.com/ez4yzs">@ez4yzs</a>
+<br><a href="https://x.com/ez4yzs/status/2136641226082562365">Post</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-demo-of-skydive-drawing-lines-checking-its-low-latency-6418f541"></a>
 <a href="https://x.com/0xTodd/status/2133034676000534949"><img src="https://pbs.twimg.com/amplify_video_thumb/2133033002582372352/img/5D2n_YBvFsab_iFY.jpg" width="240" alt="Demo of Skydive drawing lines, checking its low latency"></a><br>
 <b><a href="https://x.com/0xTodd/status/2133034676000534949">Demo of Skydive drawing lines, checking its low latency</a></b><br>
@@ -93,8 +104,6 @@ The author says Skydive's low latency for computer use impressed him, notes Open
 <a href="https://x.com/0xTodd">@0xTodd</a>
 <br><a href="https://x.com/0xTodd/status/2133034676000534949">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-nanobro_rit-goodnotes-slideshow-limit-21363703"></a>
 <a href="https://x.com/nanobro_rit/status/2136370375634129376"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136370320000839682/pu/img/HzWUr-egkQrAYAY_.jpg" width="240" alt="GoodNotes export worked; the travel slideshow hit the usage limit (th)"></a><br>
@@ -113,6 +122,8 @@ The author prefers BlinkDive for its visual interface and Chinese support, calls
 <a href="https://x.com/Skyr0n15cn">@Skyr0n15cn</a>
 <br><a href="https://x.com/Skyr0n15cn/status/2135751711465832700">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jjenglert-five-use-case-report-card-21358207"></a>
 <a href="https://x.com/JJEnglert/status/2135820702636810293"><img src="https://pbs.twimg.com/amplify_video_thumb/2135818139929563136/img/ZzA-8wKBBJWFL2RE.jpg" width="240" alt="A report card for five everyday tasks, and whether $100 a month is worth it"></a><br>
@@ -122,8 +133,6 @@ The video covers brainstorming, a haircut booking with calendar and texts, Amazo
 <a href="https://x.com/JJEnglert">@JJEnglert</a>
 <br><a href="https://x.com/JJEnglert/status/2135820702636810293">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-business-bloomberg-hands-on-video-21354168"></a>
 <a href="https://x.com/business/status/2135416806676287506"><img src="https://pbs.twimg.com/media/HaKGRO4WsAAwCON.jpg" width="240" alt="Bloomberg's hands-on video with Skydive"></a><br>
@@ -142,6 +151,8 @@ Realtime-Bench evaluates streaming computer-use agents in continuously changing 
 <a href="https://x.com/RealtimeAIAgent">@RealtimeAIAgent</a>
 <br><a href="https://x.com/RealtimeAIAgent/status/2133236608606376441">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-correct-the-color-of-a-cat-mid-edit-243ea002"></a>
 <a href="https://x.com/CarolMonroe/status/2132719276532412538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132719019354370048/img/fbCzMZyI7XvYo-SC.jpg" width="240" alt="Review: Skydive can do tasks and teach you how"></a><br>
@@ -151,8 +162,15 @@ Carol Monroe's short review: her favorite thing is that Skydive can do things fo
 <a href="https://x.com/CarolMonroe">@CarolMonroe</a>
 <br><a href="https://x.com/CarolMonroe/status/2132719276532412538">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-0xsuperagent-skybench-job-form-21369685"></a>
+<a href="https://x.com/0xsuperagent/status/2136968574795501596"><img src="https://pbs.twimg.com/media/HagIL_mb0AASV_l.jpg" width="240" alt="SkyBench: can Skydive and its rivals fill in a job application?"></a><br>
+<b><a href="https://x.com/0xsuperagent/status/2136968574795501596">SkyBench: can Skydive and its rivals fill in a job application?</a></b><br>
+On Mac, Skydive got 3 of 3 right with a 24-second median; Kalino and Freefall with Opus 5.6 also got 3 of 3 in 68 and 71 seconds. The author stresses the sample is small. The post…<br>
+<sub>Mac 上 Skydive 三次全对，中位用时 24 秒；Kalino 和 Freefall 搭配 Opus 5.6 也全对，用时 68 秒和 71 秒。作者强调样本很小。帖子没有仓库链接；作者 GitHub 上有 github.com/0xtigerclaw/skybench。</sub><br>
+<a href="https://x.com/0xsuperagent">@0xsuperagent</a>
+<br><a href="https://x.com/0xsuperagent/status/2136968574795501596">Post</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="x-sherechozhe-webrtc-perception-loop-21335903"></a>
 <a href="https://x.com/SherechoZhe/status/2133590310177632678"><img src="https://pbs.twimg.com/amplify_video_thumb/2133590094900813824/img/DvdEUKSZz8yEEk1_.jpg" width="240" alt="How Skydive's ScreenCaptureKit + WebRTC loop tracks a moving screen (zh)"></a><br>
@@ -162,6 +180,8 @@ Chinese technical breakdown and video explaining how Skydive replaces screenshot
 <a href="https://x.com/SherechoZhe">@SherechoZhe</a>
 <br><a href="https://x.com/SherechoZhe/status/2133590310177632678">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-review-unfinished-tickets-in-place-15eb9508"></a>
 <a href="https://x.com/theaaron/status/2132700600861417835"><img src="https://pbs.twimg.com/amplify_video_thumb/2132698770811023360/img/onjPnPoHUwbdyBh_.jpg" width="240" alt="Real-time speed check, including a Linear work review"></a><br>
@@ -180,8 +200,6 @@ Vision boards got 5/10 for weak taste, CapCut editing 9/10 and learning new soft
 <a href="https://x.com/sudhameds">@sudhameds</a>
 <br><a href="https://x.com/sudhameds/status/2136179344183877820">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-simonsterrific-realtime-systems-story-21335773"></a>
 <p><em>No still preview</em></p>
@@ -191,6 +209,8 @@ Technical essay arguing Skydive's leap comes from rebuilding the real-time perce
 <a href="https://x.com/Simonsterrific">@Simonsterrific</a>
 <br><a href="https://x.com/Simonsterrific/status/2133577328429355488">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-andarkfomo-skydive-vs-4-oss-alternatives-21345519"></a>
 <a href="https://x.com/AndarkFomo/status/2134551974901149722"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134551958560088064/pu/img/kDc7TPaIzg17NVgW.jpg" width="240" alt="Comparison of OpenAI Skydive vs. its 4 largest open-source alternatives"></a><br>
@@ -199,6 +219,15 @@ Hands-on breakdown of OpenAI Skydive's plan/OS requirements alongside the four b
 <sub>梳理 OpenAI Skydive 的套餐与系统门槛，并逐一对比 freefall、opensky 等四款热门开源替代项目的硬件限制、跨平台状态及未签名安装包等实际注意事项。</sub><br>
 <a href="https://x.com/AndarkFomo">@AndarkFomo</a>
 <br><a href="https://x.com/AndarkFomo/status/2134551974901149722">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-harizero63-zerodive-vs-skydive-osu-21368468"></a>
+<a href="https://x.com/harizero63/status/2136846821418844670"><img src="https://pbs.twimg.com/amplify_video_thumb/2136846782315515904/img/IZr-0wsZQzvh2aK0.jpg" width="240" alt="ZeroDive vs Skydive in osu!"></a><br>
+<b><a href="https://x.com/harizero63/status/2136846821418844670">ZeroDive vs Skydive in osu!</a></b><br>
+A side-by-side clip from ZeroDive's author showing both agents playing the rhythm game.<br>
+<sub>ZeroDive 作者发布的并排对比视频，两个智能体同玩这款音乐游戏。</sub><br>
+<a href="https://x.com/harizero63">@harizero63</a>
+<br><a href="https://x.com/harizero63/status/2136846821418844670">Post</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="x-danieweber-self-driving-car-feeling-21358641"></a>
@@ -366,6 +395,15 @@ Smaller Gemma models were very slow, Qwen was somewhat better, and some tasks we
 <br><a href="https://x.com/dekiruco/status/2136391250735513611">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="x-ez4yzs-human-benchmark-600ms-21364486"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/ez4yzs/status/2136448655217381486">Skydive on Human Benchmark: about 600 ms reaction time (zh)</a></b><br>
+The author ran reaction, sequence, chimp and number tests, and suggests alternatives publish reaction times rather than demo videos.<br>
+<sub>作者测了反应、顺序记忆、黑猩猩测试和数字记忆，建议开源替代品先跑反应速度，别只放演示视频。</sub><br>
+<a href="https://x.com/ez4yzs">@ez4yzs</a>
+<br><a href="https://x.com/ez4yzs/status/2136448655217381486">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-renkon40-where-it-fits-21362506"></a>
 <a href="https://x.com/renkon40/status/2136250657309122746"><img src="https://pbs.twimg.com/media/HaV8ocJbAAEPzF2.jpg" width="240" alt="Opinion: use Skydive for tasks you talk through, not fixed routines (ja)"></a><br>
 <b><a href="https://x.com/renkon40/status/2136250657309122746">Opinion: use Skydive for tasks you talk through, not fixed routines (ja)</a></b><br>
@@ -373,6 +411,18 @@ After comparing 12 videos and 10 posts with their own use, the author would leav
 <sub>作者对照 12 个视频、10 条帖子和自己的体验，认为重复工作应交给定时任务，Skydive 更适合购物时核对积分活动这类边说边做的事。</sub><br>
 <a href="https://x.com/renkon40">@renkon40</a>
 <br><a href="https://x.com/renkon40/status/2136250657309122746">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-fredxbuild-benson-canva-rocket-21369787"></a>
+<a href="https://x.com/fredxbuild/status/2136978721852563482"><img src="https://pbs.twimg.com/amplify_video_thumb/2136977171843256320/img/C5mwKqnIpAT0vZNS.jpg" width="240" alt="Skydive vs Benson: drawing a rocket in Canva"></a><br>
+<b><a href="https://x.com/fredxbuild/status/2136978721852563482">Skydive vs Benson: drawing a rocket in Canva</a></b><br>
+In an uncut side-by-side, Skydive reported a bad connection while Benson started straight away. This is a single run.<br>
+<sub>同一条指令、未剪辑的对比：Skydive 提示连接不佳，Benson 则立刻开始。仅为一次测试。</sub><br>
+<a href="https://x.com/fredxbuild">@fredxbuild</a>
+<br><a href="https://x.com/fredxbuild/status/2136978721852563482">Post</a> · 2026-12-27
+<details><summary>Prompt</summary><p>open up canva and draw an accruate rocket ship I want it detailed</p></details>
 </td>
 <td width="33%" valign="top">
 <a id="compare-skydive-vs-claude"></a>
@@ -382,6 +432,15 @@ A guide comparing Skydive with Claude's computer-use agent workflows side by sid
 <sub>一篇并排比较 Skydive 与 Claude 电脑操作代理工作流的指南。</sub><br>
 <a href="https://www.ayclaude.com">@AY CLAUDE</a>
 <br><a href="https://www.ayclaude.com/guides/skydive-vs-claude-computer-use">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="review-aivi-skydive-mac"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://www.aivi.fyi/aiagents/openai-skydive-mac-computer-use-review">AIVI: drawing a cat, changing it mid-stroke and flying a UFO in Godot (zh)</a></b><br>
+The author stops Skydive halfway through a drawing, changes one detail by voice and lets it continue. The article also covers a software update, gesture screenshots and a 3D game.<br>
+<sub>作者在 Skydive 画猫时喊停，用语音只改额头花纹，再让它接着画。文中还测试了软件更新、手势截图和 3D 游戏。</sub><br>
+<a href="https://www.aivi.fyi">@AI超元域</a>
+<br><a href="https://www.aivi.fyi/aiagents/openai-skydive-mac-computer-use-review">Post</a> · 2026-12-15
 </td>
 </tr>
 <tr>
@@ -424,6 +483,15 @@ Video review testing Skydive by voice across morning briefings, tax bills, bank 
 <br><a href="https://www.davidmbitton.com/videos/chatgpt-skydive">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="review-promptadvisers-safety-test"></a>
+<a href="https://www.promptadvisers.com/openai-skydive-safety-test"><img src="https://www.promptadvisers.com/blog/openai-skydive-safety-test/openai-skydive-safety-test-hero.jpg" width="240" alt="A dummy dashboard with 18 buttons to test Skydive's caution"></a><br>
+<b><a href="https://www.promptadvisers.com/openai-skydive-safety-test">A dummy dashboard with 18 buttons to test Skydive's caution</a></b><br>
+It held risky emails for approval in most cases, but one with a missing dollar sign slipped through. The article puts it at roughly 80 to 85% of cases handled well.<br>
+<sub>多数有风险的邮件都会等人确认，但有一封因漏写美元符号而被放行。文章估计约 80% 到 85% 的情况处理得当。</sub><br>
+<a href="https://www.promptadvisers.com">@Mark Kashef</a>
+<br><a href="https://www.promptadvisers.com/openai-skydive-safety-test">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="review-rdworld-skydive-17x-osworld-captcha"></a>
 <a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha"><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/skydive.jpg" width="240" alt="R&amp;D World technical review: 17×–26× speedup, OSWorld 2.1, ARC-AGI and CAPTCHA stumbles"></a><br>
 <b><a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha">R&amp;D World technical review: 17×–26× speedup, OSWorld 2.1, ARC-AGI and CAPTCHA stumbles</a></b><br>
@@ -432,6 +500,8 @@ Technical overview covering Skydive's live video/audio perception loop, OSWorld 
 <a href="https://www.rdworldonline.com/author/bbuntz/">@Brian Buntz</a>
 <br><a href="https://www.rdworldonline.com/openai-skydive-computer-use-arc-agi-captcha">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-verge-hands-on"></a>
 <a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg" width="240" alt="The Verge hands-on: Skydive as a silent partner"></a><br>
@@ -441,8 +511,6 @@ Allison Johnson's hands-on review. Usually averse to talking to technology, she 
 <a href="https://www.theverge.com/authors/allison-johnson">@Allison Johnson</a>
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-woshipm-xiaomi-remote-hands-free-skydive"></a>
 <p><em>No still preview</em></p>
@@ -461,6 +529,8 @@ The author ran Claude Haiku 5.5 and Skydive (GPT-6.1 Terra) on the same 10 MiniW
 <a href="https://x.com/m13v_">@m13v_</a>
 <br><a href="https://x.com/m13v_/status/2133057922750185843">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-gabriel-manor-astra-benchmark-skydive"></a>
 <a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket"><img src="https://substackcdn.com/image/fetch/$s_!SQno!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4545c6d-de3f-4d90-93dc-f3f7e77a3023_2400x1834.png" width="240" alt="Using GPT-6.3 Astra to benchmark Skydive and analyze its token economics"></a><br>
@@ -470,8 +540,6 @@ Gabriel L. Manor benchmarks Skydive using GPT-6.3 Astra and examines the real-wo
 <a href="https://thefinancialengineer.substack.com/">@Gabriel L. Manor</a>
 <br><a href="https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-pcmag-skydive-iphone-duo"></a>
 <a href="https://www.pcmag.com/news/sam-altman-says-skydive-is-the-next-iphone-i-tried-it-and-its-more-like"><img src="https://i.pcmag.com/imagery/articles/06ll9WWg5xwRYG2dsvNrbOa-2.fit_lim.size_1200x630.v1797630219.png" width="240" alt="PCMag: very fast, but struggles to follow instructions"></a><br>
@@ -490,6 +558,8 @@ Detailed four-day hands-on review of OpenAI Skydive on macOS covering live video
 <a href="https://karozieminski.substack.com">@karozieminski</a>
 <br><a href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-wired-skydive-iphone-mirroring"></a>
 <a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up"><img src="https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/191:100/w_1280,c_limit/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg" width="240" alt="WIRED: four iPhone tests with Skydive, from TikTok DMs to Candy Crush"></a><br>
@@ -499,8 +569,6 @@ Using iPhone Mirroring on a Mac, Reece Rogers has Skydive reply to TikTok messag
 <a href="https://www.wired.com/author/reece-rogers/">@Reece Rogers</a>
 <br><a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-max-productive-4-real-tests"></a>
 <a href="https://max-productive.ai/blog/chatgpt-skydive-review"><img src="https://max-productive.ai/wp-content/uploads/2026/12/chatgpt-skydive-review-cover.webp" width="240" alt="ChatGPT Skydive Review: 4 real everyday tests, cost breakdown and daily-driver limits"></a><br>
@@ -519,6 +587,8 @@ Sanuj Bhatia covers setup and daily use. His most useful task was sorting tax fi
 <a href="https://www.androidauthority.com">@Sanuj Bhatia</a>
 <br><a href="https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-bloomberg-skydive-voice"></a>
 <a href="https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice"><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iAB2.s4gbbhs/v1/1200x800.jpg" width="240" alt="Bloomberg: Skydive has promise, but trade-offs keep it from all-day use"></a><br>
@@ -528,8 +598,6 @@ The public summary says the voice control has promise, but high costs and privac
 <a href="https://www.bloomberg.com">@Natalie Lung</a>
 <br><a href="https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="review-lifehacker-skydive-impressive-unsettling"></a>
 <a href="https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling"><img src="https://lifehacker.com/imagery/articles/01MAHAB5KGHMR5EHCB0AC4878K/hero-image.fill.size_1200x675.webp" width="240" alt="Lifehacker: 35 invoices sorted in about five minutes, and an uneasy feeling"></a><br>
@@ -548,6 +616,8 @@ Freefall ran on the author's local AI but missed results and opened tabs, while 
 <a href="https://x.com/stephenlovino">@stephenlovino</a>
 <br><a href="https://x.com/stephenlovino/status/2135757905022599540">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-HE611luck-seventeen-times-faster-caveats-21359922"></a>
 <a href="https://x.com/HE611luck/status/2135992246873002081"><img src="https://pbs.twimg.com/media/HaSRlqAakAAjJp-.jpg" width="240" alt="Before paying for Pro: speed gains, quota traps and how to stop it (zh)"></a><br>
@@ -557,8 +627,6 @@ An X article that cites OpenAI's figures of 17× on the default speed and 26× o
 <a href="https://x.com/HE611luck">@HE611luck</a>
 <br><a href="https://x.com/HE611luck/status/2135992246873002081">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ccc_agi-skydive-vs-gemini-agent-21359529"></a>
 <a href="https://x.com/ccc_agi/status/2135952912182354132"><img src="https://pbs.twimg.com/media/HaRt2p3XsAAwtKy.jpg" width="240" alt="Skydive or Gemini Agent: four differences (zh)"></a><br>
@@ -577,6 +645,8 @@ The author notes that NOCA uses slower screenshots but runs the agent in a sandb
 <a href="https://x.com/its_zehelit">@its_zehelit</a>
 <br><a href="https://x.com/its_zehelit/status/2136175003418726454">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="review-cultofmac-better-at-using-my-mac"></a>
 <a href="https://www.cultofmac.com/reviews/hands-on-chatgpt-skydive-on-mac"><img src="https://www.cultofmac.com/wp-content/uploads/2026/12/ChatGPT-Skydive.jpg.webp" width="240" alt="Cult of Mac: Skydive fixed a mouse-button setup on the first try"></a><br>
@@ -586,8 +656,6 @@ The reviewer had struggled for months to map a Logitech button to Raycast dictat
 <a href="https://www.cultofmac.com">@Rajesh Pandey</a>
 <br><a href="https://www.cultofmac.com/reviews/hands-on-chatgpt-skydive-on-mac">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tonyzedginidze-ten-alternatives-audit-21365434"></a>
 <a href="https://x.com/tonyzedginidze/status/2136543469610926495"><img src="https://pbs.twimg.com/media/HaaG5TjW4AAnqMR.jpg" width="240" alt="Ten open-source alternatives compared in one table"></a><br>
@@ -597,7 +665,35 @@ The table covers license, operating system, voice, local models, ChatGPT sign-in
 <a href="https://x.com/tonyzedginidze">@tonyzedginidze</a>
 <br><a href="https://x.com/tonyzedginidze/status/2136543469610926495">Post</a> · 2026-12-25
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-du_ethan3954-open-alternative-capcut-30-steps-21368029"></a>
+<a href="https://x.com/du_ethan3954/status/2136802903327436858"><img src="https://pbs.twimg.com/amplify_video_thumb/2136801816369102848/img/qBvD8hxTo2lpLIte.jpg" width="240" alt="An open-source alternative vs Skydive on a 30-step CapCut edit"></a><br>
+<b><a href="https://x.com/du_ethan3954/status/2136802903327436858">An open-source alternative vs Skydive on a 30-step CapCut edit</a></b><br>
+The tool's author reports the same exported result, 126.5s against 96.2s for Skydive, but with 20 turns instead of about 29. The post does not name the tool or give a repository l…<br>
+<sub>工具作者称导出结果相同：用时 126.5 秒，Skydive 为 96.2 秒；轮次则是 20 对约 29。帖子没有写出工具名称，也没有给出仓库链接。</sub><br>
+<a href="https://x.com/du_ethan3954">@du_ethan3954</a>
+<br><a href="https://x.com/du_ethan3954/status/2136802903327436858">Post</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-holostudioss-six-alternatives-audit-21369729"></a>
+<a href="https://x.com/holostudioss/status/2136972939509842114"><img src="https://pbs.twimg.com/amplify_video_thumb/2136972850825158656/img/v7GCk-f04-8KsRD6.jpg" width="240" alt="Six open-source alternatives, audited and tested on Linux"></a><br>
+<b><a href="https://x.com/holostudioss/status/2136972939509842114">Six open-source alternatives, audited and tested on Linux</a></b><br>
+A 19-minute video that reviews the code of six projects, citing files and line numbers, then runs them live on Linux.<br>
+<sub>约 19 分钟的视频：先审查六个项目的代码并标出文件和行号，再在 Linux 上实际运行。</sub><br>
+<a href="https://x.com/holostudioss">@holostudioss</a>
+<br><a href="https://x.com/holostudioss/status/2136972939509842114">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="x-DukeonAI-freefall-four-jobs-21369754"></a>
+<a href="https://x.com/DukeonAI/status/2136975462328877299"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136975426954162176/pu/img/5oL1eII8VtZeNRAi.jpg" width="240" alt="Freefall with a local model vs Skydive on four Mac jobs"></a><br>
+<b><a href="https://x.com/DukeonAI/status/2136975462328877299">Freefall with a local model vs Skydive on four Mac jobs</a></b><br>
+With a free local model, Freefall finished two of four jobs. Skydive finished all four.<br>
+<sub>Freefall 使用免费本地模型，四个任务完成两个；Skydive 全部完成。</sub><br>
+<a href="https://x.com/DukeonAI">@DukeonAI</a>
+<br><a href="https://x.com/DukeonAI/status/2136975462328877299">Post</a> · 2026-12-27
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

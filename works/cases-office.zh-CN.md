@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 54 条。本页 54 条。
+共 60 条。本页 60 条。
 
 <table>
 <tr>
@@ -86,6 +86,17 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <br><a href="https://x.com/arsh_goyal/status/2132713996927271325">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-shotakibe-frontale-players-excel-21366423"></a>
+<a href="https://x.com/shotakibe/status/2136642304610123936"><img src="https://pbs.twimg.com/amplify_video_thumb/2136641544694464512/img/1MkNetlxoIXGuDHC.jpg" width="240" alt="用语音找出静冈县出身的球员并存成 Excel"></a><br>
+<b><a href="https://x.com/shotakibe/status/2136642304610123936">用语音找出静冈县出身的球员并存成 Excel</a></b><br>
+作者让 Skydive 在川崎前锋官网找出静冈县出身的球员，整理成 Excel 并检查遗漏，全程没碰键盘和鼠标。<br>
+<sub>The author asks Skydive to search Kawasaki Frontale's site for players from Shizuoka, build an Excel file and double-check it, without touching the keyboard or mouse.</sub><br>
+<a href="https://x.com/shotakibe">@shotakibe</a>
+<br><a href="https://x.com/shotakibe/status/2136642304610123936">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-revise-slides-while-they-are-being-built-7a286b6c"></a>
 <a href="https://x.com/nicekate8888/status/2132674477700071797"><img src="https://pbs.twimg.com/amplify_video_thumb/2132661351348850689/img/qFhb75facaOd38ry.jpg" width="240" alt="根据新闻做 Keynote，并用语音反复修改背景"></a><br>
 <b><a href="https://x.com/nicekate8888/status/2132674477700071797">根据新闻做 Keynote，并用语音反复修改背景</a></b><br>
@@ -94,8 +105,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/nicekate8888">@nicekate8888</a>
 <br><a href="https://x.com/nicekate8888/status/2132674477700071797">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-look-through-30-days-of-events-for-a-practice-session-eeb16074"></a>
 <a href="https://x.com/araiyusuke_vb/status/2133012861161234537"><img src="https://pbs.twimg.com/amplify_video_thumb/2133012458122121216/img/G6PgnFQiNb1K9Pyi.jpg" width="240" alt="在 30 天日程中查找练习安排，以及被两步验证拦住的登录"></a><br>
@@ -114,6 +123,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/cgnot996">@cgnot996</a>
 <br><a href="https://x.com/cgnot996/status/2132777887438868788">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-turn-minutes-into-follow-up-work-20e71e5c"></a>
 <a href="https://x.com/shota7180/status/2132650935478628674"><img src="https://pbs.twimg.com/amplify_video_thumb/2132649401629970432/img/DrAjFb2exlJdYhCf.jpg" width="240" alt="35 秒内从会议纪要到邮件草稿和日历事项"></a><br>
@@ -123,8 +134,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/shota7180">@shota7180</a>
 <br><a href="https://x.com/shota7180/status/2132650935478628674">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-fixing-excel-totals-and-building-an-unpaid-invoice-sheet-6dbcfe0e"></a>
 <a href="https://x.com/shota7180/status/2133034442231042303"><img src="https://pbs.twimg.com/amplify_video_thumb/2133029282436059136/img/e9sz939JBAJepzKM.jpg" width="240" alt="修正 Excel 合计错误并制作未收款管理表"></a><br>
@@ -143,6 +152,17 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/MizumotoAtsushi">@MizumotoAtsushi</a>
 <br><a href="https://x.com/MizumotoAtsushi/status/2133013978502889939">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-yusuke_vbtax-freee-accounting-21365935"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/yusuke_vbtax/status/2136593585722249647">在 freee 会计软件里试用 Skydive（日语）</a></b><br>
+除登录外都用语音完成，从查看每月损益到制作分析资料。由于它不汇报进度，作者建议一步一步下指令。<br>
+<sub>Everything but the login was done by voice, from monthly profit trends to an analysis document. The author suggests giving one step at a time because it does not report progress.</sub><br>
+<a href="https://x.com/yusuke_vbtax">@yusuke_vbtax</a>
+<br><a href="https://x.com/yusuke_vbtax/status/2136593585722249647">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-build-a-gross-profit-dashboard-for-a-fictional-builder-abcdf114"></a>
 <a href="https://x.com/shotaro_hara/status/2132676220924154015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132675188391354368/img/cG_IrdN2SdcbZzQq.jpg" width="240" alt="约 4 分钟用 Excel 做好经营仪表盘"></a><br>
@@ -152,8 +172,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/shotaro_hara">@shotaro_hara</a>
 <br><a href="https://x.com/shotaro_hara/status/2132676220924154015">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-check-a-contributor-s-draft-against-a-series-style-before-pu-8d22c93f"></a>
 <p><em>无静帧预览</em></p>
@@ -163,6 +181,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/mazzo">@mazzo</a>
 <br><a href="https://x.com/mazzo/status/2132640484355096682">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-himelstech-vision-pro-four-windows-21358918"></a>
 <a href="https://x.com/himelstech/status/2135891837332418989"><img src="https://pbs.twimg.com/amplify_video_thumb/2135891652648882177/img/C44ymxmADtVRgubR.jpg" width="240" alt="Vision Pro 搭配 Skydive：排四个窗口、汇总数据、分析评论"></a><br>
@@ -181,8 +201,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/mnishi41">@mnishi41</a>
 <br><a href="https://x.com/mnishi41/status/2132711533448958138">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-milksandmatcha-prompt-writer-threads-21344441"></a>
 <a href="https://x.com/MilksandMatcha/status/2134444162590408872"><img src="https://pbs.twimg.com/amplify_video_thumb/2134443942993358848/img/DYHcS1YxPActrRI_.jpg" width="240" alt="省额度工作流：让 Skydive 跨浏览器与本地文件搜集上下文，批量写提示词开 ChatGPT 线程"></a><br>
@@ -192,6 +210,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/MilksandMatcha">@MilksandMatcha</a>
 <br><a href="https://x.com/MilksandMatcha/status/2134444162590408872">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sharepointfocus-sharepoint-copilot-view-21354668"></a>
 <a href="https://x.com/sharepointfocus/status/2135466866160415107"><img src="https://pbs.twimg.com/amplify_video_thumb/2135466559237951488/img/fRGVW3loTByVmPdW.jpg" width="240" alt="让 Skydive 去指挥 Copilot，在 SharePoint 里建视图"></a><br>
@@ -210,8 +230,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/Timboo">@Timboo</a>
 <br><a href="https://x.com/Timboo/status/2136220329726914594">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-solo-founder-dashboard-audit-with-skydive-claude-codex-21331917"></a>
 <a href="https://x.com/RadadiyaSunny/status/2133191798671675727"><img src="https://pbs.twimg.com/media/HZqeoVubQAAKd1K.jpg" width="240" alt="独立创始人用 Skydive 语音巡检看板，串联 Claude 与 Codex 修复问题"></a><br>
@@ -221,6 +239,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/RadadiyaSunny">@RadadiyaSunny</a>
 <br><a href="https://x.com/RadadiyaSunny/status/2133191798671675727">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-enter-expenses-aa04a0e2"></a>
 <a href="https://x.com/posi_posi8/status/2132684845482655897"><img src="https://pbs.twimg.com/amplify_video_thumb/2132683851537477632/img/P5pr30XBG5bqO4rJ.jpg" width="240" alt="试用 Skydive 做经费报销"></a><br>
@@ -239,8 +259,6 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/Perth_libe">@Perth_libe</a>
 <br><a href="https://x.com/Perth_libe/status/2132802823645761912">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jacobmolbio-molecular-biology-notebook-obsidian-21350513"></a>
 <a href="https://x.com/JacobMolBio/status/2135051395200065898"><img src="https://pbs.twimg.com/amplify_video_thumb/2135050818219085824/img/KjL6_NSv1ybjqHVS.jpg" width="240" alt="用 Chrome 和 Obsidian 搭建 β-胡萝卜素通路的分子生物学笔记"></a><br>
@@ -250,6 +268,8 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 <a href="https://x.com/JacobMolBio">@JacobMolBio</a>
 <br><a href="https://x.com/JacobMolBio/status/2135051395200065898">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sat0xshi-compare-recording-devices-21356704"></a>
 <a href="https://x.com/sat0xshi/status/2135670466694267126"><img src="https://pbs.twimg.com/amplify_video_thumb/2135670408984854528/img/AVWXZ-ucQ3DMGDPm.jpg" width="240" alt="实测 8 小时后，让 Skydive 整理两款随身录音设备的对比"></a><br>
@@ -268,8 +288,6 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/scottlock">@scottlock</a>
 <br><a href="https://x.com/scottlock/status/2136218622464860630">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-gautambak-live-meeting-model-21364330"></a>
 <p><em>无静帧预览</em></p>
@@ -278,6 +296,17 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <sub>Instead of taking the work away, the team asked scenario questions and Skydive pulled the data and updated the spreadsheet as they talked.</sub><br>
 <a href="https://x.com/gautambak">@gautambak</a>
 <br><a href="https://x.com/gautambak/status/2136433013571330211">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-xxxxrrr49919346-kakuyomu-30-chapters-21364800"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/xxxxrrr49919346/status/2136480091459014795">把 30 话小说全部存成 Kakuyomu 草稿（日语）</a></b><br>
+作者在 Windows 上先试第 1 话，再试第 2～3 话，最后用一条指令登记剩下的 27 话。<br>
+<sub>On Windows, the author tested one chapter, then two, then had Skydive register the remaining 27 from a single instruction.</sub><br>
+<a href="https://x.com/xxxxrrr49919346">@xxxxrrr49919346</a>
+<br><a href="https://x.com/xxxxrrr49919346/status/2136480091459014795">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-read-a-launch-discussion-before-writing-758ce71f"></a>
@@ -445,6 +474,15 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-rathbone_ai-note-draft-82-seconds-21369577"></a>
+<a href="https://x.com/rathbone_ai/status/2136957735941849094"><img src="https://pbs.twimg.com/media/Haf_vKGX0AAGVMG.jpg" width="240" alt="约 1 分 22 秒填好一篇 note 草稿（日语）"></a><br>
+<b><a href="https://x.com/rathbone_ai/status/2136957735941849094">约 1 分 22 秒填好一篇 note 草稿（日语）</a></b><br>
+标题、引用、加粗、封面和四张图全部填好，文字无误。第一次因限制写得太死而卡住，作者总结了三个技巧。<br>
+<sub>Title, headings, quotes, bold text, cover and four images went in with no text errors. The first try stalled on an over-strict rule; the author shares three tips.</sub><br>
+<a href="https://x.com/rathbone_ai">@rathbone_ai</a>
+<br><a href="https://x.com/rathbone_ai/status/2136957735941849094">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-find-an-ai-post-and-draft-a-reply-ad9dd9fa"></a>
 <a href="https://x.com/jngo_alt/status/2132719179467825610"><img src="https://pbs.twimg.com/media/HZjwWMVWAAAvfE7.jpg" width="240" alt="在 X 上找到 AI 相关帖子并起草乐观的回复"></a><br>
 <b><a href="https://x.com/jngo_alt/status/2132719179467825610">在 X 上找到 AI 相关帖子并起草乐观的回复</a></b><br>
@@ -462,6 +500,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
@@ -472,8 +512,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <br><a href="https://x.com/esorhjy/status/2134428112540803440">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>算了，回到最原本的版本。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-wingenieur-audit-test-case-audavis-windows-21353728"></a>
 <a href="https://x.com/WIngenieur/status/2135372883891216790"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135372708871274498/pu/img/nck7GcDdhNJdxzWb.jpg" width="240" alt="在 Windows 上用 Skydive 操作 AUDAVIS 新建审计测试用例（德语）"></a><br>
@@ -492,6 +530,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/ai_italytrip">@ai_italytrip</a>
 <br><a href="https://x.com/ai_italytrip/status/2135752602226958759">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-getsmartbono-competitor-price-table-21358356"></a>
 <a href="https://x.com/getsmartbono/status/2135835658258178535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135835642944749569/pu/img/LbinvMZkGshgI9JJ.jpg" width="240" alt="1 分 53 秒查好竞品价格，做成表格和图表"></a><br>
@@ -501,8 +541,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/getsmartbono">@getsmartbono</a>
 <br><a href="https://x.com/getsmartbono/status/2135835658258178535">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-venkatchm-organizing-chrome-tabs-21360031"></a>
 <a href="https://x.com/venkatchm/status/2136003148125028468"><img src="https://pbs.twimg.com/amplify_video_thumb/2136002833774440448/img/twZAcuaIUkB6PJmG.jpg" width="240" alt="把 Chrome 标签页整理成分组"></a><br>
@@ -512,6 +550,17 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/venkatchm">@venkatchm</a>
 <br><a href="https://x.com/venkatchm/status/2136003148125028468">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="x-RyoT_Lab-file-inventory-mac-21364944"></a>
+<a href="https://x.com/RyoT_Lab/status/2136494459378630962"><img src="https://pbs.twimg.com/amplify_video_thumb/2136494428751855616/img/jpNM-l2I3A3_UL05.jpg" width="240" alt="几分钟盘点 474 个文件、复制 177 个（日语）"></a><br>
+<b><a href="https://x.com/RyoT_Lab/status/2136494459378630962">几分钟盘点 474 个文件、复制 177 个（日语）</a></b><br>
+两项任务都只花了几分钟。由于权限很大，作者不会用它处理密码、发帖和付款。<br>
+<sub>Both jobs took a few minutes. Because its access is broad, the author will not use it for passwords, posting or payments.</sub><br>
+<a href="https://x.com/RyoT_Lab">@RyoT_Lab</a>
+<br><a href="https://x.com/RyoT_Lab/status/2136494459378630962">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jon_langlois4-tesla-2050-valuation-21363111"></a>
 <p><em>无静帧预览</em></p>
@@ -529,6 +578,15 @@ Skydive 从作者的邮件和云盘里找出过往行程，包括日期和中转
 <sub>Skydive searched the author's email and Drive for past trips, including dates and transit points. The author estimates the form would have taken five times longer by hand.</sub><br>
 <a href="https://x.com/milafajita">@milafajita</a>
 <br><a href="https://x.com/milafajita/status/2136571320213414160">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-kurtyaz1-meta-pixel-gtm-21368775"></a>
+<a href="https://x.com/kurtyaz1/status/2136877569915961682"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136877517520658432/pu/img/LJdGgYEWTCckwTe-.jpg" width="240" alt="配置 Meta 像素和 Google Tag Manager"></a><br>
+<b><a href="https://x.com/kurtyaz1/status/2136877569915961682">配置 Meta 像素和 Google Tag Manager</a></b><br>
+Skydive 操作浏览器完成跟踪代码设置，并与作者的 Grok Bot 配合，作者在旁监督。<br>
+<sub>Skydive drives the browser through the tracking setup alongside the author's Grok Bot, while the author supervises.</sub><br>
+<a href="https://x.com/kurtyaz1">@kurtyaz1</a>
+<br><a href="https://x.com/kurtyaz1/status/2136877569915961682">原帖</a> · 2026-12-26
 </td>
 </tr>
 </table>

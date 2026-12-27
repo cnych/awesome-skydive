@@ -4,7 +4,7 @@
 
 Video editing, camera capture, and audio work.
 
-54 works. This page shows 54.
+59 works. This page shows 59.
 
 <table>
 <tr>
@@ -288,6 +288,26 @@ Skydive used GPT-6.3 for research and OpenArt for generation. After 20 minutes t
 <br><a href="https://x.com/thelastgrammer/status/2136270168158584840">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="x-NiikazeMiko-atem-switcher-21364509"></a>
+<a href="https://x.com/NiikazeMiko/status/2136450988559262104"><img src="https://pbs.twimg.com/media/HaYy0MPbYAE1Rn8.jpg" width="240" alt="Switching cameras and captions in ATEM Software Control by voice (ja)"></a><br>
+<b><a href="https://x.com/NiikazeMiko/status/2136450988559262104">Switching cameras and captions in ATEM Software Control by voice (ja)</a></b><br>
+The author finds it useful during set-up, when his hands are busy with SDI cabling.<br>
+<sub>作者觉得现场布线、双手正忙着接 SDI 时，这种操作方式特别有用。</sub><br>
+<a href="https://x.com/NiikazeMiko">@NiikazeMiko</a>
+<br><a href="https://x.com/NiikazeMiko/status/2136450988559262104">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-Rudrakshsingh-davinci-graduation-edit-21365106"></a>
+<a href="https://x.com/Rudrakshsingh/status/2136510676319482157"><img src="https://pbs.twimg.com/amplify_video_thumb/2136509956539199488/img/ywTF4ZnBF3rjSSqJ.jpg" width="240" alt="Editing graduation footage in DaVinci Resolve"></a><br>
+<b><a href="https://x.com/Rudrakshsingh/status/2136510676319482157">Editing graduation footage in DaVinci Resolve</a></b><br>
+Given clips, a reference reel and a script, Skydive edits in DaVinci Resolve and even tries Magic Mask. The author points viewers to the mask edges at 0:24.<br>
+<sub>作者提供素材、参考短片和脚本，Skydive 在 DaVinci Resolve 里剪辑，还尝试了 Magic Mask。作者提醒留意 0:24 处的遮罩边缘。</sub><br>
+<a href="https://x.com/Rudrakshsingh">@Rudrakshsingh</a>
+<br><a href="https://x.com/Rudrakshsingh/status/2136510676319482157">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="Playing a virtual piano and speeding up when interrupted"></a><br>
 <b><a href="https://x.com/altryne/status/2132623118292443409">Playing a virtual piano and speeding up when interrupted</a></b><br>
@@ -296,8 +316,6 @@ In a live test, Skydive plays a virtual piano, and Peter interrupts mid-song wit
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="Reading a skeptical live comment and answering aloud via ElevenLabs"></a><br>
@@ -307,6 +325,8 @@ During a live stream, the hosts asked Skydive to read comments and answer people
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="Cutting, grading and exporting iPhone Apple Log footage in DaVinci Resolve"></a><br>
@@ -325,8 +345,6 @@ The author asked Skydive by voice only to install Aqua Voice, record the screen,
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-zhendouai-voice-astra-christmas-tree-and-edit-21350262"></a>
 <a href="https://x.com/ZhenDouAI/status/2135026243385102668"><img src="https://pbs.twimg.com/media/HaEi6FZa8AAzm6a.jpg" width="240" alt="Voicing Astra through Skydive: a Christmas tree and an edit of 18 minutes of footage (zh)"></a><br>
@@ -336,6 +354,8 @@ The author directs GPT-6.3 Astra by voice through Skydive to make a Christmas tr
 <a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
 <br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jbdamask-demo-video-three-minutes-21355247"></a>
 <a href="https://x.com/jbdamask/status/2135524744489492501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135524414171095040/img/6dec0SfhFZA3BgF9.jpg" width="240" alt="A product-style demo video made in about three minutes"></a><br>
@@ -354,8 +374,6 @@ Skydive searched for the piano notes before playing. The author can imagine it a
 <a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
 <br><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-muto404-merry-christmas-mr-lawrence-21360461"></a>
 <a href="https://x.com/muto404/status/2136046180601864486"><img src="https://pbs.twimg.com/amplify_video_thumb/2136046061537951744/img/TNZS4GT4j3Pa8D-c.jpg" width="240" alt="Playing Merry Christmas Mr. Lawrence while checking the score (zh)"></a><br>
@@ -364,6 +382,17 @@ It plays a few phrases, forgets the notes, switches windows to look at the score
 <sub>它总是忘谱，弹几句就要切屏看看谱子，再回来接着弹。</sub><br>
 <a href="https://x.com/muto404">@muto404</a>
 <br><a href="https://x.com/muto404/status/2136046180601864486">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-osushiosu-hands-free-x-post-21366193"></a>
+<a href="https://x.com/osushiosu/status/2136619328959308153"><img src="https://pbs.twimg.com/amplify_video_thumb/2136618565847683072/img/kEsRZSxeyWpe2tEq.jpg" width="240" alt="Research, recording, editing and posting without hands (ja)"></a><br>
+<b><a href="https://x.com/osushiosu/status/2136619328959308153">Research, recording, editing and posting without hands (ja)</a></b><br>
+The author asks Skydive to look up a Codex limit reset, record the process, edit the clip and publish the post on X.<br>
+<sub>作者让 Skydive 查 Codex 额度重置的消息，并完成录屏、剪辑和 X 发帖。</sub><br>
+<a href="https://x.com/osushiosu">@osushiosu</a>
+<br><a href="https://x.com/osushiosu/status/2136619328959308153">Post</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
@@ -528,5 +557,27 @@ The author handed over planning, recording, editing, voice, compositing and subt
 <a href="https://x.com/loverty">@loverty</a>
 <br><a href="https://x.com/loverty/status/2136420326498328688">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-666hideki666-logic-lofi-21367097"></a>
+<a href="https://x.com/666hideki666/status/2136709769138438485"><img src="https://pbs.twimg.com/amplify_video_thumb/2136709704038653952/img/x2VKN3qMtlpTn2tW.jpg" width="240" alt="Making a lo-fi track in Logic by talking (ja)"></a><br>
+<b><a href="https://x.com/666hideki666/status/2136709769138438485">Making a lo-fi track in Logic by talking (ja)</a></b><br>
+The author never touches the trackpad or keyboard. Told to improve the sound, Skydive opens YouTube to listen to lo-fi references.<br>
+<sub>作者没碰触控板和键盘。被要求改进音色后，Skydive 打开 YouTube 听 lo-fi 作参考。</sub><br>
+<a href="https://x.com/666hideki666">@666hideki666</a>
+<br><a href="https://x.com/666hideki666/status/2136709769138438485">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>ネットでlo-fi調べて聞いてみて音作りして</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-K28DesignLab-showreel-astra-21368889"></a>
+<a href="https://x.com/K28DesignLab/status/2136888991245017420"><img src="https://pbs.twimg.com/amplify_video_thumb/2136884826355691520/img/w4ckzxE1Z9qPCvt4.jpg" width="240" alt="Making a 2026 showreel from the author's own site"></a><br>
+<b><a href="https://x.com/K28DesignLab/status/2136888991245017420">Making a 2026 showreel from the author's own site</a></b><br>
+The author does not know Premiere or After Effects, so Skydive goes through the site and uses GPT-6.3 Astra to make the showreel.<br>
+<sub>作者不熟悉 Premiere 和 After Effects，于是让 Skydive 浏览网站，再用 GPT-6.3 Astra 做出作品集短片。</sub><br>
+<a href="https://x.com/K28DesignLab">@K28DesignLab</a>
+<br><a href="https://x.com/K28DesignLab/status/2136888991245017420">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

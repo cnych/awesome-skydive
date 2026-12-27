@@ -4,7 +4,7 @@
 
 Public prompts or voice commands.
 
-21 works. This page shows 21.
+32 works. This page shows 32.
 
 <table>
 <tr>
@@ -73,6 +73,16 @@ Seeed Studio has Skydive drive a real robotic arm through its web-based teleoper
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-Mahaximus_-grok-bot-setup-prompt-21368508"></a>
+<a href="https://x.com/Mahaximus_/status/2136850861078749542"><img src="https://pbs.twimg.com/amplify_video_thumb/2136848427874971649/img/u30JHwv10gARqJMS.jpg" width="240" alt="A setup prompt that pairs Grok Bot with Skydive"></a><br>
+<b><a href="https://x.com/Mahaximus_/status/2136850861078749542">A setup prompt that pairs Grok Bot with Skydive</a></b><br>
+A long prompt for Grok Bot that produces a daily list of one-sentence tasks to say to Skydive, with safety rules on passwords, payments, deletion and sending.<br>
+<sub>一段给 Grok Bot 的长提示词：每天生成可以直接念给 Skydive 的单句任务清单，并写明密码、付款、删除和发送的安全规则。</sub><br>
+<a href="https://x.com/Mahaximus_">@Mahaximus_</a>
+<br><a href="https://x.com/Mahaximus_/status/2136850861078749542">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>Build my Grok Bot + Skydive setup<br><br>Inspect what already exists before changing anything. Keep my current bots, routines and files. Ask only for what actually blocks the next step.<br><br>My setup<br>What I do: [your work]<br>Apps I use: [e.g. Slack, Gmail, Notion, Drive]<br>When I talk to Skydive: [e.g. weekday mornings]<br><br>1. Get Skydive ready<br>Ask me if I have Skydive. If not, look up the current official requirements and tell me in 3 short lines what I need and how to turn it on. Until I have it, write every task as click-by-click steps I can do myself.<br><br>2. Know what needs doing<br>Look at my bots, routines and connected apps once, and find everything that needs hands on my screen: apps to connect, permissions to set, settings to fix, files to move, context a bot is missing. After that, only check what changed since the last list.<br><br>3. Write my Skydive list<br>Every [weekday at 9am], send me up to [5] tasks, each written as one sentence I can say out loud to Skydive. Example: &quot;Open Grok Bot settings and connect Slack with read-only access.&quot;<br><br>4. Make every line clear<br>Each task names the exact app, the exact place and the exact result. One task per line, no jargon, nothing I have to figure out.<br><br>5. Set up new bots<br>When I want a new bot, give me the Skydive lines that gather its context: which local files, notes and exports to pull in and where to put them, so it starts with everything it needs.<br><br>6. Move work between apps<br>When a task needs info from another app, write the Skydive line that pulls it across, so I never copy and paste by hand.<br><br>7. Build and launch<br>When I want a website or app, plan it with me, build the files yourself, then give me the Skydive lines to open it, test it and publish it with the host I pick. I approve every sign-up and payment myself.<br><br>8. Check the work<br>When I say a Skydive task is done, check that it actually worked: the app is connected, the file is there, the site is live, the bot has the context. Tell me in one line.<br><br>9. Keep it safe<br>Never put passwords, payments, deleting, or sending messages on the list. New permissions start read-only. If a task needs more access, tell me why first.<br><br>10. Keep it light<br>Skip the list on days with nothing to do. Never repeat a task that's already done.<br><br>Start: look at my setup now and send me today's first Skydive list.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="https://pbs.twimg.com/media/HZkgqaZWoAA09QE.jpg" width="240" alt="Custom instructions so Skydive talks back to a blind user via Live Speech"></a><br>
 <b><a href="https://x.com/laska2005/status/2132772063903440946">Custom instructions so Skydive talks back to a blind user via Live Speech</a></b><br>
@@ -92,6 +102,8 @@ The author says Skydive kept opening WeChat during tasks and got it force-closed
 <br><a href="https://x.com/dashiAIxz/status/2135573611121647733">Post</a> · 2026-12-23
 <details><summary>Prompt</summary><p>不要操控电脑版微信，否则会有封号风险。在 iPhone 镜像中操纵微信是可以的。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-libukai-workbuddy-model-comparison-21360600"></a>
 <a href="https://x.com/libukai/status/2136060032181813356"><img src="https://pbs.twimg.com/amplify_video_thumb/2136059040354697216/img/iW-tR9x3jtk6JU_t.jpg" width="240" alt="Running a set of Chinese models through the same SVG test (zh)"></a><br>
@@ -102,8 +114,16 @@ Skydive opened a new WorkBuddy task per model with the same prompt. The author l
 <br><a href="https://x.com/libukai/status/2136060032181813356">Post</a> · 2026-12-24
 <details><summary>Prompt</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-deepseek_lucky-clear-annotations-21367782"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/deepseek_lucky/status/2136778257152283110">Clearing on-screen pointers and notes, and quitting properly (zh)</a></b><br>
+How to remove drawings by voice or one at a time, move the panel, and tell Minimize, Stop and Quit apart.<br>
+<sub>讲解如何用一句话或逐个清除标注、移动面板，以及区分最小化、Stop 和 Quit。</sub><br>
+<a href="https://x.com/deepseek_lucky">@deepseek_lucky</a>
+<br><a href="https://x.com/deepseek_lucky/status/2136778257152283110">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>把屏幕上的指针、标注和便签都清掉。</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-interactive-tutor-prompt-zh-21335740"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +133,18 @@ Chinese prompt and case study using Skydive as a live Premiere Pro coach that po
 <a href="https://x.com/Stanleysobest">@Stanleysobest</a>
 <br><a href="https://x.com/Stanleysobest/status/2133574056045904267">Post</a> · 2026-12-17
 <details><summary>Prompt</summary><p>现在你是我雇来的私人剪辑师。我今天就要剪出一条 1 分钟的卡点视频。你别光讲理论，直接指给我看下一步该点哪个按钮。每一步都由我亲手来点，点的时候顺便告诉我为什么要这么操作；我点错了，你立马喊停纠正我。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-MLandergan-tello-drone-goose-21366076"></a>
+<a href="https://x.com/MLandergan/status/2136607617116262645"><img src="https://pbs.twimg.com/amplify_video_thumb/2136607558572146688/img/6Ax1C7kHkhVJ95La.jpg" width="240" alt="Flying a Tello drone to find and photograph a toy goose"></a><br>
+<b><a href="https://x.com/MLandergan/status/2136607617116262645">Flying a Tello drone to find and photograph a toy goose</a></b><br>
+The author exposed the drone's controls through a localhost page. Skydive took off, found the target, took the photo and flew back to land, shown at 1× speed.<br>
+<sub>作者把无人机控制做成本地网页。Skydive 起飞、找到目标、拍照再飞回降落，视频为 1 倍速。</sub><br>
+<a href="https://x.com/MLandergan">@MLandergan</a>
+<br><a href="https://x.com/MLandergan/status/2136607617116262645">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>find the silly goose, get close, and take a photo</p></details>
 </td>
 <td width="33%" valign="top">
 <a id="x-mipskr45-ms-paint-portrait-21363602"></a>
@@ -125,6 +157,28 @@ The author shares the full Japanese prompt: use Paint only, no image generation,
 <details><summary>Prompt</summary><p>現在Windowsのフォトで開いている人物写真を参考に、<br>Windowsのペイントで白黒の似顔絵を描いてください。<br><br>【作業環境】<br>・画面左側に元写真、右側にペイントを並べる<br>・新規キャンバスを使用する<br>・作業中は元写真を随時確認する<br><br>【描画スタイル】<br>・白い背景に黒い線のみの線画<br>・漫画家が描くようなシンプルな似顔絵<br>・バストアップ<br>・着色、塗りつぶし、陰影、背景描写は不要<br>・少ない線で本人の特徴を表現する<br><br>【特に重視するポイント】<br>・顔の輪郭と縦横の比率<br>・髪型と前髪の形状<br>・目の形、大きさ、角度、間隔<br>・眉毛、鼻、口の位置関係<br>・写真と同じ表情<br>・本人らしさを感じられる特徴<br><br>【描画方法】<br>・鉛筆、ブラシ、曲線ツールを中心に使用する<br>・機械的な図形の組み合わせに頼りすぎず、<br>  自然で滑らかな曲線を使用する<br>・画像生成AIの使用禁止<br>・プログラムやスクリプトの使用禁止<br>・元写真のコピー、貼り付け、トレースは禁止<br>・ペイントのGUI操作のみで描く<br><br>完成後、元写真と見比べて一度修正してください。<br><br>最後に元写真と似顔絵を左右に並べた状態で<br>スクリーンショットを撮影し、現在開いている<br>ChatGPTのこの会話に貼り付けて送信してください。</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-deepseek_lucky-custom-instructions-template-21368334"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/deepseek_lucky/status/2136833410752532817">A five-line template for Skydive's custom instructions (zh)</a></b><br>
+Standing rules for default apps, forbidden actions, reporting, uncertainty and format. The author notes they are preferences, not hard permission locks.<br>
+<sub>五行长期规则：默认应用、禁区、汇报方式、拿不准时怎么办、语言格式。作者提醒这只是偏好，不是硬性权限锁。</sub><br>
+<a href="https://x.com/deepseek_lucky">@deepseek_lucky</a>
+<br><a href="https://x.com/deepseek_lucky/status/2136833410752532817">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>邮件用 Apple Mail，浏览器用 Chrome，表格用 Excel，不要自己换。<br>不要发送、发布、购买、删除或覆盖任何东西；需要时停下来等我确认。<br>动手前先用一句话说你要改什么；改完停下，列出改了哪些文件或窗口。<br>找不到控件、看到两个同名文件、或要输入密码和验证码时，立刻停下问我，不要猜。<br>回复用简体中文；日期写 YYYY-MM-DD；文件名不要改大小写。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-deepseek_lucky-five-copy-ready-commands-21368106"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/deepseek_lucky/status/2136810658855264504">Five copy-ready Skydive commands with clear limits (zh)</a></b><br>
+Commands for moving a meeting, drafting an email, sorting downloads, changing a chart and learning software. Each says what to leave alone and when to stop.<br>
+<sub>涵盖改会议、写邮件草稿、整理下载文件夹、改图表和学软件，每条都写清什么不能动、何时停下。</sub><br>
+<a href="https://x.com/deepseek_lucky">@deepseek_lucky</a>
+<br><a href="https://x.com/deepseek_lucky/status/2136810658855264504">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>打开日历，把周三的项目会挪到周四 15:00。时间冲突就停下告诉我；没我确认，不要给参会人发更新。<br>找到某人关于某主题的最后一封邮件，写一封简短回复，说明我的决定。只留草稿，不要发送。<br>新建发票、截图、合同三个文件夹，把对应文件移进去。不要删除任何文件；拿不准的列出来问我。<br>把当前图表改成柱状图，图例放右边。数值、单位和标题都别动，改完停下来给我看。<br>指出图层蒙版在哪里，圈出来并一步步讲，不要替我点。我说继续，你再讲下一步。</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
 <a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
 <b><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Instructions for on-screen progress, click markers and background tasks</a></b><br>
@@ -134,8 +188,6 @@ The Japanese author lists instructions that worked well: show the request as on-
 <br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hyperkey-shortcuts-in-custom-instructions"></a>
 <a href="https://x.com/nathanclark/status/2132602675497976275"><img src="https://pbs.twimg.com/media/HZiGwiBaIAAPpeu.jpg" width="240" alt="Hyper key app shortcuts stored in Skydive custom instructions"></a><br>
@@ -146,6 +198,8 @@ The author had Skydive add their Hyper key shortcuts to its custom instructions,
 <br><a href="https://x.com/nathanclark/status/2132602675497976275">Post</a> · 2026-12-14
 <details><summary>Prompt</summary><p>Custom instructions shown by @nathanclark in the post screenshot (original English):<br>never open messages or photos apps. never mess with my photos library.<br><br>Raycast Hyper key shortcuts (Hyper = Control+Option+Command+Shift): 1 = 1Password; C = ChatGPT; D = Dia; F = Fantastical; G = Ghostty; B = Grok Bot; N = Notion; S = Slack; 3 = T3 Code (Nightly); T = Things; A = AI Chat; O = Open OmniViewer; E = Quit OmniViewer. Use these where appropriate.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ikkou-festive-easter-egg-21357787"></a>
 <a href="https://x.com/ikkou/status/2135778788189552702"><img src="https://pbs.twimg.com/amplify_video_thumb/2135777265749573632/img/d-CLHs18xBKdwoLh.jpg" width="240" alt="Type /festive for Christmas lights around the Skydive input field (ja)"></a><br>
@@ -165,6 +219,16 @@ The maker of the browser game Liu Guan Zhang vs the Yellow Turbans describes com
 <a href="https://x.com/goodvbcode">@goodvbcode</a>
 <br><a href="https://x.com/goodvbcode/status/2136469523054379211">Post</a> · 2026-12-25
 <details><summary>Prompt</summary><p>只操作当前游戏窗口。每次只执行我刚说的军令，做完等我。看不清就停下问我。不要切窗口，也不要自己开下一局。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-fredxbuild-benson-canva-rocket-21369787"></a>
+<a href="https://x.com/fredxbuild/status/2136978721852563482"><img src="https://pbs.twimg.com/amplify_video_thumb/2136977171843256320/img/C5mwKqnIpAT0vZNS.jpg" width="240" alt="Skydive vs Benson: drawing a rocket in Canva"></a><br>
+<b><a href="https://x.com/fredxbuild/status/2136978721852563482">Skydive vs Benson: drawing a rocket in Canva</a></b><br>
+In an uncut side-by-side, Skydive reported a bad connection while Benson started straight away. This is a single run.<br>
+<sub>同一条指令、未剪辑的对比：Skydive 提示连接不佳，Benson 则立刻开始。仅为一次测试。</sub><br>
+<a href="https://x.com/fredxbuild">@fredxbuild</a>
+<br><a href="https://x.com/fredxbuild/status/2136978721852563482">Post</a> · 2026-12-27
+<details><summary>Prompt</summary><p>open up canva and draw an accruate rocket ship I want it detailed</p></details>
 </td>
 </tr>
 <tr>
@@ -229,5 +293,60 @@ With two logos open in Photoshop, the author asks in Darija to hide the one at t
 <br><a href="https://x.com/saadlamaizi/status/2135480879556243509">Post</a> · 2026-12-22
 <details><summary>Prompt</summary><p>اللي فوق على ليمن، خبيه ورجّعو</p></details>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tutorial-zigmaneural-skydive"></a>
+<a href="https://www.zigmaneural.com/guides/how-to-use-chatgpt-skydive-to-control-your-computer"><img src="https://www.zigmaneural.com/content-images/guides/how-to-use-chatgpt-skydive-to-control-your-computer.jpg" width="240" alt="ZigmaNeural: a 20-minute beginner guide with prompts"></a><br>
+<b><a href="https://www.zigmaneural.com/guides/how-to-use-chatgpt-skydive-to-control-your-computer">ZigmaNeural: a 20-minute beginner guide with prompts</a></b><br>
+Five steps for Mac and Windows: turn it on, learn to stop it, set rules and speed, try a read-only task, then hand over real chores. Includes a troubleshooting table.<br>
+<sub>面向 Mac 和 Windows 的五个步骤：开启、学会停止、设置规则和速度、先做只读任务，再交给它真正的活。附故障排查表。</sub><br>
+<a href="https://www.zigmaneural.com">@ZigmaNeural Team</a>
+<br><a href="https://www.zigmaneural.com/guides/how-to-use-chatgpt-skydive-to-control-your-computer">Post</a> · 2026-12-24
+<details><summary>Prompt</summary><p>Tell me the five largest files in my Downloads folder. Do not move or delete anything.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-Huaibro-agentmobile-iphone-21366048"></a>
+<a href="https://x.com/Huaibro/status/2136604865690505658"><img src="https://pbs.twimg.com/amplify_video_thumb/2136604659813122048/img/ohYYwncPCLQsfcIr.jpg" width="240" alt="AgentMobile: Skydive controls a real iPhone from a Mac (zh)"></a><br>
+<b><a href="https://x.com/Huaibro/status/2136604865690505658">AgentMobile: Skydive controls a real iPhone from a Mac (zh)</a></b><br>
+The author speaks one sentence to the Mac, and Skydive adds a to-do in Notes on a physical iPhone. The post says iOS 18+ and Android 8+ are supported. The project site says it con…<br>
+<sub>作者对 Mac 说一句话，Skydive 就在真机 iPhone 的备忘录里新增待办。帖子称支持 iOS 18+ 和 Android 8+。项目网站写明它连接的是 ChatGPT 的未公开接口，可能随时失效，也可能不符合 OpenAI 服务条款，账号风险自负。</sub><br>
+<a href="https://x.com/Huaibro">@Huaibro</a>
+<br><a href="https://x.com/Huaibro/status/2136604865690505658">Post</a> · <a href="https://agentmobile.run/">Demo</a> · 2026-12-25
+<details><summary>Prompt</summary><p>打开备忘录，新增一条待办，提醒我下班回家路上顺路去加油</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-666hideki666-logic-lofi-21367097"></a>
+<a href="https://x.com/666hideki666/status/2136709769138438485"><img src="https://pbs.twimg.com/amplify_video_thumb/2136709704038653952/img/x2VKN3qMtlpTn2tW.jpg" width="240" alt="Making a lo-fi track in Logic by talking (ja)"></a><br>
+<b><a href="https://x.com/666hideki666/status/2136709769138438485">Making a lo-fi track in Logic by talking (ja)</a></b><br>
+The author never touches the trackpad or keyboard. Told to improve the sound, Skydive opens YouTube to listen to lo-fi references.<br>
+<sub>作者没碰触控板和键盘。被要求改进音色后，Skydive 打开 YouTube 听 lo-fi 作参考。</sub><br>
+<a href="https://x.com/666hideki666">@666hideki666</a>
+<br><a href="https://x.com/666hideki666/status/2136709769138438485">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>ネットでlo-fi調べて聞いてみて音作りして</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-biaobiao9870-ppt-install-guide-21368179"></a>
+<a href="https://x.com/biaobiao9870/status/2136817910505247121"><img src="https://pbs.twimg.com/media/HaeAiiPaEAAfTrX.jpg" width="240" alt="Installing Skydive and editing a slide chart by voice (zh)"></a><br>
+<b><a href="https://x.com/biaobiao9870/status/2136817910505247121">Installing Skydive and editing a slide chart by voice (zh)</a></b><br>
+Covers system and plan requirements, permissions and shortcuts on Mac and Windows, then examples for slides, spreadsheets, covers and calendars.<br>
+<sub>讲解 Mac 和 Windows 的系统与套餐要求、权限和快捷键，再举例说明改 PPT、整理表格、做封面和排日程。</sub><br>
+<a href="https://x.com/biaobiao9870">@biaobiao9870</a>
+<br><a href="https://x.com/biaobiao9870/status/2136817910505247121">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>换成横向条形图，播放量最高的那条用橙色。上面的万峰林照片别动。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-deepseek_lucky-clean-screen-first-21367085"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/deepseek_lucky/status/2136708527217369352">Clean your screen before starting Skydive (zh)</a></b><br>
+Close sensitive windows, keep only task files open, grant permissions separately, begin with a read-only test and confirm sends and deletions yourself.<br>
+<sub>先关敏感窗口、只留任务文件、权限分开给、从只读测试开始，发送和删除由自己确认。</sub><br>
+<a href="https://x.com/deepseek_lucky">@deepseek_lucky</a>
+<br><a href="https://x.com/deepseek_lucky/status/2136708527217369352">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>打开这个项目文件夹，只告诉我你看到了什么，不要修改</p></details>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

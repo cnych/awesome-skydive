@@ -4,7 +4,7 @@
 
 生活与日常事务。
 
-共 36 条。本页 36 条。
+共 42 条。本页 42 条。
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ OpenAI 的 Annie Ma 跟着屏幕上的教程，在 Skydive 帮助下折纸鹤。
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-ChrisGPT-tts-from-another-room-21369299"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/ChrisGPT/status/2136929909893181915">在另一个房间让 Skydive 把步骤念出来</a></b><br>
+作者在另一台电脑上连接 Codex 对话时忘了步骤，便让 Skydive 打开文字转语音，它随即念了出来。<br>
+<sub>The author forgot the steps while linking Codex chats on another PC, so he asked Skydive to open text-to-speech, and it began reading them out.</sub><br>
+<a href="https://x.com/ChrisGPT">@ChrisGPT</a>
+<br><a href="https://x.com/ChrisGPT/status/2136929909893181915">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-choose-a-rallyfm-sound-effect-for-a-mini-golf-shot-ff0de7f6"></a>
 <a href="https://x.com/TheMoustafa_/status/2132682993068016069"><img src="https://pbs.twimg.com/amplify_video_thumb/2132682288282357760/img/YTwfNb6nS8TAw5jA.jpg" width="240" alt="两分钟合集：弹钢琴、解说高尔夫、画素描和浏览 DoorDash"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2132682993068016069">两分钟合集：弹钢琴、解说高尔夫、画素描和浏览 DoorDash</a></b><br>
@@ -84,6 +93,8 @@ OpenAI 的 Moustafa Elhadary 展示 Skydive 在两分钟内弹钢琴、解说迷
 <a href="https://x.com/xingpt">@xingpt</a>
 <br><a href="https://x.com/xingpt/status/2133088173723173025">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-navigate-an-opera-house-seating-plan-fb7bc6a1"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ OpenAI 的 Moustafa Elhadary 展示 Skydive 在两分钟内弹钢琴、解说迷
 <a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a>
 <br><a href="https://x.com/FlorianGallwitz/status/2132606146938913227">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-compare-same-day-charger-options-while-cooking-ee7a2ab6"></a>
 <a href="https://x.com/viticci/status/2132796529081811197"><img src="https://pbs.twimg.com/media/HZk26ajXwAA5XfZ.jpg" width="240" alt="做饭时用语音挑选能当天送达的 USB-C 充电器"></a><br>
@@ -104,6 +113,17 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2132796529081811197">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="x-i3zcom-mobile-dive-arabic-21369277"></a>
+<a href="https://x.com/i3zcom/status/2136927750707671294"><img src="https://pbs.twimg.com/amplify_video_thumb/2136927708563095553/img/T9w66KI0lYUx-VUZ.jpg" width="240" alt="用阿拉伯语语音在 iPhone 上试用 Mobile Dive"></a><br>
+<b><a href="https://x.com/i3zcom/status/2136927750707671294">用阿拉伯语语音在 iPhone 上试用 Mobile Dive</a></b><br>
+作者用语音让它打开应用、点按、输入和发送。他提醒：需要 iOS 27 和 ChatGPT 套餐，通话期间整个屏幕都会被看到。<br>
+<sub>The author has it open apps, tap, type and send by voice. He notes it needs iOS 27 and a ChatGPT plan, and that the whole screen is visible during the call.</sub><br>
+<a href="https://x.com/i3zcom">@i3zcom</a>
+<br><a href="https://x.com/i3zcom/status/2136927750707671294">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-measure-the-great-wall-in-chicken-nuggets-bb0e8538"></a>
 <a href="https://x.com/gabrielchua/status/2132633890502447170"><img src="https://pbs.twimg.com/amplify_video_thumb/2132632750243098624/img/duRvgV6WsheQdPaC.jpg" width="240" alt="维基竞速，最后用鸡块量出长城长度"></a><br>
@@ -122,8 +142,6 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <a href="https://x.com/shupeiman">@shupeiman</a>
 <br><a href="https://x.com/shupeiman/status/2133039648956154236">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-recognize-and-play-a-song-from-a-child-s-singing-96053415"></a>
 <a href="https://x.com/labelmake/status/2132978616900411566"><img src="https://pbs.twimg.com/amplify_video_thumb/2132976622097817601/img/IciBAGyzE7QYtNZd.jpg" width="240" alt="从五岁孩子的歌声中识别歌曲并播放"></a><br>
@@ -132,6 +150,17 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 <sub>A parent says their five-year-old used Skydive, which recognized the song the child sang and played it. The parent also mentions writing a custom instruction against purchases, th…</sub><br>
 <a href="https://x.com/labelmake">@labelmake</a>
 <br><a href="https://x.com/labelmake/status/2132978616900411566">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-cryptoleon-hyperliquid-trade-21364552"></a>
+<a href="https://x.com/cryptoleon/status/2136455218204418079"><img src="https://pbs.twimg.com/amplify_video_thumb/2136454736291205120/img/ng_vMabwhkbC4TmD.jpg" width="240" alt="让 Skydive 在 Hyperliquid 上下一笔交易"></a><br>
+<b><a href="https://x.com/cryptoleon/status/2136455218204418079">让 Skydive 在 Hyperliquid 上下一笔交易</a></b><br>
+作者录下实验过程：把自己在 Hyperliquid 交易所的下一笔交易交给 Skydive。仅为实验，不构成投资建议。<br>
+<sub>A recorded experiment in which the author hands his next trade on the Hyperliquid exchange to Skydive. An experiment, not investment advice.</sub><br>
+<a href="https://x.com/cryptoleon">@cryptoleon</a>
+<br><a href="https://x.com/cryptoleon/status/2136455218204418079">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-searching-rakuten-travel-for-a-hokkaido-hotel-with-a-budget-407a254e"></a>
@@ -212,6 +241,15 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-AlaaSaleem2002-files-pinterest-arabic-21367566"></a>
+<a href="https://x.com/AlaaSaleem2002/status/2136756629789868181"><img src="https://pbs.twimg.com/amplify_video_thumb/2136755013791707137/img/rfkia5IwAtvBlSC_.jpg" width="240" alt="整理文件，并在 Pinterest 找餐厅品牌设计（阿拉伯语）"></a><br>
+<b><a href="https://x.com/AlaaSaleem2002/status/2136756629789868181">整理文件，并在 Pinterest 找餐厅品牌设计（阿拉伯语）</a></b><br>
+阿拉伯语视频，演示两件事：整理作者的文件，以及在 Pinterest 上搜索餐厅的视觉识别设计。<br>
+<sub>An Arabic-language video of two jobs: organising the author's files and searching Pinterest for restaurant visual identities.</sub><br>
+<a href="https://x.com/AlaaSaleem2002">@AlaaSaleem2002</a>
+<br><a href="https://x.com/AlaaSaleem2002/status/2136756629789868181">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-QubitO1-conversation-with-claude-21357863"></a>
 <a href="https://x.com/QubitO1/status/2135786332417126517"><img src="https://pbs.twimg.com/amplify_video_thumb/2135785582731431937/img/-VpNI4Pew8xEvqmZ.jpg" width="240" alt="Skydive 和 Claude 聊了起来"></a><br>
 <b><a href="https://x.com/QubitO1/status/2135786332417126517">Skydive 和 Claude 聊了起来</a></b><br>
@@ -229,6 +267,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623111292145728">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kannada-voice-commands-understood-by-skydive-in-a-live-demo-d9f8e1e8"></a>
 <a href="https://x.com/VinodAchar985/status/2133186609940168776"><img src="https://pbs.twimg.com/amplify_video_thumb/2133186555208679424/img/dZ4kFX2b0zkTARFn.jpg" width="240" alt="现场演示中 Skydive 听懂卡纳达语指令"></a><br>
@@ -238,8 +278,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/VinodAchar985">@VinodAchar985</a>
 <br><a href="https://x.com/VinodAchar985/status/2133186609940168776">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-corbinHfanning-computer-through-computer-21361922"></a>
 <a href="https://x.com/corbinHfanning/status/2136192216552882476"><img src="https://pbs.twimg.com/amplify_video_thumb/2136192118569795584/img/-1ybvKZe2lUIlS7t.jpg" width="240" alt="从一台电脑登录另一台游戏电脑"></a><br>
@@ -258,6 +296,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/yuzunose">@yuzunose</a>
 <br><a href="https://x.com/yuzunose/status/2132805228193796438">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-freddxcode-good-morning-jarvis-scene-21357627"></a>
 <a href="https://x.com/freddxcode/status/2135762766967513193"><img src="https://pbs.twimg.com/amplify_video_thumb/2135760957649362944/img/pIiCawKMCfbwoCnB.jpg" width="240" alt="说声早上好，重现《钢铁侠》里贾维斯的唤醒场景"></a><br>
@@ -267,8 +307,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/freddxcode">@freddxcode</a>
 <br><a href="https://x.com/freddxcode/status/2135762766967513193">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lovish888-europe-trip-planning-21362196"></a>
 <a href="https://x.com/lovish888/status/2136219695187718438"><img src="https://pbs.twimg.com/amplify_video_thumb/2136219634005344256/img/80hLk86QImtImTii.jpg" width="240" alt="在欧洲旅行地图上标注去过的国家"></a><br>
@@ -287,6 +325,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/TyoshiXSI">@TyoshiXSI</a>
 <br><a href="https://x.com/TyoshiXSI/status/2136270910583607798">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
 <a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况"></a><br>
@@ -297,8 +337,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
 <a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="换手机后，只把 Galaxy Fold 的照片搬进 Apple 照片"></a><br>
@@ -317,6 +355,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/ai_life70">@ai_life70</a>
 <br><a href="https://x.com/ai_life70/status/2135874538873172213">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-bao1573-iphone-price-comparison-order-21357473"></a>
 <a href="https://x.com/bao1573/status/2135747346290139461"><img src="https://pbs.twimg.com/amplify_video_thumb/2135747003258908672/img/iCrxc2kflydpzNQc.jpg" width="240" alt="在 iPhone 上比较美团和淘宝的汉堡价格并下单"></a><br>
@@ -326,8 +366,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/bao1573">@bao1573</a>
 <br><a href="https://x.com/bao1573/status/2135747346290139461">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jorgedreyes-camera-to-amazon-search-21358126"></a>
 <a href="https://x.com/Jorgedreyes/status/2135812690555891785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135488680575860736/img/xMJdhBivLzEPz3uU.jpg" width="240" alt="把硬盘举到摄像头前，让 Skydive 去亚马逊找同款"></a><br>
@@ -346,6 +384,8 @@ Skydive 从购买记录中找到同款商品，并填好了度数。<br>
 <a href="https://x.com/renkon40">@renkon40</a>
 <br><a href="https://x.com/renkon40/status/2135714662704652698">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-trssttn-google-maps-lists-by-cuisine-21358038"></a>
 <a href="https://x.com/trssttn/status/2135803843841519727"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802322529755137/img/aIQs3T6ywN0K6Gun.jpg" width="240" alt="把 Google 地图收藏按菜系分类成清单"></a><br>
@@ -354,6 +394,24 @@ Skydive 花了约一小时逐个处理地点，补建缺少的清单，并为每
 <sub>Skydive went place by place for about an hour, created missing lists and picked an emoji for each.</sub><br>
 <a href="https://x.com/trssttn">@trssttn</a>
 <br><a href="https://x.com/trssttn/status/2135803843841519727">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-wuan2026-clean-c-drive-21364786"></a>
+<a href="https://x.com/wuan2026/status/2136478624803160187"><img src="https://pbs.twimg.com/amplify_video_thumb/2136478144827953152/img/mrGXvrsEvfjmmE3-.jpg" width="240" alt="用免费体验时间清理 C 盘"></a><br>
+<b><a href="https://x.com/wuan2026/status/2136478624803160187">用免费体验时间清理 C 盘</a></b><br>
+作者拿到一小时体验后，看着 Skydive 帮忙清理 Windows 的 C 盘。<br>
+<sub>The author spends the one-hour trial watching Skydive clean up a Windows C drive.</sub><br>
+<a href="https://x.com/wuan2026">@wuan2026</a>
+<br><a href="https://x.com/wuan2026/status/2136478624803160187">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-JiasenL-matter-thread-network-21366814"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/JiasenL/status/2136681411604058297">修好 Matter over Thread 智能家居网络</a></b><br>
+作者在假日免费活动期间试用，Skydive 直接解决了网络问题，而不是丢来一堆网页。<br>
+<sub>During the holiday promo, Skydive sorted out the author's network issue directly instead of returning a list of pages to read.</sub><br>
+<a href="https://x.com/JiasenL">@JiasenL</a>
+<br><a href="https://x.com/JiasenL/status/2136681411604058297">原帖</a> · 2026-12-26
 </td>
 </tr>
 </table>

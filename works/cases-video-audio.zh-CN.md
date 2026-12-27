@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 54 条。本页 54 条。
+共 59 条。本页 59 条。
 
 <table>
 <tr>
@@ -288,6 +288,26 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <br><a href="https://x.com/thelastgrammer/status/2136270168158584840">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="x-NiikazeMiko-atem-switcher-21364509"></a>
+<a href="https://x.com/NiikazeMiko/status/2136450988559262104"><img src="https://pbs.twimg.com/media/HaYy0MPbYAE1Rn8.jpg" width="240" alt="用语音在 ATEM 控制软件里切机位、上字幕（日语）"></a><br>
+<b><a href="https://x.com/NiikazeMiko/status/2136450988559262104">用语音在 ATEM 控制软件里切机位、上字幕（日语）</a></b><br>
+作者觉得现场布线、双手正忙着接 SDI 时，这种操作方式特别有用。<br>
+<sub>The author finds it useful during set-up, when his hands are busy with SDI cabling.</sub><br>
+<a href="https://x.com/NiikazeMiko">@NiikazeMiko</a>
+<br><a href="https://x.com/NiikazeMiko/status/2136450988559262104">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-Rudrakshsingh-davinci-graduation-edit-21365106"></a>
+<a href="https://x.com/Rudrakshsingh/status/2136510676319482157"><img src="https://pbs.twimg.com/amplify_video_thumb/2136509956539199488/img/ywTF4ZnBF3rjSSqJ.jpg" width="240" alt="在 DaVinci Resolve 里剪辑毕业视频"></a><br>
+<b><a href="https://x.com/Rudrakshsingh/status/2136510676319482157">在 DaVinci Resolve 里剪辑毕业视频</a></b><br>
+作者提供素材、参考短片和脚本，Skydive 在 DaVinci Resolve 里剪辑，还尝试了 Magic Mask。作者提醒留意 0:24 处的遮罩边缘。<br>
+<sub>Given clips, a reference reel and a script, Skydive edits in DaVinci Resolve and even tries Magic Mask. The author points viewers to the mask edges at 0:24.</sub><br>
+<a href="https://x.com/Rudrakshsingh">@Rudrakshsingh</a>
+<br><a href="https://x.com/Rudrakshsingh/status/2136510676319482157">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-change-tempo-mid-song-e71b5a14"></a>
 <a href="https://x.com/altryne/status/2132623118292443409"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622028419330048/pu/img/7gNhGAELW_zlEJe2.jpg" width="240" alt="弹虚拟钢琴，被打断后加快速度"></a><br>
 <b><a href="https://x.com/altryne/status/2132623118292443409">弹虚拟钢琴，被打断后加快速度</a></b><br>
@@ -296,8 +316,6 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623118292443409">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-read-a-skeptical-live-comment-and-answer-aloud-3132512d"></a>
 <a href="https://x.com/altryne/status/2132623132573958642"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622046631010304/pu/img/Pf0nkSfnrWccR66H.jpg" width="240" alt="读到质疑的直播评论，并通过 ElevenLabs 语音回答"></a><br>
@@ -307,6 +325,8 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623132573958642">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-make-a-travel-montage-from-iphone-log-footage-110ac310"></a>
 <a href="https://x.com/toecheese/status/2132756397737853277"><img src="https://pbs.twimg.com/amplify_video_thumb/2132756206309793792/img/HyOH6QYVxrW_iI5a.jpg" width="240" alt="在 DaVinci Resolve 中剪辑、调色并导出 iPhone Apple Log 素材"></a><br>
@@ -325,8 +345,6 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/88_habit">@88_habit</a>
 <br><a href="https://x.com/88_habit/status/2133336654140277204">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-zhendouai-voice-astra-christmas-tree-and-edit-21350262"></a>
 <a href="https://x.com/ZhenDouAI/status/2135026243385102668"><img src="https://pbs.twimg.com/media/HaEi6FZa8AAzm6a.jpg" width="240" alt="用 Skydive 语音指挥 Astra：做圣诞树，再剪近 18 分钟实拍素材"></a><br>
@@ -336,6 +354,8 @@ Skydive 用 GPT-6.3 做调研，用 OpenArt 生成素材。20 分钟后，作者
 <a href="https://x.com/ZhenDouAI">@ZhenDouAI</a>
 <br><a href="https://x.com/ZhenDouAI/status/2135026243385102668">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jbdamask-demo-video-three-minutes-21355247"></a>
 <a href="https://x.com/jbdamask/status/2135524744489492501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135524414171095040/img/6dec0SfhFZA3BgF9.jpg" width="240" alt="约三分钟做出一条演示视频"></a><br>
@@ -354,8 +374,6 @@ Skydive 先搜索钢琴音符，再开始弹奏。作者觉得它将来也许能
 <a href="https://x.com/Sudhanshu_gtm">@Sudhanshu_gtm</a>
 <br><a href="https://x.com/Sudhanshu_gtm/status/2135923639476432941">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-muto404-merry-christmas-mr-lawrence-21360461"></a>
 <a href="https://x.com/muto404/status/2136046180601864486"><img src="https://pbs.twimg.com/amplify_video_thumb/2136046061537951744/img/TNZS4GT4j3Pa8D-c.jpg" width="240" alt="弹《圣诞快乐，劳伦斯先生》，边弹边切屏看谱"></a><br>
@@ -364,6 +382,17 @@ Skydive 先搜索钢琴音符，再开始弹奏。作者觉得它将来也许能
 <sub>It plays a few phrases, forgets the notes, switches windows to look at the score and carries on.</sub><br>
 <a href="https://x.com/muto404">@muto404</a>
 <br><a href="https://x.com/muto404/status/2136046180601864486">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-osushiosu-hands-free-x-post-21366193"></a>
+<a href="https://x.com/osushiosu/status/2136619328959308153"><img src="https://pbs.twimg.com/amplify_video_thumb/2136618565847683072/img/kEsRZSxeyWpe2tEq.jpg" width="240" alt="查资料、录屏、剪辑、发帖全程不动手（日语）"></a><br>
+<b><a href="https://x.com/osushiosu/status/2136619328959308153">查资料、录屏、剪辑、发帖全程不动手（日语）</a></b><br>
+作者让 Skydive 查 Codex 额度重置的消息，并完成录屏、剪辑和 X 发帖。<br>
+<sub>The author asks Skydive to look up a Codex limit reset, record the process, edit the clip and publish the post on X.</sub><br>
+<a href="https://x.com/osushiosu">@osushiosu</a>
+<br><a href="https://x.com/osushiosu/status/2136619328959308153">原帖</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="x-premiere-pro-video-edit-and-color-correction-in-25-min-21332603"></a>
@@ -528,5 +557,27 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/loverty">@loverty</a>
 <br><a href="https://x.com/loverty/status/2136420326498328688">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-666hideki666-logic-lofi-21367097"></a>
+<a href="https://x.com/666hideki666/status/2136709769138438485"><img src="https://pbs.twimg.com/amplify_video_thumb/2136709704038653952/img/x2VKN3qMtlpTn2tW.jpg" width="240" alt="只靠说话在 Logic 里做 lo-fi（日语）"></a><br>
+<b><a href="https://x.com/666hideki666/status/2136709769138438485">只靠说话在 Logic 里做 lo-fi（日语）</a></b><br>
+作者没碰触控板和键盘。被要求改进音色后，Skydive 打开 YouTube 听 lo-fi 作参考。<br>
+<sub>The author never touches the trackpad or keyboard. Told to improve the sound, Skydive opens YouTube to listen to lo-fi references.</sub><br>
+<a href="https://x.com/666hideki666">@666hideki666</a>
+<br><a href="https://x.com/666hideki666/status/2136709769138438485">原帖</a> · 2026-12-26
+<details><summary>提示词</summary><p>ネットでlo-fi調べて聞いてみて音作りして</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-K28DesignLab-showreel-astra-21368889"></a>
+<a href="https://x.com/K28DesignLab/status/2136888991245017420"><img src="https://pbs.twimg.com/amplify_video_thumb/2136884826355691520/img/w4ckzxE1Z9qPCvt4.jpg" width="240" alt="根据个人网站制作 2026 年作品集短片"></a><br>
+<b><a href="https://x.com/K28DesignLab/status/2136888991245017420">根据个人网站制作 2026 年作品集短片</a></b><br>
+作者不熟悉 Premiere 和 After Effects，于是让 Skydive 浏览网站，再用 GPT-6.3 Astra 做出作品集短片。<br>
+<sub>The author does not know Premiere or After Effects, so Skydive goes through the site and uses GPT-6.3 Astra to make the showreel.</sub><br>
+<a href="https://x.com/K28DesignLab">@K28DesignLab</a>
+<br><a href="https://x.com/K28DesignLab/status/2136888991245017420">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

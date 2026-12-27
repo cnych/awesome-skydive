@@ -4,7 +4,7 @@
 
 机器人、仿真与硬件相关演示。
 
-共 29 条。本页 29 条。
+共 31 条。本页 31 条。
 
 <table>
 <tr>
@@ -125,6 +125,15 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-zachrash-coco-robots-simulator-21369113"></a>
+<a href="https://x.com/zachrash/status/2136911368297349495"><img src="https://pbs.twimg.com/amplify_video_thumb/2136911347384545281/img/s3y_2WuYsgDUqmy3.jpg" width="240" alt="在模拟器里同时驾驶几台 Coco 配送机器人"></a><br>
+<b><a href="https://x.com/zachrash/status/2136911368297349495">在模拟器里同时驾驶几台 Coco 配送机器人</a></b><br>
+作者让 Skydive 在笔记本上驾驶几台 Coco 机器人，评价是“算是能用”。画面全部来自 Coco 的模拟环境。<br>
+<sub>The author asks Skydive to drive a few Coco bots from a laptop and says it “kinda worked”. Everything shown runs in Coco's simulator.</sub><br>
+<a href="https://x.com/zachrash">@zachrash</a>
+<br><a href="https://x.com/zachrash/status/2136911368297349495">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-IJ_Apps-goalie-53-of-62-saves-21361533"></a>
 <a href="https://x.com/IJ_Apps/status/2136153324244135960"><img src="https://pbs.twimg.com/amplify_video_thumb/2136149645977923585/img/Di_v3776XAOqvSsU.jpg" width="240" alt="实时当守门员，62 次射门扑出 53 次"></a><br>
 <b><a href="https://x.com/IJ_Apps/status/2136153324244135960">实时当守门员，62 次射门扑出 53 次</a></b><br>
@@ -142,6 +151,8 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 <a href="https://x.com/make_robot_go">@make_robot_go</a>
 <br><a href="https://x.com/make_robot_go/status/2133093693548539976">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-seeedstudio-sensecraft-real-robot-arm-fruit-21350124"></a>
 <a href="https://x.com/seeedstudio/status/2135012427896910042"><img src="https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8.jpg" width="240" alt="Skydive 通过 SenseCraft Robotics 远程操控真实机械臂放水果"></a><br>
@@ -152,8 +163,6 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <br><a href="https://x.com/seeedstudio/status/2135012427896910042">原帖</a> · 2026-12-21
 <details><summary>提示词</summary><p>Put the red fruit in the yellow basket.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ryanrahman360-taku-dj-isaac-sim-21344313"></a>
 <a href="https://x.com/ryanrahman360/status/2134431346173100149"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412317504757760/img/QVPMWZexhQlmg1q2.jpg" width="240" alt="单条提示词驱动 Skydive 在 NVIDIA Isaac Sim 中让 Taku 机器人打碟"></a><br>
@@ -172,6 +181,8 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <a href="https://x.com/coksi_pella">@coksi_pella</a>
 <br><a href="https://x.com/coksi_pella/status/2133070779948700012">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-KyleLiang5-robot-dog-21363694"></a>
 <a href="https://x.com/KyleLiang5/status/2136369440866648571"><img src="https://pbs.twimg.com/amplify_video_thumb/2136369415109386240/img/K5S79ex11MtGEYeB.jpg" width="240" alt="用 Skydive 做的机器狗演示"></a><br>
@@ -181,8 +192,6 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <a href="https://x.com/KyleLiang5">@KyleLiang5</a>
 <br><a href="https://x.com/KyleLiang5/status/2136369440866648571">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-close-a-drawer-from-three-camera-views-8d486e68"></a>
 <a href="https://x.com/Nag1ovo/status/2133007888306049083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133007781686874112/img/578MAHSe1EpIgedj.jpg" width="240" alt="仿真人形机器人只用自身相机视角关上抽屉"></a><br>
@@ -192,6 +201,18 @@ Seeed Studio 让 Skydive 通过自家网页遥操作平台控制真实机械臂�
 <a href="https://x.com/Nag1ovo">@Nag1ovo</a>
 <br><a href="https://x.com/Nag1ovo/status/2133007888306049083">原帖</a> · 2026-12-16
 </td>
+<td width="33%" valign="top">
+<a id="x-MLandergan-tello-drone-goose-21366076"></a>
+<a href="https://x.com/MLandergan/status/2136607617116262645"><img src="https://pbs.twimg.com/amplify_video_thumb/2136607558572146688/img/6Ax1C7kHkhVJ95La.jpg" width="240" alt="操控 Tello 无人机找到“傻鹅”并拍照"></a><br>
+<b><a href="https://x.com/MLandergan/status/2136607617116262645">操控 Tello 无人机找到“傻鹅”并拍照</a></b><br>
+作者把无人机控制做成本地网页。Skydive 起飞、找到目标、拍照再飞回降落，视频为 1 倍速。<br>
+<sub>The author exposed the drone's controls through a localhost page. Skydive took off, found the target, took the photo and flew back to land, shown at 1× speed.</sub><br>
+<a href="https://x.com/MLandergan">@MLandergan</a>
+<br><a href="https://x.com/MLandergan/status/2136607617116262645">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>find the silly goose, get close, and take a photo</p></details>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-play-country-roads-with-ten-simulated-fingers-182b162e"></a>
 <a href="https://x.com/huxiao93612565/status/2132895861688488004"><img src="https://pbs.twimg.com/amplify_video_thumb/2132895786207744000/img/yAGnX31-EJpHQpy5.jpg" width="240" alt="两条仿真机械臂在钢琴上弹《乡村路带我回家》"></a><br>
@@ -210,8 +231,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/taylorhou">@taylorhou</a>
 <br><a href="https://x.com/taylorhou/status/2132929720824041853">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-PranjalAggarw16-robot-arm-vs-flashcua-21361431"></a>
 <a href="https://x.com/PranjalAggarw16/status/2136143147004821648"><img src="https://pbs.twimg.com/amplify_video_thumb/2136140794700439552/img/JuxwD1RvP7Y-mni0.jpg" width="240" alt="Skydive 与 FlashCUA 分别控制 YAM 机械臂拿杯子"></a><br>
@@ -221,6 +240,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/PranjalAggarw16">@PranjalAggarw16</a>
 <br><a href="https://x.com/PranjalAggarw16/status/2136143147004821648">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
 <a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="驾驶仿真遥控车先找红球，再找书架"></a><br>
@@ -239,8 +260,6 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-_ankurdeka_-robot-dog-manual-and-astra-21356412"></a>
 <a href="https://x.com/_ankurdeka_/status/2135641251110359327"><img src="https://pbs.twimg.com/amplify_video_thumb/2135641217606340608/img/ko3pf9OsmeFQFd6v.jpg" width="240" alt="一边和 Astra 对话、一边读说明书，帮作者玩机器狗"></a><br>
@@ -250,6 +269,8 @@ Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说�
 <a href="https://x.com/_ankurdeka_">@_ankurdeka_</a>
 <br><a href="https://x.com/_ankurdeka_/status/2135641251110359327">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>无静帧预览</em></p>
@@ -268,8 +289,6 @@ Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说�
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="case-junha-lee-dexjoco-robot-hand"></a>
 <a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive 通过图形界面操控仿真灵巧手"></a><br>
@@ -279,6 +298,8 @@ Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓
 <a href="https://x.com/junha__lee">@junha__lee</a>
 <br><a href="https://junha-l.github.io/post/skydive-dexjoco">原帖</a> · <a href="https://x.com/junha__lee/status/2135372321615728694">演示</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-tanukichi13783-drone-simulator-21357158"></a>
 <a href="https://x.com/tanukichi13783/status/2135715845787795822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135715808865402881/img/ju8BunlPkr3b1x1V.jpg" width="240" alt="让 Skydive 操作无人机模拟器"></a><br>
@@ -288,6 +309,7 @@ Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓
 <a href="https://x.com/tanukichi13783">@tanukichi13783</a>
 <br><a href="https://x.com/tanukichi13783/status/2135715845787795822">原帖</a> · 2026-12-23
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -63,7 +63,7 @@ Cases you can open or watch. Each shelf below shows a short list and links to th
 
 ### Cases: Office & Productivity
 
-Office and productivity: mail, docs, sheets, travel. Showing 9 of 54.
+Office and productivity: mail, docs, sheets, travel. Showing 9 of 60.
 
 <table>
 <tr>
@@ -136,6 +136,15 @@ The author controlled their Mac by voice: Skydive opened four Chrome tabs in fou
 <br><a href="https://x.com/arsh_goyal/status/2132713996927271325">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-shotakibe-frontale-players-excel-21366423"></a>
+<a href="https://x.com/shotakibe/status/2136642304610123936"><img src="assets/previews/x-shotakibe-frontale-players-excel-21366423.gif" width="240" alt="Finding Shizuoka-born players and saving them to Excel by voice"></a><br>
+<b><a href="https://x.com/shotakibe/status/2136642304610123936">Finding Shizuoka-born players and saving them to Excel by voice</a></b><br>
+The author asks Skydive to search Kawasaki Frontale's site for players from Shizuoka, build an Excel file and double-check it, without touching the keyboard or mouse.<br>
+<sub>作者让 Skydive 在川崎前锋官网找出静冈县出身的球员，整理成 Excel 并检查遗漏，全程没碰键盘和鼠标。</sub><br>
+<a href="https://x.com/shotakibe">@shotakibe</a>
+<br><a href="https://x.com/shotakibe/status/2136642304610123936">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-revise-slides-while-they-are-being-built-7a286b6c"></a>
 <a href="https://x.com/nicekate8888/status/2132674477700071797"><img src="assets/previews/x-revise-slides-while-they-are-being-built-7a286b6c.gif" width="240" alt="Building a Keynote deck from news and revising its background by voice"></a><br>
 <b><a href="https://x.com/nicekate8888/status/2132674477700071797">Building a Keynote deck from news and revising its background by voice</a></b><br>
@@ -144,25 +153,16 @@ The Chinese author tested Skydive for half an hour, barely touching the mouse. I
 <a href="https://x.com/nicekate8888">@nicekate8888</a>
 <br><a href="https://x.com/nicekate8888/status/2132674477700071797">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-look-through-30-days-of-events-for-a-practice-session-eeb16074"></a>
-<a href="https://x.com/araiyusuke_vb/status/2133012861161234537"><img src="assets/previews/x-look-through-30-days-of-events-for-a-practice-session-eeb16074.gif" width="240" alt="Finding a practice session in 30 days of schedule, and a login stopped by two-step verification"></a><br>
-<b><a href="https://x.com/araiyusuke_vb/status/2133012861161234537">Finding a practice session in 30 days of schedule, and a login stopped by two-step verification</a></b><br>
-The Japanese author shows Skydive searching 30 days of schedule for an iaido practice session, at normal speed. They also say that when asked to open freee and look at the books,…<br>
-<sub>日本作者展示 Skydive 在 30 天的日程中查找居合练习安排，视频为原速。作者还说，让它打开 freee 看账簿时，它尝试登录，被两步验证拦住了。</sub><br>
-<a href="https://x.com/araiyusuke_vb">@araiyusuke_vb</a>
-<br><a href="https://x.com/araiyusuke_vb/status/2133012861161234537">Post</a> · 2026-12-16
-</td>
 </tr>
 </table>
 
-[All 54](works/cases-office.md)
+[All 60](works/cases-office.md)
 
 <a id="cases-design"></a>
 
 ### Cases: Design & Photo
 
-Design and retouching: Figma, Photoshop, Lightroom, and similar. Showing 9 of 51.
+Design and retouching: Figma, Photoshop, Lightroom, and similar. Showing 9 of 57.
 
 <table>
 <tr>
@@ -255,13 +255,13 @@ A designer's test of Figma without using either hand. They say it does not compl
 </tr>
 </table>
 
-[All 51](works/cases-design.md)
+[All 57](works/cases-design.md)
 
 <a id="cases-video-audio"></a>
 
 ### Cases: Video & Audio
 
-Video editing, camera capture, and audio work. Showing 9 of 54.
+Video editing, camera capture, and audio work. Showing 9 of 59.
 
 <table>
 <tr>
@@ -353,13 +353,13 @@ A 1:56 video about going up against “the Semi Analysis gang”. The author cre
 </tr>
 </table>
 
-[All 54](works/cases-video-audio.md)
+[All 59](works/cases-video-audio.md)
 
 <a id="cases-dev"></a>
 
 ### Cases: Dev & Testing
 
-Development, debugging, and testing. Showing 9 of 36.
+Development, debugging, and testing. Showing 9 of 45.
 
 <table>
 <tr>
@@ -451,13 +451,13 @@ GPT-6.3 Astra and Opus 5.6 work together with subagents handling details, while 
 </tr>
 </table>
 
-[All 36](works/cases-dev.md)
+[All 45](works/cases-dev.md)
 
 <a id="cases-learning-a11y"></a>
 
 ### Cases: Learning & Accessibility
 
-Learning support and accessibility. Showing 9 of 25.
+Learning support and accessibility. Showing 9 of 26.
 
 <table>
 <tr>
@@ -529,6 +529,15 @@ By voice alone, the author has Skydive scroll charts, switch tabs, highlight par
 <br><a href="https://x.com/SadAlbert10/status/2135472946252845225">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="x-darpunn-learn-blender-models-21367161"></a>
+<a href="https://x.com/darpunn/status/2136716120216477784"><img src="https://pbs.twimg.com/media/Hacj2QzaYAA6BK4.jpg" width="240" alt="Learning to model cats in Blender with Skydive"></a><br>
+<b><a href="https://x.com/darpunn/status/2136716120216477784">Learning to model cats in Blender with Skydive</a></b><br>
+The author used Skydive as a teacher and shares the resulting cat models.<br>
+<sub>作者让 Skydive 教自己使用 Blender，并展示了做出的小猫模型。</sub><br>
+<a href="https://x.com/darpunn">@darpunn</a>
+<br><a href="https://x.com/darpunn/status/2136716120216477784">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-learn-how-gradients-work-d26cdc8a"></a>
 <a href="https://x.com/helloitsaustin/status/2132560653336670636"><img src="assets/previews/x-learn-how-gradients-work-d26cdc8a.gif" width="240" alt="Learning how gradients work in Figma with Skydive as a teacher"></a><br>
 <b><a href="https://x.com/helloitsaustin/status/2132560653336670636">Learning how gradients work in Figma with Skydive as a teacher</a></b><br>
@@ -537,25 +546,16 @@ The author, who is not a Figma pro, asks Skydive to walk them through how gradie
 <a href="https://x.com/helloitsaustin">@helloitsaustin</a>
 <br><a href="https://x.com/helloitsaustin/status/2132560653336670636">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top">
-<a id="x-kodai1_jp-aws-console-tutor-21360895"></a>
-<a href="https://x.com/kodai1_jp/status/2136089578151039180"><img src="https://pbs.twimg.com/media/HaTpqvzaYAA5Srd.jpg" width="240" alt="Learning new AWS features inside the console, with on-screen notes (ja)"></a><br>
-<b><a href="https://x.com/kodai1_jp/status/2136089578151039180">Learning new AWS features inside the console, with on-screen notes (ja)</a></b><br>
-ChatGPT delivers AWS news each morning. The author then asks Skydive about an item, and it operates the AWS console while explaining the feature with annotations.<br>
-<sub>ChatGPT 每天早上推送 AWS 新闻，作者再向 Skydive 提问，由它操作 AWS 控制台，并在画面上加注释讲解新功能。</sub><br>
-<a href="https://x.com/kodai1_jp">@kodai1_jp</a>
-<br><a href="https://x.com/kodai1_jp/status/2136089578151039180">Post</a> · 2026-12-24
-</td>
 </tr>
 </table>
 
-[All 25](works/cases-learning-a11y.md)
+[All 26](works/cases-learning-a11y.md)
 
 <a id="cases-life"></a>
 
 ### Cases: Life & Everyday
 
-Everyday life tasks. Showing 9 of 36.
+Everyday life tasks. Showing 9 of 42.
 
 <table>
 <tr>
@@ -647,13 +647,13 @@ Federico Viticci put his MacBook in the kitchen while cooking and asked Skydive 
 </tr>
 </table>
 
-[All 36](works/cases-life.md)
+[All 42](works/cases-life.md)
 
 <a id="cases-games"></a>
 
 ### Cases: Games
 
-Games and tabletop play. Showing 9 of 50.
+Games and tabletop play. Showing 9 of 61.
 
 <table>
 <tr>
@@ -745,13 +745,13 @@ The author posts a video of OpenAI Skydive, set to max speed, playing PvP in Old
 </tr>
 </table>
 
-[All 50](works/cases-games.md)
+[All 61](works/cases-games.md)
 
 <a id="cases-robotics"></a>
 
 ### Cases: Robotics & Hardware
 
-Robotics, simulation, and hardware demos. Showing 9 of 29.
+Robotics, simulation, and hardware demos. Showing 9 of 31.
 
 <table>
 <tr>
@@ -843,7 +843,7 @@ The author gave Skydive a robot's control screen, and says it handled simple tas
 </tr>
 </table>
 
-[All 29](works/cases-robotics.md)
+[All 31](works/cases-robotics.md)
 
 <a id="official"></a>
 
@@ -918,7 +918,7 @@ Eligible ChatGPT Plus users outside the EEA, UK and Switzerland, and Business St
 
 ### Getting Started
 
-Access, permissions, and first-run setup. Showing 4 of 4.
+Access, permissions, and first-run setup. Showing 5 of 5.
 
 <table>
 <tr>
@@ -952,6 +952,15 @@ Product docs covering access rules, required permissions (screen recording, cont
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-polarvibing-permission-app-path-21366518"></a>
+<a href="https://x.com/polarvibing/status/2136651863546310977"><img src="https://pbs.twimg.com/media/HabpR95bEAAfvjL.jpg" width="240" alt="Adding Skydive by hand in macOS privacy settings (zh)"></a><br>
+<b><a href="https://x.com/polarvibing/status/2136651863546310977">Adding Skydive by hand in macOS privacy settings (zh)</a></b><br>
+Skydive sits inside ChatGPT.app, under Contents/Resources. Press Command + Shift + G, paste the full path from the post, select the app and add it.<br>
+<sub>Skydive 藏在 ChatGPT.app 的 Contents/Resources 里。按 Command + Shift + G，粘贴帖子里的完整路径，选中后点“添加”。</sub><br>
+<a href="https://x.com/polarvibing">@polarvibing</a>
+<br><a href="https://x.com/polarvibing/status/2136651863546310977">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="official-help-mac"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">Using Skydive on your Mac (OpenAI Help Center)</a></b><br>
@@ -961,17 +970,16 @@ Help Center guide: what Skydive can see and control, how to stop it, availabilit
 <br><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 4](works/getting-started.md)
+[All 5](works/getting-started.md)
 
 <a id="tutorials"></a>
 
 ## Tutorials & Guides
 
-Tutorials and how-to guides. Showing 9 of 21.
+Tutorials and how-to guides. Showing 9 of 30.
 
 <table>
 <tr>
@@ -1063,13 +1071,13 @@ Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive
 </tr>
 </table>
 
-[All 21](works/tutorials.md)
+[All 30](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts & Voice Commands
 
-Public prompts or voice commands. Showing 9 of 21.
+Public prompts or voice commands. Showing 9 of 32.
 
 <table>
 <tr>
@@ -1116,6 +1124,16 @@ Seeed Studio has Skydive drive a real robotic arm through its web-based teleoper
 <details><summary>Prompt</summary><p>Put the red fruit in the yellow basket.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-Mahaximus_-grok-bot-setup-prompt-21368508"></a>
+<a href="https://x.com/Mahaximus_/status/2136850861078749542"><img src="assets/previews/x-Mahaximus_-grok-bot-setup-prompt-21368508.gif" width="240" alt="A setup prompt that pairs Grok Bot with Skydive"></a><br>
+<b><a href="https://x.com/Mahaximus_/status/2136850861078749542">A setup prompt that pairs Grok Bot with Skydive</a></b><br>
+A long prompt for Grok Bot that produces a daily list of one-sentence tasks to say to Skydive, with safety rules on passwords, payments, deletion and sending.<br>
+<sub>一段给 Grok Bot 的长提示词：每天生成可以直接念给 Skydive 的单句任务清单，并写明密码、付款、删除和发送的安全规则。</sub><br>
+<a href="https://x.com/Mahaximus_">@Mahaximus_</a>
+<br><a href="https://x.com/Mahaximus_/status/2136850861078749542">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>Build my Grok Bot + Skydive setup<br><br>Inspect what already exists before changing anything. Keep my current bots, routines and files. Ask only for what actually blocks the next step.<br><br>My setup<br>What I do: [your work]<br>Apps I use: [e.g. Slack, Gmail, Notion, Drive]<br>When I talk to Skydive: [e.g. weekday mornings]<br><br>1. Get Skydive ready<br>Ask me if I have Skydive. If not, look up the current official requirements and tell me in 3 short lines what I need and how to turn it on. Until I have it, write every task as click-by-click steps I can do myself.<br><br>2. Know what needs doing<br>Look at my bots, routines and connected apps once, and find everything that needs hands on my screen: apps to connect, permissions to set, settings to fix, files to move, context a bot is missing. After that, only check what changed since the last list.<br><br>3. Write my Skydive list<br>Every [weekday at 9am], send me up to [5] tasks, each written as one sentence I can say out loud to Skydive. Example: &quot;Open Grok Bot settings and connect Slack with read-only access.&quot;<br><br>4. Make every line clear<br>Each task names the exact app, the exact place and the exact result. One task per line, no jargon, nothing I have to figure out.<br><br>5. Set up new bots<br>When I want a new bot, give me the Skydive lines that gather its context: which local files, notes and exports to pull in and where to put them, so it starts with everything it needs.<br><br>6. Move work between apps<br>When a task needs info from another app, write the Skydive line that pulls it across, so I never copy and paste by hand.<br><br>7. Build and launch<br>When I want a website or app, plan it with me, build the files yourself, then give me the Skydive lines to open it, test it and publish it with the host I pick. I approve every sign-up and payment myself.<br><br>8. Check the work<br>When I say a Skydive task is done, check that it actually worked: the app is connected, the file is there, the site is live, the bot has the context. Tell me in one line.<br><br>9. Keep it safe<br>Never put passwords, payments, deleting, or sending messages on the list. New permissions start read-only. If a task needs more access, tell me why first.<br><br>10. Keep it light<br>Skip the list on days with nothing to do. Never repeat a task that's already done.<br><br>Start: look at my setup now and send me today's first Skydive list.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-custom-instructions-for-a-blind-user-live-speech"></a>
 <a href="https://x.com/laska2005/status/2132772063903440946"><img src="assets/previews/x-custom-instructions-for-a-blind-user-live-speech.gif" width="240" alt="Custom instructions so Skydive talks back to a blind user via Live Speech"></a><br>
 <b><a href="https://x.com/laska2005/status/2132772063903440946">Custom instructions so Skydive talks back to a blind user via Live Speech</a></b><br>
@@ -1125,6 +1143,8 @@ The author shares a setup for a blind mentor: turn on macOS Live Speech, then pa
 <br><a href="https://x.com/laska2005/status/2132772063903440946">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>Custom instruction shared by @laska2005 in the post image (original English):<br>I am blind. Whenever you need to communicate with me, click the macOS Live Speech “Type to Speak” field, type your response and press Return to speak it aloud.<br><br>Always verbally communicate what you are doing, what you discovered, when you need clarification and when you have completed a task. Keep responses short and conversational. Never rely solely on visual indicators. Ask for verbal confirmation before performing irreversible actions.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dashiaixz-custom-instruction-avoid-wechat-21355736"></a>
 <a href="https://x.com/dashiAIxz/status/2135573611121647733"><img src="https://pbs.twimg.com/media/HaMUbMtaIAA1Y-W.jpg" width="240" alt="Custom instruction that keeps Skydive out of desktop WeChat (zh)"></a><br>
@@ -1135,8 +1155,6 @@ The author says Skydive kept opening WeChat during tasks and got it force-closed
 <br><a href="https://x.com/dashiAIxz/status/2135573611121647733">Post</a> · 2026-12-23
 <details><summary>Prompt</summary><p>不要操控电脑版微信，否则会有封号风险。在 iPhone 镜像中操纵微信是可以的。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-libukai-workbuddy-model-comparison-21360600"></a>
 <a href="https://x.com/libukai/status/2136060032181813356"><img src="assets/previews/x-libukai-workbuddy-model-comparison-21360600.gif" width="240" alt="Running a set of Chinese models through the same SVG test (zh)"></a><br>
@@ -1148,35 +1166,25 @@ Skydive opened a new WorkBuddy task per model with the same prompt. The author l
 <details><summary>Prompt</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
 </td>
 <td width="33%" valign="top">
-<a id="x-mipskr45-ms-paint-portrait-21363602"></a>
-<a href="https://x.com/mipskr45/status/2136360231945073046"><img src="assets/previews/x-mipskr45-ms-paint-portrait-21363602.gif" width="240" alt="Drawing a portrait in MS Paint from a reference photo (ja)"></a><br>
-<b><a href="https://x.com/mipskr45/status/2136360231945073046">Drawing a portrait in MS Paint from a reference photo (ja)</a></b><br>
-The author shares the full Japanese prompt: use Paint only, no image generation, scripts or tracing, compare with the photo and revise once, then send a side-by-side screenshot to…<br>
-<sub>作者公开了完整的日文提示词：只能用画图操作，禁止图像生成、脚本和描摹，画完对照照片修改一次，再把并排截图发回 ChatGPT。</sub><br>
-<a href="https://x.com/mipskr45">@mipskr45</a>
-<br><a href="https://x.com/mipskr45/status/2136360231945073046">Post</a> · 2026-12-25
-<details><summary>Prompt</summary><p>現在Windowsのフォトで開いている人物写真を参考に、<br>Windowsのペイントで白黒の似顔絵を描いてください。<br><br>【作業環境】<br>・画面左側に元写真、右側にペイントを並べる<br>・新規キャンバスを使用する<br>・作業中は元写真を随時確認する<br><br>【描画スタイル】<br>・白い背景に黒い線のみの線画<br>・漫画家が描くようなシンプルな似顔絵<br>・バストアップ<br>・着色、塗りつぶし、陰影、背景描写は不要<br>・少ない線で本人の特徴を表現する<br><br>【特に重視するポイント】<br>・顔の輪郭と縦横の比率<br>・髪型と前髪の形状<br>・目の形、大きさ、角度、間隔<br>・眉毛、鼻、口の位置関係<br>・写真と同じ表情<br>・本人らしさを感じられる特徴<br><br>【描画方法】<br>・鉛筆、ブラシ、曲線ツールを中心に使用する<br>・機械的な図形の組み合わせに頼りすぎず、<br>  自然で滑らかな曲線を使用する<br>・画像生成AIの使用禁止<br>・プログラムやスクリプトの使用禁止<br>・元写真のコピー、貼り付け、トレースは禁止<br>・ペイントのGUI操作のみで描く<br><br>完成後、元写真と見比べて一度修正してください。<br><br>最後に元写真と似顔絵を左右に並べた状態で<br>スクリーンショットを撮影し、現在開いている<br>ChatGPTのこの会話に貼り付けて送信してください。</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="x-ask-for-a-status-check-across-chats-every-30-seconds-3c7d99e7"></a>
-<a href="https://x.com/kawaseaoi_AI/status/2132719325933129858"><img src="https://pbs.twimg.com/media/HZjw1MxakAAEhYP.jpg" width="240" alt="Instructions for on-screen progress, click markers and background tasks"></a><br>
-<b><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Instructions for on-screen progress, click markers and background tasks</a></b><br>
-The Japanese author lists instructions that worked well: show the request as on-screen text and keep updating progress, circle where it clicked, and run several requests in the ba…<br>
-<sub>日本作者列出几条体验不错的指令：把请求内容以文字显示在屏幕上并持续更新各项进度、在点击的位置画圈、在后台执行多个请求并每 30 秒巡查各个会话确认进度。配图还补充了：稍离开一些用语音指示、让 Skydive 用声音告知点击位置、用 ○ 和 × 显示操作成败、通过 VoiceOver 听取触摸到的项目，以及持续在画面上显示进度。</sub><br>
-<a href="https://x.com/kawaseaoi_AI">@kawaseaoi_AI</a>
-<br><a href="https://x.com/kawaseaoi_AI/status/2132719325933129858">Post</a> · 2026-12-15
-<details><summary>Prompt</summary><p>原作者 @kawaseaoi_AI 在帖中列出的指令（日文原文）：<br>・依頼した内容を画面にテキストで表示して、各作業の進捗を常時更新して<br>・クリックした場所に丸印をつけて<br>・複数の依頼をバックグラウンドで実行して、30秒ごとに各チャットを巡回して進捗を確認して<br><br>原帖配图中的其余做法（日文原文，作者的说明）：<br>・少し離れて声で指示：iPadでPCの画面を見ながら、PCにつないだイヤホンのマイクで指示を出す。<br>・SkydiveからChatGPTへ：SkydiveがChatGPTを操作し、クリックした場所を声で知らせるように指示を送る。<br>・○×で操作の成否を表示：成功なら○、失敗なら×を画面に表示。<br>・VoiceOverで読み上げ：タッチした項目をイヤホンで聞ける。<br>・進捗を画面に出し続ける：今どの作業が進んでいるか、画面に常に表示するようSkydiveに依頼。</p></details>
+<a id="x-MLandergan-tello-drone-goose-21366076"></a>
+<a href="https://x.com/MLandergan/status/2136607617116262645"><img src="assets/previews/x-MLandergan-tello-drone-goose-21366076.gif" width="240" alt="Flying a Tello drone to find and photograph a toy goose"></a><br>
+<b><a href="https://x.com/MLandergan/status/2136607617116262645">Flying a Tello drone to find and photograph a toy goose</a></b><br>
+The author exposed the drone's controls through a localhost page. Skydive took off, found the target, took the photo and flew back to land, shown at 1× speed.<br>
+<sub>作者把无人机控制做成本地网页。Skydive 起飞、找到目标、拍照再飞回降落，视频为 1 倍速。</sub><br>
+<a href="https://x.com/MLandergan">@MLandergan</a>
+<br><a href="https://x.com/MLandergan/status/2136607617116262645">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>find the silly goose, get close, and take a photo</p></details>
 </td>
 </tr>
 </table>
 
-[All 21](works/prompts.md)
+[All 32](works/prompts.md)
 
 <a id="failures-limits"></a>
 
 ### Failures & Limits
 
-Failures, quotas, and capability limits. Showing 9 of 49.
+Failures, quotas, and capability limits. Showing 9 of 58.
 
 <table>
 <tr>
@@ -1268,13 +1276,13 @@ Michael Francis had Astra build a driving simulator and let Skydive control the 
 </tr>
 </table>
 
-[All 49](works/failures-limits.md)
+[All 58](works/failures-limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ### Reviews & Comparisons
 
-Reviews and comparisons with other computer-use tools. Showing 9 of 61.
+Reviews and comparisons with other computer-use tools. Showing 9 of 71.
 
 <table>
 <tr>
@@ -1366,13 +1374,13 @@ Realtime-Bench evaluates streaming computer-use agents in continuously changing 
 </tr>
 </table>
 
-[All 61](works/reviews-comparisons.md)
+[All 71](works/reviews-comparisons.md)
 
 <a id="tools-alternatives"></a>
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 9 of 78.
+Open-source alternatives and related tools. Showing 9 of 96.
 
 <table>
 <tr>
@@ -1386,6 +1394,15 @@ The author built pocketdive, which he describes as a free and open-source relay,
 <br><a href="https://x.com/samraaj/status/2133274246801707243">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-mobilerun_ai-mobilerun-android-21368470"></a>
+<a href="https://x.com/mobilerun_ai/status/2136847002566828458"><img src="assets/previews/x-mobilerun_ai-mobilerun-android-21368470.gif" width="240" alt="Mobilerun Portal brings Skydive to Android"></a><br>
+<b><a href="https://x.com/mobilerun_ai/status/2136847002566828458">Mobilerun Portal brings Skydive to Android</a></b><br>
+Version 0.9.0 adds Skydive on Android. The post covers the APK, the Accessibility permission and signing in with ChatGPT.<br>
+<sub>0.9.0 版加入安卓端 Skydive。帖子说明了如何安装 APK、开启无障碍权限并登录 ChatGPT。</sub><br>
+<a href="https://x.com/mobilerun_ai">@mobilerun_ai</a>
+<br><a href="https://x.com/mobilerun_ai/status/2136847002566828458">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-minheo93698092-grokdive-setup-21363921"></a>
 <a href="https://x.com/minheo93698092/status/2136392176003407994"><img src="assets/previews/x-minheo93698092-grokdive-setup-21363921.gif" width="240" alt="GrokDive: a Skydive-style setup for Grok Bot on Mac (ko)"></a><br>
 <b><a href="https://x.com/minheo93698092/status/2136392176003407994">GrokDive: a Skydive-style setup for Grok Bot on Mac (ko)</a></b><br>
@@ -1394,6 +1411,8 @@ The author combines Grok Bot's Desktop Companion with the Aside browser agent, a
 <a href="https://x.com/minheo93698092">@minheo93698092</a>
 <br><a href="https://x.com/minheo93698092/status/2136392176003407994">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-read-on-screen-replies-aloud-cd531434"></a>
 <a href="https://x.com/BenjaminBadejo/status/2132640651036512478"><img src="assets/previews/x-read-on-screen-replies-aloud-cd531434.gif" width="240" alt="Skydive Speech: a free tool that reads Skydive's replies aloud"></a><br>
@@ -1403,8 +1422,6 @@ Because Skydive does not natively speak its replies aloud, Benjamin Badejo used 
 <a href="https://x.com/BenjaminBadejo">@BenjaminBadejo</a>
 <br><a href="https://x.com/BenjaminBadejo/status/2132640651036512478">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-mchamoudadev-mac-from-ipad-somali-21357717"></a>
 <a href="https://x.com/mchamoudadev/status/2135771736868085878"><img src="assets/previews/x-mchamoudadev-mac-from-ipad-somali-21357717.gif" width="240" alt="An app for controlling a Mac from an iPad through Skydive"></a><br>
@@ -1423,6 +1440,8 @@ The author says they built a13n Go on top of a13n.dev so a phone can be controll
 <a href="https://x.com/saurlax">@saurlax</a>
 <br><a href="https://x.com/saurlax/status/2136034489549852891">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fuxa_quentin-hover-first-update-21361598"></a>
 <a href="https://x.com/fuxa_quentin/status/2136159842993914268"><img src="assets/previews/x-fuxa_quentin-hover-first-update-21361598.gif" width="240" alt="Hover: an open-source French alternative gets its first update"></a><br>
@@ -1432,8 +1451,15 @@ The author says the team open-sourced Hover, which they call a French Skydive, a
 <a href="https://x.com/fuxa_quentin">@fuxa_quentin</a>
 <br><a href="https://x.com/fuxa_quentin/status/2136159842993914268">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-heysagnik-theatr-windows-21365505"></a>
+<a href="https://x.com/heysagnik/status/2136550529551757605"><img src="assets/previews/x-heysagnik-theatr-windows-21365505.gif" width="240" alt="Theatr: a computer-use agent for Windows"></a><br>
+<b><a href="https://x.com/heysagnik/status/2136550529551757605">Theatr: a computer-use agent for Windows</a></b><br>
+The author calls it open source. It runs on Liquid AI's LFM3-VL-2B with Cohere transcription. The post gives no repository link; the author's GitHub has github.com/heysagnik/theat…<br>
+<sub>作者称其为开源项目，使用 Liquid AI 的 LFM3-VL-2B 和 Cohere 转写。帖子里没有仓库链接；作者 GitHub 上有 github.com/heysagnik/theatr，MIT 许可，面向 Windows。不是 OpenAI 产品。</sub><br>
+<a href="https://x.com/heysagnik">@heysagnik</a>
+<br><a href="https://x.com/heysagnik/status/2136550529551757605">Post</a> · <a href="https://github.com/heysagnik/theatr">Demo</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
 <a href="https://x.com/DeadlyR3309/status/2133563588958880098"><img src="assets/previews/x-cloudy-for-mac-background-4-apps-21335635.gif" width="240" alt="Cloudy for Mac: open-source Skydive alternative running background tasks in up to 4 apps"></a><br>
@@ -1443,28 +1469,10 @@ Reverse-engineered macOS alternative to Skydive supporting local AI, MCP, and ba
 <a href="https://x.com/DeadlyR3309">@DeadlyR3309</a>
 <br><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Post</a> · <a href="https://cloudy-for-mac.netlify.app/">Demo</a> · 2026-12-17
 </td>
-<td width="33%" valign="top">
-<a id="x-paudosferro_-versailles-byok-local-voice-21361484"></a>
-<a href="https://x.com/paudosferro_/status/2136148475381199004"><img src="assets/previews/x-paudosferro_-versailles-byok-local-voice-21361484.gif" width="240" alt="Versailles: an open-source alternative with offline voice processing (pt)"></a><br>
-<b><a href="https://x.com/paudosferro_/status/2136148475381199004">Versailles: an open-source alternative with offline voice processing (pt)</a></b><br>
-The author presents Versailles as an open-source fork of another Skydive alternative, with their own model key, local voice processing, and simple commands in about 0.25 seconds.…<br>
-<sub>作者把 Versailles 介绍为另一款 Skydive 替代品的开源分支，可自带模型密钥，语音在本地处理，并称简单指令约 0.25 秒完成。这些耗时是作者自己的说法。帖子和主页上都没有找到仓库地址。</sub><br>
-<a href="https://x.com/paudosferro_">@paudosferro_</a>
-<br><a href="https://x.com/paudosferro_/status/2136148475381199004">Post</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="x-erusev-dive-fully-local-holo4-21357682"></a>
-<a href="https://x.com/erusev/status/2135768222381101567"><img src="assets/previews/x-erusev-dive-fully-local-holo4-21357682.gif" width="240" alt="Dive: a small open-source proof of concept that runs on a Mac"></a><br>
-<b><a href="https://x.com/erusev/status/2135768222381101567">Dive: a small open-source proof of concept that runs on a Mac</a></b><br>
-The author presents Dive as a small open-source proof of concept that runs on a Mac with an open model, using Holo4. They say the app is under 1 MB, the model is 22 GB, and the de…<br>
-<sub>作者把 Dive 介绍为在 Mac 上用开放模型运行的小型开源概念验证，使用 Holo4。作者称应用不到 1 MB，模型 22 GB，演示在 128 GB 内存的 M5 Max 上录制并加速四倍。帖子和主页上都没有找到仓库地址。</sub><br>
-<a href="https://x.com/erusev">@erusev</a>
-<br><a href="https://x.com/erusev/status/2135768222381101567">Post</a> · 2026-12-23
-</td>
 </tr>
 </table>
 
-[All 78](works/tools-alternatives.md)
+[All 96](works/tools-alternatives.md)
 
 <a id="community"></a>
 

@@ -4,7 +4,7 @@
 
 开通、权限与第一次使用。
 
-共 4 条。本页 4 条。
+共 5 条。本页 5 条。
 
 <table>
 <tr>
@@ -46,7 +46,15 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/features/skydive">原帖</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-polarvibing-permission-app-path-21366518"></a>
+<a href="https://x.com/polarvibing/status/2136651863546310977"><img src="https://pbs.twimg.com/media/HabpR95bEAAfvjL.jpg" width="240" alt="在 macOS 权限设置里手动添加 Skydive"></a><br>
+<b><a href="https://x.com/polarvibing/status/2136651863546310977">在 macOS 权限设置里手动添加 Skydive</a></b><br>
+Skydive 藏在 ChatGPT.app 的 Contents/Resources 里。按 Command + Shift + G，粘贴帖子里的完整路径，选中后点“添加”。<br>
+<sub>Skydive sits inside ChatGPT.app, under Contents/Resources. Press Command + Shift + G, paste the full path from the post, select the app and add it.</sub><br>
+<a href="https://x.com/polarvibing">@polarvibing</a>
+<br><a href="https://x.com/polarvibing/status/2136651863546310977">原帖</a> · 2026-12-26
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

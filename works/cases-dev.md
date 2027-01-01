@@ -4,7 +4,7 @@
 
 Development, debugging, and testing.
 
-45 works. This page shows 45.
+48 works. This page shows 48.
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ Sergio Mattei says that in an hour, Skydive plus ChatGPT got him a personal Mac 
 <br><a href="https://x.com/matteing/status/2132945678905254033">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-tomsolidpm-grok-bot-skydive-obsidian-21382865"></a>
+<a href="https://x.com/TomSolidPM/status/2138286576908083562"><img src="https://pbs.twimg.com/amplify_video_thumb/2138278233309089794/img/tjVdLejwuBdeAUPt.jpg" width="240" alt="Grok Bot reads an Obsidian plugin test plan while Skydive clicks"></a><br>
+<b><a href="https://x.com/TomSolidPM/status/2138286576908083562">Grok Bot reads an Obsidian plugin test plan while Skydive clicks</a></b><br>
+Tom Solid muted himself and had Grok Bot read a step-by-step test plan for his Obsidian plugin. He says Skydive followed the spoken steps, and even acted on Grok Bot's earlier wri…<br>
+<sub>Tom Solid 自己静音，让 Grok Bot 朗读自研 Obsidian 插件的分步测试计划。他说 Skydive 按这些口述步骤完成了点击，甚至会根据 Grok Bot 更早出现的文字更新先动手。他不建议无人看管地这样跑。</sub><br>
+<a href="https://x.com/TomSolidPM">@TomSolidPM</a>
+<br><a href="https://x.com/TomSolidPM/status/2138286576908083562">Post</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
 <a id="x-change-browsers-when-a-speed-test-hangs-c4e13784"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/adonis_singh/status/2132567796592812177">Switching from Chrome to Safari when a speed test hung</a></b><br>
@@ -113,6 +122,8 @@ The author asked Skydive to test their internet speed; Chrome hung, so it switch
 <a href="https://x.com/adonis_singh">@adonis_singh</a>
 <br><a href="https://x.com/adonis_singh/status/2132567796592812177">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dingchilling-playtest-notes-21368491"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ Skydive plays the author's unfinished game, then opens a notepad and writes its 
 <a href="https://x.com/dingchilling">@dingchilling</a>
 <br><a href="https://x.com/dingchilling/status/2136849152353198220">Post</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dustinhollywood-directing-astra-and-opus-agents-21358684"></a>
 <a href="https://x.com/dustinhollywood/status/2135868408923148723"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867259335610369/img/ujCExrp27l2qSkzS.jpg" width="240" alt="Talking to a team of Astra and Opus agents through Skydive"></a><br>
@@ -142,6 +151,8 @@ The Japanese post says the author was eating chicken while Skydive operated Clau
 <a href="https://x.com/SBj21oSSEqRPLMZ">@SBj21oSSEqRPLMZ</a>
 <br><a href="https://x.com/SBj21oSSEqRPLMZ/status/2136052938145702193">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
 <a href="https://x.com/jkubicki/status/2132604862269378727"><img src="https://pbs.twimg.com/amplify_video_thumb/2132603894505119746/img/ghZMNVUwDs7aJzwo.jpg" width="240" alt="Retrieving a document from chat history and sending it to Gemini for review"></a><br>
@@ -151,8 +162,6 @@ On a first run, Josh Kubicki had Skydive find a Big Law encyclopedia he had post
 <a href="https://x.com/jkubicki">@jkubicki</a>
 <br><a href="https://x.com/jkubicki/status/2132604862269378727">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-verified-file-why-does-export-show-zero-c55f1c56"></a>
 <a href="https://x.com/coopernusbaum/status/2132695508145590569"><img src="https://pbs.twimg.com/amplify_video_thumb/2132693020596162560/img/jfn1vkxY49pqtKL1.jpg" width="240" alt="Finding and recording a possible bug in an app"></a><br>
@@ -171,6 +180,8 @@ The author had Skydive remote into a new Pop!_OS box, where it installed Chrome 
 <a href="https://x.com/Oceanswave">@Oceanswave</a>
 <br><a href="https://x.com/Oceanswave/status/2132628054581432600">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-iwaken71-unity-game-with-claude-opus-21354514"></a>
 <a href="https://x.com/iwaken71/status/2135451489451815325"><img src="https://pbs.twimg.com/amplify_video_thumb/2135451337852895232/img/-4eaip1OoPUqkzvQ.jpg" width="240" alt="Having Claude Opus 5.6 build a Unity game through Skydive (ja)"></a><br>
@@ -180,8 +191,6 @@ The author used Skydive to have Claude Opus 5.6 make a Unity game and shares 24 
 <a href="https://x.com/iwaken71">@iwaken71</a>
 <br><a href="https://x.com/iwaken71/status/2135451489451815325">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-akira_papa_IT-three-games-during-seminar-21360946"></a>
 <a href="https://x.com/akira_papa_IT/status/2136094672519065751"><img src="https://pbs.twimg.com/amplify_video_thumb/2136094404725329920/img/5HBqZy3MOu20_75p.jpg" width="240" alt="Three games built during a 90-minute seminar (ja)"></a><br>
@@ -191,6 +200,17 @@ The host credits Skydive for getting an open-world game, a battle between Sengok
 <a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
 <br><a href="https://x.com/akira_papa_IT/status/2136094672519065751">Post</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="x-ko1agmsg-claude-code-skydive-plugin-21383252"></a>
+<a href="https://x.com/ko1_agmsg/status/2138325269308219486"><img src="https://pbs.twimg.com/amplify_video_thumb/2138324885432827904/img/V3sJaPZ_z__eQ6h4.jpg" width="240" alt="Unofficial Mac plugin lets Claude Code hand tasks to Skydive"></a><br>
+<b><a href="https://x.com/ko1_agmsg/status/2138325269308219486">Unofficial Mac plugin lets Claude Code hand tasks to Skydive</a></b><br>
+Koichi says he built an experimental Mac-only plugin so he would stop pasting between Claude Code and Skydive. In the video, Skydive edits a planted expense row, reports a wrong t…<br>
+<sub>Koichi 称自己做了仅支持 Mac 的实验插件，免得再在 Claude Code 和 Skydive 之间复制粘贴。视频里 Skydive 改了一行预埋的报销记录并指出合计不对，Claude Code 修好后再让 Skydive 复查。对应仓库 fujibee/agmsg-plugin-skydive 为 MIT 许可，并标明非官方、不是 OpenAI…</sub><br>
+<a href="https://x.com/ko1_agmsg">@ko1_agmsg</a>
+<br><a href="https://x.com/ko1_agmsg/status/2138325269308219486">Post</a> · <a href="https://github.com/fujibee/agmsg-plugin-skydive">Demo</a> · 2026-12-30
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fit-a-model-to-sample-data-in-a-browser-c527a7c2"></a>
 <a href="https://x.com/jonas_eschmann/status/2132588702560117086"><img src="https://pbs.twimg.com/amplify_video_thumb/2132587807759601666/img/2NqQ9M0lB9UsCkQt.jpg" width="240" alt="Running drone system identification in a web app"></a><br>
@@ -209,8 +229,6 @@ Because Apple has no Mac app to control Apple TV, the author told Skydive to hav
 <a href="https://x.com/dakdevs">@dakdevs</a>
 <br><a href="https://x.com/dakdevs/status/2132729796702687366">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-recover-from-a-dead-end-while-building-a-shortcut-on-a-mirro-0da2421d"></a>
 <a href="https://x.com/tamenaru_taka/status/2132815888470696324"><img src="https://pbs.twimg.com/media/HZlIvuEagAEd1-n.jpg" width="240" alt="Writing a Shortcut on a mirrored iPhone and recovering after getting stuck"></a><br>
@@ -220,6 +238,8 @@ The author had Skydive code a Shortcut through iPhone Mirroring, deliberately pi
 <a href="https://x.com/tamenaru_taka">@tamenaru_taka</a>
 <br><a href="https://x.com/tamenaru_taka/status/2132815888470696324">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-carry-suggestions-into-a-github-edit-193b9cc3"></a>
 <a href="https://x.com/mustafaergisi/status/2132631802858856933"><img src="https://pbs.twimg.com/amplify_video_thumb/2132631206894223360/img/Ul8t6PCiRI7u0JZ4.jpg" width="240" alt="Asking ChatGPT for advice, then committing changes on GitHub"></a><br>
@@ -239,8 +259,6 @@ Skydive opened a new WorkBuddy task per model with the same prompt. The author l
 <br><a href="https://x.com/libukai/status/2136060032181813356">Post</a> · 2026-12-24
 <details><summary>Prompt</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yzingher-vision-pro-assembly-line-ar-21362113"></a>
 <a href="https://x.com/yzingher/status/2136211330361442400"><img src="https://pbs.twimg.com/amplify_video_thumb/2136211180272140288/img/2l4yhsjWNUOajX2l.jpg" width="240" alt="Writing code by voice on Vision Pro and seeing assembly lines in AR"></a><br>
@@ -250,6 +268,8 @@ Skydive writes code on the author's Mac while the result appears on their desk. 
 <a href="https://x.com/yzingher">@yzingher</a>
 <br><a href="https://x.com/yzingher/status/2136211330361442400">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-use-wrong-turns-as-usability-feedback-78e26522"></a>
 <p><em>No still preview</em></p>
@@ -268,8 +288,6 @@ The author says Skydive drives the Mac and an iPhone via Mirroring, is good for 
 <a href="https://x.com/vanveluwen">@vanveluwen</a>
 <br><a href="https://x.com/vanveluwen/status/2132731455478563033">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-MoonDevOnYT-trading-bots-by-voice-21360694"></a>
 <a href="https://x.com/MoonDevOnYT/status/2136069401040298429"><img src="https://pbs.twimg.com/amplify_video_thumb/2133759533193580544/img/xO9U9nzelLiodM56.jpg" width="240" alt="A 47-minute session running 32 trading bots by voice"></a><br>
@@ -279,6 +297,8 @@ The author says they gave Skydive control of a Mac to run 32 live bots by voice,
 <a href="https://x.com/MoonDevOnYT">@MoonDevOnYT</a>
 <br><a href="https://x.com/MoonDevOnYT/status/2136069401040298429">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-hakase_market-tradingview-backtest-via-codex-21359332"></a>
 <a href="https://x.com/hakase_market/status/2135933288321790401"><img src="https://pbs.twimg.com/amplify_video_thumb/2135933194461720576/img/Y3Xa5LeL5z7paR-r.jpg" width="240" alt="Skydive has Codex write a strategy and backtests it in TradingView (ja)"></a><br>
@@ -297,8 +317,6 @@ The author used Skydive to orchestrate Opus 5.6 and Astra 6.3 and built a playab
 <a href="https://x.com/chafsnaceri">@chafsnaceri</a>
 <br><a href="https://x.com/chafsnaceri/status/2136584620850262345">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Hirakjnn-portfolio-pixel-game-21369251"></a>
 <a href="https://x.com/Hirakjnn/status/2136925180295602252"><img src="https://pbs.twimg.com/amplify_video_thumb/2136924674198302720/img/73NBATnhU_7dezA3.jpg" width="240" alt="Turning a portfolio into a 2D pixel-art game"></a><br>
@@ -308,6 +326,8 @@ The author gave Skydive only a theme, based on Gojo from Jujutsu Kaisen, and ask
 <a href="https://x.com/Hirakjnn">@Hirakjnn</a>
 <br><a href="https://x.com/Hirakjnn/status/2136925180295602252">Post</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-LyVietVu-three-projects-dinner-21364478"></a>
 <a href="https://x.com/LyVietVu/status/2136447868609114516"><img src="https://pbs.twimg.com/media/HaYwA-5W0AATalf.jpg" width="240" alt="Keeping three projects moving during a two-hour dinner"></a><br>
@@ -326,8 +346,6 @@ Skydive handled reloading the app and resetting its permissions. The author move
 <a href="https://x.com/planetoftheweb">@planetoftheweb</a>
 <br><a href="https://x.com/planetoftheweb/status/2136269690657804452">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Marny000-codex-device-testing-21367086"></a>
 <a href="https://x.com/Marny000/status/2136708678833340833"><img src="https://pbs.twimg.com/media/HacdOAXa8AABxXF.jpg" width="240" alt="Running on-device tests with Skydive and Codex (ja)"></a><br>
@@ -337,6 +355,8 @@ The author enjoyed the loop so much that the attached screenshot shows 9% of the
 <a href="https://x.com/Marny000">@Marny000</a>
 <br><a href="https://x.com/Marny000/status/2136708678833340833">Post</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-siraustin-cloudflare-dns-records-21368920"></a>
 <a href="https://x.com/siraustin/status/2136892077913096440"><img src="https://pbs.twimg.com/amplify_video_thumb/2136891968412069889/img/RU-jDbjfvOZgmB15.jpg" width="240" alt="Adding custom-domain DNS records in Cloudflare"></a><br>
@@ -355,8 +375,6 @@ The author says that just asking Skydive to write reports into Dots' text field 
 <a href="https://x.com/soh_______">@soh_______</a>
 <br><a href="https://x.com/soh_______/status/2132655750728327407">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
 <a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="Investigating a test error and producing a diagram"></a><br>
@@ -366,6 +384,8 @@ The author asked Skydive to investigate an error set up for testing, and it prod
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code hands app user testing to Skydive"></a><br>
@@ -384,8 +404,6 @@ Demo pairing Skydive with Claude Opus 5.5 in VS Code: Skydive watches the termin
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2134780307878355454">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-itsaviralverma-todo-app-local-muse-glimmer-21350059"></a>
 <a href="https://x.com/itsaviralverma/status/2135005921852219881"><img src="https://pbs.twimg.com/media/HaEQkSYaYAAgRmS.jpg" width="240" alt="Building a to-do app with a local Muse Glimmer 1.5 model"></a><br>
@@ -395,6 +413,8 @@ The author asked Skydive to build a to-do app using Meta's Muse Glimmer 1.5 runn
 <a href="https://x.com/itsaviralverma">@itsaviralverma</a>
 <br><a href="https://x.com/itsaviralverma/status/2135005921852219881">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-HowardWang19389-particle-tree-fireworks-button-21360868"></a>
 <a href="https://x.com/HowardWang19389/status/2136086848632160410"><img src="https://pbs.twimg.com/amplify_video_thumb/2136086591097733120/img/jIB-_WlLaPYOu3mQ.jpg" width="240" alt="Choosing the right button on a 26,000-particle Christmas tree"></a><br>
@@ -413,8 +433,6 @@ Skydive found design references and Codex built the app from the author's real w
 <a href="https://x.com/Gr1ntchDotDev">@Gr1ntchDotDev</a>
 <br><a href="https://x.com/Gr1ntchDotDev/status/2136771503467151701">Post</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Milesyu68-orchestrate-codex-gemini-21367012"></a>
 <a href="https://x.com/Milesyu68/status/2136701234656764405"><img src="https://pbs.twimg.com/amplify_video_thumb/2136701116280881154/img/cUJpnWLerX5g_8LG.jpg" width="240" alt="Leaving Skydive to direct Codex and Gemini (zh)"></a><br>
@@ -424,6 +442,8 @@ The author goes out while Skydive has the two agents iterate on each other's wor
 <a href="https://x.com/Milesyu68">@Milesyu68</a>
 <br><a href="https://x.com/Milesyu68/status/2136701234656764405">Post</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-devjaime_ai-orca-permissions-spanish-21366923"></a>
 <a href="https://x.com/devjaime_ai/status/2136692310188404759"><img src="https://pbs.twimg.com/amplify_video_thumb/2136692039643275264/img/mPcR6wWDWACr-RVt.jpg" width="240" alt="Setting up Orca by voice, with a stop at broad permissions (es)"></a><br>
@@ -441,6 +461,15 @@ The author has Skydive load a particle-system plug-in and hand any errors to Mus
 <sub>作者让 Skydive 导入粒子系统插件，再把报错交给编写插件的 Muse，并提到它的安全停止相当严格。</sub><br>
 <a href="https://x.com/kazusumi_web">@kazusumi_web</a>
 <br><a href="https://x.com/kazusumi_web/status/2136820849068118022">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="x-aiwithavi-skydive-task-queue-overlay-21387849"></a>
+<a href="https://x.com/aiwithavi/status/2138784989441642534"><img src="https://pbs.twimg.com/amplify_video_thumb/2138784943790510081/img/hSuxmougPr2QuYnL.jpg" width="240" alt="A filmed desk setup with Skydive task overlays and a progress bar"></a><br>
+<b><a href="https://x.com/aiwithavi/status/2138784989441642534">A filmed desk setup with Skydive task overlays and a progress bar</a></b><br>
+The author films a multi-monitor desk and says he had Skydive put overlays on the screens: a list of queued tasks and a progress bar, so spoken requests are not lost. Later frames…<br>
+<sub>作者用手机拍下多屏桌面，并说自己让 Skydive 在屏幕上叠了待办清单和进度条，以免口述需求被忘掉。后面的画面能看到这些浮层。这是对着显示器拍的，不是干净的录屏。</sub><br>
+<a href="https://x.com/aiwithavi">@aiwithavi</a>
+<br><a href="https://x.com/aiwithavi/status/2138784989441642534">Post</a> · 2026-12-31
 </td>
 </tr>
 </table>

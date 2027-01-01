@@ -4,7 +4,7 @@
 
 Public prompts or voice commands.
 
-32 works. This page shows 32.
+33 works. This page shows 33.
 
 <table>
 <tr>
@@ -347,6 +347,15 @@ Close sensitive windows, keep only task files open, grant permissions separately
 <br><a href="https://x.com/deepseek_lucky/status/2136708527217369352">Post</a> · 2026-12-26
 <details><summary>Prompt</summary><p>打开这个项目文件夹，只告诉我你看到了什么，不要修改</p></details>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="review-aimaster-chatgpt-skydive-test"></a>
+<a href="https://aimaster.me/articles/chatgpt-skydive"><img src="https://api.aimaster.me/storage/v1/object/public/covers/articles/chatgpt-skydive/cover-20261228.jpg" width="240" alt="AI Master tests Skydive setup, hourly cost, and a café website build"></a><br>
+<b><a href="https://aimaster.me/articles/chatgpt-skydive">AI Master tests Skydive setup, hourly cost, and a café website build</a></b><br>
+AI Master published a hands-on article on December 28 and updated it on December 30. It covers Mac and Windows setup, plan access, and an hourly cost estimate. In a Night Shift Co…<br>
+<sub>AI Master 在 12 月 28 日发了上手文章，12 月 30 日更新。内容包括 Mac 和 Windows 安装、套餐范围，以及每小时成本估算。在 Night Shift Coffee 实测里，价目表写着 $45，Skydive 却输入了 $5，而且没有提示。这是独立评测，不是 OpenAI 文档。</sub><br>
+<a href="https://aimaster.me">@AI Master</a>
+<br><a href="https://aimaster.me/articles/chatgpt-skydive">Post</a> · 2026-12-28
+<details><summary>Prompt</summary><p>Build a price sheet. Highlight anything under 60% margin.</p></details>
+</td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 机器人、仿真与硬件相关演示。
 
-共 31 条。本页 31 条。
+共 32 条。本页 32 条。
 
 <table>
 <tr>
@@ -243,6 +243,15 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-htrobotics-panthera-ht-6axis-arm-21385888"></a>
+<a href="https://x.com/HTrobotics/status/2138588868727431408"><img src="https://pbs.twimg.com/amplify_video_thumb/2138588546961465344/img/DZHxhSzXLDtM-aFK.jpg" width="240" alt="High Torque Robotics 用 Skydive 语音测试 Panthera-HT 机械臂"></a><br>
+<b><a href="https://x.com/HTrobotics/status/2138588868727431408">High Torque Robotics 用 Skydive 语音测试 Panthera-HT 机械臂</a></b><br>
+High Torque Robotics 发布硬件测试：通过 OpenAI Skydive 用实时语音驱动 Panthera-HT 六轴机械臂。画面里有机械臂、笔记本上的控制界面，以及中途把目标从白瓶改到黄盘。这是厂商在展示自家机械臂。<br>
+<sub>High Torque Robotics posts a hardware test: live voice through OpenAI Skydive drives a Panthera-HT 6-axis arm. Frames show the arm, a laptop control view, and a mid-task change fr…</sub><br>
+<a href="https://x.com/HTrobotics">@HTrobotics</a>
+<br><a href="https://x.com/HTrobotics/status/2138588868727431408">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
 <a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="驾驶仿真遥控车先找红球，再找书架"></a><br>
 <b><a href="https://x.com/hm0429/status/2132888993708818762">驾驶仿真遥控车先找红球，再找书架</a></b><br>
@@ -260,6 +269,8 @@ Taylor Hou 用 Skydive 遥操一台轮式四足机器人。机器人转向时，
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-_ankurdeka_-robot-dog-manual-and-astra-21356412"></a>
 <a href="https://x.com/_ankurdeka_/status/2135641251110359327"><img src="https://pbs.twimg.com/amplify_video_thumb/2135641217606340608/img/ko3pf9OsmeFQFd6v.jpg" width="240" alt="一边和 Astra 对话、一边读说明书，帮作者玩机器狗"></a><br>
@@ -269,8 +280,6 @@ Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说�
 <a href="https://x.com/_ankurdeka_">@_ankurdeka_</a>
 <br><a href="https://x.com/_ankurdeka_/status/2135641251110359327">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>无静帧预览</em></p>
@@ -289,6 +298,8 @@ Skydive 在左侧窗口与 GPT Astra 对话，同时在右侧阅读机器人说�
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="case-junha-lee-dexjoco-robot-hand"></a>
 <a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive 通过图形界面操控仿真灵巧手"></a><br>
@@ -298,8 +309,6 @@ Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓
 <a href="https://x.com/junha__lee">@junha__lee</a>
 <br><a href="https://junha-l.github.io/post/skydive-dexjoco">原帖</a> · <a href="https://x.com/junha__lee/status/2135372321615728694">演示</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tanukichi13783-drone-simulator-21357158"></a>
 <a href="https://x.com/tanukichi13783/status/2135715845787795822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135715808865402881/img/ju8BunlPkr3b1x1V.jpg" width="240" alt="让 Skydive 操作无人机模拟器"></a><br>
@@ -309,7 +318,6 @@ Junha Lee 为 DexJoCo 中的仿真 Allegro 灵巧手做了带摇杆和 31 个抓
 <a href="https://x.com/tanukichi13783">@tanukichi13783</a>
 <br><a href="https://x.com/tanukichi13783/status/2135715845787795822">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

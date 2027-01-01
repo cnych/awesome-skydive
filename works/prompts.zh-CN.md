@@ -4,7 +4,7 @@
 
 公开的提示词或语音指令。
 
-共 32 条。本页 32 条。
+共 33 条。本页 33 条。
 
 <table>
 <tr>
@@ -347,6 +347,15 @@ Photoshop 里有两个 Logo，作者用摩洛哥方言让 Skydive 把右上方�
 <br><a href="https://x.com/deepseek_lucky/status/2136708527217369352">原帖</a> · 2026-12-26
 <details><summary>提示词</summary><p>打开这个项目文件夹，只告诉我你看到了什么，不要修改</p></details>
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="review-aimaster-chatgpt-skydive-test"></a>
+<a href="https://aimaster.me/articles/chatgpt-skydive"><img src="https://api.aimaster.me/storage/v1/object/public/covers/articles/chatgpt-skydive/cover-20261228.jpg" width="240" alt="AI Master 实测 Skydive 的安装、每小时成本和一次咖啡馆建站"></a><br>
+<b><a href="https://aimaster.me/articles/chatgpt-skydive">AI Master 实测 Skydive 的安装、每小时成本和一次咖啡馆建站</a></b><br>
+AI Master 在 12 月 28 日发了上手文章，12 月 30 日更新。内容包括 Mac 和 Windows 安装、套餐范围，以及每小时成本估算。在 Night Shift Coffee 实测里，价目表写着 $45，Skydive 却输入了 $5，而且没有提示。这是独立评测，不是 OpenAI 文档。<br>
+<sub>AI Master published a hands-on article on December 28 and updated it on December 30. It covers Mac and Windows setup, plan access, and an hourly cost estimate. In a Night Shift Co…</sub><br>
+<a href="https://aimaster.me">@AI Master</a>
+<br><a href="https://aimaster.me/articles/chatgpt-skydive">原帖</a> · 2026-12-28
+<details><summary>提示词</summary><p>Build a price sheet. Highlight anything under 60% margin.</p></details>
+</td>
 </tr>
 </table>

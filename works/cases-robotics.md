@@ -4,7 +4,7 @@
 
 Robotics, simulation, and hardware demos.
 
-31 works. This page shows 31.
+32 works. This page shows 32.
 
 <table>
 <tr>
@@ -243,6 +243,15 @@ Both completed the task. The author says FlashCUA was slightly faster despite a 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-htrobotics-panthera-ht-6axis-arm-21385888"></a>
+<a href="https://x.com/HTrobotics/status/2138588868727431408"><img src="https://pbs.twimg.com/amplify_video_thumb/2138588546961465344/img/DZHxhSzXLDtM-aFK.jpg" width="240" alt="High Torque Robotics tests voice control of a Panthera-HT arm through Skydive"></a><br>
+<b><a href="https://x.com/HTrobotics/status/2138588868727431408">High Torque Robotics tests voice control of a Panthera-HT arm through Skydive</a></b><br>
+High Torque Robotics posts a hardware test: live voice through OpenAI Skydive drives a Panthera-HT 6-axis arm. Frames show the arm, a laptop control view, and a mid-task change fr…<br>
+<sub>High Torque Robotics 发布硬件测试：通过 OpenAI Skydive 用实时语音驱动 Panthera-HT 六轴机械臂。画面里有机械臂、笔记本上的控制界面，以及中途把目标从白瓶改到黄盘。这是厂商在展示自家机械臂。</sub><br>
+<a href="https://x.com/HTrobotics">@HTrobotics</a>
+<br><a href="https://x.com/HTrobotics/status/2138588868727431408">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-a-simulated-rc-car-in-roompilot-f38ddc70"></a>
 <a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm.jpg" width="240" alt="Driving a simulated RC car to a red ball, then to a bookshelf"></a><br>
 <b><a href="https://x.com/hm0429/status/2132888993708818762">Driving a simulated RC car to a red ball, then to a bookshelf</a></b><br>
@@ -260,6 +269,8 @@ Before buying hardware, the author had GPT-6.3 Astra code a simulator to test Sk
 <a href="https://x.com/shw1nm">@shw1nm</a>
 <br><a href="https://x.com/shw1nm/status/2133056982315946185">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-_ankurdeka_-robot-dog-manual-and-astra-21356412"></a>
 <a href="https://x.com/_ankurdeka_/status/2135641251110359327"><img src="https://pbs.twimg.com/amplify_video_thumb/2135641217606340608/img/ko3pf9OsmeFQFd6v.jpg" width="240" alt="Working with a robot dog: Astra in one window, the manual in the other"></a><br>
@@ -269,8 +280,6 @@ Skydive talks to GPT Astra in the left window while reading the robot's manual o
 <a href="https://x.com/_ankurdeka_">@_ankurdeka_</a>
 <br><a href="https://x.com/_ankurdeka_/status/2135641251110359327">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-in-robotics"></a>
 <p><em>No still preview</em></p>
@@ -289,6 +298,8 @@ A project where Skydive controls a simulated ARX X5 dual-arm robot in RoboDojo t
 <a href="https://github.com/Hooraydaydayup">@Hooraydaydayup</a>
 <br><a href="https://github.com/Hooraydaydayup/skydive2robot">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="case-junha-lee-dexjoco-robot-hand"></a>
 <a href="https://junha-l.github.io/post/skydive-dexjoco"><img src="https://pbs.twimg.com/amplify_video_thumb/2135372255391784960/img/HX0pHCcjBGpzomMZ.jpg" width="240" alt="Skydive operates a simulated dexterous robot hand through a GUI"></a><br>
@@ -298,8 +309,6 @@ Junha Lee gives Skydive on-screen joysticks and 31 grasp buttons for a simulated
 <a href="https://x.com/junha__lee">@junha__lee</a>
 <br><a href="https://junha-l.github.io/post/skydive-dexjoco">Post</a> · <a href="https://x.com/junha__lee/status/2135372321615728694">Demo</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tanukichi13783-drone-simulator-21357158"></a>
 <a href="https://x.com/tanukichi13783/status/2135715845787795822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135715808865402881/img/ju8BunlPkr3b1x1V.jpg" width="240" alt="Flying a drone simulator (ja)"></a><br>
@@ -309,7 +318,6 @@ A 44-second clip. The author's verdict is modest: it can at least stay in the ai
 <a href="https://x.com/tanukichi13783">@tanukichi13783</a>
 <br><a href="https://x.com/tanukichi13783/status/2135715845787795822">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

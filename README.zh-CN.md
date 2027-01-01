@@ -261,7 +261,7 @@ Stefan 只用语音指令在 Blender 中测试 Skydive，让它雕刻龙头、�
 
 ### 热门案例：视频与音频
 
-视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 59 条。
+视频剪辑、摄像与音频相关操控。 这里先列 9 条，共 60 条。
 
 <table>
 <tr>
@@ -353,13 +353,13 @@ ChatGPT 官方账号的演示：用 Skydive 在演出过程中实时修改音乐
 </tr>
 </table>
 
-[全部 59 条](works/cases-video-audio.zh-CN.md)
+[全部 60 条](works/cases-video-audio.zh-CN.md)
 
 <a id="cases-dev"></a>
 
 ### 热门案例：开发与测试
 
-开发、调试与测试。 这里先列 9 条，共 45 条。
+开发、调试与测试。 这里先列 9 条，共 48 条。
 
 <table>
 <tr>
@@ -440,18 +440,18 @@ Skydive 在 Atlas Fields Studio 里缩短单极天线，把谐振频率从 7.5 G
 <br><a href="https://x.com/arenaphysica/status/2135420218356686980">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
-<a id="x-dustinhollywood-directing-astra-and-opus-agents-21358684"></a>
-<a href="https://x.com/dustinhollywood/status/2135868408923148723"><img src="assets/previews/x-dustinhollywood-directing-astra-and-opus-agents-21358684.gif" width="240" alt="通过 Skydive 与 Astra、Opus 多个智能体对话"></a><br>
-<b><a href="https://x.com/dustinhollywood/status/2135868408923148723">通过 Skydive 与 Astra、Opus 多个智能体对话</a></b><br>
-GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive 跟它们逐一沟通。发帖时大约做了一小时。<br>
-<sub>GPT-6.3 Astra and Opus 5.6 work together with subagents handling details, while the author uses Skydive to talk to all of them. The author had been at it for about an hour.</sub><br>
-<a href="https://x.com/dustinhollywood">@dustinhollywood</a>
-<br><a href="https://x.com/dustinhollywood/status/2135868408923148723">原帖</a> · 2026-12-23
+<a id="x-tomsolidpm-grok-bot-skydive-obsidian-21382865"></a>
+<a href="https://x.com/TomSolidPM/status/2138286576908083562"><img src="assets/previews/x-tomsolidpm-grok-bot-skydive-obsidian-21382865.gif" width="240" alt="Grok Bot 朗读 Obsidian 插件测试步骤，Skydive 按语音去点"></a><br>
+<b><a href="https://x.com/TomSolidPM/status/2138286576908083562">Grok Bot 朗读 Obsidian 插件测试步骤，Skydive 按语音去点</a></b><br>
+Tom Solid 自己静音，让 Grok Bot 朗读自研 Obsidian 插件的分步测试计划。他说 Skydive 按这些口述步骤完成了点击，甚至会根据 Grok Bot 更早出现的文字更新先动手。他不建议无人看管地这样跑。<br>
+<sub>Tom Solid muted himself and had Grok Bot read a step-by-step test plan for his Obsidian plugin. He says Skydive followed the spoken steps, and even acted on Grok Bot's earlier wri…</sub><br>
+<a href="https://x.com/TomSolidPM">@TomSolidPM</a>
+<br><a href="https://x.com/TomSolidPM/status/2138286576908083562">原帖</a> · 2026-12-30
 </td>
 </tr>
 </table>
 
-[全部 45 条](works/cases-dev.zh-CN.md)
+[全部 48 条](works/cases-dev.zh-CN.md)
 
 <a id="cases-learning-a11y"></a>
 
@@ -555,7 +555,7 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 
 ### 热门案例：生活
 
-生活与日常事务。 这里先列 9 条，共 42 条。
+生活与日常事务。 这里先列 9 条，共 43 条。
 
 <table>
 <tr>
@@ -647,7 +647,7 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 </tr>
 </table>
 
-[全部 42 条](works/cases-life.zh-CN.md)
+[全部 43 条](works/cases-life.zh-CN.md)
 
 <a id="cases-games"></a>
 
@@ -751,7 +751,7 @@ xQc 直播实测 Skydive 玩 GeoGuessr 的片段：Skydive 实时识别街景路
 
 ### 热门案例：机器人与硬件
 
-机器人、仿真与硬件相关演示。 这里先列 9 条，共 31 条。
+机器人、仿真与硬件相关演示。 这里先列 9 条，共 32 条。
 
 <table>
 <tr>
@@ -843,7 +843,7 @@ Runtime 把一条真实机械臂交给 Skydive，让它画象鼻，用时 106 �
 </tr>
 </table>
 
-[全部 31 条](works/cases-robotics.zh-CN.md)
+[全部 32 条](works/cases-robotics.zh-CN.md)
 
 <a id="official"></a>
 
@@ -918,7 +918,7 @@ OpenAI 表示 Skydive 正在 macOS 版 ChatGPT 桌面端向欧洲经济区、英
 
 ### 入门与设置
 
-开通、权限与第一次使用。 这里先列 5 条，共 5 条。
+开通、权限与第一次使用。 这里先列 6 条，共 7 条。
 
 <table>
 <tr>
@@ -941,6 +941,26 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <br><a href="https://x.com/testingcatalog/status/2134064155552543185">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-djatolia56243-voice-agent-safety-checklist-21385705"></a>
+<a href="https://x.com/DJatolia56243/status/2138570589271101908"><img src="https://pbs.twimg.com/media/Ha26nM3bgAAbzmj.jpg" width="240" alt="把电脑交给语音智能体之前，先核对这几项安全问题"></a><br>
+<b><a href="https://x.com/DJatolia56243/status/2138570589271101908">把电脑交给语音智能体之前，先核对这几项安全问题</a></b><br>
+帖子赶在 1 月 2 日免费体验结束前，提醒先看能否立刻停下、高风险操作前是否确认、能否先预览计划，以及屏幕数据去向。文中写 Skydive 和 Freefall 都是连按两次 Esc 停止，并建议先在最常用的应用上做小任务。配图对比官方 Skydive 和开源替代品。<br>
+<sub>Ahead of the free trial ending on January 2, the post asks whether the tool stops immediately, asks before risky actions, can preview a plan, and where screen data goes. It names…</sub><br>
+<a href="https://x.com/DJatolia56243">@DJatolia56243</a>
+<br><a href="https://x.com/DJatolia56243/status/2138570589271101908">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-yooojj8cm-free-trial-eligibility-table-21384328"></a>
+<a href="https://x.com/YoooJJ8cm/status/2138432896331624695"><img src="https://pbs.twimg.com/media/Ha09VgGbsAAPiX3.jpg" width="240" alt="中文对照表：谁能用 Skydive 每周 1 小时免费体验"></a><br>
+<b><a href="https://x.com/YoooJJ8cm/status/2138432896331624695">中文对照表：谁能用 Skydive 每周 1 小时免费体验</a></b><br>
+作者称对照表核过 OpenAI 帮助页。表上写：欧洲经济区、英国、瑞士以外的 Plus；已开放地区的 Business Standard 席位；免费账号没有这项；Mac 需 macOS 26 或更高。帖子把结束时间写成北京时间 2027 年 1 月 3 日 02:00。<br>
+<sub>The author says the chart was checked against OpenAI's help page. It lists Plus outside the EEA, UK and Switzerland, Business Standard seats in opened regions, no free accounts, a…</sub><br>
+<a href="https://x.com/YoooJJ8cm">@YoooJJ8cm</a>
+<br><a href="https://x.com/YoooJJ8cm/status/2138432896331624695">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="official-learn-skydive"></a>
 <a href="https://learn.chatgpt.com/docs/features/skydive"><img src="https://learn.chatgpt.com/og/docs/features/skydive.png" width="240" alt="ChatGPT Learn 上的 Skydive 文档"></a><br>
 <b><a href="https://learn.chatgpt.com/docs/features/skydive">ChatGPT Learn 上的 Skydive 文档</a></b><br>
@@ -949,8 +969,6 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/features/skydive">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-polarvibing-permission-app-path-21366518"></a>
 <a href="https://x.com/polarvibing/status/2136651863546310977"><img src="https://pbs.twimg.com/media/HabpR95bEAAfvjL.jpg" width="240" alt="在 macOS 权限设置里手动添加 Skydive"></a><br>
@@ -960,20 +978,10 @@ Skydive 藏在 ChatGPT.app 的 Contents/Resources 里。按 Command + Shift + G�
 <a href="https://x.com/polarvibing">@polarvibing</a>
 <br><a href="https://x.com/polarvibing/status/2136651863546310977">原帖</a> · 2026-12-26
 </td>
-<td width="33%" valign="top">
-<a id="official-help-mac"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">在 Mac 上使用 Skydive（OpenAI 帮助中心）</a></b><br>
-帮助中心指南：Skydive 能看到和操作什么、如何停止、可用范围（macOS 26 及以上，Plus 不含，Windows 暂不支持），以及它发送消息或分享敏感信息前的注意事项。<br>
-<sub>Help Center guide: what Skydive can see and control, how to stop it, availability (macOS 26+, not Plus, not Windows yet), and safety notes before it sends messages or shares sensi…</sub><br>
-<a href="https://openai.com">@OpenAI</a>
-<br><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">原帖</a> · 2026-12-14
-</td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 5 条](works/getting-started.zh-CN.md)
+[全部 7 条](works/getting-started.zh-CN.md)
 
 <a id="tutorials"></a>
 
@@ -1077,7 +1085,7 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 
 ## 提示词与语音指令
 
-公开的提示词或语音指令。 这里先列 9 条，共 32 条。
+公开的提示词或语音指令。 这里先列 9 条，共 33 条。
 
 <table>
 <tr>
@@ -1178,13 +1186,13 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 </tr>
 </table>
 
-[全部 32 条](works/prompts.zh-CN.md)
+[全部 33 条](works/prompts.zh-CN.md)
 
 <a id="failures-limits"></a>
 
 ### 失败案例与限制
 
-失败案例、额度与能力边界。 这里先列 9 条，共 58 条。
+失败案例、额度与能力边界。 这里先列 9 条，共 62 条。
 
 <table>
 <tr>
@@ -1227,6 +1235,15 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <br><a href="https://x.com/argofowl/status/2132587383703117961">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-babyfolio-windows-skydive-usage-limit-21386486"></a>
+<a href="https://x.com/babyfolio/status/2138648621923053896"><img src="https://pbs.twimg.com/media/Ha3z8eRXsAAf3jD.jpg" width="240" alt="Windows 用户称 Skydive 很好用，但每周额度很快用完"></a><br>
+<b><a href="https://x.com/babyfolio/status/2138648621923053896">Windows 用户称 Skydive 很好用，但每周额度很快用完</a></b><br>
+作者称自己在 Windows 上停不下来用 Skydive，真正拦住他的是用量上限。他写道，如果每个任务少用一半 token，他会用得比两倍还多，并丢掉鼠标键盘，称之为杰文斯悖论。帖子把 Windows 上线写成 12 月 14 日；OpenAI 的 Windows 推出晚于 Mac 首发。<br>
+<sub>The author says he cannot stop using Skydive on Windows, and that the usage limit is what stops him. He writes that if each task used half as many tokens, he would use it more tha…</sub><br>
+<a href="https://x.com/babyfolio">@babyfolio</a>
+<br><a href="https://x.com/babyfolio/status/2138648621923053896">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-singulantchain-stop-not-permission-boundary-21344820"></a>
 <a href="https://x.com/SingulantChain/status/2134482040162779350"><img src="https://pbs.twimg.com/media/HZ8z9trXsAABCk9.jpg" width="240" alt="安全边界反思：“随时可停止”并不等于桌面 Agent 的权限隔离"></a><br>
 <b><a href="https://x.com/SingulantChain/status/2134482040162779350">安全边界反思：“随时可停止”并不等于桌面 Agent 的权限隔离</a></b><br>
@@ -1235,6 +1252,8 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <a href="https://x.com/SingulantChain">@SingulantChain</a>
 <br><a href="https://x.com/SingulantChain/status/2134482040162779350">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
 <a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="每周用量到 50% 时，Skydive 主动询问是否继续"></a><br>
@@ -1244,8 +1263,6 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <a href="https://x.com/taromatsumura">@taromatsumura</a>
 <br><a href="https://x.com/taromatsumura/status/2132769714489434292">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shin1-0308-cam-software-knowledge-bottleneck-21344610"></a>
 <a href="https://x.com/shin1_0308/status/2134461031485513744"><img src="https://pbs.twimg.com/media/HZ8g_d4asAIvW-e.jpg" width="240" alt="CAM 专业软件实测：Skydive 逐页读取大量知识数据不如 CLI Agent 高效"></a><br>
@@ -1264,25 +1281,16 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2132829740931449000">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
-<a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="assets/previews/x-lane-keeping-with-six-camera-views-11507be2.gif" width="240" alt="用快捷键驾驶模拟器：很难保持在车道内"></a><br>
-<b><a href="https://x.com/MFrancis107/status/2132910988781367302">用快捷键驾驶模拟器：很难保持在车道内</a></b><br>
-Michael Francis 让 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控制车辆。表现尚可，但非常不擅长保持在车道内。<br>
-<sub>Michael Francis had Astra build a driving simulator and let Skydive control the car with hotkeys. It did okay, but was very bad at staying in its lane.</sub><br>
-<a href="https://x.com/MFrancis107">@MFrancis107</a>
-<br><a href="https://x.com/MFrancis107/status/2132910988781367302">原帖</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[全部 58 条](works/failures-limits.zh-CN.md)
+[全部 62 条](works/failures-limits.zh-CN.md)
 
 <a id="reviews-comparisons"></a>
 
 ### 评测与对比
 
-评测与和其他 computer use 的对比。 这里先列 9 条，共 71 条。
+评测与和其他 computer use 的对比。 这里先列 9 条，共 76 条。
 
 <table>
 <tr>
@@ -1374,13 +1382,13 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 </tr>
 </table>
 
-[全部 71 条](works/reviews-comparisons.zh-CN.md)
+[全部 76 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-alternatives"></a>
 
 ### 开源替代品与工具
 
-开源替代品与周边工具。 这里先列 9 条，共 96 条。
+开源替代品与周边工具。 这里先列 9 条，共 101 条。
 
 <table>
 <tr>
@@ -1443,6 +1451,15 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-leafsanren-nine-oss-computer-use-repos-21382776"></a>
+<a href="https://x.com/leaf_sanren/status/2138277679723872693"><img src="https://pbs.twimg.com/media/HaygeUPbcAAUf_z.jpg" width="240" alt="中文盘点：九个仍在更新的电脑操控和真机操控仓库"></a><br>
+<b><a href="https://x.com/leaf_sanren/status/2138277679723872693">中文盘点：九个仍在更新的电脑操控和真机操控仓库</a></b><br>
+作者称自己翻了 23 个 Computer Use 仓库的提交，留下九个：cua、screenpipe、Agent-S、agent-screen、mobile-mcp、Pinky、Poki、mirroir-mcp 和 skyphone。核对时这九个 GitHub 链接都返回 HTTP 200。其中 skyphone 本目录已单独收录。帖子还提醒 UI-TA…<br>
+<sub>The author says he checked commits on 23 Computer Use repos and kept nine: cua, screenpipe, Agent-S, agent-screen, mobile-mcp, Pinky, Poki, mirroir-mcp and skyphone. All nine GitH…</sub><br>
+<a href="https://x.com/leaf_sanren">@leaf_sanren</a>
+<br><a href="https://x.com/leaf_sanren/status/2138277679723872693">原帖</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
 <a id="x-fuxa_quentin-hover-first-update-21361598"></a>
 <a href="https://x.com/fuxa_quentin/status/2136159842993914268"><img src="assets/previews/x-fuxa_quentin-hover-first-update-21361598.gif" width="240" alt="Hover：法国团队的开源替代品迎来首次更新"></a><br>
 <b><a href="https://x.com/fuxa_quentin/status/2136159842993914268">Hover：法国团队的开源替代品迎来首次更新</a></b><br>
@@ -1460,19 +1477,10 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 <a href="https://x.com/heysagnik">@heysagnik</a>
 <br><a href="https://x.com/heysagnik/status/2136550529551757605">原帖</a> · <a href="https://github.com/heysagnik/theatr">演示</a> · 2026-12-25
 </td>
-<td width="33%" valign="top">
-<a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
-<a href="https://x.com/DeadlyR3309/status/2133563588958880098"><img src="assets/previews/x-cloudy-for-mac-background-4-apps-21335635.gif" width="240" alt="Cloudy for Mac：支持本地模型、MCP 与 4 应用后台并行的开源 Skydive 替代品"></a><br>
-<b><a href="https://x.com/DeadlyR3309/status/2133563588958880098">Cloudy for Mac：支持本地模型、MCP 与 4 应用后台并行的开源 Skydive 替代品</a></b><br>
-面向 Mac 的开源 Skydive 替代工具，支持本地 AI 与 MCP，可同时在最多 4 个应用窗口中后台执行任务，不抢占用户自己的鼠标指针。<br>
-<sub>Reverse-engineered macOS alternative to Skydive supporting local AI, MCP, and background tasks across up to four apps simultaneously while leaving your mouse cursor free.</sub><br>
-<a href="https://x.com/DeadlyR3309">@DeadlyR3309</a>
-<br><a href="https://x.com/DeadlyR3309/status/2133563588958880098">原帖</a> · <a href="https://cloudy-for-mac.netlify.app/">演示</a> · 2026-12-17
-</td>
 </tr>
 </table>
 
-[全部 96 条](works/tools-alternatives.zh-CN.md)
+[全部 101 条](works/tools-alternatives.zh-CN.md)
 
 <a id="community"></a>
 

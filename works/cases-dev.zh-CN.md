@@ -4,7 +4,7 @@
 
 开发、调试与测试。
 
-共 45 条。本页 45 条。
+共 48 条。本页 48 条。
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <br><a href="https://x.com/matteing/status/2132945678905254033">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-tomsolidpm-grok-bot-skydive-obsidian-21382865"></a>
+<a href="https://x.com/TomSolidPM/status/2138286576908083562"><img src="https://pbs.twimg.com/amplify_video_thumb/2138278233309089794/img/tjVdLejwuBdeAUPt.jpg" width="240" alt="Grok Bot 朗读 Obsidian 插件测试步骤，Skydive 按语音去点"></a><br>
+<b><a href="https://x.com/TomSolidPM/status/2138286576908083562">Grok Bot 朗读 Obsidian 插件测试步骤，Skydive 按语音去点</a></b><br>
+Tom Solid 自己静音，让 Grok Bot 朗读自研 Obsidian 插件的分步测试计划。他说 Skydive 按这些口述步骤完成了点击，甚至会根据 Grok Bot 更早出现的文字更新先动手。他不建议无人看管地这样跑。<br>
+<sub>Tom Solid muted himself and had Grok Bot read a step-by-step test plan for his Obsidian plugin. He says Skydive followed the spoken steps, and even acted on Grok Bot's earlier wri…</sub><br>
+<a href="https://x.com/TomSolidPM">@TomSolidPM</a>
+<br><a href="https://x.com/TomSolidPM/status/2138286576908083562">原帖</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
 <a id="x-change-browsers-when-a-speed-test-hangs-c4e13784"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/adonis_singh/status/2132567796592812177">测速时 Chrome 卡住，改用 Safari 完成</a></b><br>
@@ -113,6 +122,8 @@ Sergio Mattei 说，用 Skydive 加 ChatGPT，一小时内就得到了一个个�
 <a href="https://x.com/adonis_singh">@adonis_singh</a>
 <br><a href="https://x.com/adonis_singh/status/2132567796592812177">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dingchilling-playtest-notes-21368491"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@ Skydive 试玩作者正在开发的游戏，然后打开记事本写下意见。
 <a href="https://x.com/dingchilling">@dingchilling</a>
 <br><a href="https://x.com/dingchilling/status/2136849152353198220">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dustinhollywood-directing-astra-and-opus-agents-21358684"></a>
 <a href="https://x.com/dustinhollywood/status/2135868408923148723"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867259335610369/img/ujCExrp27l2qSkzS.jpg" width="240" alt="通过 Skydive 与 Astra、Opus 多个智能体对话"></a><br>
@@ -142,6 +151,8 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/SBj21oSSEqRPLMZ">@SBj21oSSEqRPLMZ</a>
 <br><a href="https://x.com/SBj21oSSEqRPLMZ/status/2136052938145702193">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pass-a-big-law-reference-document-to-gemini-for-review-03a2592d"></a>
 <a href="https://x.com/jkubicki/status/2132604862269378727"><img src="https://pbs.twimg.com/amplify_video_thumb/2132603894505119746/img/ghZMNVUwDs7aJzwo.jpg" width="240" alt="从对话历史取回文档，交给 Gemini 质检"></a><br>
@@ -151,8 +162,6 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/jkubicki">@jkubicki</a>
 <br><a href="https://x.com/jkubicki/status/2132604862269378727">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-verified-file-why-does-export-show-zero-c55f1c56"></a>
 <a href="https://x.com/coopernusbaum/status/2132695508145590569"><img src="https://pbs.twimg.com/amplify_video_thumb/2132693020596162560/img/jfn1vkxY49pqtKL1.jpg" width="240" alt="找出并录下应用中可能存在的 bug"></a><br>
@@ -171,6 +180,8 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/Oceanswave">@Oceanswave</a>
 <br><a href="https://x.com/Oceanswave/status/2132628054581432600">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-iwaken71-unity-game-with-claude-opus-21354514"></a>
 <a href="https://x.com/iwaken71/status/2135451489451815325"><img src="https://pbs.twimg.com/amplify_video_thumb/2135451337852895232/img/-4eaip1OoPUqkzvQ.jpg" width="240" alt="通过 Skydive 指挥 Claude Opus 5.6，用 Unity 做游戏（日语）"></a><br>
@@ -180,8 +191,6 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/iwaken71">@iwaken71</a>
 <br><a href="https://x.com/iwaken71/status/2135451489451815325">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-akira_papa_IT-three-games-during-seminar-21360946"></a>
 <a href="https://x.com/akira_papa_IT/status/2136094672519065751"><img src="https://pbs.twimg.com/amplify_video_thumb/2136094404725329920/img/5HBqZy3MOu20_75p.jpg" width="240" alt="一个半小时的讲座里做出三款游戏"></a><br>
@@ -191,6 +200,17 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
 <br><a href="https://x.com/akira_papa_IT/status/2136094672519065751">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="x-ko1agmsg-claude-code-skydive-plugin-21383252"></a>
+<a href="https://x.com/ko1_agmsg/status/2138325269308219486"><img src="https://pbs.twimg.com/amplify_video_thumb/2138324885432827904/img/V3sJaPZ_z__eQ6h4.jpg" width="240" alt="非官方 Mac 插件：让 Claude Code 直接把任务交给 Skydive"></a><br>
+<b><a href="https://x.com/ko1_agmsg/status/2138325269308219486">非官方 Mac 插件：让 Claude Code 直接把任务交给 Skydive</a></b><br>
+Koichi 称自己做了仅支持 Mac 的实验插件，免得再在 Claude Code 和 Skydive 之间复制粘贴。视频里 Skydive 改了一行预埋的报销记录并指出合计不对，Claude Code 修好后再让 Skydive 复查。对应仓库 fujibee/agmsg-plugin-skydive 为 MIT 许可，并标明非官方、不是 OpenAI…<br>
+<sub>Koichi says he built an experimental Mac-only plugin so he would stop pasting between Claude Code and Skydive. In the video, Skydive edits a planted expense row, reports a wrong t…</sub><br>
+<a href="https://x.com/ko1_agmsg">@ko1_agmsg</a>
+<br><a href="https://x.com/ko1_agmsg/status/2138325269308219486">原帖</a> · <a href="https://github.com/fujibee/agmsg-plugin-skydive">演示</a> · 2026-12-30
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fit-a-model-to-sample-data-in-a-browser-c527a7c2"></a>
 <a href="https://x.com/jonas_eschmann/status/2132588702560117086"><img src="https://pbs.twimg.com/amplify_video_thumb/2132587807759601666/img/2NqQ9M0lB9UsCkQt.jpg" width="240" alt="在网页应用中做无人机系统辨识"></a><br>
@@ -209,8 +229,6 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/dakdevs">@dakdevs</a>
 <br><a href="https://x.com/dakdevs/status/2132729796702687366">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-recover-from-a-dead-end-while-building-a-shortcut-on-a-mirro-0da2421d"></a>
 <a href="https://x.com/tamenaru_taka/status/2132815888470696324"><img src="https://pbs.twimg.com/media/HZlIvuEagAEd1-n.jpg" width="240" alt="在镜像的 iPhone 上编写快捷指令，卡住后自行解决"></a><br>
@@ -220,6 +238,8 @@ GPT-6.3 Astra 与 Opus 5.6 协作，子智能体负责细节，作者用 Skydive
 <a href="https://x.com/tamenaru_taka">@tamenaru_taka</a>
 <br><a href="https://x.com/tamenaru_taka/status/2132815888470696324">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-carry-suggestions-into-a-github-edit-193b9cc3"></a>
 <a href="https://x.com/mustafaergisi/status/2132631802858856933"><img src="https://pbs.twimg.com/amplify_video_thumb/2132631206894223360/img/Ul8t6PCiRI7u0JZ4.jpg" width="240" alt="先向 ChatGPT 征求意见，再在 GitHub 提交修改"></a><br>
@@ -239,8 +259,6 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <br><a href="https://x.com/libukai/status/2136060032181813356">原帖</a> · 2026-12-24
 <details><summary>提示词</summary><p>请帮我做一个小熊骑自行车的动态 SVG。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yzingher-vision-pro-assembly-line-ar-21362113"></a>
 <a href="https://x.com/yzingher/status/2136211330361442400"><img src="https://pbs.twimg.com/amplify_video_thumb/2136211180272140288/img/2l4yhsjWNUOajX2l.jpg" width="240" alt="戴着 Vision Pro 用语音写代码，在桌面 AR 里看装配线"></a><br>
@@ -250,6 +268,8 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <a href="https://x.com/yzingher">@yzingher</a>
 <br><a href="https://x.com/yzingher/status/2136211330361442400">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-use-wrong-turns-as-usability-feedback-78e26522"></a>
 <p><em>无静帧预览</em></p>
@@ -268,8 +288,6 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <a href="https://x.com/vanveluwen">@vanveluwen</a>
 <br><a href="https://x.com/vanveluwen/status/2132731455478563033">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-MoonDevOnYT-trading-bots-by-voice-21360694"></a>
 <a href="https://x.com/MoonDevOnYT/status/2136069401040298429"><img src="https://pbs.twimg.com/amplify_video_thumb/2133759533193580544/img/xO9U9nzelLiodM56.jpg" width="240" alt="47 分钟实录：用语音管理 32 个交易机器人"></a><br>
@@ -279,6 +297,8 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 <a href="https://x.com/MoonDevOnYT">@MoonDevOnYT</a>
 <br><a href="https://x.com/MoonDevOnYT/status/2136069401040298429">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-hakase_market-tradingview-backtest-via-codex-21359332"></a>
 <a href="https://x.com/hakase_market/status/2135933288321790401"><img src="https://pbs.twimg.com/amplify_video_thumb/2135933194461720576/img/Y3Xa5LeL5z7paR-r.jpg" width="240" alt="Skydive 让 Codex 写策略，再到 TradingView 回测"></a><br>
@@ -297,8 +317,6 @@ Skydive 把代码放进 TradingView，运行回测并把结果告诉 Codex。作
 <a href="https://x.com/chafsnaceri">@chafsnaceri</a>
 <br><a href="https://x.com/chafsnaceri/status/2136584620850262345">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Hirakjnn-portfolio-pixel-game-21369251"></a>
 <a href="https://x.com/Hirakjnn/status/2136925180295602252"><img src="https://pbs.twimg.com/amplify_video_thumb/2136924674198302720/img/73NBATnhU_7dezA3.jpg" width="240" alt="把个人作品集做成 2D 像素游戏"></a><br>
@@ -308,6 +326,8 @@ Skydive 把代码放进 TradingView，运行回测并把结果告诉 Codex。作
 <a href="https://x.com/Hirakjnn">@Hirakjnn</a>
 <br><a href="https://x.com/Hirakjnn/status/2136925180295602252">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-LyVietVu-three-projects-dinner-21364478"></a>
 <a href="https://x.com/LyVietVu/status/2136447868609114516"><img src="https://pbs.twimg.com/media/HaYwA-5W0AATalf.jpg" width="240" alt="吃饭两小时，让 Skydive 盯着三个项目"></a><br>
@@ -326,8 +346,6 @@ Skydive 负责卸载旧版本、重新设置权限等步骤。作者最后把编
 <a href="https://x.com/planetoftheweb">@planetoftheweb</a>
 <br><a href="https://x.com/planetoftheweb/status/2136269690657804452">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Marny000-codex-device-testing-21367086"></a>
 <a href="https://x.com/Marny000/status/2136708678833340833"><img src="https://pbs.twimg.com/media/HacdOAXa8AABxXF.jpg" width="240" alt="用 Skydive 配合 Codex 做真机测试（日语）"></a><br>
@@ -337,6 +355,8 @@ Skydive 负责卸载旧版本、重新设置权限等步骤。作者最后把编
 <a href="https://x.com/Marny000">@Marny000</a>
 <br><a href="https://x.com/Marny000/status/2136708678833340833">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-siraustin-cloudflare-dns-records-21368920"></a>
 <a href="https://x.com/siraustin/status/2136892077913096440"><img src="https://pbs.twimg.com/amplify_video_thumb/2136891968412069889/img/RU-jDbjfvOZgmB15.jpg" width="240" alt="在 Cloudflare 里添加自定义域名的 DNS 记录"></a><br>
@@ -355,8 +375,6 @@ Skydive 把 ChatGPT Sites 自定义域名的 DNS 记录填进 Cloudflare 后台�
 <a href="https://x.com/soh_______">@soh_______</a>
 <br><a href="https://x.com/soh_______/status/2132655750728327407">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sketch-three-paths-through-a-test-error-891913a1"></a>
 <a href="https://x.com/Atsushi07311/status/2132688399241036231"><img src="https://pbs.twimg.com/amplify_video_thumb/2132684721893281792/img/LfG5hWEdXwwQjShB.jpg" width="240" alt="调查测试报错并输出图解"></a><br>
@@ -366,6 +384,8 @@ Skydive 把 ChatGPT Sites 自定义域名的 DNS 记录填进 Cloudflare 后台�
 <a href="https://x.com/Atsushi07311">@Atsushi07311</a>
 <br><a href="https://x.com/Atsushi07311/status/2132688399241036231">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-test-a-setting-and-check-that-it-was-restored-3e163da1"></a>
 <a href="https://x.com/EnviousLabs/status/2132688899231437136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132688666891862016/img/F7MXP7ZT5HNnVgvx.jpg" width="240" alt="Claude Code 把应用用户测试交给 Skydive"></a><br>
@@ -384,8 +404,6 @@ Skydive 把 ChatGPT Sites 自定义域名的 DNS 记录填进 Cloudflare 后台�
 <a href="https://x.com/coopernusbaum">@coopernusbaum</a>
 <br><a href="https://x.com/coopernusbaum/status/2134780307878355454">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-itsaviralverma-todo-app-local-muse-glimmer-21350059"></a>
 <a href="https://x.com/itsaviralverma/status/2135005921852219881"><img src="https://pbs.twimg.com/media/HaEQkSYaYAAgRmS.jpg" width="240" alt="让 Skydive 调用本地 Muse Glimmer 1.5 做待办应用"></a><br>
@@ -395,6 +413,8 @@ Skydive 把 ChatGPT Sites 自定义域名的 DNS 记录填进 Cloudflare 后台�
 <a href="https://x.com/itsaviralverma">@itsaviralverma</a>
 <br><a href="https://x.com/itsaviralverma/status/2135005921852219881">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-HowardWang19389-particle-tree-fireworks-button-21360868"></a>
 <a href="https://x.com/HowardWang19389/status/2136086848632160410"><img src="https://pbs.twimg.com/amplify_video_thumb/2136086591097733120/img/jIB-_WlLaPYOu3mQ.jpg" width="240" alt="在 2.6 万粒子的圣诞树页面里选对按钮"></a><br>
@@ -413,8 +433,6 @@ Skydive 找设计参考，Codex 根据作者的真实训练记录写出应用，
 <a href="https://x.com/Gr1ntchDotDev">@Gr1ntchDotDev</a>
 <br><a href="https://x.com/Gr1ntchDotDev/status/2136771503467151701">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Milesyu68-orchestrate-codex-gemini-21367012"></a>
 <a href="https://x.com/Milesyu68/status/2136701234656764405"><img src="https://pbs.twimg.com/amplify_video_thumb/2136701116280881154/img/cUJpnWLerX5g_8LG.jpg" width="240" alt="出门时让 Skydive 指挥 Codex 和 Gemini"></a><br>
@@ -424,6 +442,8 @@ Skydive 找设计参考，Codex 根据作者的真实训练记录写出应用，
 <a href="https://x.com/Milesyu68">@Milesyu68</a>
 <br><a href="https://x.com/Milesyu68/status/2136701234656764405">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-devjaime_ai-orca-permissions-spanish-21366923"></a>
 <a href="https://x.com/devjaime_ai/status/2136692310188404759"><img src="https://pbs.twimg.com/amplify_video_thumb/2136692039643275264/img/mPcR6wWDWACr-RVt.jpg" width="240" alt="用语音配置 Orca，遇到大范围权限会先询问（西班牙语）"></a><br>
@@ -441,6 +461,15 @@ Skydive 在 Mac 上打开作者的 Orca 教程，遇到大范围权限请求时�
 <sub>The author has Skydive load a particle-system plug-in and hand any errors to Muse, the tool writing it, and notes its safety stops are strict.</sub><br>
 <a href="https://x.com/kazusumi_web">@kazusumi_web</a>
 <br><a href="https://x.com/kazusumi_web/status/2136820849068118022">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="x-aiwithavi-skydive-task-queue-overlay-21387849"></a>
+<a href="https://x.com/aiwithavi/status/2138784989441642534"><img src="https://pbs.twimg.com/amplify_video_thumb/2138784943790510081/img/hSuxmougPr2QuYnL.jpg" width="240" alt="实拍桌面：Skydive 任务清单浮层和进度条"></a><br>
+<b><a href="https://x.com/aiwithavi/status/2138784989441642534">实拍桌面：Skydive 任务清单浮层和进度条</a></b><br>
+作者用手机拍下多屏桌面，并说自己让 Skydive 在屏幕上叠了待办清单和进度条，以免口述需求被忘掉。后面的画面能看到这些浮层。这是对着显示器拍的，不是干净的录屏。<br>
+<sub>The author films a multi-monitor desk and says he had Skydive put overlays on the screens: a list of queued tasks and a progress bar, so spoken requests are not lost. Later frames…</sub><br>
+<a href="https://x.com/aiwithavi">@aiwithavi</a>
+<br><a href="https://x.com/aiwithavi/status/2138784989441642534">原帖</a> · 2026-12-31
 </td>
 </tr>
 </table>

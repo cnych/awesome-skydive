@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-102 works. This page shows 102.
+101 works. This page shows 101.
 
 <table>
 <tr>
@@ -937,15 +937,6 @@ It starts acting while you speak and lets you change your mind mid-task, using e
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a id="tool-mastisk"></a>
-<a href="https://github.com/vinkvii/mastisk"><img src="https://pbs.twimg.com/tweet_video_thumb/HaaYCI3aMAAA0nV.jpg" width="240" alt="Mastisk: a lightweight Rust desktop assistant"></a><br>
-<b><a href="https://github.com/vinkvii/mastisk">Mastisk: a lightweight Rust desktop assistant</a></b><br>
-Listens offline with local Whisper, operates apps or teaches with on-screen guides, and pauses when you move the mouse. MIT. Not an OpenAI product.<br>
-<sub>用本地 Whisper 离线听写，可以操作应用，也能用屏幕指引教学；你一动鼠标它就暂停。MIT 许可。不是 OpenAI 产品。</sub><br>
-<a href="https://github.com/vinkvii">@vinkvii</a>
-<br><a href="https://github.com/vinkvii/mastisk">Post</a> · <a href="https://x.com/vinkgupt/status/2136563095699079242">Demo</a> · 2026-12-25
-</td>
-<td width="33%" valign="top">
 <a id="tool-skydive-ios"></a>
 <a href="https://github.com/tenoms/SkydiveiOS"><img src="https://pbs.twimg.com/amplify_video_thumb/2136583302341636097/img/nfr7FQvHsn4z5W_L.jpg" width="240" alt="SkydiveiOS: an unofficial Skydive client for iPhone"></a><br>
 <b><a href="https://github.com/tenoms/SkydiveiOS">SkydiveiOS: an unofficial Skydive client for iPhone</a></b><br>
@@ -964,8 +955,6 @@ The author speaks one sentence to the Mac, and Skydive adds a to-do in Notes on 
 <br><a href="https://x.com/Huaibro/status/2136604865690505658">Post</a> · <a href="https://agentmobile.run/">Demo</a> · 2026-12-25
 <details><summary>Prompt</summary><p>打开备忘录，新增一条待办，提醒我下班回家路上顺路去加油</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lbohac92-skytrack-memory-21365609"></a>
 <a href="https://x.com/lbohac92/status/2136560926329323704"><img src="https://pbs.twimg.com/media/HaaTzskW8AAzAea.jpg" width="240" alt="Skytrack: a memory and organizer for what you do with Skydive"></a><br>
@@ -975,6 +964,8 @@ A Mac companion the author is building to record and organize work done with Sky
 <a href="https://x.com/lbohac92">@lbohac92</a>
 <br><a href="https://x.com/lbohac92/status/2136560926329323704">Post</a> · <a href="https://skytrack-mac.app">Demo</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-qp_rexy-airspace-windows-21365989"></a>
 <a href="https://x.com/qp_rexy/status/2136598934772748529"><img src="https://pbs.twimg.com/amplify_video_thumb/2136598856590639104/img/e_SQAGp3DhMDKt_u.jpg" width="240" alt="Airspace: a free voice agent for Windows using a Gemini key"></a><br>
@@ -993,5 +984,6 @@ Speech recognition runs on the device in Chinese and English. Circle a button to
 <a href="https://github.com/SSS-Sunshine">@SSS-Sunshine</a>
 <br><a href="https://github.com/SSS-Sunshine/QwenDive">Post</a> · <a href="https://x.com/box2ai/status/2136847864827699684">Demo</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -1388,7 +1388,7 @@ Realtime-Bench evaluates streaming computer-use agents in continuously changing 
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 9 of 102.
+Open-source alternatives and related tools. Showing 9 of 101.
 
 <table>
 <tr>
@@ -1480,7 +1480,7 @@ The author calls it open source. It runs on Liquid AI's LFM3-VL-2B with Cohere t
 </tr>
 </table>
 
-[All 102](works/tools-alternatives.md)
+[All 101](works/tools-alternatives.md)
 
 <a id="community"></a>
 

@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 102 条。本页 102 条。
+共 101 条。本页 101 条。
 
 <table>
 <tr>
@@ -937,15 +937,6 @@ README 写明这是 Swift 编写的 Mac 智能体，在后台点击和打字，�
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a id="tool-mastisk"></a>
-<a href="https://github.com/vinkvii/mastisk"><img src="https://pbs.twimg.com/tweet_video_thumb/HaaYCI3aMAAA0nV.jpg" width="240" alt="Mastisk：轻量 Rust 桌面助手"></a><br>
-<b><a href="https://github.com/vinkvii/mastisk">Mastisk：轻量 Rust 桌面助手</a></b><br>
-用本地 Whisper 离线听写，可以操作应用，也能用屏幕指引教学；你一动鼠标它就暂停。MIT 许可。不是 OpenAI 产品。<br>
-<sub>Listens offline with local Whisper, operates apps or teaches with on-screen guides, and pauses when you move the mouse. MIT. Not an OpenAI product.</sub><br>
-<a href="https://github.com/vinkvii">@vinkvii</a>
-<br><a href="https://github.com/vinkvii/mastisk">原帖</a> · <a href="https://x.com/vinkgupt/status/2136563095699079242">演示</a> · 2026-12-25
-</td>
-<td width="33%" valign="top">
 <a id="tool-skydive-ios"></a>
 <a href="https://github.com/tenoms/SkydiveiOS"><img src="https://pbs.twimg.com/amplify_video_thumb/2136583302341636097/img/nfr7FQvHsn4z5W_L.jpg" width="240" alt="SkydiveiOS：非官方 iPhone 版 Skydive 客户端"></a><br>
 <b><a href="https://github.com/tenoms/SkydiveiOS">SkydiveiOS：非官方 iPhone 版 Skydive 客户端</a></b><br>
@@ -964,8 +955,6 @@ README 写明这是 Swift 编写的 Mac 智能体，在后台点击和打字，�
 <br><a href="https://x.com/Huaibro/status/2136604865690505658">原帖</a> · <a href="https://agentmobile.run/">演示</a> · 2026-12-25
 <details><summary>提示词</summary><p>打开备忘录，新增一条待办，提醒我下班回家路上顺路去加油</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lbohac92-skytrack-memory-21365609"></a>
 <a href="https://x.com/lbohac92/status/2136560926329323704"><img src="https://pbs.twimg.com/media/HaaTzskW8AAzAea.jpg" width="240" alt="Skytrack：记录和整理你用 Skydive 做过的事"></a><br>
@@ -975,6 +964,8 @@ README 写明这是 Swift 编写的 Mac 智能体，在后台点击和打字，�
 <a href="https://x.com/lbohac92">@lbohac92</a>
 <br><a href="https://x.com/lbohac92/status/2136560926329323704">原帖</a> · <a href="https://skytrack-mac.app">演示</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-qp_rexy-airspace-windows-21365989"></a>
 <a href="https://x.com/qp_rexy/status/2136598934772748529"><img src="https://pbs.twimg.com/amplify_video_thumb/2136598856590639104/img/e_SQAGp3DhMDKt_u.jpg" width="240" alt="Airspace：使用 Gemini 密钥的免费 Windows 语音智能体"></a><br>
@@ -993,5 +984,6 @@ README 写明这是 Swift 编写的 Mac 智能体，在后台点击和打字，�
 <a href="https://github.com/SSS-Sunshine">@SSS-Sunshine</a>
 <br><a href="https://github.com/SSS-Sunshine/QwenDive">原帖</a> · <a href="https://x.com/box2ai/status/2136847864827699684">演示</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

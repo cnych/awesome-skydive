@@ -1388,7 +1388,7 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 
 ### 开源替代品与工具
 
-开源替代品与周边工具。 这里先列 9 条，共 102 条。
+开源替代品与周边工具。 这里先列 9 条，共 101 条。
 
 <table>
 <tr>
@@ -1480,7 +1480,7 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 </tr>
 </table>
 
-[全部 102 条](works/tools-alternatives.zh-CN.md)
+[全部 101 条](works/tools-alternatives.zh-CN.md)
 
 <a id="community"></a>
 

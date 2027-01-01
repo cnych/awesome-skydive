@@ -4,7 +4,7 @@
 
 Failures, quotas, and capability limits.
 
-58 works. This page shows 58.
+62 works. This page shows 62.
 
 <table>
 <tr>
@@ -67,6 +67,15 @@ Nuseir Yassin says Skydive moves faster than he can follow and set up a new Goog
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-babyfolio-windows-skydive-usage-limit-21386486"></a>
+<a href="https://x.com/babyfolio/status/2138648621923053896"><img src="https://pbs.twimg.com/media/Ha3z8eRXsAAf3jD.jpg" width="240" alt="A Windows user says Skydive is useful until the weekly cap hits"></a><br>
+<b><a href="https://x.com/babyfolio/status/2138648621923053896">A Windows user says Skydive is useful until the weekly cap hits</a></b><br>
+The author says he cannot stop using Skydive on Windows, and that the usage limit is what stops him. He writes that if each task used half as many tokens, he would use it more tha…<br>
+<sub>作者称自己在 Windows 上停不下来用 Skydive，真正拦住他的是用量上限。他写道，如果每个任务少用一半 token，他会用得比两倍还多，并丢掉鼠标键盘，称之为杰文斯悖论。帖子把 Windows 上线写成 12 月 14 日；OpenAI 的 Windows 推出晚于 Mac 首发。</sub><br>
+<a href="https://x.com/babyfolio">@babyfolio</a>
+<br><a href="https://x.com/babyfolio/status/2138648621923053896">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-annetgriffin-listening-mode-off-21368813"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/annetgriffin/status/2136881383171653686">No quick way to stop listening without restarting, a user says</a></b><br>
@@ -84,6 +93,8 @@ Security analysis pointing out that as Skydive rolls out to Windows for Plus and
 <a href="https://x.com/SingulantChain">@SingulantChain</a>
 <br><a href="https://x.com/SingulantChain/status/2134482040162779350">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-try-to-obtain-an-arrival-qr-code-while-muse-runs-on-a-phone-1c6d19c8"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Traveling from Macao to Shenzhen, the author ran the immigration QR task in Skyd
 <a href="https://x.com/GOROman">@GOROman</a>
 <br><a href="https://x.com/GOROman/status/2133050927569584615">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-flag-50-weekly-usage-during-a-website-migration-646b50f1"></a>
 <a href="https://x.com/taromatsumura/status/2132769714489434292"><img src="https://pbs.twimg.com/media/HZkeaIWakAAOLDt.png" width="240" alt="Skydive asks before continuing once weekly usage hits 50%"></a><br>
@@ -113,6 +122,8 @@ Hands-on test driving CAM software with Skydive: reading large volumes of techni
 <a href="https://x.com/shin1_0308">@shin1_0308</a>
 <br><a href="https://x.com/shin1_0308/status/2134461031485513744">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-CodeYuSheng-forty-minutes-20-percent-21367986"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ The author's weekly allowance dropped from 70% to 50% after roughly 40 minutes o
 <a href="https://x.com/CodeYuSheng">@CodeYuSheng</a>
 <br><a href="https://x.com/CodeYuSheng/status/2136798640585019775">Post</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-mark-three-types-of-callout-on-a-two-page-engineering-drawin-81c4941d"></a>
 <a href="https://x.com/shin1_0308/status/2132829740931449000"><img src="https://pbs.twimg.com/amplify_video_thumb/2132819675818106882/img/tLmU5KdjQCDQ_KCZ.jpg" width="240" alt="Marking callouts on a mock drawing: still slower than by hand"></a><br>
@@ -142,6 +151,8 @@ The author praises the feature but asks OpenAI to raise the usage limits.<br>
 <a href="https://x.com/Jamyies">@Jamyies</a>
 <br><a href="https://x.com/Jamyies/status/2135639044839420291">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pigeon__s-halo-campaign-evolved-21369075"></a>
 <p><em>No still preview</em></p>
@@ -151,8 +162,6 @@ The author started Halo Campaign Evolved on Heroic, switched to Easy after it fa
 <a href="https://x.com/pigeon__s">@pigeon__s</a>
 <br><a href="https://x.com/pigeon__s/status/2136907570313084932">Post</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lane-keeping-with-six-camera-views-11507be2"></a>
 <a href="https://x.com/MFrancis107/status/2132910988781367302"><img src="https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv.jpg" width="240" alt="Driving a simulator with hotkeys: poor lane keeping"></a><br>
@@ -171,6 +180,8 @@ The author found Skydive's model poor at understanding music and GPT-6.3 better.
 <a href="https://x.com/the_startup_eng">@the_startup_eng</a>
 <br><a href="https://x.com/the_startup_eng/status/2136254145275293760">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-nodahayato-token-use-complaint-21358671"></a>
 <a href="https://x.com/nodahayato/status/2135867141169742287"><img src="https://pbs.twimg.com/media/HaQf1QGbYAABPiA.png" width="240" alt="Useful, but it burns through tokens quickly (ja)"></a><br>
@@ -180,8 +191,6 @@ A short usage report with a screenshot. The author finds Skydive convenient and 
 <a href="https://x.com/nodahayato">@nodahayato</a>
 <br><a href="https://x.com/nodahayato/status/2135867141169742287">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-keep-up-with-a-moving-snake-3341ec22"></a>
 <a href="https://x.com/a_uselis/status/2132728311348330811"><img src="https://pbs.twimg.com/amplify_video_thumb/2132726667667742720/img/gWE1GGn-XW4tT5Z4.jpg" width="240" alt="Cannot play Snake in real time, and solved Sudoku via a web solver"></a><br>
@@ -191,6 +200,17 @@ The author says Skydive can't play Snake in real time yet, but was surprised it 
 <a href="https://x.com/a_uselis">@a_uselis</a>
 <br><a href="https://x.com/a_uselis/status/2132728311348330811">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="x-cianightmare-windows-bsod-driver-crash-21387702"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/cianightmare/status/2138770247024771270">Windows PC blue-screens with a driver error after launching Skydive</a></b><br>
+The author says that after turning on the computer and launching OpenAI Skydive, the PC immediately blue-screened with a driver error and died. Client work is on hold. The post ha…<br>
+<sub>作者称开机后几乎立刻启动 OpenAI Skydive，电脑随即因驱动错误蓝屏死机，客户工作只能暂停。帖子没有附截图或转储文件。</sub><br>
+<a href="https://x.com/cianightmare">@cianightmare</a>
+<br><a href="https://x.com/cianightmare/status/2138770247024771270">Post</a> · 2026-12-31
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-open-a-drawer-and-put-a-cube-inside-7dedfa8e"></a>
 <a href="https://x.com/PLUS_W8VE/status/2132810554477867477"><img src="https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm.jpg" width="240" alt="RoboTwin dual-arm test with several failures"></a><br>
@@ -209,8 +229,6 @@ Livestream security failure clip showing a viewer paying $5 for a text-to-speech
 <a href="https://x.com/drahirt">@drahirt</a>
 <br><a href="https://x.com/drahirt/status/2134453701267923371">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-aly12138-credits-default-vs-fastest-21354158"></a>
 <p><em>No still preview</em></p>
@@ -220,6 +238,8 @@ The author's comparison of extra-credit use shows a tenfold gap. They note billi
 <a href="https://x.com/Aly12138">@Aly12138</a>
 <br><a href="https://x.com/Aly12138/status/2135415819907543117">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-parthjadhav8-forgotten-listening-35-percent-21358303"></a>
 <a href="https://x.com/ParthJadhav8/status/2135830318615769191"><img src="https://pbs.twimg.com/media/HaP94gAbYAAT4uj.png" width="240" alt="Leaving Skydive listening by accident used 35% of the limit"></a><br>
@@ -238,8 +258,6 @@ The author says WeChat closes at once, and screenshots stop working after loggin
 <a href="https://x.com/cnyzgkc">@cnyzgkc</a>
 <br><a href="https://x.com/cnyzgkc/status/2136014544564842931">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-DhruvvSaroha-stale-context-21369136"></a>
 <p><em>No still preview</em></p>
@@ -249,6 +267,8 @@ The author reports it stops working and does not recover even when asked to rest
 <a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a>
 <br><a href="https://x.com/DhruvvSaroha/status/2136913689634873817">Post</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-reply-while-sharing-the-mouse-664bf0f7"></a>
 <p><em>No still preview</em></p>
@@ -267,8 +287,6 @@ After logging back in, the author found system screenshots could no longer captu
 <a href="https://x.com/injoylin">@injoylin</a>
 <br><a href="https://x.com/injoylin/status/2135760942738886809">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bearice-no-codex-memory-or-mcp-21359012"></a>
 <p><em>No still preview</em></p>
@@ -278,6 +296,8 @@ The author found it unaware of background that Codex picks up quickly, and think
 <a href="https://x.com/bearice">@bearice</a>
 <br><a href="https://x.com/bearice/status/2135901246758555666">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pro-500-fastest-mode-weekly-quota-breakdown-21337314"></a>
 <a href="https://x.com/LXiangchen71169/status/2133731471458463905"><img src="https://pbs.twimg.com/media/HZvyFLnbUAADaR5.png" width="240" alt="Pro 500 Fastest mode quota math: weekly runtime drops from 25 h to 2.7 h"></a><br>
@@ -296,8 +316,6 @@ The author shows Skydive editing her video quickly in CapCut until it starts cha
 <a href="https://x.com/CherylMartinez">@CherylMartinez</a>
 <br><a href="https://x.com/CherylMartinez/status/2135014186484744328">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rongxuanmu-allowance-gone-then-claude-code-21357395"></a>
 <a href="https://x.com/rongxuanmu/status/2135739588970991701"><img src="https://pbs.twimg.com/amplify_video_thumb/2135737479496179712/img/u7mW3bYOSYUxutOQ.jpg" width="240" alt="A Pro allowance gone in one day, then a switch to Claude Code (zh)"></a><br>
@@ -307,6 +325,8 @@ The author contrasts the two: Skydive looks, clicks and types in the interface, 
 <a href="https://x.com/rongxuanmu">@rongxuanmu</a>
 <br><a href="https://x.com/rongxuanmu/status/2135739588970991701">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kochan630wizai-streaming-black-screen-21364507"></a>
 <a href="https://x.com/kochan630wizai/status/2136450760854667322"><img src="https://pbs.twimg.com/media/HaYyo93akAASC-y.jpg" width="240" alt="Streaming video goes black after using Skydive, and a fix (ja)"></a><br>
@@ -315,6 +335,15 @@ U-NEXT and Prime Video would not play because a screen-capture process stayed be
 <sub>U-NEXT 和 Prime Video 无法播放，作者发现是截屏进程残留。先从程序坞退出 Skydive，再执行 `killall replayd`并刷新页面即可。</sub><br>
 <a href="https://x.com/kochan630wizai">@kochan630wizai</a>
 <br><a href="https://x.com/kochan630wizai/status/2136450760854667322">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-oieshira-skydive-ghost-session-10h40-21383634"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/oieshira/status/2138363461692444934">Pro 500 report: 10h40 of Skydive activity after Stop, about 40% of the week gone</a></b><br>
+A Pro 500 subscriber says Skydive logged 10h40 of activity after Stop, with 230,586 empty-task history entries and about 40% of the weekly allowance gone. The post links GitHub is…<br>
+<sub>一位 Pro 500 用户称，按下停止后 Skydive 仍记录了 10 小时 40 分活动，有 230,586 条空任务历史，约 40% 周额度消失。帖子链到 GitHub issue openai/codex#71808 和 OpenAI 社区帖。该 issue 也写明，本地日志本身还不能证明计费结果或原因。</sub><br>
+<a href="https://x.com/oieshira">@oieshira</a>
+<br><a href="https://x.com/oieshira/status/2138363461692444934">Post</a> · <a href="https://github.com/openai/codex/issues/71808">Demo</a> · 2026-12-30
 </td>
 <td width="33%" valign="top">
 <a id="x-rodem_ffxiv-windows-unexpected-process-install-drive-21353345"></a>
@@ -357,6 +386,15 @@ The author sees “Action blocked by auto-review” with no detail on which acti
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-tegoai-macos-event-tap-block-skydive-21385608"></a>
+<a href="https://x.com/Tego_AI/status/2138560803309854804"><img src="https://pbs.twimg.com/media/HaiKq7TXkAAJHSb.jpg" width="240" alt="Tego traces a Skydive click and drops it with a macOS event tap"></a><br>
+<b><a href="https://x.com/Tego_AI/status/2138560803309854804">Tego traces a Skydive click and drops it with a macOS event tap</a></b><br>
+Tego says the Skydive build they tested had no hook to stop a click, so they used macOS Accessibility to read the filename under the pointer and an event tap to drop the click. Th…<br>
+<sub>Tego 称其所测 Skydive 版本没有可拦截点击的钩子，于是用 macOS 辅助功能读取指针下的文件名，再用 Event Tap 丢掉这次点击。链接文章是这次测试的技术记录，拦截动作由 Tego 自家产品 Tego Steer 执行。文末邀请读者预约 Tego 演示。</sub><br>
+<a href="https://x.com/Tego_AI">@Tego_AI</a>
+<br><a href="https://x.com/Tego_AI/status/2138560803309854804">Post</a> · <a href="https://www.tego.ai/blog/who-clicked-send-openai-skydive">Demo</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="review-weekly-allowance"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://newruntime.com/analysis/skydive-s-real-limit-is-the-weekly-allowance-not-reaction-speed">Analysis: Skydive's real limit is the weekly allowance</a></b><br>
@@ -374,6 +412,8 @@ David Gewirtz asked Skydive to correct a published article from an email, and it
 <a href="https://www.zdnet.com/meet-the-team/david-gewirtz/">@David Gewirtz</a>
 <br><a href="https://www.zdnet.com/innovation/openai-skydive-computer-use-agent-hands-on">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fill-a-form-by-voice-9b34ca17"></a>
 <a href="https://x.com/zhaohe48138815/status/2132735605599817802"><img src="https://pbs.twimg.com/media/HZj_p9pbwAAfL52.jpg" width="240" alt="Smooth form filling, but under 5 minutes used 10% of the quota"></a><br>
@@ -383,8 +423,6 @@ The Chinese author found filling forms, opening apps and typing smooth, and like
 <a href="https://x.com/zhaohe48138815">@zhaohe48138815</a>
 <br><a href="https://x.com/zhaohe48138815/status/2132735605599817802">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-silksong-stress-test-skydive-never-reached-the-first-boss-469b9e50"></a>
 <a href="https://x.com/ycaophysics/status/2133253907912720854"><img src="https://pbs.twimg.com/amplify_video_thumb/2133253604697886720/img/b3SRSbg2YxuVXGUK.jpg" width="240" alt="Silksong stress test: Skydive never reached the first boss"></a><br>
@@ -403,6 +441,8 @@ Cybernews reports a two-laptop test by Zoom researcher Yuhang Yao. A recorded co
 <a href="https://cybernews.com">@Eglė Krištopaitytė</a>
 <br><a href="https://cybernews.com/ai-news/skydive-zoom-attack">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ebay-purchase-loop-heard-over-speakers-blocked-21337160"></a>
 <a href="https://x.com/nathanclement/status/2133716021391528290"><img src="https://pbs.twimg.com/amplify_video_thumb/2133715881050173440/img/y0UlBoB3lhRqjasi.jpg" width="240" alt="Skydive heard its own recording and tried to buy a second eBay phone stand"></a><br>
@@ -412,8 +452,6 @@ After buying a $7 phone stand on eBay via Google Pay by voice, Skydive heard the
 <a href="https://x.com/nathanclement">@nathanclement</a>
 <br><a href="https://x.com/nathanclement/status/2133716021391528290">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="failure-axios-skydive-security-nightmare"></a>
 <a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"><img src="https://images.axios.com/YgcVI-u-pSHj2EzpPHKHMuoySek=/0x0:1920x1080/1366x768/2026/10/21/1792610587634.jpeg" width="240" alt="Axios: The security nightmare hiding inside OpenAI's Skydive"></a><br>
@@ -432,6 +470,8 @@ Japanese breakdown of the ChatGPT Plus 1-hour/week Skydive holiday trial (throug
 <a href="https://x.com/s_kashiwakura">@s_kashiwakura</a>
 <br><a href="https://x.com/s_kashiwakura/status/2134419799069597886">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-virus12601-windows-dual-gpu-fix-21344469"></a>
 <p><em>No still preview</em></p>
@@ -441,8 +481,6 @@ Troubleshooting report for Windows laptops hitting 'Couldn't connect to Skydive'
 <a href="https://x.com/Virus12601">@Virus12601</a>
 <br><a href="https://x.com/Virus12601/status/2134446987760296016">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kinzhixun-wechat-read-vs-wechat-crash-21348161"></a>
 <p><em>No still preview</em></p>
@@ -461,6 +499,8 @@ A 46-second first-person explainer on how listening time counts toward usage, an
 <a href="https://x.com/shortsbydaryl">@shortsbydaryl</a>
 <br><a href="https://x.com/shortsbydaryl/status/2135026123318735348">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-amped-opens-live-stream-instead-21356579"></a>
 <a href="https://x.com/Amped/status/2135657909526671610"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135657876265799680/pu/img/-DnMZwWtf75-qWAU.jpg" width="240" alt="Asked for the latest upload, Skydive opened the author's ongoing livestream"></a><br>
@@ -470,8 +510,6 @@ A 31-second clip in which the author tries to correct the mistake by voice witho
 <a href="https://x.com/Amped">@Amped</a>
 <br><a href="https://x.com/Amped/status/2135657909526671610">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-dboedger-windows-freezes-and-stuck-process-21355402"></a>
 <p><em>No still preview</em></p>
@@ -490,6 +528,8 @@ It would not work properly for the author. The AI recognized the problem, tried 
 <a href="https://x.com/yohe1981">@yohe1981</a>
 <br><a href="https://x.com/yohe1981/status/2135755137859928191">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-Baihua_bai-windows-connection-two-causes-21359904"></a>
 <p><em>No still preview</em></p>
@@ -499,8 +539,6 @@ The author's fixes: run Skydive on the same graphics card as the display, and av
 <a href="https://x.com/Baihua_bai">@Baihua_bai</a>
 <br><a href="https://x.com/Baihua_bai/status/2135990404344426932">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-TonyZhang12025-plus-trial-needs-macos-26-21358990"></a>
 <a href="https://x.com/TonyZhang12025/status/2135899038390292703"><img src="https://pbs.twimg.com/media/HaQ82JWa8AAPnkq.jpg" width="240" alt="The Plus trial stops at a macOS 26 requirement (zh)"></a><br>
@@ -519,6 +557,8 @@ The author ran low on allowance and was not happy with the result, so they moved
 <a href="https://x.com/firmit_feng">@firmit_feng</a>
 <br><a href="https://x.com/firmit_feng/status/2136101653833282009">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-huadao88-windows-10-connection-error-21359439"></a>
 <a href="https://x.com/huadao88/status/2135943973567123671"><img src="https://pbs.twimg.com/media/HaRlbDEbkAA8H3r.png" width="240" alt="Couldn't connect to Skydive on Windows 10: what finally worked (zh)"></a><br>
@@ -528,8 +568,6 @@ After a UIAccess error, the author tried proxies, permissions and another PC. Tu
 <a href="https://x.com/huadao88">@huadao88</a>
 <br><a href="https://x.com/huadao88/status/2135943973567123671">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vz8nv6-weekly-pro-quota-few-pages-21359959"></a>
 <a href="https://x.com/vz8nv6/status/2135995911323140507"><img src="https://pbs.twimg.com/media/HaSUp0WaIAAvCC0.jpg" width="240" alt="A week's Pro allowance gone after a few web lookups (zh)"></a><br>
@@ -548,6 +586,8 @@ A complaint about the ChatGPT desktop app: the spot that used to signal an avail
 <a href="https://x.com/MikeTalonNYC">@MikeTalonNYC</a>
 <br><a href="https://x.com/MikeTalonNYC/status/2136522856351576156">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ValueMaking-remote-desktop-voice-21368396"></a>
 <p><em>No still preview</em></p>
@@ -557,8 +597,6 @@ On a remote Windows PC it says “Couldn't start voice”, although the mic test
 <a href="https://x.com/ValueMaking">@ValueMaking</a>
 <br><a href="https://x.com/ValueMaking/status/2136839673419104304">Post</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-o_k80_-thirty-minutes-9-percent-21368060"></a>
 <p><em>No still preview</em></p>
@@ -568,7 +606,6 @@ A short usage report from a user who played with Skydive for half an hour. The p
 <a href="https://x.com/o_k80_">@o_k80_</a>
 <br><a href="https://x.com/o_k80_/status/2136806004579066091">Post</a> · 2026-12-26
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

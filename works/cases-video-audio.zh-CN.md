@@ -4,7 +4,7 @@
 
 视频剪辑、摄像与音频相关操控。
 
-共 59 条。本页 59 条。
+共 60 条。本页 60 条。
 
 <table>
 <tr>
@@ -578,6 +578,14 @@ Ripple Training 的 Mark Spencer 演示如何在不碰键盘的情况下，用 C
 <a href="https://x.com/K28DesignLab">@K28DesignLab</a>
 <br><a href="https://x.com/K28DesignLab/status/2136888991245017420">原帖</a> · 2026-12-26
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-simonleonxr-premiere-pro-spatial-ui-21387291"></a>
+<a href="https://x.com/simonleon_xr/status/2138729146285256881"><img src="https://pbs.twimg.com/amplify_video_thumb/2138729043289669632/img/jHwyTNW5ff5rnahj.jpg" width="240" alt="在 Specs 眼镜上做空间界面，用 Skydive 语音剪 Premiere Pro"></a><br>
+<b><a href="https://x.com/simonleon_xr/status/2138729146285256881">在 Specs 眼镜上做空间界面，用 Skydive 语音剪 Premiere Pro</a></b><br>
+作者称自己用 Skydive 纯语音在 Premiere Pro 里剪辑，并在 Specs 眼镜上另做了一套空间界面，而不是把桌面平铺投过去。视频里能看到眼镜视野中的 Premiere 浮窗、时间线和调色轮。<br>
+<sub>The author says he edited in Premiere Pro by voice with Skydive, and built a spatial UI on Specs glasses instead of casting a flat desktop. The video shows floating Premiere panel…</sub><br>
+<a href="https://x.com/simonleon_xr">@simonleon_xr</a>
+<br><a href="https://x.com/simonleon_xr/status/2138729146285256881">原帖</a> · 2026-12-31
+</td>
 </tr>
 </table>

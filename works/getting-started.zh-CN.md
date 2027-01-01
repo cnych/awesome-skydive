@@ -4,7 +4,7 @@
 
 开通、权限与第一次使用。
 
-共 5 条。本页 5 条。
+共 7 条。本页 7 条。
 
 <table>
 <tr>
@@ -27,6 +27,26 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <br><a href="https://x.com/testingcatalog/status/2134064155552543185">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-djatolia56243-voice-agent-safety-checklist-21385705"></a>
+<a href="https://x.com/DJatolia56243/status/2138570589271101908"><img src="https://pbs.twimg.com/media/Ha26nM3bgAAbzmj.jpg" width="240" alt="把电脑交给语音智能体之前，先核对这几项安全问题"></a><br>
+<b><a href="https://x.com/DJatolia56243/status/2138570589271101908">把电脑交给语音智能体之前，先核对这几项安全问题</a></b><br>
+帖子赶在 1 月 2 日免费体验结束前，提醒先看能否立刻停下、高风险操作前是否确认、能否先预览计划，以及屏幕数据去向。文中写 Skydive 和 Freefall 都是连按两次 Esc 停止，并建议先在最常用的应用上做小任务。配图对比官方 Skydive 和开源替代品。<br>
+<sub>Ahead of the free trial ending on January 2, the post asks whether the tool stops immediately, asks before risky actions, can preview a plan, and where screen data goes. It names…</sub><br>
+<a href="https://x.com/DJatolia56243">@DJatolia56243</a>
+<br><a href="https://x.com/DJatolia56243/status/2138570589271101908">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-yooojj8cm-free-trial-eligibility-table-21384328"></a>
+<a href="https://x.com/YoooJJ8cm/status/2138432896331624695"><img src="https://pbs.twimg.com/media/Ha09VgGbsAAPiX3.jpg" width="240" alt="中文对照表：谁能用 Skydive 每周 1 小时免费体验"></a><br>
+<b><a href="https://x.com/YoooJJ8cm/status/2138432896331624695">中文对照表：谁能用 Skydive 每周 1 小时免费体验</a></b><br>
+作者称对照表核过 OpenAI 帮助页。表上写：欧洲经济区、英国、瑞士以外的 Plus；已开放地区的 Business Standard 席位；免费账号没有这项；Mac 需 macOS 26 或更高。帖子把结束时间写成北京时间 2027 年 1 月 3 日 02:00。<br>
+<sub>The author says the chart was checked against OpenAI's help page. It lists Plus outside the EEA, UK and Switzerland, Business Standard seats in opened regions, no free accounts, a…</sub><br>
+<a href="https://x.com/YoooJJ8cm">@YoooJJ8cm</a>
+<br><a href="https://x.com/YoooJJ8cm/status/2138432896331624695">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="official-help-mac"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">在 Mac 上使用 Skydive（OpenAI 帮助中心）</a></b><br>
@@ -35,8 +55,6 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="official-learn-skydive"></a>
 <a href="https://learn.chatgpt.com/docs/features/skydive"><img src="https://learn.chatgpt.com/og/docs/features/skydive.png" width="240" alt="ChatGPT Learn 上的 Skydive 文档"></a><br>
@@ -46,6 +64,8 @@ OpenAI 说明先更新 ChatGPT 桌面端，再点击左下角头像旁边的新�
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/features/skydive">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-polarvibing-permission-app-path-21366518"></a>
 <a href="https://x.com/polarvibing/status/2136651863546310977"><img src="https://pbs.twimg.com/media/HabpR95bEAAfvjL.jpg" width="240" alt="在 macOS 权限设置里手动添加 Skydive"></a><br>
@@ -55,6 +75,7 @@ Skydive 藏在 ChatGPT.app 的 Contents/Resources 里。按 Command + Shift + G�
 <a href="https://x.com/polarvibing">@polarvibing</a>
 <br><a href="https://x.com/polarvibing/status/2136651863546310977">原帖</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

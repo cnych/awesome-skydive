@@ -4,7 +4,7 @@
 
 生活与日常事务。
 
-共 42 条。本页 42 条。
+共 43 条。本页 43 条。
 
 <table>
 <tr>
@@ -288,6 +288,17 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <br><a href="https://x.com/corbinHfanning/status/2136192216552882476">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-curiawesity-meta-raybans-display-skydive-21387020"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/CuriAWEsity/status/2138702051605651773">用 Farsight 把 Skydive 接到 Meta Ray-Ban Display 眼镜上</a></b><br>
+这条 X 帖链到一段 YouTube 演示：作者在 Ray-Ban Display 镜片里看到 Mac，边走边对 Skydive 说话。视频简介写明用的是 Jesusmanuelrg 的 Farsight，并让 Skydive 帮忙装好；同时提醒会话链接和密钥相当于密码。Farsight 不是 OpenAI 产品。<br>
+<sub>The X post links a YouTube demo in which the author sees the Mac in Ray-Ban Display glasses and talks to Skydive while walking around. The video description credits Farsight by Je…</sub><br>
+<a href="https://x.com/CuriAWEsity">@CuriAWEsity</a>
+<br><a href="https://x.com/CuriAWEsity/status/2138702051605651773">原帖</a> · <a href="https://youtu.be/KeyNx1tGV9Q">演示</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="在客厅带孩子时免手使用 Skydive"></a><br>
 <b><a href="https://x.com/yuzunose/status/2132805228193796438">在客厅带孩子时免手使用 Skydive</a></b><br>
@@ -296,8 +307,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/yuzunose">@yuzunose</a>
 <br><a href="https://x.com/yuzunose/status/2132805228193796438">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-freddxcode-good-morning-jarvis-scene-21357627"></a>
 <a href="https://x.com/freddxcode/status/2135762766967513193"><img src="https://pbs.twimg.com/amplify_video_thumb/2135760957649362944/img/pIiCawKMCfbwoCnB.jpg" width="240" alt="说声早上好，重现《钢铁侠》里贾维斯的唤醒场景"></a><br>
@@ -316,6 +325,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/lovish888">@lovish888</a>
 <br><a href="https://x.com/lovish888/status/2136219695187718438">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-TyoshiXSI-windows-cleanup-21362709"></a>
 <a href="https://x.com/TyoshiXSI/status/2136270910583607798"><img src="https://pbs.twimg.com/media/HaWPELMXkAAFPdt.jpg" width="240" alt="用免费试用额度清理 Windows 电脑"></a><br>
@@ -325,8 +336,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/TyoshiXSI">@TyoshiXSI</a>
 <br><a href="https://x.com/TyoshiXSI/status/2136270910583607798">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-heyfabrika-fb-marketplace-used-cars-21344560"></a>
 <a href="https://x.com/heyfabrika/status/2134456072261742756"><img src="https://pbs.twimg.com/amplify_video_thumb/2134455995250233345/img/1FrCoeJS-tW7cgQZ.jpg" width="240" alt="让 Skydive 逛 Facebook Marketplace 筛选二手车并听发动机声音评估车况"></a><br>
@@ -346,6 +355,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/dgalarza">@dgalarza</a>
 <br><a href="https://x.com/dgalarza/status/2135483073860899213">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ai_life70-line-message-to-calendar-21358745"></a>
 <p><em>无静帧预览</em></p>
@@ -355,8 +366,6 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/ai_life70">@ai_life70</a>
 <br><a href="https://x.com/ai_life70/status/2135874538873172213">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bao1573-iphone-price-comparison-order-21357473"></a>
 <a href="https://x.com/bao1573/status/2135747346290139461"><img src="https://pbs.twimg.com/amplify_video_thumb/2135747003258908672/img/iCrxc2kflydpzNQc.jpg" width="240" alt="在 iPhone 上比较美团和淘宝的汉堡价格并下单"></a><br>
@@ -375,6 +384,8 @@ Messipedia 账号让 Skydive 凭记忆挑选梅西进球，存进 Messipedia 应
 <a href="https://x.com/Jorgedreyes">@Jorgedreyes</a>
 <br><a href="https://x.com/Jorgedreyes/status/2135812690555891785">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-renkon40-reorder-contact-lenses-21357146"></a>
 <a href="https://x.com/renkon40/status/2135714662704652698"><img src="https://pbs.twimg.com/amplify_video_thumb/2135714607818002432/img/YmjchT9iL04380Yz.jpg" width="240" alt="动口复购隐形眼镜，自动从购买记录里找同款"></a><br>
@@ -384,8 +395,6 @@ Skydive 从购买记录中找到同款商品，并填好了度数。<br>
 <a href="https://x.com/renkon40">@renkon40</a>
 <br><a href="https://x.com/renkon40/status/2135714662704652698">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-trssttn-google-maps-lists-by-cuisine-21358038"></a>
 <a href="https://x.com/trssttn/status/2135803843841519727"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802322529755137/img/aIQs3T6ywN0K6Gun.jpg" width="240" alt="把 Google 地图收藏按菜系分类成清单"></a><br>
@@ -404,6 +413,8 @@ Skydive 花了约一小时逐个处理地点，补建缺少的清单，并为每
 <a href="https://x.com/wuan2026">@wuan2026</a>
 <br><a href="https://x.com/wuan2026/status/2136478624803160187">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-JiasenL-matter-thread-network-21366814"></a>
 <p><em>无静帧预览</em></p>
@@ -413,5 +424,7 @@ Skydive 花了约一小时逐个处理地点，补建缺少的清单，并为每
 <a href="https://x.com/JiasenL">@JiasenL</a>
 <br><a href="https://x.com/JiasenL/status/2136681411604058297">原帖</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

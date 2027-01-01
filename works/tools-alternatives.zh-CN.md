@@ -4,7 +4,7 @@
 
 开源替代品与周边工具。
 
-共 96 条。本页 96 条。
+共 102 条。本页 102 条。
 
 <table>
 <tr>
@@ -96,6 +96,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-leafsanren-nine-oss-computer-use-repos-21382776"></a>
+<a href="https://x.com/leaf_sanren/status/2138277679723872693"><img src="https://pbs.twimg.com/media/HaygeUPbcAAUf_z.jpg" width="240" alt="中文盘点：九个仍在更新的电脑操控和真机操控仓库"></a><br>
+<b><a href="https://x.com/leaf_sanren/status/2138277679723872693">中文盘点：九个仍在更新的电脑操控和真机操控仓库</a></b><br>
+作者称自己翻了 23 个 Computer Use 仓库的提交，留下九个：cua、screenpipe、Agent-S、agent-screen、mobile-mcp、Pinky、Poki、mirroir-mcp 和 skyphone。核对时这九个 GitHub 链接都返回 HTTP 200。其中 skyphone 本目录已单独收录。帖子还提醒 UI-TA…<br>
+<sub>The author says he checked commits on 23 Computer Use repos and kept nine: cua, screenpipe, Agent-S, agent-screen, mobile-mcp, Pinky, Poki, mirroir-mcp and skyphone. All nine GitH…</sub><br>
+<a href="https://x.com/leaf_sanren">@leaf_sanren</a>
+<br><a href="https://x.com/leaf_sanren/status/2138277679723872693">原帖</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
 <a id="x-fuxa_quentin-hover-first-update-21361598"></a>
 <a href="https://x.com/fuxa_quentin/status/2136159842993914268"><img src="https://pbs.twimg.com/amplify_video_thumb/2136159798231982080/img/TH4tgygcKOiy4YE1.jpg" width="240" alt="Hover：法国团队的开源替代品迎来首次更新"></a><br>
 <b><a href="https://x.com/fuxa_quentin/status/2136159842993914268">Hover：法国团队的开源替代品迎来首次更新</a></b><br>
@@ -113,6 +122,8 @@
 <a href="https://x.com/heysagnik">@heysagnik</a>
 <br><a href="https://x.com/heysagnik/status/2136550529551757605">原帖</a> · <a href="https://github.com/heysagnik/theatr">演示</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cloudy-for-mac-background-4-apps-21335635"></a>
 <a href="https://x.com/DeadlyR3309/status/2133563588958880098"><img src="https://pbs.twimg.com/amplify_video_thumb/2133563239971917824/img/Kljf_U8bL9BL9kcJ.jpg" width="240" alt="Cloudy for Mac：支持本地模型、MCP 与 4 应用后台并行的开源 Skydive 替代品"></a><br>
@@ -122,8 +133,6 @@
 <a href="https://x.com/DeadlyR3309">@DeadlyR3309</a>
 <br><a href="https://x.com/DeadlyR3309/status/2133563588958880098">原帖</a> · <a href="https://cloudy-for-mac.netlify.app/">演示</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-wangnov-skydive-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,17 @@
 <a href="https://x.com/paudosferro_">@paudosferro_</a>
 <br><a href="https://x.com/paudosferro_/status/2136148475381199004">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-dennisyao0306-squaddive-multi-agent-mac-21385683"></a>
+<a href="https://x.com/DennisYao0306/status/2138568349663539331"><img src="https://pbs.twimg.com/media/HayfkjJbAAABOpg.jpg" width="240" alt="SquadDive：MIT 许可的 Mac 多智能体，各自使用独立光标"></a><br>
+<b><a href="https://x.com/DennisYao0306/status/2138568349663539331">SquadDive：MIT 许可的 Mac 多智能体，各自使用独立光标</a></b><br>
+Dennis Yao 梳理 kirandas-me/squaddive：面向 macOS 14 及以上、Apple silicon 的 MIT 许可原生 Swift 应用。每个智能体有自己的光标和键盘，可同时操作不同应用。README 称它仍是早期实验软件，能点击、输入、运行 shell 命令和发送消息，并写明 DMG 未使用 Apple Develope…<br>
+<sub>Dennis Yao reviews kirandas-me/squaddive, an MIT-licensed native Swift app for macOS 14+ on Apple silicon. Each agent gets its own cursor and keyboard so several apps can be drive…</sub><br>
+<a href="https://x.com/DennisYao0306">@DennisYao0306</a>
+<br><a href="https://x.com/DennisYao0306/status/2138568349663539331">原帖</a> · <a href="https://github.com/kirandas-me/squaddive">演示</a> · 2026-12-31
+</td>
 <td width="33%" valign="top">
 <a id="x-erusev-dive-fully-local-holo4-21357682"></a>
 <a href="https://x.com/erusev/status/2135768222381101567"><img src="https://pbs.twimg.com/amplify_video_thumb/2135767744343670784/img/ml9LQ555P5d-jJU_.jpg" width="240" alt="Dive：完全在 Mac 本地运行的小型开源概念验证"></a><br>
@@ -150,6 +170,15 @@
 <sub>The author presents Dive as a small open-source proof of concept that runs on a Mac with an open model, using Holo4. They say the app is under 1 MB, the model is 22 GB, and the de…</sub><br>
 <a href="https://x.com/erusev">@erusev</a>
 <br><a href="https://x.com/erusev/status/2135768222381101567">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-11pmdev-openbmb-cpmo-mac-voice-agent-21384569"></a>
+<a href="https://x.com/11pmdev/status/2138456903227421061"><img src="https://pbs.twimg.com/media/Ha1TN5FakAEMEmL.jpg" width="240" alt="OpenBMB 在 CPM-o 桌面端加入开源 Mac 语音控屏"></a><br>
+<b><a href="https://x.com/11pmdev/status/2138456903227421061">OpenBMB 在 CPM-o 桌面端加入开源 Mac 语音控屏</a></b><br>
+帖子称 OpenBMB 在 CPM-o 桌面端加入了可边听边点击、打字的 Mac 语音智能体，并称语音模型可在 32GB 内存的 Apple silicon Mac 上本地运行。可用语音中途停止或改主意。它需要辅助功能权限。GitHub 仓库 OpenBMB/CPM-o-Desktop 为 Apache-2.0 许可。不是 OpenAI 产品。<br>
+<sub>The post says OpenBMB added a voice agent to CPM-o Desktop that can click and type on a Mac while you talk, and that the voice model can run locally on a 32GB Apple silicon Mac. Y…</sub><br>
+<a href="https://x.com/11pmdev">@11pmdev</a>
+<br><a href="https://x.com/11pmdev/status/2138456903227421061">原帖</a> · <a href="https://github.com/OpenBMB/CPM-o-Desktop">演示</a> · 2026-12-31
 </td>
 </tr>
 <tr>
@@ -162,6 +191,26 @@
 <a href="https://x.com/GeekLuffy">@GeekLuffy</a>
 <br><a href="https://x.com/GeekLuffy/status/2136198686443282808">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="x-chchenhao0129-voicedive-swift-mac-oss-21385515"></a>
+<a href="https://x.com/Chchenhao0129/status/2138551585647280197"><img src="https://pbs.twimg.com/amplify_video_thumb/2138550985777967104/img/ivIhTXJQgRYjuvWe.jpg" width="240" alt="VoiceDive 演示：采用 PolyForm 非商业许可的 Mac 语音控电脑应用"></a><br>
+<b><a href="https://x.com/Chchenhao0129/status/2138551585647280197">VoiceDive 演示：采用 PolyForm 非商业许可的 Mac 语音控电脑应用</a></b><br>
+这条帖子引用了 Kin Gao 的 VoiceDive 开源公告，并另附一段 Mac 应用演示视频。被引用的原帖称 VoiceDive 使用 OpenRouter API 密钥、在本机语音回复，且不需要 ChatGPT Pro。公开仓库 KinGao294/voicedive 约为 2 MB 的 Swift 项目；LICENSE 文件是 PolyForm…<br>
+<sub>This post quotes Kin Gao's VoiceDive announcement and attaches a separate demo video of the Mac app. The quoted post says VoiceDive uses an OpenRouter API key, speaks replies loca…</sub><br>
+<a href="https://x.com/Chchenhao0129">@Chchenhao0129</a>
+<br><a href="https://x.com/Chchenhao0129/status/2138551585647280197">原帖</a> · <a href="https://github.com/KinGao294/voicedive">演示</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="x-zeyadmothafar-voxling-windows-oss-21386530"></a>
+<a href="https://x.com/zeyad_mothafar/status/2138653031445004685"><img src="https://pbs.twimg.com/amplify_video_thumb/2138652729438314496/img/Z-ZeURFCp4V0d5Lh.jpg" width="240" alt="Voxling：MIT 许可的 Windows 语音控电脑工具，可用自备模型密钥"></a><br>
+<b><a href="https://x.com/zeyad_mothafar/status/2138653031445004685">Voxling：MIT 许可的 Windows 语音控电脑工具，可用自备模型密钥</a></b><br>
+作者把 Voxling 介绍为 Skydive 的开源 Windows 替代品。帖子称可用语音把五条新闻写成 Word、做出带图表的 Excel，以及五页幻灯片，并写明可用自备密钥接入 Gemini、OpenAI、Claude 或本地模型。演示里有一段标了 4 倍速。仓库 zeyadmothafar/Voxling 为 MIT 许可。不是 OpenAI 产…<br>
+<sub>The author presents Voxling as an open-source Windows alternative to Skydive. The post claims spoken runs that wrote five news stories into Word, built an Excel sheet with charts,…</sub><br>
+<a href="https://x.com/zeyad_mothafar">@zeyad_mothafar</a>
+<br><a href="https://x.com/zeyad_mothafar/status/2138653031445004685">原帖</a> · <a href="https://github.com/zeyadmothafar/Voxling">演示</a> · 2026-12-31
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-eatrabbi-iphone-two-finger-control-21357869"></a>
 <a href="https://x.com/eatrabbi/status/2135786997478494424"><img src="https://pbs.twimg.com/amplify_video_thumb/2135786858991046657/img/A5s36s3536jtAhJg.jpg" width="240" alt="用语音操控 iPhone，还能双指旋转地图"></a><br>
@@ -180,8 +229,6 @@ Skydive 在苹果地图里用双指旋转画面，不用开启开发者模式，
 <a href="https://x.com/Rasul_">@Rasul_</a>
 <br><a href="https://x.com/Rasul_/status/2135893774345863437">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8"></a>
 <a href="https://x.com/hpx1107/status/2133195661785137527"><img src="https://pbs.twimg.com/amplify_video_thumb/2133195309501349888/img/7-90jggoD7XIMcyr.jpg" width="240" alt="Pixelzen：用 Skydive 逆向做出的开源替代品"></a><br>
@@ -191,6 +238,8 @@ Skydive 在苹果地图里用双指旋转画面，不用开启开发者模式，
 <a href="https://x.com/hpx1107">@hpx1107</a>
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-singhgagan-llynx-voice-widget-for-skydive-21351041"></a>
 <a href="https://x.com/singhgagan/status/2135104146470797418"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948094240587776/img/3ezoVJvx0k7AFNKg.jpg" width="240" alt="用 Llynx 小组件给 Skydive 配上声音"></a><br>
@@ -209,8 +258,6 @@ Skydive 在苹果地图里用双指旋转画面，不用开启开发者模式，
 <a href="https://x.com/Rehan_Ahmed_0_0">@Rehan_Ahmed_0_0</a>
 <br><a href="https://x.com/Rehan_Ahmed_0_0/status/2135757837318148413">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-made2332-feather-windows-update-21361747"></a>
 <a href="https://github.com/eclipsev1/feather"><img src="https://pbs.twimg.com/amplify_video_thumb/2136174646730874880/img/e_sPx9qdpW0asBsD.jpg" width="240" alt="Feather：本地优先的 Windows 桌面智能体"></a><br>
@@ -220,6 +267,8 @@ README 写明这是 Windows 10/11 上的早期测试版智能体，语音在本�
 <a href="https://github.com/eclipsev1">@eclipsev1</a>
 <br><a href="https://github.com/eclipsev1/feather">原帖</a> · <a href="https://x.com/made2332/status/2136174739861479704">演示</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-Gerry-slopdive-linux-21364354"></a>
 <a href="https://x.com/Gerry/status/2136435445865259242"><img src="https://pbs.twimg.com/amplify_video_thumb/2136435007241510912/img/7gxoEoZazy6xs2fJ.jpg" width="240" alt="Slopdive：开发中的 Linux 移植版"></a><br>
@@ -238,8 +287,6 @@ README 写明这是 Windows 10/11 上的早期测试版智能体，语音在本�
 <a href="https://x.com/getcompanyinc">@getcompanyinc</a>
 <br><a href="https://x.com/getcompanyinc/status/2136441675434131754">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yueh_ch-hibana-tetris-21366041"></a>
 <a href="https://x.com/yueh_ch/status/2136604194983625092"><img src="https://pbs.twimg.com/amplify_video_thumb/2136602432385994752/img/uK54RnUJgvGgZVI3.jpg" width="240" alt="Hibana-Skydive：让多个 GPT 模型玩俄罗斯方块"></a><br>
@@ -248,6 +295,17 @@ README 写明这是 Windows 10/11 上的早期测试版智能体，语音在本�
 <sub>The video shows GPT-5.5, GPT-6 Sol, GPT-6.2 Sol and GPT-6.3 Astra playing Tetris side by side. The author says it took until GPT-6.3 for an agent to play. No working repository UR…</sub><br>
 <a href="https://x.com/yueh_ch">@yueh_ch</a>
 <br><a href="https://x.com/yueh_ch/status/2136604194983625092">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-sqr5u4-codex-go-android-skydive-21387936"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/sqr5u4/status/2138793689548034481">codex-go：在 Android 虚拟屏上做类似 Skydive 的语音操控</a></b><br>
+帖子链到 chongyangzhang92-hub/codex-go，称这款 Android 应用无需 ChatGPT 登录，即可接入任意模型，在虚拟屏上做实时看屏和语音操控。README 写明该项目与 OpenAI 无关，支持 Android 10 至 17 且无需 root，启动虚拟屏需要授予本地助手权限。Apache-2.0 许可。设备操控权限本身有…<br>
+<sub>The post links chongyangzhang92-hub/codex-go and says the Android app can share a live screen and take voice control with any model, without a ChatGPT login, while apps run on a v…</sub><br>
+<a href="https://x.com/sqr5u4">@sqr5u4</a>
+<br><a href="https://x.com/sqr5u4/status/2138793689548034481">原帖</a> · <a href="https://github.com/chongyangzhang92-hub/codex-go">演示</a> · 2027-01-01
 </td>
 <td width="33%" valign="top">
 <a id="tool-opendyv"></a>

@@ -4,7 +4,7 @@
 
 学习辅导与无障碍。
 
-共 26 条。本页 26 条。
+共 28 条。本页 28 条。
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ Skydive 一边操作 Blender 一边讲解，哪一步不懂可以马上问。作
 <br><a href="https://x.com/Qiuxuwnwc/status/2136402071138042359">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="x-ddame-skydive-accessibility-doctor-booking-21390368"></a>
+<a href="https://x.com/DDame/status/2139036836668334237"><img src="https://pbs.twimg.com/media/Ha9io1iXMAEztEZ.jpg" width="240" alt="无障碍场景实测：残障用户用一句话让 Skydive 完成医院挂号预约"></a><br>
+<b><a href="https://x.com/DDame/status/2139036836668334237">无障碍场景实测：残障用户用一句话让 Skydive 完成医院挂号预约</a></b><br>
+Dave Dame 分享作为残障用户的亲身体验：Skydive 将原本需要 8 步手动点击和输入的查诊所、看日程、预约挂号流程压缩成一句语音指令，大幅降低操作负担。<br>
+<sub>Dave Dame explains how Skydive turned an 8-step manual browser workflow for finding a foot doctor and booking an appointment into one spoken request, highlighting 'return on effor…</sub><br>
+<a href="https://x.com/DDame">@DDame</a>
+<br><a href="https://x.com/DDame/status/2139036836668334237">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-kodai1_jp-aws-console-tutor-21360895"></a>
 <a href="https://x.com/kodai1_jp/status/2136089578151039180"><img src="https://pbs.twimg.com/media/HaTpqvzaYAA5Srd.jpg" width="240" alt="在 AWS 控制台里边操作边学新功能"></a><br>
 <b><a href="https://x.com/kodai1_jp/status/2136089578151039180">在 AWS 控制台里边操作边学新功能</a></b><br>
@@ -122,8 +133,6 @@ ChatGPT 每天早上推送 AWS 新闻，作者再向 Skydive 提问，由它操�
 <a href="https://x.com/kodai1_jp">@kodai1_jp</a>
 <br><a href="https://x.com/kodai1_jp/status/2136089578151039180">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139"></a>
 <a href="https://x.com/msjiaozhu/status/2135313982097600809"><img src="https://pbs.twimg.com/amplify_video_thumb/2135034007930941440/img/WncdFoSYR7ddy5MX.jpg" width="240" alt="全程讲潮汕话指挥 Skydive：QQ 音乐点歌、Blender 捏皮卡丘"></a><br>
@@ -142,6 +151,8 @@ ChatGPT 每天早上推送 AWS 新闻，作者再向 Skydive 提问，由它操�
 <a href="https://x.com/the_startup_eng">@the_startup_eng</a>
 <br><a href="https://x.com/the_startup_eng/status/2135190573816721533">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cosmtrek-transformer-diagrams-excalidraw-21354165"></a>
 <a href="https://x.com/cosmtrek/status/2135416507698204880"><img src="https://pbs.twimg.com/amplify_video_thumb/2135415855982989312/img/hr8zAOLb0pxgvdhw.jpg" width="240" alt="在 Excalidraw 里画 Transformer 与 Looped Transformer 并对比"></a><br>
@@ -151,8 +162,6 @@ Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不
 <a href="https://x.com/cosmtrek">@cosmtrek</a>
 <br><a href="https://x.com/cosmtrek/status/2135416507698204880">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anjanps5-burned-hand-evening-21357617"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +180,8 @@ Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不
 <a href="https://x.com/cq1035344">@cq1035344</a>
 <br><a href="https://x.com/cq1035344/status/2135799764000383432">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-adapt-a-school-commute-lesson-for-three-age-groups-51541554"></a>
 <a href="https://x.com/lnest_p/status/2132653494448631857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132653381068189696/img/UkaVs7xkUADJJtDI.jpg" width="240" alt="为小学三个年级段制作安全教育视频"></a><br>
@@ -180,8 +191,6 @@ Skydive 全程直接操作界面。作者称视频没有加速，只剪掉了不
 <a href="https://x.com/lnest_p">@lnest_p</a>
 <br><a href="https://x.com/lnest_p/status/2132653494448631857">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-get-a-guided-tour-of-a-newly-built-app-15985466"></a>
 <a href="https://x.com/aurelcorp/status/2132885825163780182"><img src="https://pbs.twimg.com/media/HZmIWesa0AAabQj.jpg" width="240" alt="用语音带作者熟悉自己刚做好的应用"></a><br>
@@ -200,6 +209,8 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/DDame">@DDame</a>
 <br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">原帖</a> · <a href="https://x.com/DDame/status/2135079762649346544">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-bashtovoj-duolingo-english-lesson-21357038"></a>
 <a href="https://x.com/Bashtovoj/status/2135703801210519853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135703718062329856/img/a4KVnmlNYDZgRFZx.jpg" width="240" alt="Skydive、语音模式加多邻国，组合成互动英语课"></a><br>
@@ -209,8 +220,6 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/Bashtovoj">@Bashtovoj</a>
 <br><a href="https://x.com/Bashtovoj/status/2135703801210519853">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cosmtrek-annotates-video-live-21357840"></a>
 <a href="https://x.com/cosmtrek/status/2135784008495845747"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781036596641792/img/j8OsJ1lFbYXmc0fh.jpg" width="240" alt="一起看 Figure 的视频，Skydive 边讲解边在屏幕上标注"></a><br>
@@ -229,6 +238,8 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/Nickorific_Nick">@Nickorific_Nick</a>
 <br><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-A_Leishmann-buying-bitcoin-river-21362348"></a>
 <a href="https://x.com/A_Leishmann/status/2136234835392041396"><img src="https://pbs.twimg.com/amplify_video_thumb/2136234174377795584/img/td2Q8h8aXr5DhPHq.jpg" width="240" alt="用 Skydive 在 River 上买比特币，作者看好其无障碍价值"></a><br>
@@ -238,8 +249,6 @@ David Dame 讲述如何用语音在多个显示器上打开应用、编辑 Power
 <a href="https://x.com/A_Leishmann">@A_Leishmann</a>
 <br><a href="https://x.com/A_Leishmann/status/2136234835392041396">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Salmankarbasi-persian-medical-and-route-21358967"></a>
 <a href="https://x.com/Salmankarbasi/status/2135896759192945034"><img src="https://pbs.twimg.com/amplify_video_thumb/2135895382391746560/img/g4bQyncP9rWGUp7T.jpg" width="240" alt="用波斯语沟通，解读化验结果、预约医生并查路线"></a><br>
@@ -258,6 +267,18 @@ Skydive 把主播的话和弹幕实时译成中文。作者想聊天时直接开
 <a href="https://x.com/boilingKai">@boilingKai</a>
 <br><a href="https://x.com/boilingKai/status/2136111292712898634">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-jessald-skydive-mlflow-tutor-21391656"></a>
+<a href="https://x.com/jessald/status/2139165604858761314"><img src="https://pbs.twimg.com/media/Ha_WbDHXkAA53zu.jpg" width="240" alt="将 Skydive 当作实时屏幕导师，边看界面边讲解 MLflow 用法"></a><br>
+<b><a href="https://x.com/jessald/status/2139165604858761314">将 Skydive 当作实时屏幕导师，边看界面边讲解 MLflow 用法</a></b><br>
+截图展示用 Skydive 作为实时屏幕导师，直接在界面上逐步讲解如何使用 MLflow。<br>
+<sub>Screenshot of Skydive acting as a live on-screen tutor guiding the user through MLflow directly inside the interface.</sub><br>
+<a href="https://x.com/jessald">@jessald</a>
+<br><a href="https://x.com/jessald/status/2139165604858761314">原帖</a> · 2027-01-02
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -63,7 +63,7 @@ Cases you can open or watch. Each shelf below shows a short list and links to th
 
 ### Cases: Office & Productivity
 
-Office and productivity: mail, docs, sheets, travel. Showing 9 of 60.
+Office and productivity: mail, docs, sheets, travel. Showing 9 of 61.
 
 <table>
 <tr>
@@ -156,7 +156,7 @@ The Chinese author tested Skydive for half an hour, barely touching the mouse. I
 </tr>
 </table>
 
-[All 60](works/cases-office.md)
+[All 61](works/cases-office.md)
 
 <a id="cases-design"></a>
 
@@ -359,7 +359,7 @@ A 1:56 video about going up against “the Semi Analysis gang”. The author cre
 
 ### Cases: Dev & Testing
 
-Development, debugging, and testing. Showing 9 of 48.
+Development, debugging, and testing. Showing 9 of 49.
 
 <table>
 <tr>
@@ -451,13 +451,13 @@ Tom Solid muted himself and had Grok Bot read a step-by-step test plan for his O
 </tr>
 </table>
 
-[All 48](works/cases-dev.md)
+[All 49](works/cases-dev.md)
 
 <a id="cases-learning-a11y"></a>
 
 ### Cases: Learning & Accessibility
 
-Learning support and accessibility. Showing 9 of 26.
+Learning support and accessibility. Showing 9 of 28.
 
 <table>
 <tr>
@@ -549,13 +549,13 @@ The author, who is not a Figma pro, asks Skydive to walk them through how gradie
 </tr>
 </table>
 
-[All 26](works/cases-learning-a11y.md)
+[All 28](works/cases-learning-a11y.md)
 
 <a id="cases-life"></a>
 
 ### Cases: Life & Everyday
 
-Everyday life tasks. Showing 9 of 43.
+Everyday life tasks. Showing 9 of 44.
 
 <table>
 <tr>
@@ -647,13 +647,13 @@ Federico Viticci put his MacBook in the kitchen while cooking and asked Skydive 
 </tr>
 </table>
 
-[All 43](works/cases-life.md)
+[All 44](works/cases-life.md)
 
 <a id="cases-games"></a>
 
 ### Cases: Games
 
-Games and tabletop play. Showing 9 of 61.
+Games and tabletop play. Showing 9 of 63.
 
 <table>
 <tr>
@@ -745,7 +745,7 @@ The author posts a video of OpenAI Skydive, set to max speed, playing PvP in Old
 </tr>
 </table>
 
-[All 61](works/cases-games.md)
+[All 63](works/cases-games.md)
 
 <a id="cases-robotics"></a>
 
@@ -987,7 +987,7 @@ Skydive sits inside ChatGPT.app, under Contents/Resources. Press Command + Shift
 
 ## Tutorials & Guides
 
-Tutorials and how-to guides. Showing 9 of 30.
+Tutorials and how-to guides. Showing 9 of 32.
 
 <table>
 <tr>
@@ -1079,7 +1079,7 @@ Traditional Chinese guide walking through six Mac workflows with ChatGPT Skydive
 </tr>
 </table>
 
-[All 30](works/tutorials.md)
+[All 32](works/tutorials.md)
 
 <a id="prompts"></a>
 
@@ -1290,7 +1290,7 @@ The Japanese author tested marking a mock drawing and says they are still faster
 
 ### Reviews & Comparisons
 
-Reviews and comparisons with other computer-use tools. Showing 9 of 76.
+Reviews and comparisons with other computer-use tools. Showing 9 of 82.
 
 <table>
 <tr>
@@ -1382,13 +1382,13 @@ Realtime-Bench evaluates streaming computer-use agents in continuously changing 
 </tr>
 </table>
 
-[All 76](works/reviews-comparisons.md)
+[All 82](works/reviews-comparisons.md)
 
 <a id="tools-alternatives"></a>
 
 ### Open Alternatives & Tools
 
-Open-source alternatives and related tools. Showing 9 of 101.
+Open-source alternatives and related tools. Showing 9 of 104.
 
 <table>
 <tr>
@@ -1480,7 +1480,7 @@ The author calls it open source. It runs on Liquid AI's LFM3-VL-2B with Cohere t
 </tr>
 </table>
 
-[All 101](works/tools-alternatives.md)
+[All 104](works/tools-alternatives.md)
 
 <a id="community"></a>
 

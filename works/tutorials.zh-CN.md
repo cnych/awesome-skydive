@@ -4,7 +4,7 @@
 
 教程与上手指南。
 
-共 30 条。本页 30 条。
+共 32 条。本页 32 条。
 
 <table>
 <tr>
@@ -98,6 +98,15 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-in4profit-skydive-5-step-safety-checklist-21391094"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/in4profit/status/2139109408055414945">把屏幕交给 Skydive 前的 5 条安全自查清单</a></b><br>
+面向 Skydive 新手的 5 条实用安全建议：关闭网银与邮箱标签页、使用独立浏览器配置文件、先从只读任务试起、盯紧前 10 次运行、付款与发送按钮留给人工点击。<br>
+<sub>Practical 5-point operational safety checklist for new Skydive users: close bank and email tabs, use a dedicated browser profile, start with read-only chores, supervise the first…</sub><br>
+<a href="https://x.com/in4profit">@in4profit</a>
+<br><a href="https://x.com/in4profit/status/2139109408055414945">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="x-make-a-six-page-guide-to-the-tool-itself-b2152f67"></a>
 <a href="https://x.com/ario/status/2132622350202122562"><img src="https://pbs.twimg.com/amplify_video_thumb/2132622267205271552/img/UGC3IrZSKcQloVnt.jpg" width="240" alt="免手操作制作一份六页的 Skydive 指南"></a><br>
 <b><a href="https://x.com/ario/status/2132622350202122562">免手操作制作一份六页的 Skydive 指南</a></b><br>
@@ -115,6 +124,8 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/yangqing_66">@yangqing_66</a>
 <br><a href="https://x.com/yangqing_66/status/2135633746221219979">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-deepseek_lucky-fastest-cost-21367419"></a>
 <p><em>无静帧预览</em></p>
@@ -124,8 +135,6 @@ Riley Brown 用 Screens 5 查看 Mac 画面，用 Tailscale 连接设备，再�
 <a href="https://x.com/deepseek_lucky">@deepseek_lucky</a>
 <br><a href="https://x.com/deepseek_lucky/status/2136741975437070544">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guide-flavio-skydive-mac"></a>
 <a href="https://flaviocopes.com/skydive"><img src="https://images.flaviocopes.com/skydive/og.jpg" width="240" alt="指南：如何用 ChatGPT Skydive 操控 Mac"></a><br>
@@ -144,6 +153,8 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://dotai.hk">@dotai.hk</a>
 <br><a href="https://dotai.hk/blog/2026-chatgpt-skydive-mac-guide-update-blog-xiao">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-eddie-ai-skydive-video-editing"></a>
 <a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing"><img src="https://www.heyeddie.ai/og/learn__eddie__chatgpt-skydive-video-editing.png" width="240" alt="用 Skydive 剪视频：设置方法、示例提示词与局限"></a><br>
@@ -153,8 +164,15 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.heyeddie.ai/authors/fahad-ahmed">@Fahad Ahmed</a>
 <br><a href="https://www.heyeddie.ai/learn/eddie/chatgpt-skydive-video-editing">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="tutorial-maplefeather-skydive-mac-win-mic-quota"></a>
+<a href="https://maplefeather.com/article/chatgpt-skydive-mac-guide"><img src="https://maplefeather.com/upload/780/images/chatgpt-skydive-mac-guide-9d7fad.webp" width="240" alt="ChatGPT Skydive 教学：Mac/Windows 快捷键冲突排查与关闭背景收音防偷跑额度"></a><br>
+<b><a href="https://maplefeather.com/article/chatgpt-skydive-mac-guide">ChatGPT Skydive 教学：Mac/Windows 快捷键冲突排查与关闭背景收音防偷跑额度</a></b><br>
+繁体中文 Mac/Windows 双端使用教学，详细说明账号资格、解决 Control+Space 与中文输入法冲突、Pro 共用额度机制，以及离座前关闭背景收音防止持续扣额度的方法。<br>
+<sub>Traditional Chinese setup guide for Mac and Windows covering eligibility, resolving the Control+Space Chinese IME conflict, shared Pro quota rules, and how to turn off background…</sub><br>
+<a href="https://maplefeather.com/">@夜羽凌</a>
+<br><a href="https://maplefeather.com/article/chatgpt-skydive-mac-guide">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="guide-techrabbit-skydive-mac-tutorial-zh"></a>
 <a href="https://www.techrabbit.biz/50922"><img src="https://www.techrabbit.biz/wp-content/uploads/2026/12/chatgpt-skydive.png" width="240" alt="ChatGPT Skydive 完整实测教学：动手代操与画圈教学双模式指南"></a><br>
@@ -164,6 +182,8 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 <a href="https://www.techrabbit.biz/50922/">@Eason (科技兔)</a>
 <br><a href="https://www.techrabbit.biz/50922">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-planktonlab-windows-skydive-starter-21343354"></a>
 <a href="https://x.com/plankton_lab/status/2134335442569052237"><img src="https://pbs.twimg.com/media/HZ6uUK1aUAAhiZ0.png" width="240" alt="ChatGPT Windows 版 Skydive 初体验与零基础上手教程（含 Plus 限时体验）"></a><br>
@@ -182,8 +202,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://ainativeoperators.ai">@Amir</a>
 <br><a href="https://ainativeoperators.ai/blog/chatgpt-skydive-guide">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-imnitishverma-hindi-windows-starter-21351013"></a>
 <a href="https://x.com/IMNITISHVERMA/status/2135101322546602125"><img src="https://pbs.twimg.com/amplify_video_thumb/2135101141721776128/img/4pQAr2I0rJBWquWt.jpg" width="240" alt="印地语入门视频：在 Windows 上打开并使用 Skydive"></a><br>
@@ -193,6 +211,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/IMNITISHVERMA">@IMNITISHVERMA</a>
 <br><a href="https://x.com/IMNITISHVERMA/status/2135101322546602125">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-nitaextraai-thai-setup-walkthrough-21352400"></a>
 <a href="https://x.com/Nitaextraai/status/2135240073138639190"><img src="https://pbs.twimg.com/amplify_video_thumb/2135239658128953344/img/_vydOXnlTKVBnkis.jpg" width="240" alt="泰语设置教程：开启 Skydive、整理桌面、检查 CapCut 更新"></a><br>
@@ -211,8 +231,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/Gzonq1212">@Gzonq1212</a>
 <br><a href="https://x.com/Gzonq1212/status/2135710763528679541">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-karan_luthra_ai-freefall-setup-and-test-21356673"></a>
 <a href="https://x.com/karan_luthra_ai/status/2135667328213766403"><img src="https://pbs.twimg.com/media/HaNihe7WIAA3uoU.jpg" width="240" alt="Freefall 安装与实测：用任意模型运行 Skydive 替代品"></a><br>
@@ -222,6 +240,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/karan_luthra_ai">@karan_luthra_ai</a>
 <br><a href="https://x.com/karan_luthra_ai/status/2135667328213766403">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tutorial-zigmaneural-skydive"></a>
 <a href="https://www.zigmaneural.com/guides/how-to-use-chatgpt-skydive-to-control-your-computer"><img src="https://www.zigmaneural.com/content-images/guides/how-to-use-chatgpt-skydive-to-control-your-computer.jpg" width="240" alt="ZigmaNeural：约 20 分钟的入门教程，附提示词"></a><br>
@@ -241,8 +261,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/enspire_co_jp">@enspire_co_jp</a>
 <br><a href="https://x.com/enspire_co_jp/status/2136238404937654776">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-AiUpdateGuy-signup-ux-test-21365217"></a>
 <p><em>无静帧预览</em></p>
@@ -252,6 +270,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/AiUpdateGuy">@AiUpdateGuy</a>
 <br><a href="https://x.com/AiUpdateGuy/status/2136521798594466103">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ablenavy-read-aloud-shortcut-21367511"></a>
 <a href="https://x.com/ablenavy/status/2136751100296630624"><img src="https://pbs.twimg.com/media/HadDtaxagAAuAFv.jpg" width="240" alt="用 macOS 快捷指令让 Skydive 的回复念出来"></a><br>
@@ -271,8 +291,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <br><a href="https://x.com/biaobiao9870/status/2136817910505247121">原帖</a> · 2026-12-26
 <details><summary>提示词</summary><p>换成横向条形图，播放量最高的那条用橙色。上面的万峰林照片别动。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-deepseek_lucky-clean-screen-first-21367085"></a>
 <p><em>无静帧预览</em></p>
@@ -283,6 +301,8 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <br><a href="https://x.com/deepseek_lucky/status/2136708527217369352">原帖</a> · 2026-12-26
 <details><summary>提示词</summary><p>打开这个项目文件夹，只告诉我你看到了什么，不要修改</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-deepseek_lucky-windows-differences-21367991"></a>
 <p><em>无静帧预览</em></p>
@@ -301,5 +321,6 @@ Amir 撰写的上手指南，介绍 OpenAI Skydive 的功能、订阅资格（�
 <a href="https://x.com/deepseek_lucky">@deepseek_lucky</a>
 <br><a href="https://x.com/deepseek_lucky/status/2136979811893444725">原帖</a> · 2026-12-27
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

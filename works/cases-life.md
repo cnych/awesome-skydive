@@ -4,7 +4,7 @@
 
 Everyday life tasks.
 
-43 works. This page shows 43.
+44 works. This page shows 44.
 
 <table>
 <tr>
@@ -259,6 +259,17 @@ A two-and-a-half-minute video of the exchange. The author says the background mu
 <br><a href="https://x.com/QubitO1/status/2135786332417126517">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="x-jeffersonmkim-skydive-claudecode-bed-setup-21391064"></a>
+<a href="https://x.com/jeffersonmkim/status/2139106417546268965"><img src="https://pbs.twimg.com/media/Ha-gAeJWsAAXBtP.jpg" width="240" alt="Hands-free lying-down Mac workstation powered by Skydive and Claude Code"></a><br>
+<b><a href="https://x.com/jeffersonmkim/status/2139106417546268965">Hands-free lying-down Mac workstation powered by Skydive and Claude Code</a></b><br>
+Photo of a bunk-bed dual-screen setup where the author pairs Skydive and Claude Code to control their computer entirely by voice while lying down.<br>
+<sub>展示在上下铺床板嵌入笔记本并外接 27 寸显示器的极客配置，通过 Skydive 与 Claude Code 全程语音躺着操控电脑。</sub><br>
+<a href="https://x.com/jeffersonmkim">@jeffersonmkim</a>
+<br><a href="https://x.com/jeffersonmkim/status/2139106417546268965">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-catch-um-again-after-a-game-12e69d63"></a>
 <a href="https://x.com/altryne/status/2132623111292145728"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132622022396231680/pu/img/sNatjCVPG8YwKDwS.jpg" width="240" alt="Labeling “um” on screen, and remembering it 13 minutes later"></a><br>
 <b><a href="https://x.com/altryne/status/2132623111292145728">Labeling “um” on screen, and remembering it 13 minutes later</a></b><br>
@@ -267,8 +278,6 @@ In a live test, the host asked Skydive to put “UM” over their head every tim
 <a href="https://x.com/altryne">@altryne</a>
 <br><a href="https://x.com/altryne/status/2132623111292145728">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kannada-voice-commands-understood-by-skydive-in-a-live-demo-d9f8e1e8"></a>
 <a href="https://x.com/VinodAchar985/status/2133186609940168776"><img src="https://pbs.twimg.com/amplify_video_thumb/2133186555208679424/img/dZ4kFX2b0zkTARFn.jpg" width="240" alt="Kannada voice commands understood by Skydive in a live demo"></a><br>
@@ -287,6 +296,8 @@ The post says only that Skydive controlled a computer through another computer. 
 <a href="https://x.com/corbinHfanning">@corbinHfanning</a>
 <br><a href="https://x.com/corbinHfanning/status/2136192216552882476">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-curiawesity-meta-raybans-display-skydive-21387020"></a>
 <p><em>No still preview</em></p>
@@ -296,8 +307,6 @@ The X post links a YouTube demo in which the author sees the Mac in Ray-Ban Disp
 <a href="https://x.com/CuriAWEsity">@CuriAWEsity</a>
 <br><a href="https://x.com/CuriAWEsity/status/2138702051605651773">Post</a> · <a href="https://youtu.be/KeyNx1tGV9Q">Demo</a> · 2026-12-31
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-collect-design-examples-while-looking-after-a-child-c1c6c0f0"></a>
 <a href="https://x.com/yuzunose/status/2132805228193796438"><img src="https://pbs.twimg.com/amplify_video_thumb/2132805146136752128/img/aLITAR28H3LXmXQy.jpg" width="240" alt="Using Skydive hands-free while parenting in the living room"></a><br>
@@ -316,6 +325,8 @@ The author greets the Mac and Skydive sets the scene in motion.<br>
 <a href="https://x.com/freddxcode">@freddxcode</a>
 <br><a href="https://x.com/freddxcode/status/2135762766967513193">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lovish888-europe-trip-planning-21362196"></a>
 <a href="https://x.com/lovish888/status/2136219695187718438"><img src="https://pbs.twimg.com/amplify_video_thumb/2136219634005344256/img/80hLk86QImtImTii.jpg" width="240" alt="Marking countries on a Europe travel map"></a><br>
@@ -325,8 +336,6 @@ The post says only that Skydive is doing Europe trip planning. The clip shows Sk
 <a href="https://x.com/lovish888">@lovish888</a>
 <br><a href="https://x.com/lovish888/status/2136219695187718438">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-TyoshiXSI-windows-cleanup-21362709"></a>
 <a href="https://x.com/TyoshiXSI/status/2136270910583607798"><img src="https://pbs.twimg.com/media/HaWPELMXkAAFPdt.jpg" width="240" alt="Cleaning up a Windows PC during the free trial"></a><br>
@@ -346,6 +355,8 @@ Video demo asking Skydive to browse used-car listings on Facebook Marketplace, l
 <br><a href="https://x.com/heyfabrika/status/2134456072261742756">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>Find used cars on Facebook Marketplace, listen to their engines and tell me which ones might be worth buying.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-dgalarza-galaxy-fold-photos-to-apple-photos-21354830"></a>
 <a href="https://x.com/dgalarza/status/2135483073860899213"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135483047571013632/pu/img/NiIFt33FqgyBjym-.jpg" width="240" alt="Moving only Galaxy Fold photos into Apple Photos"></a><br>
@@ -355,8 +366,6 @@ After switching phones, the author asked Skydive out loud to move just their Gal
 <a href="https://x.com/dgalarza">@dgalarza</a>
 <br><a href="https://x.com/dgalarza/status/2135483073860899213">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ai_life70-line-message-to-calendar-21358745"></a>
 <p><em>No still preview</em></p>
@@ -375,6 +384,8 @@ Using Mobile Dive, the author had it compare a McDonald's set meal and place the
 <a href="https://x.com/bao1573">@bao1573</a>
 <br><a href="https://x.com/bao1573/status/2135747346290139461">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jorgedreyes-camera-to-amazon-search-21358126"></a>
 <a href="https://x.com/Jorgedreyes/status/2135812690555891785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135488680575860736/img/xMJdhBivLzEPz3uU.jpg" width="240" alt="Showing a hard drive to the camera and finding it on Amazon (es)"></a><br>
@@ -384,8 +395,6 @@ A friend needed storage, so the author held up their own drive and asked ChatGPT
 <a href="https://x.com/Jorgedreyes">@Jorgedreyes</a>
 <br><a href="https://x.com/Jorgedreyes/status/2135812690555891785">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-renkon40-reorder-contact-lenses-21357146"></a>
 <a href="https://x.com/renkon40/status/2135714662704652698"><img src="https://pbs.twimg.com/amplify_video_thumb/2135714607818002432/img/YmjchT9iL04380Yz.jpg" width="240" alt="Reordering contact lenses from purchase history by voice (ja)"></a><br>
@@ -404,6 +413,8 @@ Skydive went place by place for about an hour, created missing lists and picked 
 <a href="https://x.com/trssttn">@trssttn</a>
 <br><a href="https://x.com/trssttn/status/2135803843841519727">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-wuan2026-clean-c-drive-21364786"></a>
 <a href="https://x.com/wuan2026/status/2136478624803160187"><img src="https://pbs.twimg.com/amplify_video_thumb/2136478144827953152/img/mrGXvrsEvfjmmE3-.jpg" width="240" alt="Cleaning up the C drive during a free trial (zh)"></a><br>
@@ -413,8 +424,6 @@ The author spends the one-hour trial watching Skydive clean up a Windows C drive
 <a href="https://x.com/wuan2026">@wuan2026</a>
 <br><a href="https://x.com/wuan2026/status/2136478624803160187">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-JiasenL-matter-thread-network-21366814"></a>
 <p><em>No still preview</em></p>
@@ -424,7 +433,6 @@ During the holiday promo, Skydive sorted out the author's network issue directly
 <a href="https://x.com/JiasenL">@JiasenL</a>
 <br><a href="https://x.com/JiasenL/status/2136681411604058297">Post</a> · 2026-12-26
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

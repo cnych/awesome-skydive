@@ -4,7 +4,7 @@
 
 办公与生产力：邮件、文档、表格、行程。
 
-共 60 条。本页 60 条。
+共 61 条。本页 61 条。
 
 <table>
 <tr>
@@ -329,6 +329,15 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-restaurantguyx-skydive-smb-marketing-21390892"></a>
+<a href="https://x.com/RestaurantGuyX/status/2139089279926096194"><img src="https://pbs.twimg.com/amplify_video_thumb/2138380590894243841/img/MPcf5ZCJfuZ4n6DJ.jpg" width="240" alt="用 Skydive 在后台协助餐饮小企业管理 Facebook 帖子和邮件营销"></a><br>
+<b><a href="https://x.com/RestaurantGuyX/status/2139089279926096194">用 Skydive 在后台协助餐饮小企业管理 Facebook 帖子和邮件营销</a></b><br>
+餐饮小企业主分享视频，实测让 Skydive 处理日常 Facebook 运营发帖与邮件营销工作流，腾出时间专注门店经营。<br>
+<sub>Small-business owner shares a video of experimenting with Skydive to handle routine Facebook posting and email marketing workflows while focusing on restaurant operations.</sub><br>
+<a href="https://x.com/RestaurantGuyX">@RestaurantGuyX</a>
+<br><a href="https://x.com/RestaurantGuyX/status/2139089279926096194">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="浏览新闻网站，按主题汇总 G20 报道"></a><br>
 <b><a href="https://x.com/fdaudens/status/2132574771564929112">浏览新闻网站，按主题汇总 G20 报道</a></b><br>
@@ -346,6 +355,8 @@ Skydive 在控制台检查设备和录音状态，协助确定对比维度，并
 <a href="https://x.com/SemmonsMax">@SemmonsMax</a>
 <br><a href="https://x.com/SemmonsMax/status/2134040862262988831">原帖</a> · <a href="https://vibequote.maxbetnz.chatgpt.site/">演示</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-heyumarkhan-socialbu-operated-by-voice-21360921"></a>
 <a href="https://x.com/heyumarkhan/status/2136092139167563947"><img src="https://pbs.twimg.com/amplify_video_thumb/2136092065385558016/img/VtMYPA_kXC5S7kKv.jpg" width="240" alt="创始人看着 Skydive 操作自家 SaaS"></a><br>
@@ -355,8 +366,6 @@ SocialBu 的两位联合创始人只下指令，由 Skydive 操作自家产品�
 <a href="https://x.com/heyumarkhan">@heyumarkhan</a>
 <br><a href="https://x.com/heyumarkhan/status/2136092139167563947">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rutinelabo-five-exercises-38-seconds-21359410"></a>
 <a href="https://x.com/rutinelabo/status/2135941057984798815"><img src="https://pbs.twimg.com/amplify_video_thumb/2135941040557404160/img/Ol3sDCjj6JDWpjLC.jpg" width="240" alt="38 秒做完五道办公练习题，全部正确"></a><br>
@@ -375,6 +384,8 @@ SocialBu 的两位联合创始人只下指令，由 Skydive 操作自家产品�
 <a href="https://x.com/sattoga">@sattoga</a>
 <br><a href="https://x.com/sattoga/status/2136055777324400897">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ykekd-live-japanese-to-english-typing-21358905"></a>
 <a href="https://x.com/ykekd/status/2135890533851820336"><img src="https://pbs.twimg.com/amplify_video_thumb/2135890480345018368/img/Omgdh8l4ZXSmVH4k.jpg" width="240" alt="说日语，实时译成英文输入，再朗读核对"></a><br>
@@ -384,8 +395,6 @@ SocialBu 的两位联合创始人只下指令，由 Skydive 操作自家产品�
 <a href="https://x.com/ykekd">@ykekd</a>
 <br><a href="https://x.com/ykekd/status/2135890533851820336">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="在审计软件中把 358 份文件整理成六份审计底稿"></a><br>
@@ -404,6 +413,8 @@ SocialBu 的两位联合创始人只下指令，由 Skydive 操作自家产品�
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-will_luttrell-redact-fake-patient-study-21354060"></a>
 <a href="https://x.com/will_luttrell/status/2135406005941084244"><img src="https://pbs.twimg.com/amplify_video_thumb/2135405945115103232/img/dWZZNpOHnkpd3NNL.jpg" width="240" alt="只给一句笼统指令，让 Skydive 为虚构病历脱敏"></a><br>
@@ -413,8 +424,6 @@ SocialBu 的两位联合创始人只下指令，由 Skydive 操作自家产品�
 <a href="https://x.com/will_luttrell">@will_luttrell</a>
 <br><a href="https://x.com/will_luttrell/status/2135406005941084244">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hajime_books-patent-search-and-analysis-21358534"></a>
 <a href="https://x.com/hajime_books/status/2135853453507187197"><img src="https://pbs.twimg.com/amplify_video_thumb/2135746290852270081/img/rOPjbAPfxXsPi4Ya.jpg" width="240" alt="一口气完成专利检索、下载清单和分析"></a><br>
@@ -433,6 +442,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/iammas0n1">@iammas0n1</a>
 <br><a href="https://x.com/iammas0n1/status/2135807660880798058">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-oktaydemir-same-form-forty-times-21357649"></a>
 <p><em>无静帧预览</em></p>
@@ -442,8 +453,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/oktaydemir">@oktaydemir</a>
 <br><a href="https://x.com/oktaydemir/status/2135764999050310031">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-johann_sath-stock-research-by-voice-21364826"></a>
 <a href="https://x.com/johann_sath/status/2136482634721067399"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136482527950839808/pu/img/7_19eWQD0fspzgSU.jpg" width="240" alt="用语音并排打开股票页面和 ChatGPT 并开始研究"></a><br>
@@ -462,6 +471,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/kamal_dham">@kamal_dham</a>
 <br><a href="https://x.com/kamal_dham/status/2136322339080122712">原帖</a> · <a href="https://www.youtube.com/watch?v=Wbf8fs6hyU0">演示</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-khemaridh-receipts-for-the-accountant-21362643"></a>
 <a href="https://x.com/khemaridh/status/2136264391012344044"><img src="https://pbs.twimg.com/media/HaWJAmzagAA_4QH.jpg" width="240" alt="《Skydive 让我的笔记本变得无关紧要》：把琐事交出去"></a><br>
@@ -471,8 +482,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/khemaridh">@khemaridh</a>
 <br><a href="https://x.com/khemaridh/status/2136264391012344044">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rathbone_ai-note-draft-82-seconds-21369577"></a>
 <a href="https://x.com/rathbone_ai/status/2136957735941849094"><img src="https://pbs.twimg.com/media/Haf_vKGX0AAGVMG.jpg" width="240" alt="约 1 分 22 秒填好一篇 note 草稿（日语）"></a><br>
@@ -491,6 +500,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yt-smart-robots-manage-youtube-channel"></a>
 <a href="https://www.youtube.com/watch?v=IsG_1deRjAU"><img src="https://i.ytimg.com/vi/IsG_1deRjAU/hqdefault.jpg" width="240" alt="让 ChatGPT Skydive 直接帮忙管理 YouTube 频道"></a><br>
@@ -500,8 +511,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7 分钟 Windows 办公全流程实测：表格枢轴教学、简报智能回退原稿与 Evernote 生成 SOP"></a><br>
@@ -521,6 +530,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/WIngenieur">@WIngenieur</a>
 <br><a href="https://x.com/WIngenieur/status/2135372883891216790">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ai_italytrip-drone-application-form-21357526"></a>
 <a href="https://x.com/ai_italytrip/status/2135752602226958759"><img src="https://pbs.twimg.com/media/HaMMA0daIAAu7bq.jpg" width="240" alt="用语音填写无人机飞行申请"></a><br>
@@ -530,8 +541,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/ai_italytrip">@ai_italytrip</a>
 <br><a href="https://x.com/ai_italytrip/status/2135752602226958759">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-getsmartbono-competitor-price-table-21358356"></a>
 <a href="https://x.com/getsmartbono/status/2135835658258178535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135835642944749569/pu/img/LbinvMZkGshgI9JJ.jpg" width="240" alt="1 分 53 秒查好竞品价格，做成表格和图表"></a><br>
@@ -550,6 +559,8 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/venkatchm">@venkatchm</a>
 <br><a href="https://x.com/venkatchm/status/2136003148125028468">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-RyoT_Lab-file-inventory-mac-21364944"></a>
 <a href="https://x.com/RyoT_Lab/status/2136494459378630962"><img src="https://pbs.twimg.com/amplify_video_thumb/2136494428751855616/img/jpNM-l2I3A3_UL05.jpg" width="240" alt="几分钟盘点 474 个文件、复制 177 个（日语）"></a><br>
@@ -559,8 +570,6 @@ Skydive 在 lens.org 检索并下载清单，再上传到 ChatGPT，要求提取
 <a href="https://x.com/RyoT_Lab">@RyoT_Lab</a>
 <br><a href="https://x.com/RyoT_Lab/status/2136494459378630962">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jon_langlois4-tesla-2050-valuation-21363111"></a>
 <p><em>无静帧预览</em></p>
@@ -579,6 +588,8 @@ Skydive 从作者的邮件和云盘里找出过往行程，包括日期和中转
 <a href="https://x.com/milafajita">@milafajita</a>
 <br><a href="https://x.com/milafajita/status/2136571320213414160">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kurtyaz1-meta-pixel-gtm-21368775"></a>
 <a href="https://x.com/kurtyaz1/status/2136877569915961682"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136877517520658432/pu/img/LJdGgYEWTCckwTe-.jpg" width="240" alt="配置 Meta 像素和 Google Tag Manager"></a><br>
@@ -588,5 +599,7 @@ Skydive 操作浏览器完成跟踪代码设置，并与作者的 Grok Bot 配�
 <a href="https://x.com/kurtyaz1">@kurtyaz1</a>
 <br><a href="https://x.com/kurtyaz1/status/2136877569915961682">原帖</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -37,4 +37,8 @@ exclude = [
   # a normal fetch shows the public headline, byline and summary.
   # Cover images on media.cybernews.com stay in the check.
   '^https?://(www\.)?cybernews\.com',
+  # computingforgeeks.com returns 403 (Cloudflare challenge) to automated
+  # checkers for the article, homepage and cover image. A normal fetch
+  # shows the public Linux alternatives write-up by Josphat Mutai.
+  '^https?://(www\.)?computingforgeeks\.com',
 ]

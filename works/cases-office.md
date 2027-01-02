@@ -4,7 +4,7 @@
 
 Office and productivity: mail, docs, sheets, travel.
 
-60 works. This page shows 60.
+61 works. This page shows 61.
 
 <table>
 <tr>
@@ -329,6 +329,15 @@ A 53-second demonstration of Skydive working on end-of-year tax preparation.<br>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-restaurantguyx-skydive-smb-marketing-21390892"></a>
+<a href="https://x.com/RestaurantGuyX/status/2139089279926096194"><img src="https://pbs.twimg.com/amplify_video_thumb/2138380590894243841/img/MPcf5ZCJfuZ4n6DJ.jpg" width="240" alt="Running small-business Facebook posts and email marketing campaigns with Skydive"></a><br>
+<b><a href="https://x.com/RestaurantGuyX/status/2139089279926096194">Running small-business Facebook posts and email marketing campaigns with Skydive</a></b><br>
+Small-business owner shares a video of experimenting with Skydive to handle routine Facebook posting and email marketing workflows while focusing on restaurant operations.<br>
+<sub>餐饮小企业主分享视频，实测让 Skydive 处理日常 Facebook 运营发帖与邮件营销工作流，腾出时间专注门店经营。</sub><br>
+<a href="https://x.com/RestaurantGuyX">@RestaurantGuyX</a>
+<br><a href="https://x.com/RestaurantGuyX/status/2139089279926096194">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="x-scan-four-front-pages-then-follow-one-story-across-three-out-8fd14f0c"></a>
 <a href="https://x.com/fdaudens/status/2132574771564929112"><img src="https://pbs.twimg.com/amplify_video_thumb/2132574713285148672/img/voituTB-KmIGxcrf.jpg" width="240" alt="Scanning news sites and summarizing G20 coverage by topic"></a><br>
 <b><a href="https://x.com/fdaudens/status/2132574771564929112">Scanning news sites and summarizing G20 coverage by topic</a></b><br>
@@ -346,6 +355,8 @@ A 6.5-minute real-world small-business demo showing ChatGPT Skydive paired with 
 <a href="https://x.com/SemmonsMax">@SemmonsMax</a>
 <br><a href="https://x.com/SemmonsMax/status/2134040862262988831">Post</a> · <a href="https://vibequote.maxbetnz.chatgpt.site/">Demo</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-heyumarkhan-socialbu-operated-by-voice-21360921"></a>
 <a href="https://x.com/heyumarkhan/status/2136092139167563947"><img src="https://pbs.twimg.com/amplify_video_thumb/2136092065385558016/img/VtMYPA_kXC5S7kKv.jpg" width="240" alt="A founder watches Skydive operate his own SaaS"></a><br>
@@ -355,8 +366,6 @@ The SocialBu co-founders gave commands while Skydive ran their product. The vide
 <a href="https://x.com/heyumarkhan">@heyumarkhan</a>
 <br><a href="https://x.com/heyumarkhan/status/2136092139167563947">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rutinelabo-five-exercises-38-seconds-21359410"></a>
 <a href="https://x.com/rutinelabo/status/2135941057984798815"><img src="https://pbs.twimg.com/amplify_video_thumb/2135941040557404160/img/Ol3sDCjj6JDWpjLC.jpg" width="240" alt="Five practice office tasks finished correctly in 38 seconds (ja)"></a><br>
@@ -375,6 +384,8 @@ Six invoice PDFs were sorted by month correctly in under a minute, by the author
 <a href="https://x.com/sattoga">@sattoga</a>
 <br><a href="https://x.com/sattoga/status/2136055777324400897">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ykekd-live-japanese-to-english-typing-21358905"></a>
 <a href="https://x.com/ykekd/status/2135890533851820336"><img src="https://pbs.twimg.com/amplify_video_thumb/2135890480345018368/img/Omgdh8l4ZXSmVH4k.jpg" width="240" alt="Speak Japanese, get English typed live, then hear it read back (ja)"></a><br>
@@ -384,8 +395,6 @@ The English text is finished about when the author stops talking; ChatGPT's read
 <a href="https://x.com/ykekd">@ykekd</a>
 <br><a href="https://x.com/ykekd/status/2135890533851820336">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-point-to-a-flagged-payment-in-an-audit-b9bce9ed"></a>
 <a href="https://x.com/lindenxma/status/2132727866882466001"><img src="https://pbs.twimg.com/amplify_video_thumb/2132727834171105280/img/ttGMEwoEVvu5Oqbj.jpg" width="240" alt="Turning 358 audit files into six work papers in audit software"></a><br>
@@ -404,6 +413,8 @@ The author asked Skydive to act as an investment banker and prepare a mock acqui
 <a href="https://x.com/murphy_rj">@murphy_rj</a>
 <br><a href="https://x.com/murphy_rj/status/2132701306456285299">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-will_luttrell-redact-fake-patient-study-21354060"></a>
 <a href="https://x.com/will_luttrell/status/2135406005941084244"><img src="https://pbs.twimg.com/amplify_video_thumb/2135405945115103232/img/dWZZNpOHnkpd3NNL.jpg" width="240" alt="Redacting a fake patient study from one loose instruction"></a><br>
@@ -413,8 +424,6 @@ The author says it declined to save an unredacted copy to a shared drive, then o
 <a href="https://x.com/will_luttrell">@will_luttrell</a>
 <br><a href="https://x.com/will_luttrell/status/2135406005941084244">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hajime_books-patent-search-and-analysis-21358534"></a>
 <a href="https://x.com/hajime_books/status/2135853453507187197"><img src="https://pbs.twimg.com/amplify_video_thumb/2135746290852270081/img/rOPjbAPfxXsPi4Ya.jpg" width="240" alt="Patent search, list download and analysis in one run (ja)"></a><br>
@@ -433,6 +442,8 @@ The author asked Skydive to research $MRNA and draft an investment thesis instea
 <a href="https://x.com/iammas0n1">@iammas0n1</a>
 <br><a href="https://x.com/iammas0n1/status/2135807660880798058">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-oktaydemir-same-form-forty-times-21357649"></a>
 <p><em>No still preview</em></p>
@@ -442,8 +453,6 @@ The author showed Skydive the source and target sites, demonstrated one entry an
 <a href="https://x.com/oktaydemir">@oktaydemir</a>
 <br><a href="https://x.com/oktaydemir/status/2135764999050310031">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-johann_sath-stock-research-by-voice-21364826"></a>
 <a href="https://x.com/johann_sath/status/2136482634721067399"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136482527950839808/pu/img/7_19eWQD0fspzgSU.jpg" width="240" alt="Opening a stock page beside ChatGPT and starting research by voice"></a><br>
@@ -462,6 +471,8 @@ The author reports running six live tasks with no key presses. The post has a 91
 <a href="https://x.com/kamal_dham">@kamal_dham</a>
 <br><a href="https://x.com/kamal_dham/status/2136322339080122712">Post</a> · <a href="https://www.youtube.com/watch?v=Wbf8fs6hyU0">Demo</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-khemaridh-receipts-for-the-accountant-21362643"></a>
 <a href="https://x.com/khemaridh/status/2136264391012344044"><img src="https://pbs.twimg.com/media/HaWJAmzagAA_4QH.jpg" width="240" alt="Skydive made my laptop irrelevant: an essay on delegating busywork"></a><br>
@@ -471,8 +482,6 @@ An X article built around one chore: collecting Amazon receipts, saving them as 
 <a href="https://x.com/khemaridh">@khemaridh</a>
 <br><a href="https://x.com/khemaridh/status/2136264391012344044">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rathbone_ai-note-draft-82-seconds-21369577"></a>
 <a href="https://x.com/rathbone_ai/status/2136957735941849094"><img src="https://pbs.twimg.com/media/Haf_vKGX0AAGVMG.jpg" width="240" alt="Filling a note.com draft in about 82 seconds (ja)"></a><br>
@@ -491,6 +500,8 @@ The author had Skydive open the browser, go to X, scroll until it found a tweet 
 <a href="https://x.com/jngo_alt">@jngo_alt</a>
 <br><a href="https://x.com/jngo_alt/status/2132719179467825610">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yt-smart-robots-manage-youtube-channel"></a>
 <a href="https://www.youtube.com/watch?v=IsG_1deRjAU"><img src="https://i.ytimg.com/vi/IsG_1deRjAU/hqdefault.jpg" width="240" alt="Letting ChatGPT Skydive manage a YouTube channel"></a><br>
@@ -500,8 +511,6 @@ Hands-on video walkthrough handing YouTube channel management tasks over to Chat
 <a href="https://www.youtube.com/@SmartMoneyRobots">@SmartMoneyRobots</a>
 <br><a href="https://www.youtube.com/watch?v=IsG_1deRjAU">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-esorhjy-windows-slides-sheets-evernote-sop-21344281"></a>
 <a href="https://x.com/esorhjy/status/2134428112540803440"><img src="https://pbs.twimg.com/amplify_video_thumb/2134427972509872128/img/IGJp06vgnNtZbn9z.jpg" width="240" alt="7-minute Windows office demo: Google Sheets, Slides smart rollback, and Evernote SOP (zh)"></a><br>
@@ -521,6 +530,8 @@ A German-language video of Skydive using the audit tool AUDAVIS on the author's 
 <a href="https://x.com/WIngenieur">@WIngenieur</a>
 <br><a href="https://x.com/WIngenieur/status/2135372883891216790">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ai_italytrip-drone-application-form-21357526"></a>
 <a href="https://x.com/ai_italytrip/status/2135752602226958759"><img src="https://pbs.twimg.com/media/HaMMA0daIAAu7bq.jpg" width="240" alt="Filling in a drone flight application by voice (ja)"></a><br>
@@ -530,8 +541,6 @@ The author found it several times faster than doing it by hand, and still does t
 <a href="https://x.com/ai_italytrip">@ai_italytrip</a>
 <br><a href="https://x.com/ai_italytrip/status/2135752602226958759">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-getsmartbono-competitor-price-table-21358356"></a>
 <a href="https://x.com/getsmartbono/status/2135835658258178535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135835642944749569/pu/img/LbinvMZkGshgI9JJ.jpg" width="240" alt="Competitor prices looked up, tabled and charted in 1:53"></a><br>
@@ -550,6 +559,8 @@ The post says only &quot;Organizing chrome tabs using SkyDive.&quot; The clip sh
 <a href="https://x.com/venkatchm">@venkatchm</a>
 <br><a href="https://x.com/venkatchm/status/2136003148125028468">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-RyoT_Lab-file-inventory-mac-21364944"></a>
 <a href="https://x.com/RyoT_Lab/status/2136494459378630962"><img src="https://pbs.twimg.com/amplify_video_thumb/2136494428751855616/img/jpNM-l2I3A3_UL05.jpg" width="240" alt="Listing 474 files and copying 177 in minutes (ja)"></a><br>
@@ -559,8 +570,6 @@ Both jobs took a few minutes. Because its access is broad, the author will not u
 <a href="https://x.com/RyoT_Lab">@RyoT_Lab</a>
 <br><a href="https://x.com/RyoT_Lab/status/2136494459378630962">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jon_langlois4-tesla-2050-valuation-21363111"></a>
 <p><em>No still preview</em></p>
@@ -579,6 +588,8 @@ Skydive searched the author's email and Drive for past trips, including dates an
 <a href="https://x.com/milafajita">@milafajita</a>
 <br><a href="https://x.com/milafajita/status/2136571320213414160">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kurtyaz1-meta-pixel-gtm-21368775"></a>
 <a href="https://x.com/kurtyaz1/status/2136877569915961682"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136877517520658432/pu/img/LJdGgYEWTCckwTe-.jpg" width="240" alt="Configuring a Meta pixel and Google Tag Manager"></a><br>
@@ -588,5 +599,7 @@ Skydive drives the browser through the tracking setup alongside the author's Gro
 <a href="https://x.com/kurtyaz1">@kurtyaz1</a>
 <br><a href="https://x.com/kurtyaz1/status/2136877569915961682">Post</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

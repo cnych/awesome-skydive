@@ -4,7 +4,7 @@
 
 Open-source alternatives and related tools.
 
-101 works. This page shows 101.
+104 works. This page shows 104.
 
 <table>
 <tr>
@@ -183,6 +183,15 @@ The post says OpenBMB added a voice agent to CPM-o Desktop that can click and ty
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-kingao476942-voicedive-mac-win-alternative-21391688"></a>
+<a href="https://x.com/KinGao476942/status/2139168869357088974"><img src="https://pbs.twimg.com/media/Ha_ZCYragAAAtsC.jpg" width="240" alt="VoiceDive: 2 MB macOS &amp; Windows Skydive alternative with custom models and voice replies"></a><br>
+<b><a href="https://x.com/KinGao476942/status/2139168869357088974">VoiceDive: 2 MB macOS &amp; Windows Skydive alternative with custom models and voice replies</a></b><br>
+Creator update on VoiceDive, a lightweight (~2 MB) Skydive alternative reaching 400+ GitHub stars in under two days, supporting macOS and Windows, custom model endpoints, and spok…<br>
+<sub>作者更新约 2 MB 的轻量级 Skydive 平替项目 VoiceDive：发布不足两天获 400+ Star，现已支持 Mac 与 Windows 双端、自定义模型配置与语音回复，默认配置每小时仅需几毛钱。其公开仓库采用 PolyForm 非商业许可 1.0.0。</sub><br>
+<a href="https://x.com/KinGao476942">@KinGao476942</a>
+<br><a href="https://x.com/KinGao476942/status/2139168869357088974">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="x-GeekLuffy-zerodrag-rust-windows-linux-21361986"></a>
 <a href="https://x.com/GeekLuffy/status/2136198686443282808"><img src="https://pbs.twimg.com/amplify_video_thumb/2136198616247312384/img/eCthOX-csb32Uta_.jpg" width="240" alt="ZeroDrag: a 5.6 MB Rust alternative for Windows 11 and Linux"></a><br>
 <b><a href="https://x.com/GeekLuffy/status/2136198686443282808">ZeroDrag: a 5.6 MB Rust alternative for Windows 11 and Linux</a></b><br>
@@ -200,6 +209,8 @@ This post quotes Kin Gao's VoiceDive announcement and attaches a separate demo v
 <a href="https://x.com/Chchenhao0129">@Chchenhao0129</a>
 <br><a href="https://x.com/Chchenhao0129/status/2138551585647280197">Post</a> · <a href="https://github.com/KinGao294/voicedive">Demo</a> · 2026-12-31
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-zeyadmothafar-voxling-windows-oss-21386530"></a>
 <a href="https://x.com/zeyad_mothafar/status/2138653031445004685"><img src="https://pbs.twimg.com/amplify_video_thumb/2138652729438314496/img/Z-ZeURFCp4V0d5Lh.jpg" width="240" alt="Voxling: MIT-licensed Windows voice control with your own model key"></a><br>
@@ -209,8 +220,6 @@ The author presents Voxling as an open-source Windows alternative to Skydive. Th
 <a href="https://x.com/zeyad_mothafar">@zeyad_mothafar</a>
 <br><a href="https://x.com/zeyad_mothafar/status/2138653031445004685">Post</a> · <a href="https://github.com/zeyadmothafar/Voxling">Demo</a> · 2026-12-31
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-eatrabbi-iphone-two-finger-control-21357869"></a>
 <a href="https://x.com/eatrabbi/status/2135786997478494424"><img src="https://pbs.twimg.com/amplify_video_thumb/2135786858991046657/img/A5s36s3536jtAhJg.jpg" width="240" alt="Controlling an iPhone by voice with two-finger gestures"></a><br>
@@ -229,6 +238,8 @@ A Christmas clip: the author says both phones run on Skydive and that both apps 
 <a href="https://x.com/Rasul_">@Rasul_</a>
 <br><a href="https://x.com/Rasul_/status/2135893774345863437">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-pixelzen-an-open-source-skydive-alternative-built-with-skydi-44f86ff8"></a>
 <a href="https://x.com/hpx1107/status/2133195661785137527"><img src="https://pbs.twimg.com/amplify_video_thumb/2133195309501349888/img/7-90jggoD7XIMcyr.jpg" width="240" alt="Pixelzen: an open-source Skydive alternative built with Skydive"></a><br>
@@ -238,8 +249,6 @@ The author says they used OpenAI Skydive to reverse engineer Skydive and built a
 <a href="https://x.com/hpx1107">@hpx1107</a>
 <br><a href="https://x.com/hpx1107/status/2133195661785137527">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-singhgagan-llynx-voice-widget-for-skydive-21351041"></a>
 <a href="https://x.com/singhgagan/status/2135104146470797418"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948094240587776/img/3ezoVJvx0k7AFNKg.jpg" width="240" alt="Giving Skydive a voice with a Llynx widget"></a><br>
@@ -258,6 +267,8 @@ The author says they built Ruya Genie, an Android voice agent, because they do n
 <a href="https://x.com/Rehan_Ahmed_0_0">@Rehan_Ahmed_0_0</a>
 <br><a href="https://x.com/Rehan_Ahmed_0_0/status/2135757837318148413">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-made2332-feather-windows-update-21361747"></a>
 <a href="https://github.com/eclipsev1/feather"><img src="https://pbs.twimg.com/amplify_video_thumb/2136174646730874880/img/e_sPx9qdpW0asBsD.jpg" width="240" alt="Feather: a local-first Windows desktop agent"></a><br>
@@ -267,8 +278,6 @@ The README describes an early-beta Windows 10/11 agent with local voice, UI Auto
 <a href="https://github.com/eclipsev1">@eclipsev1</a>
 <br><a href="https://github.com/eclipsev1/feather">Post</a> · <a href="https://x.com/made2332/status/2136174739861479704">Demo</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Gerry-slopdive-linux-21364354"></a>
 <a href="https://x.com/Gerry/status/2136435445865259242"><img src="https://pbs.twimg.com/amplify_video_thumb/2136435007241510912/img/7gxoEoZazy6xs2fJ.jpg" width="240" alt="Slopdive: a Linux port in progress"></a><br>
@@ -287,6 +296,8 @@ The author built it after their Skydive credits lasted two days. It clicks, type
 <a href="https://x.com/getcompanyinc">@getcompanyinc</a>
 <br><a href="https://x.com/getcompanyinc/status/2136441675434131754">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yueh_ch-hibana-tetris-21366041"></a>
 <a href="https://x.com/yueh_ch/status/2136604194983625092"><img src="https://pbs.twimg.com/amplify_video_thumb/2136602432385994752/img/uK54RnUJgvGgZVI3.jpg" width="240" alt="Hibana-Skydive: comparing GPT models at Tetris"></a><br>
@@ -296,8 +307,6 @@ The video shows GPT-5.5, GPT-6 Sol, GPT-6.2 Sol and GPT-6.3 Astra playing Tetris
 <a href="https://x.com/yueh_ch">@yueh_ch</a>
 <br><a href="https://x.com/yueh_ch/status/2136604194983625092">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sqr5u4-codex-go-android-skydive-21387936"></a>
 <p><em>No still preview</em></p>
@@ -316,6 +325,8 @@ A native Rust client for OpenAI Skydive on Linux, Windows and macOS. It streams 
 <a href="https://github.com/OttoOps">@OttoOps</a>
 <br><a href="https://github.com/OttoOps/opendyv">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-blinkdive"></a>
 <p><em>No still preview</em></p>
@@ -325,8 +336,6 @@ GitHub's short description still calls it a native macOS menu bar agent that pre
 <a href="https://github.com/byte271">@byte271</a>
 <br><a href="https://github.com/byte271/BlinkDive">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall"></a>
 <p><em>No still preview</em></p>
@@ -345,6 +354,8 @@ The README describes a voice-first desktop harness for Windows, macOS and Linux,
 <a href="https://github.com/icodehq">@icodehq</a>
 <br><a href="https://github.com/icodehq/icode-dive">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-localdive"></a>
 <p><em>No still preview</em></p>
@@ -354,8 +365,6 @@ The #1 fully local, free and open source alternative to OpenAI Skydive. Voice as
 <a href="https://github.com/EschatiaLabs">@EschatiaLabs</a>
 <br><a href="https://github.com/EschatiaLabs/localdive">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-nexting-openskydive"></a>
 <p><em>No still preview</em></p>
@@ -374,6 +383,8 @@ An experimental, unofficial local MCP server that lets Codex hand a short task t
 <a href="https://github.com/1510207073">@1510207073</a>
 <br><a href="https://github.com/1510207073/skydive-bridge">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-mcp-zaiqltd"></a>
 <p><em>No still preview</em></p>
@@ -383,8 +394,6 @@ An MCP server that lets Claude, Claude Code, Cursor or other MCP clients send a 
 <a href="https://github.com/zaiqltd">@zaiqltd</a>
 <br><a href="https://github.com/zaiqltd/skydive-mcp">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-thinkflowlab-openskydive"></a>
 <p><em>No still preview</em></p>
@@ -403,6 +412,8 @@ A separate project from dalton-hq/wingsuit. The README describes an open-source 
 <a href="https://github.com/loperdev">@loperdev</a>
 <br><a href="https://github.com/loperdev/wingsuit">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-zicojiao-opendive"></a>
 <p><em>No still preview</em></p>
@@ -412,8 +423,6 @@ zicojiao's macOS OpenDive, separate from the other OpenDive repositories already
 <a href="https://github.com/zicojiao">@zicojiao</a>
 <br><a href="https://github.com/zicojiao/opendive">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-deskdive-rust"></a>
 <p><em>No still preview</em></p>
@@ -432,6 +441,8 @@ Open-source local research preview using a two-layer slow/fast architecture (Jev
 <a href="https://github.com/VincentLi1">@VincentLi1</a>
 <br><a href="https://github.com/VincentLi1/Jetstream">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-joyride-android"></a>
 <p><em>No still preview</em></p>
@@ -441,8 +452,6 @@ An experimental Android port. Sign in with ChatGPT and enable app access on Andr
 <a href="https://github.com/fundotinc">@fundotinc</a>
 <br><a href="https://github.com/fundotinc/joyride">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-mig-nju-miniskydive"></a>
 <p><em>No still preview</em></p>
@@ -461,6 +470,8 @@ The README describes voice or text control on Windows, macOS and Linux, with Cha
 <a href="https://github.com/elreco">@elreco</a>
 <br><a href="https://github.com/elreco/opendive">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-opensky-cross-platform"></a>
 <p><em>No still preview</em></p>
@@ -470,8 +481,6 @@ Open-source desktop control agent for macOS, Windows, and Linux supporting voice
 <a href="https://github.com/saadkamal">@saadkamal</a>
 <br><a href="https://github.com/saadkamal/opensky">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-paraglide"></a>
 <p><em>No still preview</em></p>
@@ -490,6 +499,8 @@ A native macOS CLI that gives ChatGPT Skydive a task from a shell-capable agent 
 <a href="https://github.com/PallavAg">@PallavAg</a>
 <br><a href="https://github.com/PallavAg/skydive-mac-cli">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-stardive"></a>
 <p><em>No still preview</em></p>
@@ -499,8 +510,6 @@ The README describes an experimental iPhone voice agent that taps, types and swi
 <a href="https://github.com/DanielOu1208">@DanielOu1208</a>
 <br><a href="https://github.com/DanielOu1208/stardive">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-blueski-macos"></a>
 <a href="https://github.com/gvbytes/BlueSki"><img src="https://pbs.twimg.com/tweet_video_thumb/HZwqIw3aoAEPSpf.jpg" width="240" alt="BlueSki: native ~9 MB Swift + Rust open-source Skydive alternative for macOS"></a><br>
@@ -519,6 +528,8 @@ The README describes a floating pill for macOS, Windows and Linux that keeps voi
 <a href="https://github.com/lusknchars">@lusknchars</a>
 <br><a href="https://github.com/lusknchars/free-dive">Post</a> · <a href="https://x.com/1dialongo/status/2136588023177347374">Demo</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skyfall"></a>
 <p><em>No still preview</em></p>
@@ -528,8 +539,6 @@ The README describes a local-first macOS agent that reads the screen, plans on t
 <a href="https://github.com/PycKamil">@PycKamil</a>
 <br><a href="https://github.com/PycKamil/skyfall">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-wingmode"></a>
 <p><em>No still preview</em></p>
@@ -548,6 +557,8 @@ Source-available ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows 
 <a href="https://github.com/web-casa">@web-casa</a>
 <br><a href="https://github.com/web-casa/divemakeup">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-dsdivex"></a>
 <a href="https://github.com/FangKuaiAAA/DSDiveX"><img src="https://pbs.twimg.com/amplify_video_thumb/2136069989908279297/img/TurO1OxejbPU8UFE.jpg" width="240" alt="DSDiveX: a voice agent that skips model thinking for speed"></a><br>
@@ -557,8 +568,6 @@ The README describes a macOS Apple silicon voice agent that compares screenshots
 <a href="https://github.com/FangKuaiAAA">@FangKuaiAAA</a>
 <br><a href="https://github.com/FangKuaiAAA/DSDiveX">Post</a> · <a href="https://x.com/FangKuaiaaa/status/2136070023412384137">Demo</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-aircue"></a>
 <a href="https://github.com/YuyanYYt/AirCue"><img src="https://pbs.twimg.com/amplify_video_thumb/2135923005792694272/img/Mjj4yMvsmEjgpSJX.jpg" width="240" alt="AirCue: a native macOS menu-bar voice and vision agent"></a><br>
@@ -577,6 +586,8 @@ An open-source app that lets ChatGPT see an iPhone or iPad screen, tap and type 
 <a href="https://github.com/droidrun">@droidrun</a>
 <br><a href="https://github.com/droidrun/ios-autopilot">Post</a> · <a href="https://x.com/Rasul_/status/2135092336044683705">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-kalino"></a>
 <p><em>No still preview</em></p>
@@ -586,8 +597,6 @@ It keeps listening while it clicks and types, and works with ChatGPT, Claude, De
 <a href="https://github.com/anycua">@anycua</a>
 <br><a href="https://github.com/anycua/kalino">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-mobile-dive-ios"></a>
 <a href="https://github.com/PallavAg/mobile-dive"><img src="https://pbs.twimg.com/amplify_video_thumb/2135160264534454272/img/sS062M46e6ipn7vn.jpg" width="240" alt="mobile-dive: standalone on-device Skydive voice control for iPhone"></a><br>
@@ -606,6 +615,8 @@ A free app for macOS 26+ that starts Skydive with a wake word. Its “Save token
 <a href="https://x.com/falling_duke">@falling_duke</a>
 <br><a href="https://ripcordlabs.app/">Post</a> · <a href="https://x.com/falling_duke/status/2135093232753357003">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-skyphone-android"></a>
 <p><em>No still preview</em></p>
@@ -615,8 +626,6 @@ Rust CLI that streams an Android phone or emulator screen to ChatGPT Skydive ove
 <a href="https://github.com/qybaihe">@qybaihe</a>
 <br><a href="https://github.com/qybaihe/skyphone">Post</a> · <a href="https://skyphone.dev/">Demo</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skyphone-ios-testflight"></a>
 <a href="https://skyphone.anandxyz.chatgpt.site/"><img src="https://pbs.twimg.com/amplify_video_thumb/2134878309049651200/img/LQG9Qcr7CMhPV53I.jpg" width="240" alt="SkyPhone: Skydive on iPhone through TestFlight"></a><br>
@@ -635,6 +644,8 @@ About 6,500 lines of editable Go, per the author. It works with GPT, Claude, Gem
 <a href="https://github.com/Alezander9">@Alezander9</a>
 <br><a href="https://github.com/Alezander9/OpenDive">Post</a> · <a href="https://x.com/Alezander9/status/2135515182650868187">Demo</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-flashcua"></a>
 <a href="https://github.com/Pranjal2041/FlashCUA"><img src="https://pbs.twimg.com/amplify_video_thumb/2135423593383124992/img/DocacyeOnjfiYMNl.jpg" width="240" alt="FlashCUA: real-time computer use with open-source vision models, no training"></a><br>
@@ -644,8 +655,6 @@ A Carnegie Mellon project that speeds up existing open vision models through sys
 <a href="https://github.com/Pranjal2041">@Pranjal2041</a>
 <br><a href="https://github.com/Pranjal2041/FlashCUA">Post</a> · <a href="https://x.com/PranjalAggarw16/status/2135423674891039100">Demo</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-hey-skydive"></a>
 <a href="https://github.com/anaypandit/hey-skydive"><img src="https://pbs.twimg.com/media/HaR5ifzW0AA74Zl.png" width="240" alt="Hey Skydive: start Skydive with a custom wake phrase"></a><br>
@@ -664,6 +673,8 @@ A framework from Joy Future Academy for real-time voice control that can be inte
 <a href="https://github.com/jd-opensource">@jd-opensource</a>
 <br><a href="https://github.com/jd-opensource/AnyDive">Post</a> · <a href="https://x.com/Chary_Lin/status/2135384822134772038">Demo</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-joki"></a>
 <a href="https://github.com/zeative/joki"><img src="https://pbs.twimg.com/amplify_video_thumb/2136465180624289792/img/9QHpvl2D79cJRx7M.jpg" width="240" alt="Joki: a voice agent shown working in Blender, Inkscape and FreeCAD"></a><br>
@@ -673,8 +684,6 @@ The README describes an early release. The main download is macOS 13 or later on
 <a href="https://github.com/zeative">@zeative</a>
 <br><a href="https://github.com/zeative/joki">Post</a> · <a href="https://x.com/zaadevofc/status/2136465243039846712">Demo</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-sightpilot"></a>
 <p><em>No still preview</em></p>
@@ -693,6 +702,8 @@ The README describes voice or text control for macOS and Windows, with Linux new
 <a href="https://github.com/faysaliteng">@faysaliteng</a>
 <br><a href="https://github.com/faysaliteng/swoopdive">Post</a> · <a href="https://x.com/akronlogic/status/2136111003297333455">Demo</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-terppilot"></a>
 <a href="https://github.com/OnlyTerp/TerpPilot"><img src="https://pbs.twimg.com/amplify_video_thumb/2135500360517029888/img/oJxOt6vIL6jdbR4W.jpg" width="240" alt="TerpPilot: an open-source voice assistant that uses your Windows apps"></a><br>
@@ -702,8 +713,6 @@ The README describes a Windows 11 voice assistant that can message Claude and Co
 <a href="https://github.com/OnlyTerp">@OnlyTerp</a>
 <br><a href="https://github.com/OnlyTerp/TerpPilot">Post</a> · <a href="https://x.com/OnlyTerp/status/2135501295192875446">Demo</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-wingsuit"></a>
 <a href="https://github.com/dalton-hq/wingsuit"><img src="https://pbs.twimg.com/amplify_video_thumb/2135418468769898497/img/dp3jz9JT_j9Zy4ZL.jpg" width="240" alt="Wingsuit: several agents in different Mac apps while you keep working"></a><br>
@@ -722,6 +731,8 @@ The README describes a Windows 11 voice tool that draws planned steps on screen 
 <a href="https://github.com/CJohnsonOwns">@CJohnsonOwns</a>
 <br><a href="https://github.com/CJohnsonOwns/baton">Post</a> · <a href="https://x.com/BTCBuilds/status/2135771779608228238">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-codex-skydive-controller"></a>
 <a href="https://github.com/pf67/codex-skydive-controller"><img src="https://pbs.twimg.com/amplify_video_thumb/2136000454169600000/img/sLS6g6s6EnTMR2mT.jpg" width="240" alt="Codex Skydive Controller: let coding agents use official Skydive on Windows"></a><br>
@@ -731,8 +742,6 @@ The README describes a Windows MCP server, CLI and skill that drive the official
 <a href="https://github.com/pf67">@pf67</a>
 <br><a href="https://github.com/pf67/codex-skydive-controller">Post</a> · <a href="https://x.com/pfmj67/status/2136001028382417390">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-cue"></a>
 <a href="https://github.com/anshull-saxena/cue"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114470632251392/img/JVTOM_iocUvsHNaj.jpg" width="240" alt="Cue: a Mac menu-bar app that acts while you are still talking"></a><br>
@@ -751,6 +760,8 @@ It reads the screen visually on a background virtual display, with no root, PC o
 <a href="https://github.com/ybblab">@ybblab</a>
 <br><a href="https://github.com/ybblab/Droidance">Post</a> · <a href="https://x.com/ybblab2026/status/2135603931208425681">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-firedive-iphone"></a>
 <a href="https://github.com/kevinbadi/firedive"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135865914239168513/pu/img/Idr1jeibSJ0H57cD.jpg" width="240" alt="FireDive: a local iPhone agent running on Gemma 4"></a><br>
@@ -760,8 +771,6 @@ The author says they reverse-engineered Skydive into an iPhone agent that uses G
 <a href="https://github.com/kevinbadi">@kevinbadi</a>
 <br><a href="https://github.com/kevinbadi/firedive">Post</a> · <a href="https://x.com/kevbuildsapps/status/2135865987031273879">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-freefall-windows"></a>
 <a href="https://github.com/voyager67/freefall-windows"><img src="https://pbs.twimg.com/amplify_video_thumb/2136665789566775296/img/BIi14rDLM5FvmWjn.jpg" width="240" alt="Freefall for Windows: an unofficial community edition"></a><br>
@@ -780,6 +789,8 @@ Speech is transcribed on the device and the screen is read at up to 30 FPS, acco
 <a href="https://github.com/snikkam06">@snikkam06</a>
 <br><a href="https://github.com/snikkam06/glance">Post</a> · <a href="https://x.com/SaiNikkam/status/2135797810331001063">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-glidepilot"></a>
 <a href="https://github.com/tommygunstudio/GlidePilot"><img src="https://pbs.twimg.com/amplify_video_thumb/2135827021859090432/img/uHjRHIEkge1w5Px2.jpg" width="240" alt="GlidePilot: a voice accessibility app for Apple Silicon Macs"></a><br>
@@ -789,8 +800,6 @@ An experimental tool for people who find a mouse, keyboard or trackpad hard to u
 <a href="https://github.com/tommygunstudio">@tommygunstudio</a>
 <br><a href="https://github.com/tommygunstudio/GlidePilot">Post</a> · <a href="https://x.com/TommyGun420443/status/2135827103064932698">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-mousekeeper"></a>
 <a href="https://github.com/Skobyn/mousekeeper"><img src="https://pbs.twimg.com/media/HaMIYoLXgAAFtVu.jpg" width="240" alt="Mousekeeper: a Mac menu-bar agent that only listens when asked"></a><br>
@@ -809,6 +818,8 @@ Press Super+G and speak. It controls Chrome through its debugging protocol and d
 <a href="https://github.com/ozz1ee-dev">@ozz1ee-dev</a>
 <br><a href="https://github.com/ozz1ee-dev/omarchy-glide">Post</a> · <a href="https://x.com/O_Piekielniak/status/2135543583289627039">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-phone-harness-bettermirroring"></a>
 <a href="https://github.com/phone-harness/phone-harness"><img src="https://pbs.twimg.com/amplify_video_thumb/2135788002651885569/img/x42fxJYCUM4h9gx4.jpg" width="240" alt="Phone Harness and BetterMirroring: let Skydive or another agent control a phone"></a><br>
@@ -818,8 +829,6 @@ Mirrors and controls iPhones and Android phones from macOS, Windows and Linux, w
 <a href="https://github.com/phone-harness">@phone-harness</a>
 <br><a href="https://github.com/phone-harness/phone-harness">Post</a> · <a href="https://x.com/shawn_pana/status/2135788041310748909">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-roundup-denker-open-source"></a>
 <a href="https://dev.to/denker/open-source-skydive-alternatives-which-ones-run-on-windows-mac-and-linux-5c01"><img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa96gx7m3ep0aij7xzdd7.png" width="240" alt="Which open-source Skydive alternatives run on Windows, Mac and Linux?"></a><br>
@@ -838,6 +847,8 @@ Call “Sky” or press Ctrl+Alt+B, then give it a task. Runs on a Claude plan, 
 <a href="https://github.com/zenolax">@zenolax</a>
 <br><a href="https://github.com/zenolax/Sky-AI-Assistant">Post</a> · <a href="https://x.com/zenolaxative/status/2136621690058944580">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-spacelaunch"></a>
 <a href="https://github.com/RitvikDayal/spacelaunch"><img src="https://pbs.twimg.com/amplify_video_thumb/2136185646159216640/img/Jej7Zo9JPpC-32Ga.jpg" width="240" alt="SpaceLaunch: the AI sees one approved app, not the whole screen"></a><br>
@@ -847,8 +858,6 @@ The README describes a Rust program for Windows and Linux. The user approves eac
 <a href="https://github.com/RitvikDayal">@RitvikDayal</a>
 <br><a href="https://github.com/RitvikDayal/spacelaunch">Post</a> · <a href="https://x.com/ritvikr98/status/2136186324311003599">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-tandem-ai"></a>
 <a href="https://github.com/max-win/tandem-ai"><img src="https://pbs.twimg.com/amplify_video_thumb/2135957631705690112/img/QwagihKMqE79Bd_t.jpg" width="240" alt="Tandem: a Mac assistant that can draw its explanation on screen"></a><br>
@@ -867,6 +876,8 @@ A native Swift Mac app. The README says local speech stays on the Mac, the local
 <a href="https://github.com/furqan4545">@furqan4545</a>
 <br><a href="https://github.com/furqan4545/VeloDive">Post</a> · <a href="https://x.com/iamfurqanalii/status/2135751768617472250">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-viola-glide"></a>
 <a href="https://github.com/AS-JANARTHANAN/viola-glide"><img src="https://pbs.twimg.com/amplify_video_thumb/2136114725251629056/img/er925KKbYlGQ56PF.jpg" width="240" alt="Viola Glide: voice or text control for Windows and Android apps"></a><br>
@@ -876,8 +887,6 @@ The README describes a beta agent for Windows 10/11 and Android 8+, using the us
 <a href="https://github.com/AS-JANARTHANAN">@AS-JANARTHANAN</a>
 <br><a href="https://github.com/AS-JANARTHANAN/viola-glide">Post</a> · <a href="https://x.com/janarth22672497/status/2136115098674696531">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-zero-dive"></a>
 <a href="https://github.com/ZeroTheGOAT/zero-dive"><img src="https://pbs.twimg.com/amplify_video_thumb/2136372258906177536/img/G47Tvhsssn5NfJQf.jpg" width="240" alt="ZeroDive: does the task or shows you where to click"></a><br>
@@ -896,6 +905,8 @@ The README says one press of a wired 3.5 mm headset play button starts Skydive l
 <a href="https://github.com/coolmazi">@coolmazi</a>
 <br><a href="https://github.com/coolmazi/headset-voice">Post</a> · <a href="https://x.com/F1ght4dream/status/2135944168581239002">Demo</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-pilot-mac"></a>
 <a href="https://github.com/michaelessiet/pilot"><img src="https://pbs.twimg.com/amplify_video_thumb/2136455357337604096/img/E3DmII4cWoNZj-xo.jpg" width="240" alt="Pilot: a Mac voice agent that can run offline"></a><br>
@@ -905,8 +916,6 @@ A language model on the Mac plans the steps, and Pilot asks before it sends, del
 <a href="https://github.com/michaelessiet">@michaelessiet</a>
 <br><a href="https://github.com/michaelessiet/pilot">Post</a> · <a href="https://x.com/devshogun/status/2136456142201016516">Demo</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skyline"></a>
 <a href="https://github.com/Ashcarnage/Skyline"><img src="https://pbs.twimg.com/amplify_video_thumb/2136205910414430210/img/uFNyDE4OR0aURsFr.jpg" width="240" alt="Skyline: a background voice agent for Mac that watches one window"></a><br>
@@ -925,6 +934,8 @@ Works the mouse and keyboard on Windows, macOS and Linux with any model. Change 
 <a href="https://github.com/harshsinghsv">@harshsinghsv</a>
 <br><a href="https://github.com/harshsinghsv/skyshot">Post</a> · <a href="https://x.com/harshsinghsv/status/2136720858379075646">Demo</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tool-buadive"></a>
 <a href="https://github.com/AliSharjeell/BUADive"><img src="https://pbs.twimg.com/amplify_video_thumb/2136955866565988352/img/SODJunPShsBH1dfe.jpg" width="240" alt="BUA Dive: a Rust computer-use agent for Windows"></a><br>
@@ -934,8 +945,6 @@ It starts acting while you speak and lets you change your mind mid-task, using e
 <a href="https://github.com/AliSharjeell">@AliSharjeell</a>
 <br><a href="https://github.com/AliSharjeell/BUADive">Post</a> · <a href="https://x.com/alisharjeel/status/2136956593979994461">Demo</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tool-skydive-ios"></a>
 <a href="https://github.com/tenoms/SkydiveiOS"><img src="https://pbs.twimg.com/amplify_video_thumb/2136583302341636097/img/nfr7FQvHsn4z5W_L.jpg" width="240" alt="SkydiveiOS: an unofficial Skydive client for iPhone"></a><br>
@@ -955,6 +964,8 @@ The author speaks one sentence to the Mac, and Skydive adds a to-do in Notes on 
 <br><a href="https://x.com/Huaibro/status/2136604865690505658">Post</a> · <a href="https://agentmobile.run/">Demo</a> · 2026-12-25
 <details><summary>Prompt</summary><p>打开备忘录，新增一条待办，提醒我下班回家路上顺路去加油</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lbohac92-skytrack-memory-21365609"></a>
 <a href="https://x.com/lbohac92/status/2136560926329323704"><img src="https://pbs.twimg.com/media/HaaTzskW8AAzAea.jpg" width="240" alt="Skytrack: a memory and organizer for what you do with Skydive"></a><br>
@@ -964,8 +975,6 @@ A Mac companion the author is building to record and organize work done with Sky
 <a href="https://x.com/lbohac92">@lbohac92</a>
 <br><a href="https://x.com/lbohac92/status/2136560926329323704">Post</a> · <a href="https://skytrack-mac.app">Demo</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-qp_rexy-airspace-windows-21365989"></a>
 <a href="https://x.com/qp_rexy/status/2136598934772748529"><img src="https://pbs.twimg.com/amplify_video_thumb/2136598856590639104/img/e_SQAGp3DhMDKt_u.jpg" width="240" alt="Airspace: a free voice agent for Windows using a Gemini key"></a><br>
@@ -983,6 +992,26 @@ Speech recognition runs on the device in Chinese and English. Circle a button to
 <sub>中英文语音识别在本机完成。可以圈出按钮询问用途，也能在任务进行中纠正。MIT 许可。不是 OpenAI 产品。</sub><br>
 <a href="https://github.com/SSS-Sunshine">@SSS-Sunshine</a>
 <br><a href="https://github.com/SSS-Sunshine/QwenDive">Post</a> · <a href="https://x.com/box2ai/status/2136847864827699684">Demo</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tools-computingforgeeks-5-open-source-skydive-linux"></a>
+<a href="https://computingforgeeks.com/open-source-skydive-alternatives"><img src="https://computingforgeeks.com/wp-content/uploads/2026/12/open-source-skydive-alternatives.png" width="240" alt="OpenAI Skydive Alternatives: 5 open-source clones tested hands-on on Linux"></a><br>
+<b><a href="https://computingforgeeks.com/open-source-skydive-alternatives">OpenAI Skydive Alternatives: 5 open-source clones tested hands-on on Linux</a></b><br>
+Hands-on Linux desktop lab benchmark evaluating five open-source Skydive alternatives (including Freefall and DeskDive), noting which ones complete tasks autonomously without per-…<br>
+<sub>针对 OpenAI Skydive 暂无 Linux 版的现状，在 Linux 桌面环境实测 5 款开源替代项目（含 Freefall、DeskDive 等），对比自主完成任务的能力与速度。</sub><br>
+<a href="https://computingforgeeks.com/">@Josphat Mutai</a>
+<br><a href="https://computingforgeeks.com/open-source-skydive-alternatives">Post</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
+<a id="x-magpierouter-skydive-quota-tracker-21391628"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/magpie_router/status/2139162834152169853">Magpie Router v0.1.8242 adds ChatGPT Skydive quota and reset-time monitoring</a></b><br>
+Magpie Router preview release v0.1.8242 adds a Skydive quota row beneath Codex usage for each ChatGPT account, displaying current consumption and quota reset time. The developer s…<br>
+<sub>Magpie Router 尝鲜版 v0.1.8242 在用量页与供应商编辑页为每个 ChatGPT 账号新增 Skydive 额度行，直观展示已用额度与恢复时间。开发者表示，该尝鲜版目前仅用模拟数据测试，尚未连接真实账号。</sub><br>
+<a href="https://x.com/magpie_router">@magpie_router</a>
+<br><a href="https://x.com/magpie_router/status/2139162834152169853">Post</a> · 2027-01-02
 </td>
 <td width="33%" valign="top"></td>
 </tr>

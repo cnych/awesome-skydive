@@ -4,7 +4,7 @@
 
 Learning support and accessibility.
 
-26 works. This page shows 26.
+28 works. This page shows 28.
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ Skydive operates Blender while explaining each step, and the author can ask as s
 <br><a href="https://x.com/Qiuxuwnwc/status/2136402071138042359">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="x-ddame-skydive-accessibility-doctor-booking-21390368"></a>
+<a href="https://x.com/DDame/status/2139036836668334237"><img src="https://pbs.twimg.com/media/Ha9io1iXMAEztEZ.jpg" width="240" alt="Booking a doctor's appointment with a single spoken request for accessibility"></a><br>
+<b><a href="https://x.com/DDame/status/2139036836668334237">Booking a doctor's appointment with a single spoken request for accessibility</a></b><br>
+Dave Dame explains how Skydive turned an 8-step manual browser workflow for finding a foot doctor and booking an appointment into one spoken request, highlighting 'return on effor…<br>
+<sub>Dave Dame 分享作为残障用户的亲身体验：Skydive 将原本需要 8 步手动点击和输入的查诊所、看日程、预约挂号流程压缩成一句语音指令，大幅降低操作负担。</sub><br>
+<a href="https://x.com/DDame">@DDame</a>
+<br><a href="https://x.com/DDame/status/2139036836668334237">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-kodai1_jp-aws-console-tutor-21360895"></a>
 <a href="https://x.com/kodai1_jp/status/2136089578151039180"><img src="https://pbs.twimg.com/media/HaTpqvzaYAA5Srd.jpg" width="240" alt="Learning new AWS features inside the console, with on-screen notes (ja)"></a><br>
 <b><a href="https://x.com/kodai1_jp/status/2136089578151039180">Learning new AWS features inside the console, with on-screen notes (ja)</a></b><br>
@@ -122,8 +133,6 @@ ChatGPT delivers AWS news each morning. The author then asks Skydive about an it
 <a href="https://x.com/kodai1_jp">@kodai1_jp</a>
 <br><a href="https://x.com/kodai1_jp/status/2136089578151039180">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-msjiaozhu-teochew-dialect-qq-music-blender-pikachu-21353139"></a>
 <a href="https://x.com/msjiaozhu/status/2135313982097600809"><img src="https://pbs.twimg.com/amplify_video_thumb/2135034007930941440/img/WncdFoSYR7ddy5MX.jpg" width="240" alt="Speaking Teochew to Skydive: QQ Music requests and a Blender Pikachu (zh)"></a><br>
@@ -142,6 +151,8 @@ The author uses Skydive to learn Ableton and to tidy projects, such as grouping 
 <a href="https://x.com/the_startup_eng">@the_startup_eng</a>
 <br><a href="https://x.com/the_startup_eng/status/2135190573816721533">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cosmtrek-transformer-diagrams-excalidraw-21354165"></a>
 <a href="https://x.com/cosmtrek/status/2135416507698204880"><img src="https://pbs.twimg.com/amplify_video_thumb/2135415855982989312/img/hr8zAOLb0pxgvdhw.jpg" width="240" alt="Drawing and comparing Transformer and Looped Transformer in Excalidraw (zh)"></a><br>
@@ -151,8 +162,6 @@ Skydive works directly in the interface. The author says the video is not sped u
 <a href="https://x.com/cosmtrek">@cosmtrek</a>
 <br><a href="https://x.com/cosmtrek/status/2135416507698204880">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anjanps5-burned-hand-evening-21357617"></a>
 <p><em>No still preview</em></p>
@@ -171,6 +180,8 @@ The author says Skydive taught them the tool and then wrote the beginner's artic
 <a href="https://x.com/cq1035344">@cq1035344</a>
 <br><a href="https://x.com/cq1035344/status/2135799764000383432">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-adapt-a-school-commute-lesson-for-three-age-groups-51541554"></a>
 <a href="https://x.com/lnest_p/status/2132653494448631857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132653381068189696/img/UkaVs7xkUADJJtDI.jpg" width="240" alt="Making school safety videos for three elementary grade bands"></a><br>
@@ -180,8 +191,6 @@ The Japanese author asked Skydive to find a YouTube video about an incident invo
 <a href="https://x.com/lnest_p">@lnest_p</a>
 <br><a href="https://x.com/lnest_p/status/2132653494448631857">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-get-a-guided-tour-of-a-newly-built-app-15985466"></a>
 <a href="https://x.com/aurelcorp/status/2132885825163780182"><img src="https://pbs.twimg.com/media/HZmIWesa0AAabQj.jpg" width="240" alt="A guided voice tour of an app the author had built"></a><br>
@@ -200,6 +209,8 @@ David Dame describes opening apps across monitors, editing PowerPoint comments a
 <a href="https://x.com/DDame">@DDame</a>
 <br><a href="https://www.linkedin.com/pulse/after-20-years-voice-skydive-changing-how-i-think-using-david-dame--1navc">Post</a> · <a href="https://x.com/DDame/status/2135079762649346544">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-bashtovoj-duolingo-english-lesson-21357038"></a>
 <a href="https://x.com/Bashtovoj/status/2135703801210519853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135703718062329856/img/a4KVnmlNYDZgRFZx.jpg" width="240" alt="An interactive English lesson with Skydive, voice mode and Duolingo (de)"></a><br>
@@ -209,8 +220,6 @@ The author hears each task, answers aloud in English and watches the grammar pat
 <a href="https://x.com/Bashtovoj">@Bashtovoj</a>
 <br><a href="https://x.com/Bashtovoj/status/2135703801210519853">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cosmtrek-annotates-video-live-21357840"></a>
 <a href="https://x.com/cosmtrek/status/2135784008495845747"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781036596641792/img/j8OsJ1lFbYXmc0fh.jpg" width="240" alt="Watching a Figure video together while Skydive explains and annotates it (zh)"></a><br>
@@ -229,6 +238,8 @@ The author relies on voice control on Windows and says Skydive let them do thing
 <a href="https://x.com/Nickorific_Nick">@Nickorific_Nick</a>
 <br><a href="https://x.com/Nickorific_Nick/status/2135848031278784950">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-A_Leishmann-buying-bitcoin-river-21362348"></a>
 <a href="https://x.com/A_Leishmann/status/2136234835392041396"><img src="https://pbs.twimg.com/amplify_video_thumb/2136234174377795584/img/td2Q8h8aXr5DhPHq.jpg" width="240" alt="Buying Bitcoin on River, seen as an accessibility gain"></a><br>
@@ -238,8 +249,6 @@ The 108-second video shows the purchase. The author calls it a game changer for 
 <a href="https://x.com/A_Leishmann">@A_Leishmann</a>
 <br><a href="https://x.com/A_Leishmann/status/2136234835392041396">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-Salmankarbasi-persian-medical-and-route-21358967"></a>
 <a href="https://x.com/Salmankarbasi/status/2135896759192945034"><img src="https://pbs.twimg.com/amplify_video_thumb/2135895382391746560/img/g4bQyncP9rWGUp7T.jpg" width="240" alt="Speaking Persian to handle medical results, an appointment and a route (fa/en)"></a><br>
@@ -258,6 +267,18 @@ Skydive turned the streamer's speech and chat into Chinese. When the author spok
 <a href="https://x.com/boilingKai">@boilingKai</a>
 <br><a href="https://x.com/boilingKai/status/2136111292712898634">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-jessald-skydive-mlflow-tutor-21391656"></a>
+<a href="https://x.com/jessald/status/2139165604858761314"><img src="https://pbs.twimg.com/media/Ha_WbDHXkAA53zu.jpg" width="240" alt="Using Skydive as a real-time on-screen tutor for learning MLflow"></a><br>
+<b><a href="https://x.com/jessald/status/2139165604858761314">Using Skydive as a real-time on-screen tutor for learning MLflow</a></b><br>
+Screenshot of Skydive acting as a live on-screen tutor guiding the user through MLflow directly inside the interface.<br>
+<sub>截图展示用 Skydive 作为实时屏幕导师，直接在界面上逐步讲解如何使用 MLflow。</sub><br>
+<a href="https://x.com/jessald">@jessald</a>
+<br><a href="https://x.com/jessald/status/2139165604858761314">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

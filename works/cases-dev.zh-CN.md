@@ -4,7 +4,7 @@
 
 开发、调试与测试。
 
-共 48 条。本页 48 条。
+共 49 条。本页 49 条。
 
 <table>
 <tr>
@@ -471,5 +471,18 @@ Skydive 在 Mac 上打开作者的 Orca 教程，遇到大范围权限请求时�
 <a href="https://x.com/aiwithavi">@aiwithavi</a>
 <br><a href="https://x.com/aiwithavi/status/2138784989441642534">原帖</a> · 2026-12-31
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-scalewitharyan-skydive-website-audit-21390730"></a>
+<a href="https://x.com/scalewitharyan/status/2139073051459551665"><img src="https://pbs.twimg.com/amplify_video_thumb/2139072715990654976/img/5SGXChuDFXxnnQxX.jpg" width="240" alt="让 Skydive 自主接管电脑 15 分钟，跨移动端视口尺寸审查网站"></a><br>
+<b><a href="https://x.com/scalewitharyan/status/2139073051459551665">让 Skydive 自主接管电脑 15 分钟，跨移动端视口尺寸审查网站</a></b><br>
+视频演示 ChatGPT Skydive 无人干预连续 15 分钟审查网站，自动切换不同手机视口尺寸测试并生成后续排查指令。<br>
+<sub>Video showing ChatGPT Skydive auditing a live website for 15 minutes hands-free, testing different mobile screen sizes and drafting follow-up prompts on its own.</sub><br>
+<a href="https://x.com/scalewitharyan">@scalewitharyan</a>
+<br><a href="https://x.com/scalewitharyan/status/2139073051459551665">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

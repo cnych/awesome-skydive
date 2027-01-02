@@ -63,7 +63,7 @@ Skydive 是 OpenAI 放在 **ChatGPT macOS 桌面端**里的实时电脑操控界
 
 ### 热门案例：办公
 
-办公与生产力：邮件、文档、表格、行程。 这里先列 9 条，共 60 条。
+办公与生产力：邮件、文档、表格、行程。 这里先列 9 条，共 61 条。
 
 <table>
 <tr>
@@ -156,7 +156,7 @@ Tacit 称，借助其无声输入，演示者用 Skydive 在 Notion 里完成年
 </tr>
 </table>
 
-[全部 60 条](works/cases-office.zh-CN.md)
+[全部 61 条](works/cases-office.zh-CN.md)
 
 <a id="cases-design"></a>
 
@@ -359,7 +359,7 @@ ChatGPT 官方账号的演示：用 Skydive 在演出过程中实时修改音乐
 
 ### 热门案例：开发与测试
 
-开发、调试与测试。 这里先列 9 条，共 48 条。
+开发、调试与测试。 这里先列 9 条，共 49 条。
 
 <table>
 <tr>
@@ -451,13 +451,13 @@ Tom Solid 自己静音，让 Grok Bot 朗读自研 Obsidian 插件的分步测�
 </tr>
 </table>
 
-[全部 48 条](works/cases-dev.zh-CN.md)
+[全部 49 条](works/cases-dev.zh-CN.md)
 
 <a id="cases-learning-a11y"></a>
 
 ### 热门案例：学习与无障碍
 
-学习辅导与无障碍。 这里先列 9 条，共 26 条。
+学习辅导与无障碍。 这里先列 9 条，共 28 条。
 
 <table>
 <tr>
@@ -549,13 +549,13 @@ OpenAI 分享 @TheSteveWay 对 @DannyKurtzman 说的话：第一次试用 Skydiv
 </tr>
 </table>
 
-[全部 26 条](works/cases-learning-a11y.zh-CN.md)
+[全部 28 条](works/cases-learning-a11y.zh-CN.md)
 
 <a id="cases-life"></a>
 
 ### 热门案例：生活
 
-生活与日常事务。 这里先列 9 条，共 43 条。
+生活与日常事务。 这里先列 9 条，共 44 条。
 
 <table>
 <tr>
@@ -647,13 +647,13 @@ Federico Viticci 做饭时把 MacBook 放在厨房，用语音让 Skydive 挑选
 </tr>
 </table>
 
-[全部 43 条](works/cases-life.zh-CN.md)
+[全部 44 条](works/cases-life.zh-CN.md)
 
 <a id="cases-games"></a>
 
 ### 热门案例：游戏
 
-游戏与桌面娱乐。 这里先列 9 条，共 61 条。
+游戏与桌面娱乐。 这里先列 9 条，共 63 条。
 
 <table>
 <tr>
@@ -745,7 +745,7 @@ xQc 直播实测 Skydive 玩 GeoGuessr 的片段：Skydive 实时识别街景路
 </tr>
 </table>
 
-[全部 61 条](works/cases-games.zh-CN.md)
+[全部 63 条](works/cases-games.zh-CN.md)
 
 <a id="cases-robotics"></a>
 
@@ -987,7 +987,7 @@ Skydive 藏在 ChatGPT.app 的 Contents/Resources 里。按 Command + Shift + G�
 
 ## 教程与指南
 
-教程与上手指南。 这里先列 9 条，共 30 条。
+教程与上手指南。 这里先列 9 条，共 32 条。
 
 <table>
 <tr>
@@ -1079,7 +1079,7 @@ Flavio Copes 介绍如何启用 Skydive 并授予 macOS 权限，让它指出在
 </tr>
 </table>
 
-[全部 30 条](works/tutorials.zh-CN.md)
+[全部 32 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
@@ -1290,7 +1290,7 @@ Skydive 在 WorkBuddy 里为每个模型新开任务，用同一句提示词测�
 
 ### 评测与对比
 
-评测与和其他 computer use 的对比。 这里先列 9 条，共 76 条。
+评测与和其他 computer use 的对比。 这里先列 9 条，共 82 条。
 
 <table>
 <tr>
@@ -1382,13 +1382,13 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 </tr>
 </table>
 
-[全部 76 条](works/reviews-comparisons.zh-CN.md)
+[全部 82 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-alternatives"></a>
 
 ### 开源替代品与工具
 
-开源替代品与周边工具。 这里先列 9 条，共 101 条。
+开源替代品与周边工具。 这里先列 9 条，共 104 条。
 
 <table>
 <tr>
@@ -1480,7 +1480,7 @@ Realtime-Bench 专门评测流式智能体在动态变化环境中的电脑操�
 </tr>
 </table>
 
-[全部 101 条](works/tools-alternatives.zh-CN.md)
+[全部 104 条](works/tools-alternatives.zh-CN.md)
 
 <a id="community"></a>
 
